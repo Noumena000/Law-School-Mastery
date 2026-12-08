@@ -11,7 +11,7 @@
 | Assessment simulator | Implemented for short drills | Up to 23 mixed items, optional time and time multiplier, raw skill-specific reporting and deferred feedback. Zero fixed full-length JD-Next forms. |
 | Shared platform | Implemented | Track navigation, search, progress, planner, notes via brief and journal records, backups, offline and standalone HTML textbook export. |
 | Independent legal review and native device accessibility | Pending | The internal source-based review and software tests are documented separately. |
-| Public release | Track separately | The GitHub Pages deployment and production checks are recorded with the pull request. |
+| Public release | Deployed and verified | [Pull request #1](https://github.com/Noumena000/Law-School-Mastery/pull/1) merged at `9db8cc2`. Verified JD-Next and LSAT routes on the [case-sensitive Pages site](https://noumena000.github.io/Law-School-Mastery/#jd-next). |
 
 Next checkpoint: improve model annotations and extend the original contract bank by issue family. Seek independent editorial review and resolve the published timing discrepancy before producing realistic full-length forms.
 
