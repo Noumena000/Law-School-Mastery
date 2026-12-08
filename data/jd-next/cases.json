@@ -25,6 +25,10 @@
     "variation": {
       "prompt": "A surgeon gives only a qualified prognosis and expressly disclaims any result guarantee.",
       "model": "The evidence of an undertaking is weaker. Start with formation and the scope of duty before calculating damages."
+    },
+    "readingGuide": {
+      "prompt": "Find the paragraphs that discuss the alleged surgical assurance and the damages instruction. What was the negligence count’s status, and what was still being reviewed?",
+      "feedback": "The negligence count was nonsuited without exception. The live disputes included whether the assurance could be a contractual promise and how contract damages should be measured. The erroneous instruction concerned damages. The final order calls for a new trial. An account saying the reviewing court found negligent surgery confuses the legal theories."
     }
   },
   {
@@ -53,6 +57,10 @@
     "variation": {
       "prompt": "The nephew had completed all abstention before the uncle first offered payment.",
       "model": "The requested-exchange rationale is substantially weaker: the act was not induced by the payment promise."
+    },
+    "readingGuide": {
+      "prompt": "Identify the conduct the uncle requested, then locate the court’s final line. Write one sentence about exchange and another about the court’s order.",
+      "feedback": "The nephew’s abstention mattered because it was requested in exchange for the payment promise. Possible personal benefit did not negate that legal detriment. The Court of Appeals reversed the intermediate order and affirmed the Special Term judgment. An explanation of consideration and a report of what the court ordered serve different jobs."
     }
   },
   {
@@ -165,6 +173,10 @@
     "variation": {
       "prompt": "The agreement instead says the agent may do nothing, at sole discretion, and keeps only nonexclusive access.",
       "model": "Both changes weaken the inference relied upon in Wood. Consider any express promise elsewhere before deciding."
+    },
+    "readingGuide": {
+      "prompt": "Mark the language granting exclusive rights and the arrangement for sharing returns. What did the court infer from these terms, and what did the ruling on the pleadings leave open?",
+      "feedback": "The court read the agreement to require reasonable efforts to generate returns. Without efforts the grant of exclusive rights would do little for the party relying on those returns. The ruling on the pleadings did not establish that a breach actually occurred. The distinction matters when you write the disposition."
     }
   },
   {
@@ -249,6 +261,10 @@
     "variation": {
       "prompt": "The ad conspicuously limits eligibility and clearly incorporates that condition before customers arrive.",
       "model": "A buyer who fails the stated condition has a weaker acceptance argument, subject to applicable law on the restriction."
+    },
+    "readingGuide": {
+      "prompt": "Read the two advertisements discussed in the opinion. Compare how definite they were and how the court treated the damages. Then identify why the store’s later condition could not govern the accepted offer.",
+      "feedback": "The court left the claimed loss on the earlier advertisement out of the award because value was not established with sufficient certainty. The second identified the fur item and its stated value and invited first-come acceptance. After acceptance the store could not impose its unstated condition. Separate the adequacy of the evidence of loss from whether the terms invited acceptance."
     }
   },
   {

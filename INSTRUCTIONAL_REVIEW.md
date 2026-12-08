@@ -1,15 +1,30 @@
 # Instructional review register
 
-This first pass screens each published chapter individually. It records a concrete revision priority from the chapter’s opening exposition, objectives, example or exercise structure. Screening does not certify academic accuracy or independent-learning readiness. Chapter 1 received a full teaching revision and internal instructional review. The other chapters retain their current text.
+This first pass screens each published chapter individually. It records a concrete revision priority from the chapter’s opening exposition, objectives, example or exercise structure. Screening does not certify academic accuracy or independent-learning readiness. The first increment revised Chapter 1. The foundational increment revises eight further lessons. The status table records each completed increment separately from initial screening and independent review.
+
+## Foundational increment review trail
+
+The published-chapter rows retain the original screening finding and revision priority. This table records what was actually revised and what was checked. Publication is tracked by the repository release and subsequent production verification. Independent expert and target-learner reviews have not been carried out.
+
+| Lesson | Substantive revision | Internal academic review | Assessment review | Technical check |
+| --- | --- | --- | --- | --- |
+| ch2 | Locker example, class inclusion and countermodels, separate soundness test, two independent applications | Conditional rows and countermodel criterion checked | Revised all options in existing chapter exercise and recorded assessment | Section fragments, demo and keyboard reveal |
+| ch3 | Everyday evidential inference, derivation line by line, two turnstiles, revisable support | Checked proof step, monotonicity, soundness and completeness distinctions | Revised all options in existing chapter exercise and recorded assessment | Section fragments, demo and keyboard reveal |
+| ch4 | Contrary and contradictory in everyday cases, quantifier denial and a worked truth-table row | Checked table values, existential scope and empty-class caveat | Revised all options in existing chapter exercise and recorded assessment | Section fragments, demo and keyboard reveal |
+| jd-02 | Garden exception, filing rule, relevance in analogy and moral evaluation | Verified qualifications on entailment and legal authority | Revised mastery explanations and annotated writing model | Discovery, disclosures and export |
+| jd-03 | Three-pass reading method, speakers and levels of agreement before Hawkins | Checked negligence count and new trial against the opinion | Revised mastery explanations and Hawkins reading task | Search, disclosures and export |
+| jd-04 | Allegations, findings and materiality before Wood | Checked pleading stage and limits on the result | Revised mastery and remand feedback; added Wood reading task | Disclosures and export |
+| jd-05 | Full worked everyday FIRAC and annotated Hamer analysis | Checked consideration rationale and final order | Revised mastery explanations and Hamer reading task | Disclosures, export and existing briefing workflow |
+| jd-06 | Rule exceptions and scope before Lefkowitz | Checked offer, attempted restriction and evidence of value | Revised mastery explanations and Lefkowitz reading task | Disclosures and export |
 
 ## LSAT Mastery
 
 | Chapter | Status | Revision or next priority |
 | --- | --- | --- |
 | ch1 · The Anatomy of an Argument | Revised and internally reviewed | Expanded with an ordinary-language introduction, five embedded checks, support maps, fully worked reconstruction, independent practice and discussion of rival reconstructions. |
-| ch2 · Truth, Validity and Soundness | Screened | Distinguish truth of claims from quality of support with everyday examples and a four-case comparison before the term interpretation. |
-| ch3 · Inference and Entailment | Screened | Separate a person's inference from a guaranteed consequence before introducing the two turnstiles and theorems about proof systems. |
-| ch4 · Logical Relationships | Screened | Teach contradictory versus contrary with a three-way classification and a case in which both claims fail. |
+| ch2 · Truth, Validity and Soundness | Revised and internally reviewed | Distinguish truth of claims from quality of support with everyday examples and a four-case comparison before the term interpretation. |
+| ch3 · Inference and Entailment | Revised and internally reviewed | Separate a person's inference from a guaranteed consequence before introducing the two turnstiles and theorems about proof systems. |
+| ch4 · Logical Relationships | Revised and internally reviewed | Teach contradictory versus contrary with a three-way classification and a case in which both claims fail. |
 | ch5 · Logical Translation | Screened | Introduce a symbol key as a translation ledger and work one with repeated reference before predicate notation. |
 | ch6 · Logical Connectives | Screened | Explain truth function with a two-switch example, then build one row and contrast inclusive and exclusive or. |
 | ch7 · Necessary and Sufficient Conditions | Screened | Distinguish sufficient from necessary using a familiar eligibility rule, test both directions, and postpone the epistemology example. |
@@ -72,11 +87,11 @@ This first pass screens each published chapter individually. It records a concre
 | Chapter | Status | Revision or next priority |
 | --- | --- | --- |
 | jd-01 · Introduction to JD-Next | Screened | Separate official enrollment from independent preparation, then work through a first reading, brief, and application cycle. |
-| jd-02 · The Nature of Legal Reasoning | Screened | Begin with familiar rules and exceptions to teach defeasibility before authority and analogy. |
-| jd-03 · Reading Judicial Opinions | Screened | Label the parts of a short excerpt before asking students to distinguish judicial text, editorial matter, and majority reasons. |
-| jd-04 · Procedural Posture and Material Facts | Screened | Work a dispute at two procedural stages and demonstrate why a fact matters differently at each stage. |
-| jd-05 · Case Briefing and FIRAC | Screened | Demonstrate a full FIRAC brief line by line and contrast the court order with the author’s prediction. |
-| jd-06 · Issues, Rules, Exceptions, and Holdings | Screened | Teach holding and dicta with a factual variation that shows why a point was or was not needed to decide the case. |
+| jd-02 · The Nature of Legal Reasoning | Revised and internally reviewed | Begin with familiar rules and exceptions to teach defeasibility before authority and analogy. |
+| jd-03 · Reading Judicial Opinions | Revised and internally reviewed | Label the parts of a short excerpt before asking students to distinguish judicial text, editorial matter, and majority reasons. |
+| jd-04 · Procedural Posture and Material Facts | Revised and internally reviewed | Work a dispute at two procedural stages and demonstrate why a fact matters differently at each stage. |
+| jd-05 · Case Briefing and FIRAC | Revised and internally reviewed | Demonstrate a full FIRAC brief line by line and contrast the court order with the author’s prediction. |
+| jd-06 · Issues, Rules, Exceptions, and Holdings | Revised and internally reviewed | Teach holding and dicta with a factual variation that shows why a point was or was not needed to decide the case. |
 | jd-07 · Precedent and Judicial Authority | Screened | Explain hierarchy and geography in a visual map before asking students to rank binding and persuasive authorities. |
 | jd-08 · Analogical Legal Reasoning | Screened | Work an analogy in both directions so students can see a meaningful and a superficial factual difference. |
 | jd-09 · Foundations of Contract Law | Screened | Use one dispute as a continuing example of formation, breach, defenses, remedies, and governing legal regime. |

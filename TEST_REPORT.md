@@ -57,3 +57,11 @@ The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena0
 - Compared index source against the previous release and verified identical HTML outside Chapter 1. The chapter and ten section IDs are unchanged. No content or learning-record identifiers were reassigned.
 - Rebuilt the standalone HTML, PDF and EPUB from the site. Verified internal links and Chapter 1 fragments in HTML, presence of the expanded lesson in the PDF and EPUB, and EPUB archive integrity.
 - The review is internal. Learner studies, native Safari and assistive-technology review remain pending.
+
+## Foundational instructional increment
+
+- All 13 Node tests and the Chromium regression passed. Browser coverage included the 30 retained section fragments in LSAT Chapters 2–4, the existing interactive tables and keyboard-operated formative feedback. The existing original Chapter 1 exercise, all 60 LSAT chapter routes and the other regression workflows still passed.
+- Opened the five revised JD-Next lessons, searched their new section text, opened feedback and the Hawkins guided reading, and verified the briefing editor, progress and standalone JD-Next export. Responsive route checks passed from 375 to 1366 CSS pixels. Existing cache isolation and offline checks passed.
+- Rebuilt LSAT HTML, EPUB and PDF. Verified all three contain the revised foundational material. The EPUB passed archive integrity.
+- Compared with the previous release. HTML outside LSAT Chapters 2–4 was unchanged. Chapter fragments and original interaction data matched. The affected JD-Next data and recorded assessments retained chapter, question, case and card IDs, answer choices, answer keys, and source references.
+- This suite does not establish educational effectiveness, provide new independent legal review, or replace native assistive-technology testing.

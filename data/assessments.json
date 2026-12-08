@@ -10,9 +10,9 @@
     ],
     "answer": 0,
     "explanations": [
-      "It is the claim inferred from the common source and shared calibration error.",
-      "This is stated as background or evidence.",
-      "This is a premise relevant to why combining the measurements will not remove the error."
+      "The forester uses the shared measurement error to explain why averaging the measurements will not remove that error. The word “therefore” helps, but you can confirm the role by asking which claim is supported by the others.",
+      "The shared plot helps set up why these measurements might share an error. The speaker does not use the other sentences to establish where the samples came from. If this option attracted you, separate the first sentence from the point the whole passage makes.",
+      "The shared error is the immediate reason the forester offers for the claim about combining the measurements. It sounds like a key point because it is one, but the passage then uses it to support a further claim. Trace the arrow one step farther."
     ]
   },
   {
@@ -26,9 +26,9 @@
     ],
     "answer": 2,
     "explanations": [
-      "Soundness requires both validity and all true premises, which would guarantee a true conclusion.",
-      "Validity only rules out their joint truth.",
-      "Validity rules out true premises with a false conclusion, so a false conclusion rules out the premises all being true."
+      "A sound argument has a valid inference and all true premises. Validity would then guarantee a true conclusion, which contradicts the question. Check each condition for soundness instead of treating it as another word for validity.",
+      "The false conclusion rules out all the premises being true together. It does not require all of them to fail. The valid argument “Every planet is a star; Earth is a planet; so Earth is a star” has one false premise and one true one.",
+      "Validity excludes the combination of true premises and a false conclusion. With falsity of the conclusion given, at least one premise must be false. This check does not establish which premise failed."
     ]
   },
   {
@@ -42,9 +42,9 @@
     ],
     "answer": 1,
     "explanations": [
-      "Other sites may have filed.",
-      "If R were audited it would have filed a report, contrary to the second premise.",
-      "The entailment identifies audit status, not a causal explanation of nonfiling."
+      "The second premise concerns R alone. Another site could be audited and file a report. To test a claim about all sites, add one plausible site that obeys the premises and makes the proposed conclusion false.",
+      "Suppose R had been audited. The first premise would require R to file a report, which the second denies. The contradiction rules out R having been audited. You can preserve this reasoning pattern whenever a rule requires an outcome that is known to be absent.",
+      "The required outcome is absent, so the audit status follows. Why R failed to file is undecided. A statement about what a rule requires does not by itself describe what caused an event. Watch for words such as “because” that add causal claims."
     ]
   },
   {
@@ -58,9 +58,9 @@
     ],
     "answer": 1,
     "explanations": [
-      "That makes the second claim true but the first false in the stipulated nonempty group.",
-      "The same actual member must satisfy both claims, which is impossible.",
-      "That makes both claims false."
+      "With at least one unresolved case and no resolved ones, “none” is true and “all” is false. The tempting thought that both universals can stand together applies to an empty group, which the question excludes.",
+      "Choose one case, which is possible because the group is nonempty. If both statements were true, that case would be resolved under the first and unresolved under the second. This is enough to rule out both being true. It does not rule out both being false.",
+      "A group split between resolved and unresolved cases gives each universal a counterexample. Both statements are therefore false, which answers a different question. Test joint truth and joint falsity separately."
     ]
   },
   {

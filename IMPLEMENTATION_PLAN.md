@@ -1,5 +1,14 @@
 # Law School Mastery roadmap
 
+## Full curricular revision sequence
+
+1. Establish the Chapter 1 benchmark, then revise LSAT 2–4 and JD-Next 2–6 with integrated feedback and case reading.
+2. Revise LSAT 5–12 and JD-Next 7–9, sequencing translation, proof, authority and analogy before advanced application.
+3. Revise remaining LSAT reasoning and JD-Next contract lessons with their laboratories, flashcards and practice cases.
+4. Revise reading and writing with annotated passages, competing interpretations, incremental writing practice and model analyses.
+5. Review independent practice and realistic simulations separately. Audit the remaining assessments, glossary, study guide and interface text. Track and publish each tested increment.
+6. Use the [reusable standard](docs/REUSABLE_PEDAGOGICAL_STANDARD.md) from first draft in future Law School Foundations, GRE and shared engine projects.
+
 ## Instructional expansion
 
 The permanent [pedagogical standards](PEDAGOGICAL_STANDARDS.md) and [development instructions](AGENTS.md) apply to every track. Use the [chapter-specific review register](INSTRUCTIONAL_REVIEW.md) to sequence revisions. Chapter 1 establishes the template. Apply it first to the LSAT reasoning prerequisites in chapters 2–4 and the JD-Next judgment-reading and briefing sequence in lessons 2–6. Continue through the remaining chapters. Record validated examples and completed editorial reviews by chapter.

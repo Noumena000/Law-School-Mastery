@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1 · Foundational instructional increment
+
+- Rewrote LSAT Chapters 2–4 and JD-Next lessons 2–6 with worked instruction, frequent formative feedback, and transfer to formal reasoning or judicial opinions.
+- Improved feedback for 13 existing assessments and practice items. Added four guided case readings, five annotated writing models, and seven improved flashcard examples. Clarified prompts in the briefing laboratory.
+- Added a reusable pedagogical standard for other repositories and a shared course engine.
+
 ## 5.1 · Chapter 1 teaching revision
 
 - Expanded The Anatomy of an Argument with objectives, ordinary-language examples, formal definitions, worked reconstruction, support maps, and untimed checks with diagnostic feedback.

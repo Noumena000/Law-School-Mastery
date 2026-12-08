@@ -28,16 +28,60 @@
       "positivism",
       "precedent"
     ],
-    "objective": "Distinguish deductive application, defeasible judgment and analogy. Separate legal authority from moral justification.",
+    "objective": "Apply a stipulated rule to facts, explain why additional information can change a legal conclusion, distinguish an earlier case, and separate legal authority from moral justification.",
     "paragraphs": [
-      "Deduction preserves truth given its premises. A legal rule and established facts can sometimes be stated as premises from which a result follows. The difficult work often occurs earlier: deciding which rule governs, what the words cover, how a disputed fact should be characterized, and whether an exception displaces the general rule.",
-      "A defeasible inference is reasonable on one record and withdrawable when new facts appear. A promise reasonably understood as serious might support assent; evidence that the recipient knew it was theater defeats that characterization. That is different from a formally valid inference becoming invalid. Its legal or factual premise has changed. Analogical reasoning identifies an earlier case's rationale and asks whether the same reason has comparable force now.",
-      "Legal positivism distinguishes questions about the social sources of legal validity from questions about whether a rule deserves moral approval. A binding rule can seem unjust; a morally persuasive proposal can lack authority. Legal analysis can assess both without silently moving from one to the other.",
-      "Worked example: A binding rule denies a remedy to claims filed after one year unless notice was concealed. Eleven months supports timeliness. Thirteen months plus concealed notice calls for the exception. Counterexample: calling every thirteen-month claim barred drops a condition from the rule."
+      "Imagine a community garden that closes at sunset, except when a caretaker is on duty. A member is found inside after sunset. Before deciding whether the member broke the rule, ask what the rule says, which facts are known, and whether the exception applies. The decision changes if a caretaker was on duty, even if everything else stays the same.",
+      "Legal readers do much the same work. Start with the distinction from the logic track between a reason and a conclusion. A legal outcome is a conclusion the decision-maker needs to justify. Rules, facts and past decisions can supply different kinds of reasons."
     ],
     "exercise": {
-      "prompt": "Given the general filing rule above, explain why concealed notice changes an application without disproving the rule.",
-      "model": "An exception is part of the legal rule set. The new fact can defeat the inference drawn from the general rule alone while leaving the combined rule intact."
+      "prompt": "Write a short analysis of a thirteen-month filing under the fictional filing rule. Compare the record with no evidence of concealment to a record showing deliberate concealment. State one limit on your conclusion.",
+      "model": "A filing at thirteen months meets the rule’s timing condition. Without a finding on concealment, untimeliness remains provisional. If the record establishes concealment, the exception prevents this particular time rule from barring the claim. Another defense could remain open.",
+      "note": "The first sentence applies the timing condition. The second names an unresolved premise, and the last two explain the effect and the limit of the exception."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Foundations: authority, facts and exceptions",
+          "paragraphs": [
+            "A legal rule is a standard a legal institution recognizes for deciding a class of disputes. A governing rule is one that applies to the court, issue and relevant time. Legal authority is a recognized source of law or legal guidance, such as a statute enacted by a legislature or a decision of a court. The force of a source depends on the legal system and the court deciding the current dispute.",
+            "An exception identifies a condition under which a general rule does not produce its ordinary result. In the garden example, closing at sunset is the general rule and the caretaker provision qualifies it. Being present after sunset establishes only one part of the inquiry. The complete rule, including the exception, tells you what else to check."
+          ],
+          "check": {
+            "prompt": "A caretaker was scheduled but never arrived. The exception says a caretaker must be “on duty.” Is the schedule conclusive?",
+            "feedback": "No. The schedule suggests who was supposed to attend. Whether “on duty” requires actual presence depends on the rule’s meaning. Find language about being present or available and facts showing what the caretaker was doing. A rule-application problem can turn on interpretation as well as what happened."
+          }
+        },
+        {
+          "title": "Academic mastery: deductive application and revisable judgment",
+          "paragraphs": [
+            "In a fictional jurisdiction a claim is untimely if filed more than a year after the event, unless notice of the event was concealed. Assume the rule governs and these are its only relevant qualifications. A claim filed at eleven months does not meet the lateness condition. One filed at thirteen months meets it. If notice was concealed, the exception applies, so the stated rule does not bar that claim. It could still fail on a different legal ground.",
+            "A deduction guarantees its conclusion if the premises are true. In the example you can deduce untimeliness from the rule, late filing and no concealed notice. A defeasible judgment can lose its support as you learn more. If a file is silent about concealment and you assume provisionally that there was none, a later message documenting concealment can displace that assumption. It does not make the earlier deductive pattern invalid."
+          ],
+          "check": {
+            "prompt": "A notice was delayed by a storm. The rule excepts concealed notice. What is missing before applying the exception?",
+            "feedback": "Delay shows that notice did not arrive promptly. It supplies no evidence by itself that someone concealed it. Explain the difference and look for facts bearing on concealment, or for a separate rule that excuses storm delays."
+          }
+        },
+        {
+          "title": "Apply and distinguish an earlier case",
+          "paragraphs": [
+            "A precedent is an earlier court decision relevant to a later one. Suppose a court held that deliberately removing notice from a public ledger counted as concealment. In a new dispute a clerk hid the only digital notice. The medium differs, but both actions prevented access to notice by deliberately hiding it. That similarity matters if deliberate obstruction explains the earlier decision.",
+            "An analogy argues from a relevant similarity. To distinguish a case, identify a difference that weakens the reason for carrying over its result. If the notice became unavailable during a power failure and nobody hid it, the deliberate obstruction rationale has less force. You can acknowledge the same practical effect while explaining why the court might apply the rule differently."
+          ],
+          "check": {
+            "prompt": "Both files lacked readable notices. Is that similarity enough to settle both disputes?",
+            "feedback": "It shows the same effect, but the earlier decision depended on how it arose. State the earlier rationale, then ask whether the missing notice in the later case came from deliberate obstruction or some other cause."
+          }
+        },
+        {
+          "title": "Advanced exploration: what counts as law and why follow it?",
+          "paragraphs": [
+            "Legal positivism is a family of views about how legal validity depends on social sources, such as enactment and institutional practices. It separates the question “Does the legal system recognize this rule?” from “Is this rule morally justified?” A morally attractive exception proposal can have no legal force, and a rule can govern a dispute while presenting a serious moral problem.",
+            "Interpretive disputes can still invoke purposes and values. Ask where a purpose comes from and what role it plays. A court might use the purpose of a notice rule to resolve ambiguity. A separate reform argument might urge lawmakers to replace the rule because it is unfair. Explain which task you are doing before treating a moral consideration as decisive."
+          ]
+        }
+      ],
+      "takeaway": "Identify the governing source, state the whole rule, connect each established fact to its job, test any exception and give a conclusion as qualified as the record."
     }
   },
   {
@@ -48,16 +92,61 @@
       "precedent",
       "hawkins"
     ],
-    "objective": "Separate majority reasoning from editorial text. Identify procedural signals and reread the opinion for the court’s reasons.",
+    "objective": "Identify the court, date, speaker, issue and final order; separate commentary from judicial reasoning; and explain in one sentence what the court decided.",
     "paragraphs": [
-      "First find the court, date, parties and last decretal line. Then identify which opinion commanded the relevant majority. A case caption and reporter citation identify a decision; a publisher's summary does not substitute for the opinion. Some opinions quote counsel or a lower court, so attribute statements to their actual speakers.",
-      "Read a second time with a simple ledger: record facts as alleged, found or accepted only for review; identify the issue the court actually answers; and mark the reasoning linking the two. A majority may address separate issues with different standards. A dissent can clarify a point of disagreement yet has no majority holding in that case.",
-      "The budget for detail depends on the task. A case brief usually emphasizes the posture, material facts, issue, rule, analysis and disposition. Historical context may explain why an older record sounds unfamiliar. It does not tell you whether the rule still controls a contemporary dispute.",
-      "Worked example: Hawkins discusses contractual damages; the negligence count had already been nonsuited without exception. A brief focused on negligence would therefore misstate the live appellate issue. Counterexample: the fact that a negligence claim appears in the record does not mean the appellate court decides its merits."
+      "Imagine someone forwards a committee’s written decision. It recounts what a member requested, what an investigator reported, and what the committee decided. If you quote a request as the decision, you change what the document says. Judicial opinions pose the same basic reading problem, often with more speakers and a longer procedural history.",
+      "A judicial opinion is a court’s written account of its reasoning for a decision. It may report an outcome reached by a lower court, summarize a party’s position, or quote another decision. Work out whose words they are and what work each passage does."
     ],
     "exercise": {
-      "prompt": "A paragraph begins “counsel argues” and later reads “we disagree.” Which proposition is the court’s, and how should you check?",
-      "model": "The first belongs to counsel. Trace “we disagree” to its referent, then identify what the majority actually adopts and whether that proposition supports the disposition."
+      "prompt": "Assume the only statements you have are “Counsel argues that a late notice is void,” “We disagree,” and “Judgment reversed and remanded.” Write two sentences about what the court decided and what you still need to read.",
+      "model": "The court rejected counsel’s claim that a late notice is void and set aside the judgment, returning the case for further proceedings. I would look for the court’s reason for rejecting the argument and any limits it placed on the proceedings after remand.",
+      "note": "Notice that the analysis identifies who asserted the rule. It does not supply a rationale the text did not disclose or assume the case ended in a final award."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "A first pass: identify the document and result",
+          "paragraphs": [
+            "Start with the case name and court. The name identifies the parties. A citation tells you where the decision can be found. The court and date help locate the decision in its jurisdiction, the legal system or geographical authority in which it was decided. Add those details to a reading note before trying to extract a rule.",
+            "Look at the final order, called the disposition. Common orders include affirming a lower judgment (leaving it in place), reversing it (setting it aside), and remanding the matter (sending it back for further proceedings). Courts can do different things to different parts of a case. Record any qualification the text gives."
+          ],
+          "check": {
+            "prompt": "A court “reverses and remands” a dismissal. Can you write that the claimant was awarded money?",
+            "feedback": "No. Reversal sets aside the specified ruling, and remand sends the matter back. The order does not establish a money award. Look next at which question the reviewing court resolved and which issues remain."
+          }
+        },
+        {
+          "title": "A second pass: attribute and classify every key statement",
+          "paragraphs": [
+            "A majority opinion gives reasoning adopted by the required majority on the relevant issue. A concurrence agrees with the result but gives separate reasoning or qualifications. A dissent disagrees with at least part of the court’s result. In some cases the judges agree on a result without sharing a single majority rationale. Count agreement on the relevant issue and identify which part of the text you are reading.",
+            "Mark where the opinion switches speakers. “The plaintiff argues” signals a party’s position. “The trial court held” reports a lower decision. “We conclude” may introduce the deciding court’s view. A publisher’s headnote is an editorial summary. Use it to locate a passage and verify the passage in the opinion before attributing the claim to the court.",
+            "Distinguish a fact an opponent alleges, a fact the court assumes for the limited purpose of review, and a fact a court or jury found after considering evidence. Write the source beside the claim. The same sentence can carry a different evidential status depending on who said it."
+          ],
+          "check": {
+            "prompt": "Read: “The tenant contends that all late notices are void. We reject that view because the statute permits extensions.” What should you put in your note?",
+            "feedback": "Attribute the blanket claim to the tenant. Attribute rejection and the extension rationale to the court, then verify how that rationale affects the final order. Simply lifting the strongest-sounding sentence would reverse the opinion’s meaning."
+          }
+        },
+        {
+          "title": "Transfer: read Hawkins in three passes",
+          "paragraphs": [
+            "In Hawkins v. McGee, start with the New Hampshire court and its order setting the verdict aside. In the opinion identify the material about a promised surgical result and the measure of contract damages. The negligence count was nonsuited without exception. A nonsuit there ended that count without deciding it in the appellate discussion. The report can mention a claim and leave its merits outside the questions being reviewed.",
+            "First pass: record the parties and outcome. Second pass: mark which questions the reviewing court actually answers. Third pass: connect the stated measure of damages to the disputed instruction. If a brief mainly says “the doctor committed negligence,” test it against those three notes. It changes the legal theory and attributes a finding the reviewing court did not make."
+          ],
+          "check": {
+            "prompt": "An editor summarizes Hawkins as “the surgeon lost and had to pay the amount the jury awarded.” How would you verify or correct it?",
+            "feedback": "Read the disposition. The reviewing court set the verdict aside, so the statement about paying that award is unsupported. The court discussed how to measure damages and ordered a new trial. Record the teaching rule and the practical order separately."
+          }
+        },
+        {
+          "title": "Advanced exploration: identify the level of agreement",
+          "paragraphs": [
+            "When judges agree on the result but disagree about why, a quoted sentence may have fewer votes than the judgment. Keep track of which justices join which reasoning. Whether a particular rationale binds a later court can require jurisdiction-specific rules. A learner can already avoid overclaiming by recording the votes, the reason and the order separately.",
+            "For example, three judges might read a notice provision one way and two others find that the challenge arrived too late. All five could agree on who wins. Their agreement on the order would not establish that five judges shared the first group’s reading of the notice provision."
+          ]
+        }
+      ],
+      "takeaway": "Read for source, result, and reasons in that order. Attribute claims to their speaker and record what the court actually resolved."
     }
   },
   {
@@ -68,16 +157,60 @@
       "hawkins",
       "wood"
     ],
-    "objective": "Explain the posture in one sentence. Classify facts by source and test materiality by changing a fact.",
+    "objective": "Describe procedural posture in one sentence, distinguish an allegation from a finding, and show why changing a fact could matter at one stage and not another.",
     "paragraphs": [
-      "Procedural posture states what the court is deciding and how it got there. An appeal from dismissal for insufficient allegations asks a different question from review after a jury verdict. A court can accept a pleaded fact for argument's sake without finding that fact true.",
-      "Materiality is relational: a fact matters to a particular element, defense, remedial issue, or standard of review. Ask whether changing the fact would alter a plausible application. If a fact only colors the narrative, omit it unless it explains an inference about a genuinely disputed issue.",
-      "In Wood the adequacy of allegations about an exclusive commercial arrangement mattered to whether the plaintiff could proceed. The decision did not certify that the arrangements had actually been breached. Record both the legal condition for proceeding and the issue that will remain on return to the lower court.",
-      "Worked example: A complaint pleads the buyer signed the agreement. At the pleadings stage the court may assume signature for the motion; at trial the buyer can dispute authenticity. Counterexample: translating the assumed signature into a final finding overstates the record."
+      "Imagine a teacher reviewing a grading appeal. One learner says the instructions were never handed out. Another says the instructions were handed out but applied incorrectly. The appeals could concern the same assignment while requiring different questions and different evidence. A court file likewise changes meaning depending on the decision it is being asked to make.",
+      "In the previous lesson you located the court and its order. Now reconstruct the procedural path to that order and sort facts according to what the court needed to decide."
     ],
     "exercise": {
-      "prompt": "Draft a posture sentence when a defendant appeals a jury verdict and challenges the damages instruction only.",
-      "model": "The defendant appeals the judgment entered after a plaintiff’s verdict, contesting the instruction governing measurement of damages. Identify the limited issue before discussing other merits."
+      "prompt": "A defendant appeals a judgment after a jury verdict. The sole challenge is to the damages instruction, and the parties agree the jury could find a contract. Write a posture sentence and explain why a disputed detail about contract formation can be omitted.",
+      "model": "The defendant appeals the judgment entered after a verdict for the plaintiff, challenging only the legal standard the jury was told to use to measure damages. A fact that affects formation alone does not bear on the issue preserved for review under the stated assumptions, although the same fact might matter if used to calculate loss.",
+      "note": "Separate the challenged ruling from other possible disputes. Say why the fact can be omitted for this task while allowing that the same fact could be material to a different issue."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Foundations: which question is before the judge?",
+          "paragraphs": [
+            "Procedural posture is the stage of the dispute, the challenged decision and the task now before the court. A complaint starts a civil action by stating claims and allegations. An allegation is a claim a party makes that still may need to be proved. At one common type of motion to dismiss, the court tests whether well-pleaded factual allegations could support relief if assumed true. It need not decide yet whether the party can prove them. Standards and exceptions vary by jurisdiction and motion.",
+            "At trial, evidence is presented and a judge or jury may resolve disputed facts. An appeal asks a reviewing court to assess an alleged error under the relevant rules of review. A challenge to an instruction asks whether the trial judge told the jury to use the correct legal standard. It does not automatically invite the reviewing court to determine all the facts again."
+          ],
+          "check": {
+            "prompt": "The judge assumes a buyer signed the document for purposes of dismissal. Write a sentence preserving the limited status of that fact.",
+            "feedback": "“At this stage the court assumed the alleged signature for purposes of the motion.” If your notes say “the buyer signed as a matter of fact,” they suggest proof the court did not require. At trial the signature might still be contested."
+          }
+        },
+        {
+          "title": "Academic mastery: test whether a fact matters",
+          "paragraphs": [
+            "A fact is material if it matters to an issue under the applicable legal standard. Work backward from the issue. A delivery date may matter to a challenge about late performance. The same date may tell you little about whether the parties reached an agreement in the first place.",
+            "Consider an invented trial about a fourteen-day return policy. A buyer returned an item on day sixteen. The rule allows an extension if the merchant authorized one in writing. The receipt date fixes the start, the return date tests lateness, and an alleged written extension bears on the exception. The item’s color can be left out unless a dispute about which item was returned makes it relevant. Ask what changes if the fact changes."
+          ],
+          "check": {
+            "prompt": "The buyer wore a green jacket. Could that fact become material?",
+            "feedback": "Usually the jacket says nothing about timing or permission. If camera footage and jacket color help determine whether this buyer made the return shown in the record, the fact can bear on identity. Materiality depends on the issue, not on how memorable a detail is."
+          }
+        },
+        {
+          "title": "Transfer: an appeal about pleading sufficiency",
+          "paragraphs": [
+            "In Wood v. Lucy, Lady Duff-Gordon, the New York court addressed the adequacy of a complaint based on an exclusive commercial arrangement. The appeal came from a judgment entered after the defendant obtained judgment on the pleadings. This was a challenge to the legal sufficiency of the complaint. The court read a promise to use reasonable efforts in the arrangement. The alleged exclusivity and the connection between earnings and Wood’s efforts gave the court reasons to read an undertaking into the deal.",
+            "Write the posture in one sentence. “On a pleading challenge, the New York Court of Appeals considered whether the alleged exclusive arrangement contained an enforceable undertaking.” Then add a status note: the court’s ruling allowed the case to proceed on those allegations. It did not conclusively prove the alleged breach."
+          ],
+          "check": {
+            "prompt": "Change the agreement so Wood had no exclusive authority and payment was unrelated to his efforts. What explanatory connection is weaker?",
+            "feedback": "The connection between Wood’s promised efforts and the benefit the arrangement supplied becomes weaker. The original facts helped explain why granting exclusivity would otherwise accomplish little. A court would still read the full new agreement, so a changed fact is reason to reassess rather than a final ruling."
+          }
+        },
+        {
+          "title": "Advanced exploration: facts, evidence and review",
+          "paragraphs": [
+            "A legal fact can be important even when an appellate court cannot revisit a particular finding under its standard of review. Keep substantive materiality separate from the authority to reconsider facts. A brief can name the disputed issue and report the relevant limit on review without claiming the reviewing judges independently confirmed every event.",
+            "Imagine a jury found a return occurred on day sixteen after hearing conflicting testimony. A court reviewing the legal meaning of “within fourteen days” may take that finding as given under the applicable standard. It can settle the meaning of the time limit without deciding anew which witness was credible."
+          ]
+        }
+      ],
+      "takeaway": "State what stage the case is in, what question is open, and how each material fact bears on that question. Qualify allegations and assumptions explicitly."
     }
   },
   {
@@ -88,16 +221,60 @@
       "syllabus",
       "hamer"
     ],
-    "objective": "Write a standalone FIRAC brief and distinguish the predicted conclusion from the court’s formal order.",
+    "objective": "Write a FIRAC analysis that connects facts to a qualified rule, separates issue from conclusion, and reports the court’s disposition independently.",
     "paragraphs": [
-      "FIRAC organizes facts, issue, rule, application or analysis, and conclusion. A usable facts section includes events that make the rule applicable and a separate procedural line. Write the issue as whether a particular legal consequence follows when specified facts are present. A question such as “was it fair?” usually fails to identify the decision.",
-      "The rule is an operational generalization, preserving qualifiers and exceptions. The analysis identifies how concrete facts satisfy or fail elements and why a counterargument matters. A quotation can support a rule but cannot substitute for applying it. A conclusion answers the issue; the disposition says what the tribunal did to the lower judgment or case.",
-      "A study brief can omit facts that do no work. A litigation memo should also record evidentiary gaps, adverse facts and treatment of authority. Try writing one narrow rule and one wider possible rule; justify which level best fits the reasoning necessary for the court's result.",
-      "Worked example: In Hamer, the requested surrender of lawful choices supplies exchange evidence. The amount and named choices identify the agreement. Counterexample: recording “the nephew benefited” as the court's rule gets the reasoning backward; the court did not require economic harm."
+      "Imagine a librarian must decide whether to waive a replacement fee. The policy permits a waiver when a borrower reports a theft within forty-eight hours and supplies a report number. The borrower reported a theft the next day and supplied the number. A useful note separates the story, the question, the policy, the comparison, and the answer so another reader can see how the decision was reached.",
+      "A case brief is a short study record of a judicial decision. The same structure can organize your own answer to a hypothetical dispute. The task changes what belongs in the conclusion. A brief describes what a court concluded, while a hypothetical asks what result the supplied facts support."
     ],
     "exercise": {
-      "prompt": "Write Hamer's issue and analysis as two separate sentences.",
-      "model": "Issue: Does requested abstention from lawful conduct supply consideration? Analysis: The uncle requested the restraint in exchange for payment and the nephew performed it, so the bargain did not require a financial loss or material benefit to the uncle."
+      "prompt": "Write Hamer’s issue, application and conclusion. Then report the final order on a separate line. Include why the nephew’s possible benefit does not decide the bargain issue.",
+      "model": "Issue: Does the requested abstention from lawful conduct supply consideration for the uncle’s promise? Application: The uncle sought the restraint in return for payment, and the nephew performed it. Possible personal benefit does not erase the exchange. Conclusion: The restraint can supply consideration. Disposition: The Court of Appeals reversed the intermediate order and affirmed the Special Term judgment.",
+      "note": "The issue ends in a question. The application supplies the link from the concrete conduct to the exchange requirement. The disposition describes the institutional act after the legal answer."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Foundations: the five jobs of FIRAC",
+          "paragraphs": [
+            "F is facts. Select the facts that matter and record how they are known. Put procedural posture in its own line when describing an opinion. I is issue. Ask a question that joins a legal consequence to a material condition. R is rule. State the applicable standard with its limits and exceptions, and identify its source where available.",
+            "A is application or analysis. Connect each fact to an element, a required part of the rule. Address the strongest competing characterization. C is conclusion. Answer the issue with the level of certainty the facts support. For a real case, separately report the disposition, what the tribunal actually did to the case or lower judgment."
+          ],
+          "check": {
+            "prompt": "“Was the library fair?” is an issue statement. How could you turn it into a usable question for this policy?",
+            "feedback": "Ask whether a borrower qualifies for a waiver when the borrower reported the theft within forty-eight hours and supplied a report number. This connects the legal or policy consequence to specific facts. General fairness may be relevant in a separate reform discussion."
+          }
+        },
+        {
+          "title": "Worked brief: show the application instead of repeating the rule",
+          "paragraphs": [
+            "Facts: a theft was reported the next day and the borrower supplied a report number. Issue: does the borrower qualify for a waiver under the stated rule? Rule: staff may waive a fee if both timing and documentation conditions are met. Application: the next day is within forty-eight hours on the stated facts, and supplying the number satisfies the documentation requirement. Conclusion: the borrower is eligible for a discretionary waiver. “May” permits the waiver and does not require it.",
+            "If the borrower called immediately but did not supply the number, the timing requirement would still be met. The second condition would remain open. Avoid “the policy applies because this is covered.” Name the evidence for each condition and show what would follow if there were a gap."
+          ],
+          "check": {
+            "prompt": "Where would “the rule requires a report number” belong, and where would “the number on this file satisfies it” belong?",
+            "feedback": "The requirement is the rule. The file-specific comparison belongs in application. Mixing those lines can hide whether one of the necessary facts was established."
+          }
+        },
+        {
+          "title": "Transfer: read Hamer through the same structure",
+          "paragraphs": [
+            "In Hamer v. Sidway, the uncle promised money in exchange for his nephew refraining from specified lawful conduct until age twenty-one. The nephew performed the requested restraint. The issue was whether that restraint supplied consideration, the required exchange basis for the promise in this dispute.",
+            "Apply the exchange idea: the uncle asked for the forbearance as the price of his promise. The nephew gave up conduct he otherwise had a legal choice to engage in. The fact that the nephew might have benefited from abstaining did not defeat consideration. An unrelated decision to abstain before hearing of the promise would raise a different issue, because it was not induced by the promise as part of the exchange.",
+            "Separate the court’s answer on consideration from the order about the judgment below. The New York Court of Appeals reversed the intermediate court’s order and affirmed the earlier judgment of the Special Term. This disposition reports the court action. The analysis about forbearance explains the rule that mattered to it."
+          ]
+        },
+        {
+          "title": "Advanced exploration: study brief and legal memorandum",
+          "paragraphs": [
+            "A study brief gives a faithful short account of a decision. A predictive memorandum also identifies adverse facts, missing evidence and competing authority because another person will use it to make a decision. For Hamer, compare a narrow proposition about requested surrender of lawful choices with a broad proposition that any beneficial behavior supplies consideration. The second discards the exchange condition and travels beyond the rationale."
+          ],
+          "check": {
+            "prompt": "A case note says “the nephew was healthier, so there was consideration.” How would you correct that analysis?",
+            "feedback": "Identify the restraint the uncle requested as part of the exchange and show that the nephew performed it. A benefit to the nephew does not answer whether it was bargained for. The analysis must connect the material conduct to that requirement."
+          }
+        }
+      ],
+      "takeaway": "A reader should be able to trace each conclusion to facts applied to a rule and distinguish the legal answer from the formal court order."
     }
   },
   {
@@ -108,16 +285,59 @@
       "precedent",
       "lefkowitz"
     ],
-    "objective": "Extract a narrow holding. Distinguish an exception from a counterexample and dicta from necessary reasoning.",
+    "objective": "Distinguish a legal issue, rule, exception, holding and dicta; extract a narrow case holding; and identify which facts would require a later court to reconsider the result.",
     "paragraphs": [
-      "An issue is a question; a rule is the standard addressing it; a holding is the court's answer that supports its disposition under the material circumstances. A holding can combine a general proposition with a fact-sensitive boundary. Dicta can be informative without imposing the same precedent obligation. The line is often debatable, especially where the court gives independent alternative grounds.",
-      "A general rule about advertisements can coexist with an exception for definite offers that leave nothing for negotiation. The analyst tests the boundary by comparing advertisements that do and do not specify quantity, price, and how to accept. A feature such as a definite price is evidence, not a formula guaranteeing formation.",
-      "Do not promote a policy observation into an element. Likewise, do not read an exception in one jurisdiction as proof that another court applies it. Always record the rule's source, why this fact satisfies it, and how the result would change if the fact were absent.",
-      "Worked example: A notice promising one named item at a stated price to the first arrival can resemble an offer. Counterexample: a statement that goods usually sell at a given price leaves the seller free to negotiate."
+      "Suppose a gym tells members “No bags on the studio floor, except a bag the instructor has admitted for medical equipment.” A member brings such a bag with permission. A reviewer could correctly decide that this member may keep the bag nearby. Quoting the result as “bags are allowed in studios” would turn a qualified decision into a broad permission.",
+      "In a judicial opinion, identify the question the court faced, the standard it used, the facts that made a difference, and the answer it needed to give. Keep the court’s explanation tied to its disposition."
     ],
     "exercise": {
-      "prompt": "State a narrow Lefkowitz holding and name one question it leaves open.",
-      "model": "A definite, explicit first-come advertisement could be accepted by the stated performance and a restriction could not then be added. That does not decide whether a generic online price listing is always an offer."
+      "prompt": "State a narrow holding for Lefkowitz and give one material difference between that advertisement and a generic online listing.",
+      "model": "An advertisement sufficiently definite about the item, price, and invited first-come conduct could be accepted through the specified performance. The seller could not then impose an undisclosed condition. A listing that leaves price or availability subject to confirmation may reserve the seller’s decision, so the earlier case does not settle that example.",
+      "note": "The first two sentences keep the facts that explain the result. The last sentence identifies a relevant difference instead of distinguishing merely on the medium of advertising."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Foundations: give each statement a job",
+          "paragraphs": [
+            "The issue is a question about a legal consequence on specified facts. A rule is a standard for answering that question. An exception qualifies when the standard ordinarily applies. A holding is the court’s resolution of a legal issue supporting its disposition, within the material circumstances. Dicta are judicial statements that go beyond what the court needed to decide. They can inform a later argument, with weight that varies by legal system and circumstances.",
+            "In a hypothetical gym dispute, the issue is whether the authorized medical bag was prohibited. The rule is the studio ban with its permission-based exception. The answer is that the authorized bag falls within the exception. A further observation that many members enjoy spacious studios may explain the policy’s appeal. It gives no separate necessary reason for the result."
+          ],
+          "check": {
+            "prompt": "Would the same answer follow for a medical bag brought without permission?",
+            "feedback": "The stated exception requires permission, so the earlier reasoning does not establish the outcome. Another applicable rule might excuse lack of permission. Identify that possibility separately from what the example policy already provides."
+          }
+        },
+        {
+          "title": "Academic mastery: distinguish exception from counterexample",
+          "paragraphs": [
+            "Suppose a reader proposes “the rule always bars bags.” The admitted medical bag is a counterexample to that proposed summary. It is also an instance of an exception in the actual rule. The terms answer different questions: what part of the rule governs this fact, and what example shows a proposed generalization is too broad?",
+            "A narrow holding keeps the conditions doing real work. Start by writing the issue as a question, underline the facts the court relied on, and state a result whose scope fits those facts. Test two nearby variations. If your sentence resolves both without discussion, check whether the opinion actually supplied that reach."
+          ],
+          "check": {
+            "prompt": "A member asks whether staff can remove a bag if the holder is left unsupervised. The opinion only concerns an instructor who stayed present. What do you report?",
+            "feedback": "Report the holding for the facts decided, then flag whether supervision mattered to the rationale. Do not invent a requirement merely because a fact appeared in the narrative. Look for what the reasoning treated as important."
+          }
+        },
+        {
+          "title": "Transfer: read the scope of Lefkowitz",
+          "paragraphs": [
+            "In Lefkowitz the Minnesota Supreme Court examined a definite first-come advertisement in a dispute over a sale. Read the opinion for the sufficiently definite offer and the conduct it invited. The advertised terms narrowed who could accept and how. The store could not add an undisclosed restriction after acceptance of the qualifying offer.",
+            "Change the text to “discounted coats this weekend, availability and price to be confirmed in store.” Now the communication leaves significant matters open. Being first at the counter does not settle whether the advertiser made an offer or what its terms were. A definite price is evidence of commitment in context. It does not independently turn every advertisement into an offer."
+          ],
+          "check": {
+            "prompt": "Is “the earliest customer always wins a contract dispute over advertised goods” a faithful holding?",
+            "feedback": "No. It drops definiteness, the invitation to accept in a specified way, and the customer’s performance under those terms. A better statement preserves those circumstances and leaves generic advertisements for separate analysis."
+          }
+        },
+        {
+          "title": "Advanced exploration: alternative grounds and authority",
+          "paragraphs": [
+            "A court may give two grounds, each capable of supporting its result. It is then too simple to call any proposition dispensable and therefore dictum just because the court could have relied on another stated ground. The precedential status of alternative holdings can vary. Record each ground, its connection to the result, and what the later tribunal says about its authority."
+          ]
+        }
+      ],
+      "takeaway": "Preserve the issue, the governing qualification and the material facts. Describe judicial observations at the level of authority and necessity the source supports."
     }
   },
   {
