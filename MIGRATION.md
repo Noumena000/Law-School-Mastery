@@ -18,6 +18,20 @@ The worker registers only at the project path `/law-school-mastery/`. Its cache 
 
 ## Publication
 
-The intended independent repository is `Noumena000/law-school-mastery`. Set Pages to publish `main` from the repository root. The course has no backend and includes `.nojekyll`. Until GitHub repository creation and Pages configuration can be completed in an authenticated session, the production migration remains pending. The original public site was reachable and still served its LSAT Mastery title. The legacy expansion notice is conditional on live verification.
+The independent public repository is [Noumena000/Law-School-Mastery](https://github.com/Noumena000/Law-School-Mastery). The course is on `main`. Each extracted snapshot was replayed through GitHub and verified against its local file tree. The replay retains course changes and messages. Its commit IDs and GitHub author/timestamp metadata differ from the extracted history held in the migration bundle.
+
+Pages must be enabled from `main`, `/(root)` in repository settings. The course includes `.nojekyll` and uses repository-relative URLs. The legacy link remains pending live Pages verification. The naming in the repository URL now uses the capitalization chosen by the owner. The offline worker accepts either casing of this project path.
+
+| Extracted Git commit | GitHub replay commit |
+| --- | --- |
+| `998f1d7b52a46bf41f94c5e1c1c3bf9b7bfc087f` | `604e379dc68fc7cc2ddf1d4648fee1dc8cb20941` |
+| `e7e351ea4e311c696a8ef408c808addf76e72d59` | `4b1d6f6832667fca98bab440edb702c33d5c86b1` |
+| `1d6e6f9439aecc2131ff1b86757b68705e1a4d79` | `7921b1ae3ba27d333dff23fbf5c3b2f05a2c1d76` |
+| `742a33d9eed99d3183c1f3576b2e1c2a17c5221a` | `984755d2de24fc164121634c654eb5c1de2411c3` |
+| `481e4816875f8d7109a22a1429597931dd693f2a` | `d47028f00705df337d18f7aa615cd7f23e33962d` |
+| `be8a773099f67cac63147164120bb9b1eef10adc` | `8d48a5b30a41a0304cd4075c3db5b5bbb5966462` |
+| `cd58d85d8896dd95e5b7241c699ec373f943979d` | `5200d79dcbc2b83269cd1723bd146fdd85ec3628` |
+| `f9b6d96f6f8068bd80781c34d49057d08e8879c4` | `21cea875db2f8a4b4b896d10a72b571a485a7ce8` |
+| `5e8ecae44d7da309eb03980eedfb372ca61970b2` | `d840b30091d290fef8a184264a0cd9306c4fb36b` |
 
 See [TEST_REPORT.md](TEST_REPORT.md) for actual local results and [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) for the next phases.

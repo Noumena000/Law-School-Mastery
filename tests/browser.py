@@ -13,7 +13,8 @@ from playwright.sync_api import expect, sync_playwright
 SITE = pathlib.Path(__file__).resolve().parents[1]
 fixture = tempfile.TemporaryDirectory()
 host = pathlib.Path(fixture.name)
-(host / "law-school-mastery").symlink_to(SITE, target_is_directory=True)
+project_path = os.environ.get("LSM_TEST_PROJECT_PATH", "law-school-mastery")
+(host / project_path).symlink_to(SITE, target_is_directory=True)
 old = host / "courses" / "lsat-logic"
 old.mkdir(parents=True)
 (old / "index.html").write_text('<title>Legacy LSAT fixture</title>')
@@ -27,7 +28,7 @@ server = subprocess.Popen(
     stdout=subprocess.DEVNULL,
     stderr=subprocess.DEVNULL,
 )
-url = f"http://127.0.0.1:{port}/law-school-mastery/"
+url = f"http://127.0.0.1:{port}/{project_path}/"
 try:
     for _ in range(200):
         try:
@@ -62,8 +63,8 @@ try:
           localStorage.setItem('lsatlogic:journal','"original note"');
           localStorage.setItem('lsatlogic:theme','"dark"');
         }""")
-        page.evaluate("""async () => {
-          const {freshState}=await import('/law-school-mastery/scripts/state.mjs');
+        page.evaluate("""async projectPath => {
+          const {freshState}=await import('/'+projectPath+'/scripts/state.mjs');
           const data=freshState();
           data.notes['shared-gate']='Imported note';
           data.drafts['transit-data']={plan:'Outline',essay:'Imported draft',at:1,revisions:[]};
@@ -72,7 +73,7 @@ try:
           await caches.open('lsat-mastery-course-fixture');
           await caches.open('unrelated-fixture');
           await caches.open('law-school-mastery-course-v5-obsolete');
-        }""")
+        }""", project_path)
         original = page.evaluate("localStorage.getItem('lsatmastery:v1')")
         page.goto(url)
         expect(page.locator("html")).to_have_attribute("data-theme", "dark")
@@ -249,7 +250,7 @@ try:
         }""")
         assert page.evaluate("""async () => {
             const regs=await navigator.serviceWorker.getRegistrations();
-            const scopes=regs.map(r=>new URL(r.scope).pathname).sort();
+            const scopes=regs.map(r=>new URL(r.scope).pathname.toLowerCase()).sort();
             const names=await caches.keys();
             return JSON.stringify(scopes)===JSON.stringify(['/courses/lsat-logic/','/law-school-mastery/']) &&
                 names.includes('lsat-mastery-course-fixture') && names.includes('unrelated-fixture') &&

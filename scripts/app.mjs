@@ -331,7 +331,7 @@ initTextbook();
 window.addEventListener('hashchange',route);
 route();
 
-if('serviceWorker' in navigator&&new URL('./',location.href).pathname==='/law-school-mastery/') {
+if('serviceWorker' in navigator&&new URL('./',location.href).pathname.toLowerCase()==='/law-school-mastery/') {
   navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(registration=>{
     registration.addEventListener('updatefound',()=>{
       const worker=registration.installing;
