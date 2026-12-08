@@ -1,0 +1,34 @@
+# Permanent pedagogical standards
+
+These requirements apply to every Law School Mastery track and to future educational projects maintained under this standard. Each chapter should teach an intellectually capable adult who is new to its subject and is studying independently.
+
+## Design a learning sequence
+
+For each major concept, move through the stages below. A chapter can group closely related concepts around a single worked example where the example teaches every distinction.
+
+1. Introduce the problem and its stakes in ordinary language.
+2. Give an intuitive everyday example before a specialized application.
+3. Introduce the technical term and state its precise definition.
+4. Explain what each part of the definition does. Define unfamiliar terms and symbols before relying on them.
+5. Work through a fresh example and show each meaningful intermediate step.
+6. Give a contrast, boundary case, or counterexample. Explain what changes and why it matters.
+7. Identify the misconception likely to produce the wrong inference or classification.
+8. Add a short formative prompt with feedback that addresses plausible mistakes.
+9. Develop the advanced concepts and legitimate disagreements the learner is now prepared to follow.
+10. Provide independent practice, including a new or transfer case, with complete explanations.
+
+## Chapter requirements
+
+- Open with motivation, specific observable objectives, and a short review of actual prerequisites. Explain terms at their point of use even when an optional link provides additional background.
+- Organize the progression through foundational understanding, academic mastery, and advanced exploration when the material warrants those layers. Place advanced qualifications in context and preserve useful source material.
+- Provide multiple examples, explicit intermediate reasoning, transitions between ideas, and a visual when structure is easier to understand visually. Give a text description of meaningful visual relations.
+- Explain new notation in words. Introduce symbols gradually and use them consistently. Explain when a map, model, or analogy is limited and identify any assumptions.
+- Use embedded untimed checks and independent practice. Keep the learner's answer attempt separate from revealable feedback. Explain what makes each plausible alternative misleading. Distinguish instructional exercises from exam simulations.
+- Include a usable reference sheet, linked scholarly sources, and relevant next steps. Preserve precise distinctions among formal consequence, evidential support, philosophical justification, and applicable law.
+- Keep existing IDs, deep links, exercise records, and successful interactions stable. Review mobile layout, keyboard access, print and export paths, and offline availability for changed pages.
+
+## Review gate
+
+Evaluate academic accuracy, concept clarity, prior-knowledge assumptions, sequence, depth, examples, assessment feedback, and the ability to learn independently. Read the revised chapter in order and try each exercise without looking ahead. Identify any point where a beginner must guess what a term means or how a step was obtained. A readability metric can assist editing, but it cannot establish pedagogical quality.
+
+Record the chapter ID and review scope in [CONTENT_VALIDATION.md](CONTENT_VALIDATION.md). Keep screening, completed revision, internal review, learner testing, and independent subject-matter review distinct. Record remaining issues and preserve a chapter-specific continuation point. Use [the instructional review register](INSTRUCTIONAL_REVIEW.md) for track-wide coverage.

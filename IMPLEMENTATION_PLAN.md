@@ -1,5 +1,9 @@
 # Law School Mastery roadmap
 
+## Instructional expansion
+
+The permanent [pedagogical standards](PEDAGOGICAL_STANDARDS.md) and [development instructions](AGENTS.md) apply to every track. Use the [chapter-specific review register](INSTRUCTIONAL_REVIEW.md) to sequence revisions. Chapter 1 establishes the template. Apply it first to the LSAT reasoning prerequisites in chapters 2–4 and the JD-Next judgment-reading and briefing sequence in lessons 2–6. Continue through the remaining chapters. Record validated examples and completed editorial reviews by chapter.
+
 ## v5.1 · JD-Next development
 
 1. **Tested baseline.** Start from migration commit `c82d9df9a492eeccfadcebdef4aed4832929f7e0` and keep the public LSAT track intact.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1 · Chapter 1 teaching revision
+
+- Expanded The Anatomy of an Argument with objectives, ordinary-language examples, formal definitions, worked reconstruction, support maps, and untimed checks with diagnostic feedback.
+- Preserved the ten chapter section fragments, saved-record identifiers, interactive demonstration, and original LSAT-style practice.
+- Adopted permanent development requirements and entered chapter-specific screening priorities across both active tracks.
+
 ## 5.1 · JD-Next curriculum checkpoint
 
 - Added an optional eight-week track with 20 chapters, 11 linked court opinions and independently written case studies.

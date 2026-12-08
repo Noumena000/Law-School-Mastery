@@ -1,5 +1,11 @@
 # Content validation
 
+## Instructional clarity review
+
+Chapter 1 was read and revised in teaching order for a beginner who can reason in ordinary language but has no background in logic. The internal review checked all eleven requested concepts, the role of qualified claims, charitable reconstruction, mistaken reversals of a requirement, and the difference between a proposed cause and evidence for that cause. Five formative checks, two independent practice tasks, an advanced reconstruction exercise, and expanded distractor feedback diagnose specific reasoning errors. The existing assessment and visual demonstration retain their identifiers. Scholarly links were checked against [forall x: Calgary](https://forallx.openlogicproject.org/html/Ch1.html) and the [Internet Encyclopedia of Philosophy](https://iep.utm.edu/argument/).
+
+The [instructional review register](INSTRUCTIONAL_REVIEW.md) contains an individual screening note for each of the 80 published chapters. Only Chapter 1 received the complete revision and internal instructional review in this increment. Independent learner and subject-matter review remain open. Use the [permanent standards](PEDAGOGICAL_STANDARDS.md) for subsequent revisions.
+
 ## v5.1 · JD-Next editorial review
 
 The implementation author separately reviewed the case summaries and original teaching exercises for doctrinal and philosophical accuracy. This pass included checking the facts and procedural posture against each linked reporter opinion and distinguishing the court’s decision from advocacy or instructional interpretation. It carries no independent legal expert or psychometric review.
