@@ -16,7 +16,7 @@ The migrated LSAT application is live at [Law School Mastery](https://noumena000
 | Accessibility and mobile | Tested in Chromium | Automated audits, keyboard spot checks and layout checks at 375, 390, 430, 768 and 1366 pixels. Native iPhone Safari and screen-reader testing remain open. |
 | Portable formats | Implemented | Standalone HTML, plain-text glossary, generated PDF and EPUB 3. The textbook formats carry all 60 static mastery checks with answer rationales. |
 | Offline | Tested | Versioned course-scoped caching and reopening a previously visited chapter offline. Device installation behavior remains to be checked. |
-| Production | Pages migration verified locally and on the public site | Existing GitHub Pages course remains available. Development changes are staged for review on the dedicated branch. |
+| Production | Pages migration verified locally and on the public site | The independent course is live, and the original course displays the expansion link without redirecting visitors. |
 
 ## Track inventory
 
