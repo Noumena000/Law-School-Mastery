@@ -1,6 +1,6 @@
-# v4.0 progress and continuation
+# v5.0 migration progress
 
-This branch is an implemented development edition. The complete v4.0 release criteria still include expanded original banks, editorial review and production deployment.
+The migrated LSAT application is runnable and tested locally. See [migration](MIGRATION.md) for publication status. The LSAT inventory below is the verified count inherited from the merged source.
 
 | Workstream | Status | Current result |
 | --- | --- | --- |
@@ -18,7 +18,21 @@ This branch is an implemented development edition. The complete v4.0 release cri
 | Offline | Tested | Versioned course-scoped caching and reopening a previously visited chapter offline. Device installation behavior remains to be checked. |
 | Production | Pending release | Existing GitHub Pages course remains available. Development changes are staged for review on the dedicated branch. |
 
-## Continuation order
+## Track inventory
+
+| Track | Chapters | Status |
+| --- | ---: | --- |
+| LSAT Mastery | 60 | Migrated; 60 checks, 111 LR questions, 20 RC sets including 6 comparative and 86 questions, 20 writing scenarios, 47 flashcards, 1 full-length exam and 2 short rehearsals |
+| JD-Next Preparation | 0 | Planned; independent case-briefing and contract curriculum follows deployment verification |
+| Law School Foundations | 0 | Planned |
+| GRE Mastery | 0 | Planned |
+| Admissions explorer | 0 institution records | Planned; use official institutional sources and date the policies |
+
+## Next checkpoint
+
+Publish the extracted history and tested migration to independent Pages, verify the live project under its repository prefix, and add the approved non-redirect notice to the original course. Then develop the first JD-Next case-briefing lessons and laboratory using verified public opinions and original fictional exercises.
+
+## Outstanding LSAT work
 
 1. Expand and separately review the source bank. The remaining numeric targets are 389 LR questions, 20 passage sets including four additional comparative sets, and 114–214 RC questions. Write new stimuli with varied argument structures, domains and distractor mechanisms. Flag demanding content for a second independent reader.
 2. Build the first August 2027 full-length form. Reserve 64 unused LR items and six exam-size RC sets. If the five shorter legacy LR items remain outside fixed forms, 52 more LR questions and three more exam-size passage sets are needed for that form. Three unused sets already offer 7, 7 and 6 questions. Pair the additional sets to reach 27 counted questions across four sets and 13 unscored questions across two. Then continue toward five disjoint forms total. Validate allocations, item order, leakage, timing and non-reuse.

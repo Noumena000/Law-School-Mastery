@@ -28,3 +28,11 @@ Native Safari and Apple Books behavior, manual assistive-technology review, a fu
 | Rebuilt exports | Verified 60 checks and no dangling internal links in the HTML and EPUB, successful EPUB ZIP integrity, and 60 printed checks in a 263-page tagged PDF. |
 
 The earlier 93/100 performance and 100/100 accessibility measurements describe the platform checkpoint. They were not remeasured for the practice expansion.
+
+## v5.0 standalone migration
+
+- Node suite passed 9 tests. Migration fixtures exercised both source schemas, malformed legacy progress, a second startup and clearing destination progress without reimport. The source keys remained intact.
+- Chromium browser regression passed at 375, 390, 430, 768 and 1366 CSS pixels under the local `/law-school-mastery/` path. The suite covered representative textbook anchors, search, LSAT practice, the full-length exam and break, saved writing and notes, flashcards, journal, backups and theme.
+- A same-origin fixture retained separate legacy and project service-worker registrations. Obsolete project cache cleanup and offline chapter access were tested alongside preserved old-course and unrelated caches.
+- The original public Pages site returned HTTP 200. The independent repository and its production deployment still require authenticated GitHub access. Earlier Lighthouse and axe numbers in this document describe the original course checkpoint and are not new measurements.
+- All 60 chapter fragments resolved individually in Chromium. The content and data trees matched the extracted source checkpoint byte for byte. The edition builder successfully generated HTML, EPUB, PDF and the glossary from the standalone repository.

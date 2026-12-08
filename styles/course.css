@@ -33,3 +33,7 @@
 .chapter-print {margin-inline-start:.5rem}
 .lab-tablewrap:focus-visible {outline:3px solid var(--accent); outline-offset:2px}
 @media(max-width:900px) {body:not(.navigation-ready) #sidebar {display:none}}
+
+.platform-tracks {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;padding:0;list-style:none}
+.platform-tracks li {border:1px solid var(--line);padding:1rem;border-radius:.6rem}
+.platform-tracks h2 {margin-top:0}

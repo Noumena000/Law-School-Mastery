@@ -14,7 +14,7 @@ parser.add_argument("output", type=pathlib.Path)
 args=parser.parse_args()
 output=args.output.resolve()
 output.mkdir(parents=True,exist_ok=True)
-root=pathlib.Path(__file__).resolve().parents[3]
+root=pathlib.Path(__file__).resolve().parents[1]
 
 with socket.socket() as sock:
     sock.bind(("127.0.0.1",0))
@@ -35,7 +35,7 @@ try:
             launch["executable_path"]=os.environ["LSAT_CHROMIUM"]
         browser=p.chromium.launch(**launch)
         page=browser.new_page(accept_downloads=True)
-        page.goto(f"http://127.0.0.1:{port}/courses/lsat-logic/#textbook")
+        page.goto(f"http://127.0.0.1:{port}/#textbook")
         for label in ("Download standalone textbook","Download glossary"):
             with page.expect_download() as receipt:
                 page.get_by_role("button",name=label).click()

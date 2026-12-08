@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { logicParse,logicEval,logicRule,logicRows,compareFormulas,countermodel } from '../scripts/logic.mjs';
-import { advanceExam,beginExam,examMetrics,freshState,key,parseBackup,readLegacy,readState,scheduleCard,families,validateState } from '../scripts/state.mjs';
+import { advanceExam,beginExam,examMetrics,freshState,key,parseBackup,readLegacy,readState,scheduleCard,families,validateState,migrateLegacy,preferencesPrefix,migrationKey } from '../scripts/state.mjs';
 
 const read = path => readFileSync(new URL('../'+path,import.meta.url),'utf8');
 const data = file => JSON.parse(read('data/'+file+'.json'));
@@ -147,7 +147,7 @@ test('legacy data is preserved, backups are version-checked, and schedules are d
   const store=new Map([['lsatlogic:journal','"private note"'],['lsatlogic:marks','[2,4]'],['unrelated','true']]);
   const storage={getItem:k=>store.get(k)??null};
   assert.deepEqual(readState(storage),freshState());
-  const old=readLegacy(storage);
+  const old=readLegacy(storage,'lsatlogic:');
   assert.deepEqual(old,{marks:[2,4],journal:'private note'});
   assert.deepEqual(parseBackup(JSON.stringify({format:'lsat-mastery-backup',legacy:old,state:freshState()})).legacy,old);
   assert.throws(()=>parseBackup('{"format":"lsat-mastery-backup","legacy":{"theme":"injected"},"state":{}}'));
@@ -177,4 +177,27 @@ test('timing, intermissions, session resumption and counted results',()=>{
   assert.equal(backup.phase,'done');
   const summary=examMetrics(backup,new Map([['one',{answer:0}],['three',{answer:2}]]));
   assert.deepEqual([summary.correct,summary.total,summary.unanswered],[1,2,1]);
+});
+
+
+test('same-origin migration copies both schemas once without changing legacy keys',()=>{
+  const progress={...freshState(),notes:{'shared-gate':'A note'},marks:['ch32']};
+  const source=new Map([['lsatmastery:v1',JSON.stringify(progress)],['lsatlogic:journal','"Original"'],['lsatlogic:marks','[7]']]);
+  const store=new Map(source);
+  const storage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)};
+  assert.equal(migrateLegacy(storage),'copied');
+  assert.deepEqual(readState(storage),progress);
+  assert.deepEqual(readLegacy(storage),{marks:[7],journal:'Original'});
+  for(const [k,v] of source)assert.equal(store.get(k),v);
+  store.set(preferencesPrefix+'journal','"New platform note"');
+  store.delete(key);
+  assert.equal(migrateLegacy(storage),'copied');
+  assert.equal(store.has(key),false);
+  assert.equal(readLegacy(storage).journal,'New platform note');
+  assert.equal(store.get(migrationKey),'copied');
+  const broken=new Map([['lsatmastery:v1','garbled'],['lsatlogic:theme','"dark"']]);
+  const brokenStorage={getItem:k=>broken.get(k)??null,setItem:(k,v)=>broken.set(k,v),removeItem:k=>broken.delete(k)};
+  assert.equal(migrateLegacy(brokenStorage),'partial');
+  assert.equal(broken.get('lsatmastery:v1'),'garbled');
+  assert.deepEqual(readLegacy(brokenStorage),{theme:'dark'});
 });

@@ -1,4 +1,7 @@
-export const key = 'lsatmastery:v1';
+export const key = 'lawschoolmastery:state:v1';
+export const preferencesPrefix = 'lawschoolmastery:textbook:';
+export const migrationKey = 'lawschoolmastery:migration:lsat-v4:v1';
+export const backupFormat = 'law-school-mastery-backup';
 export const legacyKeys = ['marks', 'journal', 'last', 'theme', 'size', 'readingfont'];
 export const families = ['Main conclusion','Argument role','Method of reasoning','Necessary assumption','Sufficient assumption','Strengthen','Weaken','Must be true','Most strongly supported','Flaw','Parallel reasoning','Parallel flaw','Principle application','Principle justification','Resolve or explain','Evaluate the argument','Point of agreement or disagreement'];
 export const errorTypes = ['Misread question stem','Misidentified conclusion','Confused necessary and sufficient conditions','Invalid inference','Unsupported assumption','Scope shift','Quantifier confusion','Causal reasoning error','Extreme answer choice','Confused author viewpoints','Relied on outside knowledge','Time pressure','Careless reading','Other'];
@@ -43,7 +46,7 @@ export function freshState() {
 }
 export function validateState(value) {
   if (!object(value) || value.version !== 1 || !Object.entries(checks).every(([k, validate]) => validate(value[k]))) {
-    throw new Error('This file does not contain a valid LSAT Mastery version 1 backup.');
+    throw new Error('This file does not contain a valid version 1 study record.');
   }
   return Object.fromEntries(['version', ...Object.keys(checks)].map(k => [k, value[k]]));
 }
@@ -51,10 +54,10 @@ export function readState(storage) {
   const raw = storage.getItem(key);
   return raw === null ? freshState() : validateState(JSON.parse(raw));
 }
-export function readLegacy(storage) {
+export function readLegacy(storage, prefix=preferencesPrefix) {
   return Object.fromEntries(legacyKeys.flatMap(k => {
     try {
-      const raw = storage.getItem('lsatlogic:'+k);
+      const raw = storage.getItem(prefix+k);
       const value = JSON.parse(raw);
       return validLegacy(k,value) ? [[k,value]] : [];
     } catch { return []; }
@@ -67,10 +70,41 @@ function validLegacy(k,value) {
 }
 export function parseBackup(raw) {
   const value = JSON.parse(raw);
-  if (value.format !== 'lsat-mastery-backup' || !object(value.legacy) ||
-      !Object.entries(value.legacy).every(([k,v])=>validLegacy(k,v))) throw new Error('Choose an exported LSAT Mastery backup.');
+  if (!object(value) || ![backupFormat,'lsat-mastery-backup'].includes(value.format) || !object(value.legacy) ||
+      !Object.entries(value.legacy).every(([k,v])=>legacyKeys.includes(k)&&validLegacy(k,v))) throw new Error('Choose an exported Law School Mastery or LSAT Mastery backup.');
   return {state:validateState(value.state), legacy:value.legacy};
 }
+export function migrateLegacy(storage) {
+  const previous=storage.getItem(migrationKey);
+  if(previous!==null)return previous;
+  const writes=[];
+  let invalid=false;
+  const source=storage.getItem('lsatmastery:v1');
+  if(source!==null&&storage.getItem(key)===null){
+    try {writes.push([key,JSON.stringify(validateState(JSON.parse(source)))]);}
+    catch {invalid=true;}
+  }
+  const preferences=readLegacy(storage,'lsatlogic:');
+  for(const [name,value] of Object.entries(preferences)){
+    const destination=preferencesPrefix+name;
+    if(storage.getItem(destination)===null)writes.push([destination,JSON.stringify(value)]);
+  }
+  if(!writes.length&&!invalid)return 'none';
+  const result=invalid?'partial':'copied';
+  const written=[];
+  try {
+    for(const [name,value] of writes){
+      storage.setItem(name,value);
+      written.push(name);
+    }
+    storage.setItem(migrationKey,result);
+    return result;
+  }catch(error){
+    for(const name of written)storage.removeItem(name);
+    throw error;
+  }
+}
+
 export function scheduleCard(previous, rating, now, unitDays=1) {
   const box = rating === 'Again' ? 0 : Math.min(4,Math.max(1,(previous?.box ?? 0)+(rating==='Easy'?2:1)));
   const milliseconds = [10 / 1440,1,3,7,21][box] * unitDays * 86400000;

@@ -1,14 +1,15 @@
+import { preferencesPrefix } from './state.mjs';
 import { logicParse, logicEval, logicFormat, logicAtoms, logicRows, logicSame, logicRule } from './logic.mjs';
 export function initTextbook() {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let storageOK=true; const get=(k,f)=>{try{return JSON.parse(localStorage.getItem('lsatlogic:'+k))??f}catch(e){storageOK=false;return f}}, save=(k,v)=>{try{localStorage.setItem('lsatlogic:'+k,JSON.stringify(v));return true}catch(e){storageOK=false;return false}};
+let storageOK=true; const get=(k,f)=>{try{return JSON.parse(localStorage.getItem(preferencesPrefix+k))??f}catch(e){storageOK=false;return f}}, save=(k,v)=>{try{localStorage.setItem(preferencesPrefix+k,JSON.stringify(v));return true}catch(e){storageOK=false;return false}};
 let marks=get('marks',[]);let size=get('size',18);const root=document.documentElement;
 function theme(v){root.dataset.theme=v;$('#theme').textContent=v==='dark'?'Light mode':'Dark mode';save('theme',v)}theme(get('theme','light'));$('#theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
 function resize(v){size=Math.max(14,Math.min(26,v));root.style.setProperty('--size',size+'px');save('size',size)}resize(size);$('#smaller').onclick=()=>resize(size-1);$('#larger').onclick=()=>resize(size+1);
 function nav(open){document.body.classList.toggle('hidden-nav',!open);$('#navtoggle').setAttribute('aria-expanded',String(open))}nav(innerWidth>900);document.body.classList.add('navigation-ready');$('#navtoggle').onclick=()=>nav(document.body.classList.contains('hidden-nav'));
 function show(){
-let id=location.hash.slice(1)||get('last','home');
+let id=location.hash.slice(1)||get('last','platform');
 if(id==='main'){$('#main').focus();return;}
 let dest=document.getElementById(id)||$('#home');
 let art=dest.closest('article')||$('#home');

@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.0 migration checkpoint
+
+- Extracted the complete LSAT course and its eight course-specific commits from the merged source.
+- Added the Law School Mastery landing page and track registry, preserving LSAT fragments and features.
+- Introduced isolated local storage, compatible backups and a scoped offline cache.
+- Added local tests of migration, cache separation and the project Pages path.
+
+
 ## 4.0 development edition · practice expansion
 
 - Added 60 original Logical Reasoning questions and seven Reading Comprehension sets containing 47 original questions, including two new comparative sets.

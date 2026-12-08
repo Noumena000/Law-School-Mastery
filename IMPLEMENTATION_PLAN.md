@@ -1,3 +1,14 @@
+# Law School Mastery v5.0 roadmap
+
+1. Publish the tested standalone migration to the separate public repository and verify live Pages. Add the approved legacy-site notice afterward.
+2. Extend the track registry with namespaced chapter and assessment identifiers, search, and track-aware progress. Keep existing LSAT identifiers.
+3. Build JD-Next supplementary preparation first. Verify public judicial opinions, distinguish holding and dicta, and build a briefing laboratory and original contract hypotheticals.
+4. Expand the LSAT banks and forms toward the existing targets, continuing independent editorial and access review.
+5. Develop Law School Foundations with verified jurisdiction-specific sources and GRE Mastery with unofficial original practice.
+6. Build and verify the admissions explorer from institutional policies. Separate acceptance, permission to consider, standalone eligibility, and other admissions conditions.
+
+The following prior implementation plan remains as the LSAT audit record.
+
 # LSAT Mastery 4.0 implementation plan
 
 ## Baseline audit

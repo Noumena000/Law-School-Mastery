@@ -25,3 +25,7 @@ The project author requested independent reasoning, interpretation and argumenta
 - Reviewed the seven additional RC sets against their numbered evidence. The new exam passages distinguish processes from artifacts, feeding from reproduction, docket timestamps from receipt and physical continuity from public use. The remaining new sets address plural public reasons, provisional and final prices, and stylistic and workflow evidence for authorship. Each question has a rationale for every option.
 - Internally reviewed the 30 added mastery checks against the focus of original chapters 1–30. Stable original chapter source and practice IDs were retained.
 - Selected 75 previously unassigned LR questions for the current full form and placed four whole passage sets in its 27-item reading section. Five short foundational LR items remain available as study material without fixed-form placement. The first full form and both short rehearsals have disjoint item lists. Practice difficulty and raw scores are educational estimates.
+
+## v5.0 migration
+
+The content and data files were carried over from the verified merged course tree. The migration changes application identity, storage and hosting paths; it does not constitute a new independent review. JD-Next Preparation, Law School Foundations, GRE Mastery, and the admissions explorer are planned and no chapters or admissions records are counted for them.

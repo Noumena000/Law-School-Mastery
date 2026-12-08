@@ -10,16 +10,24 @@ import time
 
 from playwright.sync_api import expect, sync_playwright
 
-SITE = pathlib.Path(__file__).resolve().parents[3]
+SITE = pathlib.Path(__file__).resolve().parents[1]
+fixture = tempfile.TemporaryDirectory()
+host = pathlib.Path(fixture.name)
+(host / "law-school-mastery").symlink_to(SITE, target_is_directory=True)
+old = host / "courses" / "lsat-logic"
+old.mkdir(parents=True)
+(old / "index.html").write_text('<title>Legacy LSAT fixture</title>')
+(old / "sw.js").write_text("self.addEventListener('install', e=>e.waitUntil(caches.open('lsat-mastery-course-fixture')))")
+
 with socket.socket() as sock:
     sock.bind(("127.0.0.1", 0))
     port = sock.getsockname()[1]
 server = subprocess.Popen(
-    [sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1", "--directory", str(SITE)],
+    [sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1", "--directory", str(host)],
     stdout=subprocess.DEVNULL,
     stderr=subprocess.DEVNULL,
 )
-url = f"http://127.0.0.1:{port}/courses/lsat-logic/"
+url = f"http://127.0.0.1:{port}/law-school-mastery/"
 try:
     for _ in range(200):
         try:
@@ -48,14 +56,31 @@ try:
                 expect(section).not_to_contain_text("Loading course material")
             return article
 
-        page.goto(url)
+        page.goto(f"http://127.0.0.1:{port}/courses/lsat-logic/")
         page.evaluate("""() => {
           localStorage.setItem('lsatlogic:marks','[7]');
           localStorage.setItem('lsatlogic:journal','"original note"');
           localStorage.setItem('lsatlogic:theme','"dark"');
         }""")
-        page.reload()
+        page.evaluate("""async () => {
+          const {freshState}=await import('/law-school-mastery/scripts/state.mjs');
+          const data=freshState();
+          data.notes['shared-gate']='Imported note';
+          data.drafts['transit-data']={plan:'Outline',essay:'Imported draft',at:1,revisions:[]};
+          localStorage.setItem('lsatmastery:v1',JSON.stringify(data));
+          await navigator.serviceWorker.register('/courses/lsat-logic/sw.js',{scope:'/courses/lsat-logic/'});
+          await caches.open('lsat-mastery-course-fixture');
+          await caches.open('unrelated-fixture');
+          await caches.open('law-school-mastery-course-v5-obsolete');
+        }""")
+        original = page.evaluate("localStorage.getItem('lsatmastery:v1')")
+        page.goto(url)
         expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+        expect(page.locator("#platform")).to_contain_text("Law School Mastery")
+        expect(goto("settings")).to_contain_text("Compatible LSAT records were copied")
+        assert page.evaluate("JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).notes['shared-gate']") == "Imported note"
+        assert page.evaluate("JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).drafts['transit-data'].essay") == "Imported draft"
+
         page.get_by_role("button", name="Light mode").click()
         expect(page.locator("html")).to_have_attribute("data-theme", "light")
         expect(goto("journal").locator("textarea")).to_have_value("original note")
@@ -136,7 +161,7 @@ try:
         expect(form).to_contain_text("Raw results")
         expect(form).to_contain_text("Unscored")
         form.get_by_role("button", name="Choose new practice").click()
-        data_dir = SITE / "courses" / "lsat-logic" / "data"
+        data_dir = SITE / "data"
         load = lambda name: json.loads((data_dir / f"{name}.json").read_text())
         full = next(item for item in load("exam-forms") if item["id"] == "full-current-01")
         answers = {item["id"]:item["answer"] for item in load("logical") + load("legacy-lr")}
@@ -181,13 +206,20 @@ try:
         with tempfile.TemporaryDirectory() as tmp:
             path = pathlib.Path(tmp) / "backup.json"
             path.write_text(json.dumps(backup))
-            prefs.get_by_role("button", name="Reset version 4 progress").click()
+            prefs.get_by_role("button", name="Reset platform progress").click()
             expect(page.locator("#settings").get_by_role("button", name="Export progress")).to_be_visible()
-            assert page.evaluate("localStorage.getItem('lsatmastery:v1')") is None
+            assert page.evaluate("localStorage.getItem('lawschoolmastery:state:v1')") is None
+            assert page.evaluate("localStorage.getItem('lsatmastery:v1')") == original
             with page.expect_event("framenavigated"):
                 prefs.get_by_label("Import backup").set_input_files(path)
             expect(page.locator("#settings").get_by_role("button", name="Export progress")).to_be_visible()
-            assert json.loads(page.evaluate("localStorage.getItem('lsatmastery:v1')"))["drafts"]["transit-data"]["essay"]
+            assert json.loads(page.evaluate("localStorage.getItem('lawschoolmastery:state:v1')"))["drafts"]["transit-data"]["essay"]
+
+        for chapter in range(1, 61):
+            article = goto(f"ch{chapter}")
+            expect(article).to_have_attribute("id", f"ch{chapter}")
+            expect(article.get_by_role("heading", level=1)).to_be_visible()
+        print("All 60 chapter fragments resolved.", flush=True)
 
         routes = ["home", "ch1", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings"]
         for width in (375, 390, 430, 768, 1366):
@@ -215,6 +247,17 @@ try:
             await fetch('content/chapters/32.txt');
             await fetch('data/assessments.json');
         }""")
+        assert page.evaluate("""async () => {
+            const regs=await navigator.serviceWorker.getRegistrations();
+            const scopes=regs.map(r=>new URL(r.scope).pathname).sort();
+            const names=await caches.keys();
+            return JSON.stringify(scopes)===JSON.stringify(['/courses/lsat-logic/','/law-school-mastery/']) &&
+                names.includes('lsat-mastery-course-fixture') && names.includes('unrelated-fixture') &&
+                !names.includes('law-school-mastery-course-v5-obsolete') &&
+                names.some(n=>n.startsWith('law-school-mastery-course-v5-'));
+        }""")
+        assert page.evaluate("localStorage.getItem('lsatmastery:v1')") == original
+        assert page.evaluate("localStorage.getItem('lsatlogic:journal')") == '"original note"'
         context.set_offline(True)
         page.reload()
         expect(page.locator("#ch32")).to_contain_text("The interpretive problem")
@@ -225,3 +268,4 @@ try:
 finally:
     server.terminate()
     server.wait()
+    fixture.cleanup()

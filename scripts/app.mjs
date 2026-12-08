@@ -1,12 +1,14 @@
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
-import { key, legacyKeys, freshState, readState, readLegacy, parseBackup } from './state.mjs';
+import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat } from './state.mjs';
 import { initTextbook } from './textbook.mjs';
 import { choices, logical, reading, exams, readingSets } from './practice.mjs';
 import { writing, flashcards, journal, planner } from './workshops.mjs';
 import { exportGlossary, exportTextbook } from './export.mjs';
 import { compareFormulas } from './logic.mjs';
+import { tracks } from './tracks.mjs';
 
 const routes={
+  platform:'Law School Mastery',
   continue:'Continue Learning',textbook:'Textbook',logical:'Logical Reasoning',reading:'Reading Comprehension',
   writing:'Argumentative Writing',laboratory:'Logic Laboratory',practice:'Practice Questions',exams:'Practice Examinations',
   flashcards:'Flashcards',errors:'Error Journal',planner:'Study Planner',progress:'Progress',
@@ -24,11 +26,21 @@ function addPage(id,title) {
   return article;
 }
 for(const [id,title] of Object.entries(routes))addPage(id,title);
-$('#course-menu').innerHTML=Object.entries(routes).map(([id,title])=>link(id,title)).join('');
+for(const track of tracks.filter(item=>!item.available))addPage(track.id,track.title);
+$('#course-menu').innerHTML=Object.entries(routes).filter(([id])=>id!=='platform').map(([id,title])=>link(id,title)).join('');
 const initialOld=$$('.chapter').map(a=>({id:a.id,title:$('h1',a).lastChild.textContent.trim(),part:Number(a.id.slice(2))<=4?1:Number(a.id.slice(2))<=12?2:Number(a.id.slice(2))<=19?3:Number(a.id.slice(2))<=29?4:5}));
 let chapters=[...initialOld];
 let state;
 let warning='';
+let migration='none';
+try {migration=migrateLegacy(localStorage)} catch {migration='failed'}
+const migrationMessage={
+  none:'No compatible same-browser LSAT records were found. You can import an LSAT backup below.',
+  copied:'Compatible LSAT records were copied to this platform. Original records remain available in the legacy course.',
+  imported:'Backup imported into this platform. Legacy course data is separate.',
+  partial:'An earlier study record could not be validated. Compatible textbook preferences were retained where available. Import a valid backup to recover progress.',
+  failed:'The browser could not copy the LSAT records. Export progress from the legacy site and import it here.'
+};
 try {state=readState(localStorage)} catch {state=freshState();warning='Saved study data could not be read. Export before resetting or importing.'}
 const storageStatus=document.createElement('p');
 storageStatus.className='course-metadata';
@@ -195,12 +207,23 @@ async function progress(c, resume=false) {
       state.session&&state.session.phase!=='done'?link('exams','Resume practice examination'):link('reading','Practice reading comprehension'),
       state.errors.some(e=>e.status==='Open')?link('errors','Revisit an open error'):link('flashcards','Review flashcards')]);
 }
+function platform(c) {
+  c.body.innerHTML='<p class="subtitle">A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation</p>'+
+    '<ul class="platform-tracks">'+tracks.map(track=>'<li><h2>'+link(track.id,track.title)+'</h2>'+paragraph(track.description)+
+      (track.available?'':'<p class="course-metadata">Planned curriculum</p>')+'</li>').join('')+'</ul>'+
+    '<p>Use '+link('settings','Settings')+' to review your local data or import a backup.</p>';
+}
+function plannedTrack(c,id) {
+  const track=tracks.find(item=>item.id===id);
+  c.body.innerHTML=paragraph(track.description)+paragraph('This track is planned. The LSAT Mastery textbook and practice tools are available now.')+
+    '<p>'+link('home','Open LSAT Mastery')+'</p>';
+}
 function settings(c) {
   c.body.innerHTML='<p>Progress, notes, settings and drafts are saved in this browser. Use a backup to move them between devices or before clearing site data.</p>'+
     '<form class="course-panel"><label><input name="scores" type="checkbox" '+(state.settings.hideScores?'checked':'')+'> Hide practice scores on dashboard</label>'+
     '<label><input name="defer" type="checkbox" '+(state.settings.deferFeedback?'checked':'')+'> Let me open answer feedback when ready</label>'+
     field('days','Flashcard interval multiplier in days',state.settings.reviewDays,'number')+'<button>Save preferences</button><p role="status"></p></form>'+
-    '<h2>Local data</h2><div class="course-actions"><button data-export>Export progress</button><button data-reset>Reset version 4 progress</button></div>'+
+    '<h2>Local data</h2>'+paragraph(migrationMessage[migration]||migrationMessage.none)+'<div class="course-actions"><button data-export>Export progress</button><button data-reset>Reset platform progress</button></div>'+
     '<label>Import backup <input type="file" accept="application/json,.json"></label><p data-import role="status"></p>'+
     '<h2>Offline content</h2><p>Previously opened materials can be available offline in a supported browser. Use the standalone textbook for an independent copy.</p>';
   const form=$('form',c.body);
@@ -209,10 +232,10 @@ function settings(c) {
     e.preventDefault();state.settings={hideScores:form.elements.scores.checked,deferFeedback:form.elements.defer.checked,reviewDays:Number(form.elements.days.value)};
     $('[role=status]',form).textContent=save()?'Preferences saved.':'Preferences could not be saved.';
   };
-  $('[data-export]',c.body).onclick=()=>download('lsat-mastery-progress.json',JSON.stringify({format:'lsat-mastery-backup',state,legacy:readLegacy(localStorage)},null,2),'application/json');
+  $('[data-export]',c.body).onclick=()=>download('law-school-mastery-progress.json',JSON.stringify({format:backupFormat,state,legacy:readLegacy(localStorage)},null,2),'application/json');
   $('[data-reset]',c.body).onclick=()=>{
-    if(!confirm('Delete version 4 progress, draft writing, reviews, and any examination session? Original textbook settings and journal remain.'))return;
-    try {localStorage.removeItem(key);location.reload()}catch(error){$('[data-import]',c.body).textContent=error.message}
+    if(!confirm('Delete Law School Mastery progress, writing drafts, reviews, and any examination session? Legacy course data and textbook preferences remain.'))return;
+    try {localStorage.setItem(migrationKey,'none');localStorage.removeItem(key);location.reload()}catch(error){$('[data-import]',c.body).textContent=error.message}
   };
   $('[type=file]',c.body).onchange=async e=>{
     const file=e.target.files[0];
@@ -221,8 +244,8 @@ function settings(c) {
     try{
       if(file.size>8000000)throw new Error('The backup exceeds the 8 MB import limit.');
       const backup=parseBackup(await file.text());
-      if(!confirm('Replace version 4 progress and any matching original textbook settings in this backup?'))return;
-      const replacements=[[key,JSON.stringify(backup.state)],...legacyKeys.filter(k=>Object.hasOwn(backup.legacy,k)).map(k=>['lsatlogic:'+k,JSON.stringify(backup.legacy[k])])];
+      if(!confirm('Replace Law School Mastery progress and matching textbook preferences with this backup?'))return;
+      const replacements=[[migrationKey,'imported'],[key,JSON.stringify(backup.state)],...legacyKeys.filter(k=>Object.hasOwn(backup.legacy,k)).map(k=>[preferencesPrefix+k,JSON.stringify(backup.legacy[k])])];
       const previous=replacements.map(([k])=>[k,localStorage.getItem(k)]);
       try {for(const [k,value] of replacements)localStorage.setItem(k,value)}
       catch(error){for(const [k,value] of previous)value===null?localStorage.removeItem(k):localStorage.setItem(k,value);throw error}
@@ -269,7 +292,7 @@ function route() {
   timers=[];
   const token=++active;
   const legacy=readLegacy(localStorage);
-  const raw=location.hash.slice(1)||legacy.last||'home';
+  const raw=location.hash.slice(1)||legacy.last||'platform';
   const [id,arg]=raw.split('/');
   if(/^ch[1-9][0-9]?(?:-s[0-9]+)?$/.test(id)){
     const chapter=id.split('-')[0];
@@ -294,11 +317,11 @@ function route() {
   const title=$('h1',page);
   title.tabIndex=-1;title.focus({preventScroll:true});
   window.scrollTo(0,0);
-  document.title=title.textContent+' | LSAT Mastery';
+  document.title=title.textContent+' | Law School Mastery';
   const body=$('.course-body',page);
   body.innerHTML='<p role="status">Loading course material…</p>';
   const context={body,state,save,log,current:()=>token===active,tick:fn=>timers.push(setInterval(fn,250))};
-  const render=renderers[id]||((c)=>lesson(c,id));
+  const render=id==='platform'?platform:tracks.some(track=>track.id===id&&!track.available)?c=>plannedTrack(c,id):renderers[id]||((c)=>lesson(c,id));
   Promise.resolve().then(()=>render(context,arg)).catch(error=>{
     if(context.current())body.innerHTML='<p role="alert">'+esc(error.message)+'</p><button data-retry>Retry</button>';
     const retry=$('[data-retry]',body);if(retry)retry.onclick=route;
@@ -308,8 +331,8 @@ initTextbook();
 window.addEventListener('hashchange',route);
 route();
 
-if('serviceWorker' in navigator&&location.protocol.startsWith('http')) {
-  navigator.serviceWorker.register('./sw.js').then(registration=>{
+if('serviceWorker' in navigator&&new URL('./',location.href).pathname==='/law-school-mastery/') {
+  navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(registration=>{
     registration.addEventListener('updatefound',()=>{
       const worker=registration.installing;
       worker?.addEventListener('statechange',()=>{

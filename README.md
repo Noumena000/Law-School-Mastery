@@ -1,16 +1,16 @@
-# LSAT Mastery
+# Law School Mastery
 
-*A Philosophy-Informed Approach to Logic, Reading, and Argumentation*
+*A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation*
 
-Development edition for v4.0. The existing GitHub Pages course is served at [noumena000.github.io/courses/lsat-logic/](https://noumena000.github.io/courses/lsat-logic/). See [PROGRESS.md](PROGRESS.md) for the release status and counts.
+Version 5.0 migration checkpoint. LSAT Mastery is the first available track. JD-Next Preparation, Law School Foundations and GRE Mastery are planned. See [migration](MIGRATION.md) and [progress](PROGRESS.md) for tested and pending work.
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.lsac.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 
 ## Run locally
 
-From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/courses/lsat-logic/`. Runtime assets use relative URLs and native ES modules. No server-side code, third-party scripts or API keys are required.
+From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/`. Runtime assets use relative URLs and native ES modules. No server-side code, third-party scripts or API keys are required.
 
-Run `node --test courses/lsat-logic/tests/course.test.mjs` for content, storage and engine checks. Run `python3 courses/lsat-logic/tests/browser.py` with Python Playwright and Chromium for browser tests. Set `LSAT_CHROMIUM` to a locally installed Chromium executable if needed. The browser test starts its own local server in the repository root.
+Run `node --test tests/course.test.mjs` for content, storage and engine checks. Run `python3 tests/browser.py` with Python Playwright and Chromium for browser tests. Set `LSAT_CHROMIUM` to a locally installed Chromium executable if needed. The browser test starts a local server with the project prefix and a separate legacy-course fixture.
 
 ## Course data
 
@@ -28,14 +28,19 @@ Run `node --test courses/lsat-logic/tests/course.test.mjs` for content, storage 
 
 ## Progress and privacy
 
-The platform stores versioned progress under `lsatmastery:v1`. Original theme, font, size, latest route, chapter bookmarks and journal continue to use the existing `lsatlogic:` keys. Backup files carry both schemas. The settings import validates the payload and requests confirmation before replacement. The new reset command affects the v4 key. Original journal changes use their own existing controls. Data is local to the browser and does not automatically sync across devices. Back up long drafts and sessions before clearing browser data. The application has no accounts, external analytics, or external AI dependencies.
+The platform uses `lawschoolmastery:state:v1` for progress and `lawschoolmastery:textbook:` for preferences, bookmarks and the original journal. On the shared GitHub Pages origin it copies compatible LSAT records from `lsatmastery:v1` and `lsatlogic:` without changing those keys. Both backup formats are accepted. The settings import validates the payload and requests confirmation before replacement. Reset removes the new platform’s progress key and keeps the migration marker to avoid automatically restoring cleared records. Original journal changes use their own existing controls. Data is local to the browser and does not automatically sync across devices. Back up long drafts and sessions before clearing browser data. The application has no accounts, external analytics, or external AI dependencies.
 
 The exam engine stores a section deadline, section index, cursor, selected answers and flags. A running timer counts wall time while a tab is closed. If it expires while the browser is closed, the engine transitions when reopened. Answer keys and explanations are withheld until the final section is locked. Practice timings and reports are educational settings and raw item-level results.
 
-The service worker caches the minimum shell and previously requested material under the course path. To open new material offline, visit it online once after the service worker starts controlling the page. Closing all course tabs allows a waiting update to activate. HTTP on the public hosting origin needs HTTPS for service workers. Localhost is supported for development.
+Under `/law-school-mastery/` the service worker caches the minimum shell and previously requested material under the course path. To open new material offline, visit it online once after the service worker starts controlling the page. Closing all course tabs allows a waiting update to activate. HTTP on the public hosting origin needs HTTPS for service workers. The browser test serves that path on localhost. Serving the repository at localhost’s root still supports online study and edition generation.
 
 ## Textbook editions
 
-Use **Textbook** to download standalone HTML and the glossary. The standalone textbook includes the mastery checks and answers as non-interactive practice. Use a chapter’s **Print chapter** control for individual printing. To build the PDF and EPUB too, install Python Playwright, Chromium and Pandoc, then run `python3 courses/lsat-logic/scripts/build_editions.py /path/to/output`. The build opens the same course export, prints a tagged PDF and builds a chapter-split EPUB 3. Build outputs are separate from the source tree. Review the EPUB in the actual target reader when changing its structure.
+Use **Textbook** to download standalone HTML and the glossary. The standalone textbook includes the mastery checks and answers as non-interactive practice. Use a chapter’s **Print chapter** control for individual printing. To build the PDF and EPUB too, install Python Playwright, Chromium and Pandoc, then run `python3 scripts/build_editions.py /path/to/output`. The build opens the same course export, prints a tagged PDF and builds a chapter-split EPUB 3. Build outputs are separate from the source tree. Review the EPUB in the actual target reader when changing its structure.
 
 The repository had no explicit license file at the baseline. The project’s licensing state was preserved. Open access does not itself grant a redistribution license. The references are linked and original teaching material is authored for this course.
+
+
+## Independent GitHub Pages
+
+Publish `main` from `/(root)` in the new repository’s Pages settings. The included `.nojekyll` serves the static files directly. The application uses relative asset URLs. Do not place the notice on the old site until the project site, chapter fragments, question loading and service-worker scope have been verified live.
