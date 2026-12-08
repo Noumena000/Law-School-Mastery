@@ -1,5 +1,11 @@
 # Law School Mastery progress
 
+## Instructional clarity
+
+- Revised and internally reviewed LSAT Chapter 1 as a self-contained first lesson.
+- Screened 60 LSAT and 20 JD-Next chapters individually and recorded chapter-specific priorities. The other 79 revisions remain open.
+- Adopted permanent pedagogical requirements for all existing and future tracks through [PEDAGOGICAL_STANDARDS.md](PEDAGOGICAL_STANDARDS.md) and [AGENTS.md](AGENTS.md).
+
 ## v5.1 · JD-Next Preparation
 
 | Workstream | Status | Checkpoint |

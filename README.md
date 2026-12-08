@@ -6,6 +6,10 @@ Version 5.1 adds independent JD-Next Preparation alongside LSAT Mastery. [Open t
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.lsac.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 
+## Instructional development
+
+The [permanent pedagogical standards](PEDAGOGICAL_STANDARDS.md) govern all tracks. The [instructional review register](INSTRUCTIONAL_REVIEW.md) records chapter-level review and the next revision for each published lesson. [Development instructions](AGENTS.md) apply the standards to future contributions.
+
 ## Run locally
 
 From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/`. Runtime assets use relative URLs and native ES modules. No server-side code, third-party scripts or API keys are required.

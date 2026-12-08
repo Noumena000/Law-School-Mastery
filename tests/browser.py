@@ -287,6 +287,25 @@ try:
             expect(article.get_by_role("heading", level=1)).to_be_visible()
         print("All 60 chapter fragments resolved.", flush=True)
 
+        for section in range(1, 11):
+            page.goto(url + f"#ch1-s{section}")
+            expect(page.locator(f"#ch1-s{section}")).to_be_visible()
+        chapter_one = goto("ch1")
+        expect(chapter_one.get_by_role("heading", name="What you’ll learn")).to_be_visible()
+        checks = chapter_one.locator("details").filter(has=page.locator("summary", has_text="Check your understanding"))
+        assert checks.count() == 5
+        check = checks.first
+        expect(check.locator(".detailbody")).to_be_hidden()
+        check.locator("summary").focus()
+        page.keyboard.press("Enter")
+        expect(check.locator(".detailbody")).to_contain_text("closing time and current time")
+        chapter_one.get_by_role("button", name="Reveal intermediate claim").click()
+        expect(chapter_one.locator(".demo .stage1").first).to_be_visible()
+        original_practice = chapter_one.locator('[data-practice="original1"]')
+        original_practice.get_by_role("radio").nth(1).check()
+        original_practice.get_by_role("button", name="Reveal reasoning").click()
+        expect(original_practice.locator(".practice-feedback")).to_contain_text("Best answer: C")
+
         routes = ["home", "ch1", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
@@ -329,6 +348,8 @@ try:
         expect(page.locator("#ch32")).to_contain_text("The interpretive problem")
         page.goto(url + "#jd-lesson/jd-14")
         expect(page.locator("#jd-lesson")).to_contain_text("Promissory Estoppel")
+        page.goto(url + "#ch1-s3")
+        expect(page.locator("#ch1-s3")).to_contain_text("Thursday’s workshop")
         context.set_offline(False)
         assert not errors, errors
         print("Navigation, study workflows, timer, backup, offline and keyboard checks passed.", flush=True)

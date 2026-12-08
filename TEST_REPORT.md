@@ -50,3 +50,10 @@ The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena0
 - Chromium reopened a cached JD-Next lesson offline. The test kept the old course and unrelated caches and retained the existing browser-storage keys.
 - Responsive results are viewport simulations. Prior axe and Lighthouse scores cover an earlier LSAT checkpoint. Native iPhone Safari, a new WCAG audit and screen-reader usability are pending.
 - Public verification for merge `9db8cc2fe892265820030527fbaf8ce3bdea4613`: opened the capitalized Pages URL, displayed all eight weeks, followed Hawkins to the live FIRAC editor, opened JD-Next drill setup, and resolved LSAT chapter 32. The new published module matched the release Git blob. The original LSAT site still returned HTTP 200.
+
+## Chapter 1 instructional expansion
+
+- All 13 Node tests and the Chromium integration suite passed. The suite opened each of the ten original Chapter 1 section links, opened a formative explanation with the keyboard, used the retained interactive map, and revealed the original practice feedback. The existing JD-Next and LSAT workflows passed at all five sampled viewport widths. Chapter 1 also reopened at a section fragment while offline.
+- Compared index source against the previous release and verified identical HTML outside Chapter 1. The chapter and ten section IDs are unchanged. No content or learning-record identifiers were reassigned.
+- Rebuilt the standalone HTML, PDF and EPUB from the site. Verified internal links and Chapter 1 fragments in HTML, presence of the expanded lesson in the PDF and EPUB, and EPUB archive integrity.
+- The review is internal. Learner studies, native Safari and assistive-technology review remain pending.
