@@ -44,3 +44,25 @@
 .symbol-toolbar button:focus-visible {outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:600px){main :is(input:not([type=checkbox],[type=radio]),textarea,select){font-size:max(16px,1em);max-width:100%;box-sizing:border-box} .symbol-toolbar button{flex:0 0 44px} .course-body fieldset label{min-height:44px;align-items:center} .lab-tablewrap{max-width:100%;overflow-x:auto}}
 @media print{.symbol-toolbar{display:none!important}}
+
+/* Academic visual aids: semantic HTML and responsive diagrams. */
+.learning-figure {margin:1.5em 0;padding:clamp(.65rem,3vw,1.25rem);border:1px solid var(--line);border-radius:12px;background:var(--paper);min-width:0}
+.learning-figure h3 {margin:0 0 .75em;font-size:1.05em}
+.learning-figure figcaption {margin-top:.7em;color:var(--muted);font-size:.88em;line-height:1.55}
+.learning-svg {display:block;width:100%;max-width:420px;height:auto;margin-inline:auto;overflow:visible}
+.learning-svg rect {fill:var(--soft);stroke:var(--accent);stroke-width:1.4}
+.learning-svg .diagram-inner {fill:var(--paper)}
+.learning-svg .diagram-dot {fill:var(--accent)}
+.learning-svg text {fill:var(--ink);font:11.5px system-ui,sans-serif}
+.learning-svg .diagram-small {font-size:10px}
+.learning-svg .diagram-arrow {fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.learning-svg .diagram-dashed {stroke-dasharray:3 2}
+.learning-table {overflow-x:auto;max-width:100%;margin:.85em 0;border:1px solid var(--line);border-radius:8px}
+.learning-table:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.learning-table table {border-collapse:collapse;width:100%;font-size:.88em;line-height:1.5}
+.learning-table caption {text-align:left;padding:.6em;font-weight:650;background:var(--soft)}
+.learning-table th,.learning-table td {padding:.6em;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.learning-table thead th {background:var(--soft)}
+.learning-table tbody tr:last-child > * {border-bottom:0}
+@media(max-width:600px){.learning-table table{font-size:.8em}.learning-table th,.learning-table td{padding:.45em;min-width:30px}.learning-figure{margin-block:1.25em}}
+@media print{.learning-figure{break-inside:avoid}.learning-table{overflow:visible}}
