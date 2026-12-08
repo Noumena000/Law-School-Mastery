@@ -1,3 +1,4 @@
+import { initMobileSymbols } from './mobile-symbols.mjs';
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
 import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat } from './state.mjs';
 import { initTextbook } from './textbook.mjs';
@@ -220,8 +221,8 @@ function platform(c) {
 }
 function plannedTrack(c,id) {
   const track=tracks.find(item=>item.id===id);
-  c.body.innerHTML=paragraph(track.description)+paragraph('This track is planned. The LSAT Mastery textbook and practice tools are available now.')+
-    '<p>'+link('home','Open LSAT Mastery')+'</p>';
+  c.body.innerHTML=paragraph(track.description)+paragraph('This track is planned. The Logic & Reasoning Mastery textbook and practice tools are available now.')+
+    '<p>'+link('home','Open Logic & Reasoning Mastery')+'</p>';
 }
 function settings(c) {
   c.body.innerHTML='<p>Progress, notes, settings and drafts are saved in this browser. Use a backup to move them between devices or before clearing site data.</p>'+
@@ -333,6 +334,7 @@ function route() {
   });
 }
 initTextbook();
+initMobileSymbols();
 window.addEventListener('hashchange',route);
 route();
 

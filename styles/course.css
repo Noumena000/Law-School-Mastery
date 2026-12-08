@@ -37,3 +37,10 @@
 .platform-tracks {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;padding:0;list-style:none}
 .platform-tracks li {border:1px solid var(--line);padding:1rem;border-radius:.6rem}
 .platform-tracks h2 {margin-top:0}
+
+/* Phone-first controls; native keyboard remains available. */
+.symbol-toolbar {display:flex;flex-wrap:wrap;gap:.35rem;margin:.5rem 0 1rem;max-width:100%}
+.symbol-toolbar button {min-width:44px;min-height:44px;font:1.1rem system-ui,sans-serif;touch-action:manipulation;padding:.35rem}
+.symbol-toolbar button:focus-visible {outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:600px){main :is(input:not([type=checkbox],[type=radio]),textarea,select){font-size:max(16px,1em);max-width:100%;box-sizing:border-box} .symbol-toolbar button{flex:0 0 44px} .course-body fieldset label{min-height:44px;align-items:center} .lab-tablewrap{max-width:100%;overflow-x:auto}}
+@media print{.symbol-toolbar{display:none!important}}
