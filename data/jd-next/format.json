@@ -1,0 +1,11 @@
+{
+  "verified":"2026-12-08",
+  "source":"https://jdnext.org/explore-jd-next/admissions-test/test-format-and-scoring/",
+  "overview":"https://www.jdnext.org/explore-jd-next/admissions-test/jd-next-overview-of-admissions-test/",
+  "publishedTotalMinutes":240,
+  "writingMinutes":45,
+  "intermissionMinutes":15,
+  "sections":[{"questions":40,"maximumMinutes":75},{"questions":60,"maximumMinutes":110}],
+  "scoredQuestions":70,
+  "timingNote":"The provider describes four hours total, including writing and a required 15-minute break. The published component maximums (45 + 75 + 15 + 110) add to 245 minutes. Confirm current session instructions with JD-Next. This edition uses optional practice timers and supplies no official total-time preset."
+}

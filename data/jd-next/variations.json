@@ -1,0 +1,206 @@
+[
+  {
+    "id": "jd-variation-01",
+    "chapter": "jd-10",
+    "title": "Guaranteed kiln repair",
+    "facts": "A repair shop gives a date and says the kiln will hold its specified temperature. It later fails a temperature test. Assume no special statute.",
+    "question": "Choose the meaning conveyed when the shop took the job.",
+    "options": [
+      {
+        "label": "Definite result guaranteed",
+        "analysis": "This strengthens a contractual duty to deliver the specified condition. If other elements are established, compare promised and delivered performance with proof of loss."
+      },
+      {
+        "label": "Qualified prediction and express disclaimer",
+        "analysis": "The asserted guarantee is weaker. Failure to reach a predicted result does not by itself establish breach of a different undertaking."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-02",
+    "chapter": "jd-11",
+    "title": "A donated desk",
+    "facts": "An organizer offers a desk to a volunteer, who makes arrangements to take it. Use a simplified common-law bargain framework.",
+    "question": "What did the organizer actually ask the volunteer to do?",
+    "options": [
+      {
+        "label": "Pick it up from the hall",
+        "analysis": "Pickup may be a condition for receiving a gift; the organizer has not clearly sought the journey as the price."
+      },
+      {
+        "label": "Catalog the inventory in exchange",
+        "analysis": "The requested service supports reciprocal inducement. Confirm the same terms were communicated to and accepted by the volunteer."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-03",
+    "chapter": "jd-12",
+    "title": "The quiet terrace",
+    "facts": "A cafe owner offers a neighbor a payment related to nighttime music. Assume outdoor music at the relevant times is lawful.",
+    "question": "When is the period of restraint relative to the offer?",
+    "options": [
+      {
+        "label": "The owner asks for future restraint in exchange",
+        "analysis": "The requested surrender of a lawful choice is evidence of consideration even if the neighbor prefers quiet."
+      },
+      {
+        "label": "The offer only rewards last month’s completed restraint",
+        "analysis": "Last month’s conduct was not sought in return for a payment offered today. Consider other theories separately."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-04",
+    "chapter": "jd-12",
+    "title": "An emergency loan",
+    "facts": "A buyer agrees to repay a sum far exceeding the present value of local currency. Assume the only pleaded issue is actual exchange.",
+    "question": "What happened to the promised advance?",
+    "options": [
+      {
+        "label": "The lender delivered the agreed currency",
+        "analysis": "Disparity alone ordinarily does not negate exchange. If another defense is raised, assess it on its own terms."
+      },
+      {
+        "label": "The lender delivered nothing",
+        "analysis": "Whether the lender failed to give the agreed exchange is now central. Quantify the missing performance if the relevant claim permits it."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-05",
+    "chapter": "jd-13",
+    "title": "A royalty arrangement",
+    "facts": "A publisher pays a creator by royalty. The written deal lacks an express commitment to promote the work.",
+    "question": "Choose the coordination structure.",
+    "options": [
+      {
+        "label": "Exclusive rights with quarterly sales duties",
+        "analysis": "The structure can support an implied reasonable-efforts obligation. Identify contrary language before drawing a conclusion."
+      },
+      {
+        "label": "Nonexclusive permission expressly permitting inactivity",
+        "analysis": "The inference of an obligation to market is weaker; a different explicit promise might still support the transaction."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-06",
+    "chapter": "jd-14",
+    "title": "Retirement assurance",
+    "facts": "A company approves a written benefit and an employee subsequently requests payment. Focus on whether retirement was induced.",
+    "question": "When did the employee commit to retiring?",
+    "options": [
+      {
+        "label": "Employee retired after relying on the assurance",
+        "analysis": "The sequence and established reliance support causation. Reasonable inducement and the remedy still require separate analysis."
+      },
+      {
+        "label": "Employee had irrevocably elected before the assurance",
+        "analysis": "The promise could not induce that prior election. Ask whether a different subsequent change of position is proved."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-07",
+    "chapter": "jd-15",
+    "title": "A studio lease",
+    "facts": "Both owners sign a short lease after revising its rent and term. An owner later says the writing was meant as theater.",
+    "question": "What did the other party know?",
+    "options": [
+      {
+        "label": "The tenant reasonably understood a serious transaction",
+        "analysis": "The external details support assent despite an undisclosed reservation. Defenses and formalities remain separate."
+      },
+      {
+        "label": "Both had agreed they were acting out a scene",
+        "analysis": "The shared performance context undercuts a reasonable reading of the signatures as legal assent."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-08",
+    "chapter": "jd-16",
+    "title": "Two couriers named Meridian",
+    "facts": "The order says transport “by Meridian,” a designation two acceptable carriers use. The shipping choice materially affects delivery.",
+    "question": "What shared identifying context exists?",
+    "options": [
+      {
+        "label": "Neither had a reason to know the other's different referent",
+        "analysis": "A material misunderstanding is plausible. Check the local approach and whether the agreement allocated risk."
+      },
+      {
+        "label": "Both acknowledged a written identification of the downtown carrier",
+        "analysis": "The writing is evidence that context settled the referent. Private preference for the other carrier ordinarily matters less."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-09",
+    "chapter": "jd-17",
+    "title": "A first-arrival sale",
+    "facts": "A shop publicly advertises one identified lamp at a fixed price to its first eligible customer. The first arriver tenders exact payment.",
+    "question": "When was an eligibility condition communicated?",
+    "options": [
+      {
+        "label": "The store first announces its condition after tender",
+        "analysis": "Where a definite offer was already accepted, a new restriction ordinarily has no effect on that agreement."
+      },
+      {
+        "label": "The original ad prominently disclosed the condition",
+        "analysis": "The condition was part of what could be accepted, subject to governing law. Test the customer's eligibility."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-10",
+    "chapter": "jd-18",
+    "title": "Crews in transit",
+    "facts": "A contractor prepares materials to respond to a repair proposal. The owner subsequently communicates withdrawal.",
+    "question": "Which acceptance method did the form permit?",
+    "options": [
+      {
+        "label": "It authorized beginning the identified work and the crew had already mobilized as part of that work",
+        "analysis": "Pre-withdrawal performance supports acceptance under the stated terms. Explain why mobilization was performance on these facts."
+      },
+      {
+        "label": "It required receipt of signed approval, and none arrived",
+        "analysis": "Preparation does not satisfy the specified mode. Check any independent legal protection before concluding."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-11",
+    "chapter": "jd-18",
+    "title": "Packing before revocation",
+    "facts": "A client invites acceptance only by completing a specified service. A contractor orders materials before the client withdraws.",
+    "question": "What had actually occurred when withdrawal arrived?",
+    "options": [
+      {
+        "label": "The contractor had completed the invited service in time",
+        "analysis": "Completion can satisfy the invited mode. Consider notice and any other conditions in the applicable law."
+      },
+      {
+        "label": "The contractor had only ordered generic materials",
+        "analysis": "Advance procurement is ordinarily preparation. Consider a protective option or reliance analysis separately under the governing rules."
+      }
+    ]
+  },
+  {
+    "id": "jd-variation-12",
+    "chapter": "jd-19",
+    "title": "A bakery franchise",
+    "facts": "An applicant spends money upgrading equipment while a franchise agreement is still being negotiated.",
+    "question": "How did the franchisor describe the instruction?",
+    "options": [
+      {
+        "label": "An authorized agent directed the specific purchase as an approved step",
+        "analysis": "That supports foreseeability and reasonableness; prove actual inducement and the necessary remedy separately."
+      },
+      {
+        "label": "The agent warned in writing to wait for final approval",
+        "analysis": "The warning is strong evidence against a reasonable reliance claim unless later conduct changed the message."
+      }
+    ]
+  }
+]

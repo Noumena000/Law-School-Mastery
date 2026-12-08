@@ -1,0 +1,819 @@
+[
+  {
+    "id": "jd-q-001",
+    "chapter": "jd-01",
+    "family": "Study method",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A student can recognize a familiar case summary but cannot reconstruct the court’s posture. What should the student do next?",
+    "choices": [
+      "Read the summary more quickly three times.",
+      "Close the summary and brief the decision from memory, checking the disposition against the opinion afterward.",
+      "Begin a scored official simulation immediately."
+    ],
+    "explanations": [
+      "Familiarity does not demonstrate that the student can reconstruct the decision.",
+      "This directly tests recall of the reasoning and the procedural result.",
+      "The problem is a particular reading skill; simulation will not identify the missing procedural distinction as precisely."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-002",
+    "chapter": "jd-02",
+    "family": "Reasoning",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A familiar result no longer follows after a statute adds an exception and the claimant satisfies it. What changed?",
+    "choices": [
+      "The governing premises for the application.",
+      "The meaning of deductive validity.",
+      "The moral worth of the prior rule necessarily changed."
+    ],
+    "explanations": [
+      "A statutory exception modifies the legal rule set used to reach the conclusion.",
+      "Validity is a relation between premises and a conclusion; it has not changed.",
+      "A legal amendment does not itself prove a moral change."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-003",
+    "chapter": "jd-03",
+    "family": "Opinion reading",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A majority introduces a passage as counsel’s argument and then expressly rejects it. Where should it appear in a brief?",
+    "choices": [
+      "As the authoritative rule simply because the words appear in the opinion.",
+      "As dicta adopted by the majority.",
+      "As an argument the majority rejected."
+    ],
+    "explanations": [
+      "Attribution matters even when the passage appears in the opinion.",
+      "A rejected proposition was not adopted by the court.",
+      "The attribution and explicit rejection identify its role in the opinion."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-004",
+    "chapter": "jd-04",
+    "family": "Procedure",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A complaint’s assertion that a draft was signed is assumed true for a motion to dismiss. What is established?",
+    "choices": [
+      "The signature can be assumed for that motion without being found true for trial.",
+      "The signature is conclusively proved.",
+      "The allegation is immaterial in every case."
+    ],
+    "explanations": [
+      "The posture determines how the court treats the assertion.",
+      "Assumed allegations are not factual findings after evidence.",
+      "If assent depends on it, a signature may matter substantively."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-005",
+    "chapter": "jd-05",
+    "family": "Briefing",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "Which issue statement would be most useful in a brief?",
+    "choices": [
+      "Whether requested abstention from lawful activity supplied consideration for the payment promise.",
+      "Whether contracts are fair.",
+      "The reviewing court reversed."
+    ],
+    "explanations": [
+      "It identifies the disputed element, relevant fact and consequence.",
+      "It lacks the concrete question the court decided.",
+      "This reports disposition instead of stating the question decided."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-006",
+    "chapter": "jd-06",
+    "family": "Holding",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A court enforces one unusually definite ad specifying quantity, price and first-arrival performance. Which statement best preserves its holding?",
+    "choices": [
+      "The specified terms could create an offer accepted through the advertised conduct.",
+      "Every advertisement is an offer.",
+      "First arrival cures any ambiguity of product or price."
+    ],
+    "explanations": [
+      "The statement retains the material limits.",
+      "The generalization drops the definiteness and commitment conditions.",
+      "Arrival alone does not supply missing terms or manifestation."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-007",
+    "chapter": "jd-07",
+    "family": "Authority",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A law student cites a historical English decision for a modern state-law problem. How should the authority be characterized absent adoption?",
+    "choices": [
+      "It is inadmissible even as a conceptual analogy.",
+      "It always controls because common law originated in England.",
+      "It may be persuasive but does not directly bind the local court."
+    ],
+    "explanations": [
+      "A nonbinding source can still illuminate a reason or distinction.",
+      "Historical influence is distinct from binding contemporary status.",
+      "Source, forum and hierarchy affect authority."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-008",
+    "chapter": "jd-08",
+    "family": "Analogy",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "Two cases involve family promises, but only one explicitly seeks services in exchange. What distinction matters most for consideration?",
+    "choices": [
+      "The fact that the parties in both cases were relatives.",
+      "The date on which the later case was filed, without more.",
+      "The function of the requested services as the agreed price."
+    ],
+    "explanations": [
+      "Shared family status does not answer whether a bargain was made.",
+      "Filing date alone does not establish exchange.",
+      "The difference bears on reciprocal inducement."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-009",
+    "chapter": "jd-09",
+    "family": "Framework",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A claimant shows breach of an enforceable agreement. What question still needs analysis?",
+    "choices": [
+      "Which recoverable losses were caused and proved under the governing remedial rules.",
+      "Whether proving breach itself fixes the exact amount claimed.",
+      "Whether the claimant must substitute a negligence theory."
+    ],
+    "explanations": [
+      "Breach and relief are distinct.",
+      "No; remedy requires separate analysis.",
+      "A proved contract breach can support a contract remedy."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-010",
+    "chapter": "jd-10",
+    "family": "Expectation",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A promised repair would leave equipment worth $1,200. The delivered repair leaves it worth $500. Assume no other losses or offsets. What is the simplified expectation differential?",
+    "choices": [
+      "$1,200.",
+      "$500.",
+      "$700."
+    ],
+    "explanations": [
+      "That would ignore the delivered value and overstate the differential.",
+      "That is the delivered value rather than the differential.",
+      "The proper comparison here is value promised minus value delivered."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-011",
+    "chapter": "jd-11",
+    "family": "Gifts",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "Someone says “You may have this donated desk if you pick it up.” They are seeking no work or other return. What is the best initial characterization?",
+    "choices": [
+      "Pickup may be a condition of receiving the gift.",
+      "A conditional gift can never be completed.",
+      "Pickup necessarily is consideration whenever it takes effort."
+    ],
+    "explanations": [
+      "Its stated function is delivery rather than a requested price.",
+      "Conditions can be met even when the arrangement was gratuitous.",
+      "Burden is evidence to examine, not a substitute for exchange."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-012",
+    "chapter": "jd-12",
+    "family": "Consideration",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "An uncle seeks restraint from lawful conduct as the price of his promise. The nephew benefits personally from the restraint. What follows about sufficiency?",
+    "choices": [
+      "The restraint is legally insufficient because it was beneficial.",
+      "There must also be proof that the uncle gained market value.",
+      "Requested and performed forbearance can be sufficient despite personal benefit."
+    ],
+    "explanations": [
+      "Benefit does not negate exchange of a lawful choice.",
+      "Material benefit to the uncle is unnecessary on this theory.",
+      "The surrendered lawful choice matters; net personal harm is not required."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-013",
+    "chapter": "jd-13",
+    "family": "Consideration",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A firm promises a payment after a worker finishes a project; the payment played no part in obtaining that work. What is the obstacle to using the work as consideration?",
+    "choices": [
+      "The completed work was not bargained for in exchange for the later promise.",
+      "The consideration fails because money is an inadequate subject of exchange.",
+      "Services can never supply consideration."
+    ],
+    "explanations": [
+      "The sequence and absence of inducement matter.",
+      "The issue is not adequacy or the form of compensation.",
+      "Requested services may be valid exchange."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-014",
+    "chapter": "jd-14",
+    "family": "Estoppel",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A claimant proves a major expense but admits it was fixed before hearing the alleged promise. Which inquiry is most directly undermined?",
+    "choices": [
+      "Whether the claimant can write an accurate issue statement.",
+      "Whether the promise actually induced that expense.",
+      "Whether the expense was ever paid."
+    ],
+    "explanations": [
+      "The previous commitment bears on causation rather than writing ability.",
+      "It could not have caused a decision already fixed on these facts.",
+      "Timing does not establish nonpayment."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-015",
+    "chapter": "jd-15",
+    "family": "Assent",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A signed document looks serious, but both parties had agreed it was a rehearsal prop. How does this affect objective assent?",
+    "choices": [
+      "A signature always wins regardless of context.",
+      "One party’s hidden intent alone decides the dispute.",
+      "Their known shared context undermines interpreting the document as a real commitment."
+    ],
+    "explanations": [
+      "Signatures are important evidence, not a universal override.",
+      "The stated fact concerns shared context, which is analytically different.",
+      "Objective meaning includes circumstances known to the recipient."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-016",
+    "chapter": "jd-16",
+    "family": "Interpretation",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "The parties both intend the same painting but share a false assumption about its authorship. Which classification best fits?",
+    "choices": [
+      "An illusory promise.",
+      "A different referent necessarily was chosen by each side.",
+      "A possible mutual mistake, subject to materiality and allocation of risk."
+    ],
+    "explanations": [
+      "Nothing here leaves performance to unlimited discretion.",
+      "The facts specify agreement on the object’s identity.",
+      "The reference is shared; the factual assumption may be wrong."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-017",
+    "chapter": "jd-17",
+    "family": "Offer",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A flyer says “chairs from $10 next month,” gives no quantity or way to accept, and invites inquiries. What is the best starting point?",
+    "choices": [
+      "An irrevocable offer to every reader.",
+      "Invitation to negotiate rather than a definite commitment.",
+      "A commitment to sell all chairs for exactly $10."
+    ],
+    "explanations": [
+      "Neither formation nor irrevocability is supported.",
+      "Open terms and invitation language suggest the seller retains discretion.",
+      "The word “from” and unspecified products do not establish that price for all items."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-018",
+    "chapter": "jd-18",
+    "family": "Acceptance",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A form expressly permits acceptance by beginning the requested work. A contractor only sorts supplies for multiple jobs at its warehouse. What remains most important?",
+    "choices": [
+      "Whether those acts begin the specifically invited performance or are internal preparations.",
+      "Whether every contract permits acceptance by conduct.",
+      "Whether the supplies are expensive."
+    ],
+    "explanations": [
+      "The legal effect turns on the role of conduct under the offer and law.",
+      "The question concerns the specific offer’s permitted mode.",
+      "Price alone does not determine acceptance."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-019",
+    "chapter": "jd-19",
+    "family": "Reliance",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "An offer to sell is stated to expire Friday. What additional showing could matter if it is withdrawn Thursday?",
+    "choices": [
+      "A promise can never be withdrawn before an indicated deadline.",
+      "Every offer expiring Friday is already accepted.",
+      "A supported promise or other rule making it irrevocable during the interval."
+    ],
+    "explanations": [
+      "That is the assumption requiring justification.",
+      "No assent is shown by the date alone.",
+      "A deadline for acceptance is distinct from protection against earlier revocation."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-020",
+    "chapter": "jd-20",
+    "family": "Legal writing",
+    "difficulty": "Foundational",
+    "kind": "mastery",
+    "stem": "A vendor spent heavily after tentative discussions. Which short answer is best structured?",
+    "choices": [
+      "Refuse to discuss reliance unless formation is proved first.",
+      "Analyze formation and reliance separately, then identify supported relief and the strongest contrary facts.",
+      "Assume an agreement because there was a loss."
+    ],
+    "explanations": [
+      "Reliance can be an alternative theory under the applicable law.",
+      "This addresses separate bases for liability and keeps remedy tied to proof.",
+      "Loss alone does not establish assent or an enforceable basis."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-021",
+    "chapter": "jd-10",
+    "family": "Remedies",
+    "difficulty": "Applied",
+    "kind": "case:hawkins",
+    "stem": "What did the reviewing court do after identifying the error in the measure of damages?",
+    "choices": [
+      "Decided the merits of the nonsuited negligence count.",
+      "Entered judgment for the promised value of a perfect hand.",
+      "Ordered a new trial."
+    ],
+    "explanations": [
+      "That count was not preserved for review.",
+      "The court stated the legal measure without fixing an amount.",
+      "The disposition gave another trial rather than fixing damages itself."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-022",
+    "chapter": "jd-12",
+    "family": "Consideration",
+    "difficulty": "Applied",
+    "kind": "case:hamer",
+    "stem": "Which feature answers the executor’s consideration objection?",
+    "choices": [
+      "The nephew suffered economic harm from abstaining.",
+      "The uncle earned a commission from the nephew’s restraint.",
+      "Restraint from lawful conduct was requested in exchange for the payment."
+    ],
+    "explanations": [
+      "The court did not require proof of harm measured in money.",
+      "The material benefit of this sort was unnecessary.",
+      "This was a legally significant limitation of freedom under the bargain."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-023",
+    "chapter": "jd-11",
+    "family": "Gifts",
+    "difficulty": "Applied",
+    "kind": "case:kirksey",
+    "stem": "How should a brief handle Goldthwaite’s view that relocation could suffice?",
+    "choices": [
+      "Omit the actual disposition because the judges disagreed.",
+      "Treat it as the majority’s binding rule because it appears first.",
+      "Attribute it to the author personally and report the majority’s contrary result."
+    ],
+    "explanations": [
+      "The reversal remains the court’s order.",
+      "Authorship does not determine which view controlled.",
+      "The language of the short opinion expressly distinguishes the positions."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-024",
+    "chapter": "jd-12",
+    "family": "Consideration",
+    "difficulty": "Applied",
+    "kind": "case:batsakis",
+    "stem": "What made the difference in monetary value insufficient to defeat the loan on the asserted ground?",
+    "choices": [
+      "The court found that the currencies had equal market value.",
+      "The borrower actually received the local currency advanced in the exchange.",
+      "Any loan is immune from defenses."
+    ],
+    "explanations": [
+      "The opinion did not need that factual conclusion.",
+      "Disparity in value was distinct from failure to deliver.",
+      "The decision was not a universal bar to defenses."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-025",
+    "chapter": "jd-14",
+    "family": "Estoppel",
+    "difficulty": "Applied",
+    "kind": "case:feinberg",
+    "stem": "Why was Feinberg’s retirement important?",
+    "choices": [
+      "It was complete before the pension was promised.",
+      "It was a new change of position after the pension promise.",
+      "The resolution required continued employment for a fixed period."
+    ],
+    "explanations": [
+      "That would undermine inducement rather than explain it.",
+      "The court used reliance rather than treating earlier service as a bargain.",
+      "The opinion found no such required exchange."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-026",
+    "chapter": "jd-13",
+    "family": "Interpretation",
+    "difficulty": "Applied",
+    "kind": "case:wood",
+    "stem": "Which features support implied reasonable efforts in Wood?",
+    "choices": [
+      "The court awarded profits after a full trial.",
+      "Duff-Gordon had no contractual role in approval.",
+      "Exclusivity, sharing of receipts and the related accounting duties."
+    ],
+    "explanations": [
+      "It addressed pleadings, not an ultimate damages award.",
+      "Her approval was one of the specific terms.",
+      "These terms give practical content to the arrangement."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-027",
+    "chapter": "jd-15",
+    "family": "Assent",
+    "difficulty": "Applied",
+    "kind": "case:lucy",
+    "stem": "Which fact pattern most strongly changes the specific reasoning in Lucy?",
+    "choices": [
+      "The buyer knew the sellers intended a staged joke.",
+      "The farm contained additional trees.",
+      "The buyer hoped to earn money through ownership."
+    ],
+    "explanations": [
+      "Knowledge undermines the reasonable interpretation on which the decision relied.",
+      "That does not ordinarily affect the manifestation of intent.",
+      "Motive to profit does not contradict assent."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-028",
+    "chapter": "jd-16",
+    "family": "Interpretation",
+    "difficulty": "Applied",
+    "kind": "case:raffles",
+    "stem": "What makes the Peerless ambiguity latent?",
+    "choices": [
+      "The wording appears to identify a vessel until outside facts reveal two with that name.",
+      "The alleged dispute only concerned whether money was paid.",
+      "The parties expressly identified different names in the writing."
+    ],
+    "explanations": [
+      "External context reveals competing referents.",
+      "The referent of the shipment term was the issue.",
+      "The problem involved shared words rather than two explicit names."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-029",
+    "chapter": "jd-17",
+    "family": "Offer",
+    "difficulty": "Applied",
+    "kind": "case:lefkowitz",
+    "stem": "When did the store assert its women-only qualification?",
+    "choices": [
+      "After the customer performed the specified acceptance conditions.",
+      "In the original advertisement.",
+      "After the court formulated a statute regulating retail ads."
+    ],
+    "explanations": [
+      "That timing mattered because the requirement was absent from the ad.",
+      "The point was the absence of timely notice.",
+      "The restriction was the store’s asserted rule, not a court-made statute."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-030",
+    "chapter": "jd-18",
+    "family": "Acceptance",
+    "difficulty": "Applied",
+    "kind": "case:ever-tite",
+    "stem": "Which sequence best reflects the court’s analysis?",
+    "choices": [
+      "The contractor received withdrawal before loading and dispatch.",
+      "A signature by the owners was the court’s sole reason for finding acceptance by the contractor.",
+      "The contractor had begun accepted work before the owners communicated withdrawal."
+    ],
+    "explanations": [
+      "That reverses the material chronology.",
+      "The decision emphasizes commencement under the form.",
+      "The timing and authorized method led to the result."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-031",
+    "chapter": "jd-19",
+    "family": "Reliance",
+    "difficulty": "Applied",
+    "kind": "case:hoffman",
+    "stem": "What was the relationship between the franchise contract and reliance relief?",
+    "choices": [
+      "The court denied all relief because negotiations were ongoing.",
+      "Unresolved terms undermined formation of the proposed contract, but the record supported some reliance relief.",
+      "Relief required awarding the profits of a completed franchise."
+    ],
+    "explanations": [
+      "The court accepted reliance on the particular record.",
+      "The court evaluated the theories separately.",
+      "The court limited relief to what justice required and examined individual losses."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-032",
+    "chapter": "jd-10",
+    "family": "Expectation",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "An event display as promised is worth $2,000, the display delivered $1,400, and a promised separately valued spare worth $100 is already included in the $2,000 valuation. With no other adjustments, what is the shortfall?",
+    "choices": [
+      "$1,400.",
+      "$600.",
+      "$700."
+    ],
+    "explanations": [
+      "That is the delivered value rather than the deficit.",
+      "Subtract $1,400 from $2,000; counting the spare again would double-count.",
+      "This adds the already included value a second time."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-033",
+    "chapter": "jd-17",
+    "family": "Offer",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A studio emails a prospective buyer: “The original sketch, $90 if you reply YES by noon; no further approval needed.” What most supports treating it as an offer?",
+    "choices": [
+      "The studio has sold other works.",
+      "The email was sent on Tuesday.",
+      "The communication fixes the subject, price and decisive acceptance act."
+    ],
+    "explanations": [
+      "Past sales do not identify what this communication commits it to.",
+      "The weekday does not by itself create a power of acceptance.",
+      "Its terms indicate assent can conclude the bargain without a later choice."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-034",
+    "chapter": "jd-14",
+    "family": "Estoppel",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A gallery invites a painter to discuss a possible exhibit and expressly warns that approval is pending and no expenses should be incurred. The painter orders custom frames anyway. What fact weakens the painter’s claim most directly?",
+    "choices": [
+      "The painter genuinely hoped to exhibit.",
+      "The frames were expensive.",
+      "The warning bears on foreseeability and reasonableness of relying on a supposed commitment."
+    ],
+    "explanations": [
+      "Subjective hope is not a basis for reasonable reliance on these facts.",
+      "Amount may bear on harm but does not supply a justified commitment.",
+      "The invitation as qualified does not ordinarily encourage spending."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-035",
+    "chapter": "jd-13",
+    "family": "Consideration",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A distributor receives an exclusive license and will be paid only through a percentage of sales; the agreement requires quarterly accounts. What is the best response to its claim that it need do nothing?",
+    "choices": [
+      "The agreement’s structure may imply reasonable efforts consistent with the whole bargain.",
+      "Every exclusive license always requires maximum possible sales.",
+      "The recipient’s total discretion is established by the absence of the words “reasonable efforts.”"
+    ],
+    "explanations": [
+      "Exclusivity, compensation and accounting support the inference.",
+      "Reasonable efforts and maximum results differ, and terms and jurisdiction matter.",
+      "The absence of express words is not conclusive under the interpretation illustrated by Wood."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-036",
+    "chapter": "jd-04",
+    "family": "Procedure",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "The parties agree only that an appellate court reversed an order dismissing the complaint and remanded. Which assertion is supported?",
+    "choices": [
+      "The reviewing court accepted every allegation as established truth.",
+      "The case is back for further proceedings consistent with the ruling.",
+      "The plaintiff won a specific damages sum."
+    ],
+    "explanations": [
+      "Procedural sufficiency is different from proof.",
+      "Reversal of dismissal and remand describes procedure, not a final award.",
+      "No amount or entitlement was stated."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-037",
+    "chapter": "jd-16",
+    "family": "Interpretation",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "An order says “Blue Hall.” Before agreement the seller attached a map labeling its downtown location and the buyer acknowledged the map. The buyer later says “Blue Hall” meant the suburban venue. Which fact most distinguishes a pure unknown referent mismatch?",
+    "choices": [
+      "Both places are indoor rooms.",
+      "The identified map and acknowledged receipt provide shared interpretive context.",
+      "One party later changed counsel."
+    ],
+    "explanations": [
+      "This similarity does not resolve the name.",
+      "The parties had evidence identifying the intended referent.",
+      "That has no stated effect on the earlier communication."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-038",
+    "chapter": "jd-19",
+    "family": "Reliance",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A proposed franchise never opens. The candidate reasonably relied on a sufficiently specific assurance and sold equipment at a proven loss. Which requested remedy best fits the reliance inquiry?",
+    "choices": [
+      "Count equipment already sold before any assurance as induced loss.",
+      "Automatically award all future franchise profits.",
+      "Consider the induced loss, net of relevant benefits, to the extent needed to prevent injustice."
+    ],
+    "explanations": [
+      "The earlier transaction cannot have been induced by a later promise.",
+      "An unformed or uncertain business does not establish entitlement to expectation profits.",
+      "This evaluates the changed position and remedial limitations."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-039",
+    "chapter": "jd-12",
+    "family": "Consideration",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A borrower says she signed because the lender unlawfully threatened to destroy her shop. The lender delivered funds. What should the analyst do?",
+    "choices": [
+      "Separate the real exchange from a possible duress defense about the means of securing assent.",
+      "Treat the disparity in value by itself as conclusive proof of duress.",
+      "Treat delivery of funds as resolving every defense."
+    ],
+    "explanations": [
+      "Both propositions may be true: something was exchanged and enforcement may be challenged.",
+      "The defense calls for facts and legal standards about threatened coercion.",
+      "Consideration alone does not resolve improper pressure."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-040",
+    "chapter": "jd-18",
+    "family": "Acceptance",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "An offer for painting specifically requires a signed acceptance received before 5 p.m. The painter begins at 3 p.m. but no signature arrives before 5. Which fact matters most?",
+    "choices": [
+      "The offer concerns services rather than goods.",
+      "The terms require a received signature, not commencement as the mode of acceptance.",
+      "The materials were carried in a rented van."
+    ],
+    "explanations": [
+      "Legal regime can matter, but the express method is the direct obstacle on these facts.",
+      "Beginning performance does not satisfy the method expressly stated in this hypothetical.",
+      "Transport mode does not change the required acceptance method."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-041",
+    "chapter": "jd-15",
+    "family": "Assent",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A seller says clearly at negotiations that a conversation is nonbinding until board approval. The buyer heard and acknowledged that condition. What limits a formation claim before approval?",
+    "choices": [
+      "The buyer’s business would benefit from formation.",
+      "The seller’s undisclosed optimism.",
+      "The parties’ outward communications disclose an unmet approval condition."
+    ],
+    "explanations": [
+      "A party’s benefit cannot itself make assent mutual.",
+      "Private optimism does not remove the communicated limitation.",
+      "The objective record bears on whether anyone was then committed."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-042",
+    "chapter": "jd-11",
+    "family": "Gifts",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A librarian offers a used table to a neighbor if the neighbor collects it, then adds “in exchange, help catalog the archive.” The neighbor agrees. What fact changes the characterization?",
+    "choices": [
+      "The table was already used.",
+      "The neighbor has transport.",
+      "The cataloging request is expressly sought as the return performance."
+    ],
+    "explanations": [
+      "Its age is not decisive.",
+      "Transport capacity can meet pickup conditions without showing why the separate service was sought.",
+      "This is evidence of reciprocal inducement rather than merely a delivery condition."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-043",
+    "chapter": "jd-20",
+    "family": "Remedies",
+    "difficulty": "Applied",
+    "kind": "practice",
+    "stem": "A buyer claims a replacement costs $900, expected performance was worth $600, and both figures may represent the same shortfall. What should the student flag?",
+    "choices": [
+      "Possible duplication and the need to justify the controlling remedial measure.",
+      "The smaller number always controls regardless of evidence.",
+      "Both amounts must be added whenever a buyer alleges breach."
+    ],
+    "explanations": [
+      "Separate labels do not support recovering the same loss twice.",
+      "The proper measure depends on the chosen theory and governing law.",
+      "Overlap and other limitations must be examined."
+    ],
+    "answer": 0
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "id": "jd-case-hawkins",
+    "title": "Hawkins v. McGee",
+    "cite": "84 N.H. 114, 146 A. 641",
+    "court": "Supreme Court of New Hampshire",
+    "date": "June 4, 1929",
+    "source": "https://opencasebook.org/documents/3521/",
+    "chapter": "jd-10",
+    "context": "A medical dispute was litigated as assumpsit on an alleged undertaking to produce a specified result, with negligence in a separate count.",
+    "facts": [
+      "McGee operated on a scarred hand and had offered a definite assurance of its restoration.",
+      "The patient experienced a disappointing result after the graft.",
+      "The anticipated pain inherent in the agreed operation would have occurred even if it succeeded."
+    ],
+    "posture": "A jury found for Hawkins on contract. Negligence was nonsuited without exception. The trial court set the verdict aside after Hawkins declined a remittitur; exceptions from both sides were transferred.",
+    "issue": "Could a jury find a guarantee, and what measure should govern contract damages?",
+    "rule": "An actionable guarantee may rest on sufficiently definite assurances in context. The general measure is the difference between the promised condition and the actual condition, with properly proved incidental consequences within the applicable limits.",
+    "holding": "Evidence was sufficient for the guarantee issue to go to the jury. The instruction on damages used an improper measure.",
+    "analysis": "The assurance could be interpreted as an undertaking eliciting consent, not just a prediction. Pain necessarily incident to the agreed procedure was present in the performed-contract baseline, and therefore was not itself the expectation loss from breach.",
+    "disposition": "New trial.",
+    "doctrine": "The opinion separates the duty allegedly undertaken from the counterfactual used to value its breach.",
+    "limits": "This is a historic New Hampshire contract decision, not a universal rule for current medical liability or recovery on a negligence theory.",
+    "philosophy": "Promises can create an entitlement measured against performance rather than merely protect a pre-transaction position.",
+    "variation": {
+      "prompt": "A surgeon gives only a qualified prognosis and expressly disclaims any result guarantee.",
+      "model": "The evidence of an undertaking is weaker. Start with formation and the scope of duty before calculating damages."
+    }
+  },
+  {
+    "id": "jd-case-hamer",
+    "title": "Hamer v. Sidway",
+    "cite": "124 N.Y. 538, 27 N.E. 256",
+    "court": "New York Court of Appeals",
+    "date": "April 14, 1891",
+    "source": "https://www.nycourts.gov/REPORTER/archives/hamer_sidway.htm",
+    "chapter": "jd-12",
+    "context": "A family agreement reached the court after the uncle’s death, through an assignee claiming against his executor.",
+    "facts": [
+      "The uncle promised his nephew $5,000 for specified abstention until the nephew turned twenty-one.",
+      "The nephew performed, then the uncle acknowledged the obligation in correspondence.",
+      "The estate claimed the restraint brought the uncle no material benefit."
+    ],
+    "posture": "Special Term ruled for Hamer. General Term reversed and ordered a new trial. Hamer appealed.",
+    "issue": "Can requested restraint from conduct the promisee has a lawful right to pursue furnish consideration?",
+    "rule": "Requested forbearance can be legally sufficient even if the promisor obtains no economic gain and the promisee benefits personally.",
+    "holding": "The nephew’s performed restraint supported the uncle’s promise; the estate’s lack-of-consideration position failed.",
+    "analysis": "The legal significance lay in relinquishing lawful freedom at the promisor’s request, not in whether refraining from the activities was harmful. The correspondence also mattered to the court’s treatment of the later arrangement.",
+    "disposition": "Reversed the General Term and affirmed the Special Term judgment.",
+    "doctrine": "A common model for distinguishing legal detriment from financial detriment and gift conditions from requested exchange.",
+    "limits": "The holding concerns the actual requested lawful restraint. It does not make every instance of acting on a promise a bargain.",
+    "philosophy": "Autonomy can include committing to limits on future choices or requesting reciprocal limits.",
+    "variation": {
+      "prompt": "The nephew had completed all abstention before the uncle first offered payment.",
+      "model": "The requested-exchange rationale is substantially weaker: the act was not induced by the payment promise."
+    }
+  },
+  {
+    "id": "jd-case-kirksey",
+    "title": "Kirksey v. Kirksey",
+    "cite": "8 Ala. 131",
+    "court": "Supreme Court of Alabama",
+    "date": "January term 1845 (archive dates January 31)",
+    "source": "https://opencasebook.org/documents/5128/",
+    "chapter": "jd-11",
+    "context": "The agreed record reflects nineteenth-century family dependency and a widow moving from a previously occupied place.",
+    "facts": [
+      "The defendant offered the widow of his brother a place to raise her family if she moved.",
+      "She moved a substantial distance, and was given accommodation before being required to leave.",
+      "The judges disagreed about how to characterize the purpose of the condition."
+    ],
+    "posture": "On error from the Circuit Court of Talladega, on an agreed case in assumpsit after a verdict for the widow.",
+    "issue": "Was moving induced as the price of the promise or a condition for receiving gratuitous assistance?",
+    "rule": "The judges in the majority treated the promise on these facts as a gratuity without enforceable consideration.",
+    "holding": "The majority rejected enforcement on the bargain theory despite the move. Goldthwaite personally thought the resulting expense and inconvenience could suffice.",
+    "analysis": "The very short opinion sets out opposing characterizations. It provides limited reasons for the majority’s gratuity characterization; a modern analytical distinction between gift condition and exchange should not be presented as extensive reasoning in the report.",
+    "disposition": "Reversed the circuit court’s judgment.",
+    "doctrine": "Separates detriment following a family promise from the distinct question of whether the detriment was sought in exchange.",
+    "limits": "Does not resolve a separately established modern reliance doctrine; the historic case’s doctrinal setting matters.",
+    "philosophy": "The case exposes tension between interpersonal obligation, institutional administrability and responsibility for induced hardship.",
+    "variation": {
+      "prompt": "The letter promises housing explicitly in return for managing the defendant’s farm.",
+      "model": "Specific requested services in return support a bargain rather than merely arranging where a gift would be received."
+    }
+  },
+  {
+    "id": "jd-case-batsakis",
+    "title": "Batsakis v. Demotsis",
+    "cite": "226 S.W.2d 673",
+    "court": "Texas Court of Civil Appeals, San Antonio",
+    "date": "November 16, 1949",
+    "source": "https://opencasebook.org/documents/7017/",
+    "chapter": "jd-12",
+    "context": "A loan made in wartime Greece created a dispute over the disparity between local currency advanced and the dollars promised.",
+    "facts": [
+      "Demotsis received 500,000 drachmas in Greece.",
+      "A written undertaking promised $2,000 repayment with interest.",
+      "Her evidence put the value received around $25 in U.S. currency."
+    ],
+    "posture": "The lender appealed from the Bexar County district court judgment allowing a substantially smaller principal.",
+    "issue": "Did a large disparity show want or failure of consideration on the record?",
+    "rule": "Mere inadequacy does not invalidate an actual bargain. Failure of consideration is distinct from receiving precisely the exchange requested.",
+    "holding": "The lender was entitled to the promised principal; the disparity did not establish want or failure of consideration.",
+    "analysis": "The borrower’s own account described money actually advanced in exchange for the signed obligation. The dispute about exchange value did not undo that performance.",
+    "disposition": "Reformed and affirmed, awarding $2,000 principal with the interest specified in the opinion.",
+    "doctrine": "A useful contrast between legal sufficiency and adequacy of exchange.",
+    "limits": "Does not resolve every modern defense, including a separately supported claim of duress, illegality or unconscionability.",
+    "philosophy": "The outcome raises questions about the boundary between respecting bargains and addressing serious bargaining vulnerability.",
+    "variation": {
+      "prompt": "The lender never delivers any of the promised drachmas.",
+      "model": "That changes the fact of exchange or performance; it is no longer merely an argument that both sides delivered things of unequal value."
+    }
+  },
+  {
+    "id": "jd-case-feinberg",
+    "title": "Feinberg v. Pfeiffer Co.",
+    "cite": "322 S.W.2d 163",
+    "court": "St. Louis Court of Appeals, Missouri",
+    "date": "March 17, 1959",
+    "source": "https://law.justia.com/cases/missouri/court-of-appeals/1959/30183-0.html",
+    "chapter": "jd-14",
+    "context": "A corporate pension resolution rewarded a longtime employee, but the pension’s enforceability turned on her position after the announcement.",
+    "facts": [
+      "The board promised a pension on retirement and did not require continued service.",
+      "Feinberg later retired relying on the promised payments.",
+      "The company paid the pension for years before attempting to reduce payments."
+    ],
+    "posture": "The company appealed from a bench judgment for Feinberg on installments due.",
+    "issue": "Could an originally gratuitous pension promise be enforced on induced reliance?",
+    "rule": "Past services and unrequested continued employment do not supply the asserted exchange. Reasonably expected and actually induced detrimental change can support enforcement when needed to avoid injustice.",
+    "holding": "Feinberg’s retirement in reliance supported enforcement.",
+    "analysis": "The resolution permitted retirement when she chose. Retirement after the assurance was a new change of position unlike her past work; the evidence supported inducement despite the time between promise and retirement.",
+    "disposition": "Affirmed the judgment for Feinberg.",
+    "doctrine": "Distinguishes analysis of past consideration from a subsequent reliance theory.",
+    "limits": "Does not make any employee benefit announcement automatically binding; actual inducement and governing employment and benefits law must be considered.",
+    "philosophy": "The promisor has a special responsibility when it foreseeably shapes another person’s plans and opportunities.",
+    "variation": {
+      "prompt": "Feinberg had irrevocably elected retirement before the board’s announcement and took no further action afterward.",
+      "model": "The identified retirement could not have been induced by the later promise. Look for a separate post-promise change before inferring reliance."
+    }
+  },
+  {
+    "id": "jd-case-wood",
+    "title": "Wood v. Lucy, Lady Duff-Gordon",
+    "cite": "222 N.Y. 88, 118 N.E. 214",
+    "court": "New York Court of Appeals",
+    "date": "December 4, 1917",
+    "source": "https://sites.oxy.edu/whitney/xaccess/ec357/cases/contract/wood_v_duff-gordon.htm",
+    "chapter": "jd-13",
+    "context": "A fashion designer’s endorsements and designs were to be commercially exploited through an exclusive arrangement.",
+    "facts": [
+      "Wood received exclusive marketing rights subject to Duff-Gordon’s approval on endorsements.",
+      "Compensation depended on sharing receipts and Wood undertook accounting obligations.",
+      "The complaint alleged she licensed endorsements without Wood and kept proceeds."
+    ],
+    "posture": "From reversal of a Special Term order that denied judgment on the pleadings; the defendant sought judgment on the ground of insufficient commitment by Wood.",
+    "issue": "Did the written arrangement imply an enforceable undertaking from Wood?",
+    "rule": "Read the agreement as a whole. Its structure can imply a reasonable-efforts undertaking even when no explicit efforts clause appears.",
+    "holding": "The allegations supported an implied undertaking sufficient to sustain the agreement at the pleadings stage.",
+    "analysis": "Exclusivity, the shared-revenue mechanism and accounting obligations supported the inference that Wood would use reasonable efforts rather than leave the designer’s compensation entirely in his discretion.",
+    "disposition": "Reversed the Appellate Division and affirmed Special Term’s order.",
+    "doctrine": "Shows how interpretation can defeat a supposed lack of mutual obligation.",
+    "limits": "A pleading decision about this arrangement, not a finding that Wood actually performed or that every exclusive agent always has identical duties.",
+    "philosophy": "Interpretation reconstructs a commitment from the practical structure of the transaction; it remains constrained by the words and circumstances.",
+    "variation": {
+      "prompt": "The agreement instead says the agent may do nothing, at sole discretion, and keeps only nonexclusive access.",
+      "model": "Both changes weaken the inference relied upon in Wood. Consider any express promise elsewhere before deciding."
+    }
+  },
+  {
+    "id": "jd-case-lucy",
+    "title": "Lucy v. Zehmer",
+    "cite": "196 Va. 493, 84 S.E.2d 516",
+    "court": "Supreme Court of Appeals of Virginia",
+    "date": "November 22, 1954",
+    "source": "https://en.wikisource.org/wiki/Lucy_v._Zehmer",
+    "chapter": "jd-15",
+    "context": "A negotiated farm sale raised the significance of apparent seriousness when a party later claimed to have been joking.",
+    "facts": [
+      "The parties discussed the Ferguson farm and a $50,000 price.",
+      "A writing was revised to have both sellers sign and was obtained by Lucy.",
+      "The sellers later maintained it was a joke and raised drinking as a factual circumstance."
+    ],
+    "posture": "The Lucys appealed a circuit court decree dismissing their suit for specific performance.",
+    "issue": "Could outward manifestations create agreement despite a claimed undisclosed joke?",
+    "rule": "Reasonable outward meaning in context governs despite contrary private intent if the other party reasonably understands a serious commitment.",
+    "holding": "The record supported a serious understanding and a binding sale, and the plaintiffs were entitled to specific performance on that record.",
+    "analysis": "Negotiation, revision and signatures reasonably conveyed agreement. The record did not show incapacity or that Lucy knew the sellers were merely jesting.",
+    "disposition": "Reversed and remanded for a decree requiring performance.",
+    "doctrine": "Illustrates objective assent and the counterparty’s reasonable understanding.",
+    "limits": "Does not dispense with defenses or the distinct requirements for specific performance and land transactions under contemporary law.",
+    "philosophy": "The public meaning of an act can create reasonable expectations unavailable to someone who focuses only on private intention.",
+    "variation": {
+      "prompt": "Lucy had just agreed aloud to stage a joke before the parties prepared and signed the paper.",
+      "model": "The known theatrical context would undercut a reasonable interpretation that the writing communicated serious assent."
+    }
+  },
+  {
+    "id": "jd-case-raffles",
+    "title": "Raffles v. Wichelhaus",
+    "cite": "2 H. & C. 906, 159 Eng. Rep. 375",
+    "court": "Court of Exchequer, England",
+    "date": "1864 (BAILII indexes April)",
+    "source": "https://opencasebook.org/casebooks/246-contracts-cases-and-materials/resources/9.2.6-raffles-v-wichelhaus/",
+    "chapter": "jd-16",
+    "context": "Nineteenth-century shipping offered a memorable example of a name shared by more than one vessel.",
+    "facts": [
+      "The pleaded agreement referred to cotton arriving from Bombay on the Peerless.",
+      "The defense alleged that two ships with the same name sailed at different times.",
+      "The parties referred to different vessels, according to the plea."
+    ],
+    "posture": "The seller demurred to a plea raising the vessel mismatch.",
+    "issue": "Could the alleged mismatch defeat the seller’s claim at the pleading stage?",
+    "rule": "On demurrer the alleged differing referents supplied a legally sufficient plea. The latent-ambiguity analysis appears chiefly in the arguments recorded in the report.",
+    "holding": "Judgment went to the defendants on the pleaded issue.",
+    "analysis": "The published report is sparse. Counsel distinguished the vessels and argued for divergent referents; it would overstate the record to attribute a detailed modern mistake test to the judges.",
+    "disposition": "Judgment for defendants.",
+    "doctrine": "A teaching illustration of conflicting referents concealed by shared words.",
+    "limits": "Historic English pleading authority rather than controlling modern U.S. law. Knowledge, context, risk allocation and forum law can alter results.",
+    "philosophy": "Compositional meaning does not settle the referent of a name when more than one contextual candidate fits.",
+    "variation": {
+      "prompt": "Prior messages identify October with clarity and both parties acknowledged them.",
+      "model": "Context may resolve the ambiguity. The defense of reasonably different understandings becomes harder to maintain."
+    }
+  },
+  {
+    "id": "jd-case-lefkowitz",
+    "title": "Lefkowitz v. Great Minneapolis Surplus Store",
+    "cite": "251 Minn. 188, 86 N.W.2d 689",
+    "court": "Minnesota Supreme Court",
+    "date": "December 20, 1957",
+    "source": "https://law.justia.com/cases/minnesota/supreme-court/1957/37-220.html",
+    "chapter": "jd-17",
+    "context": "A retailer’s first-come promotion tested the boundary between an invitation to negotiate and a sufficiently definite offer.",
+    "facts": [
+      "Advertisements offered specified fur items at a stated price on a first-come basis.",
+      "Lefkowitz arrived first and tendered payment as requested.",
+      "The store cited an internal women-only policy not stated in the advertisement."
+    ],
+    "posture": "The store appealed from denial of its motion for amended findings or new trial after judgment awarding $138.50 concerning the stole.",
+    "issue": "Was the definite advertisement an offer accepted by performance, and could the store add a condition afterward?",
+    "rule": "A clear, definite advertisement leaving nothing open for negotiation can constitute an offer. A new condition cannot be imposed after acceptance.",
+    "holding": "The relevant ad created an offer and Lefkowitz satisfied its terms; the undisclosed rule did not avoid the agreement.",
+    "analysis": "Objective features including price, item and first-come performance fixed the deal. The trial court did not award damages on the other article where value was not established.",
+    "disposition": "Affirmed the order.",
+    "doctrine": "Modern offers analysis can test text and requested action rather than assuming a blanket rule about ads.",
+    "limits": "Current consumer statutes, online terms and factual uncertainty can change the analysis. The case does not turn every advertisement into an offer.",
+    "philosophy": "The merchant controls how much discretion its public announcement reserves and what expectations it creates.",
+    "variation": {
+      "prompt": "The ad conspicuously limits eligibility and clearly incorporates that condition before customers arrive.",
+      "model": "A buyer who fails the stated condition has a weaker acceptance argument, subject to applicable law on the restriction."
+    }
+  },
+  {
+    "id": "jd-case-ever-tite",
+    "title": "Ever-Tite Roofing Corp. v. Green",
+    "cite": "83 So. 2d 449",
+    "court": "Louisiana Court of Appeal, Second Circuit",
+    "date": "November 2, 1955",
+    "source": "https://law.justia.com/cases/louisiana/second-circuit-court-of-appeal/1955/83-so-2d-449-la-ct-app-1955.html",
+    "chapter": "jd-18",
+    "context": "A roofing agreement in Louisiana presented a dispute over what counted as starting work and when withdrawal was communicated.",
+    "facts": [
+      "A signed form permitted acceptance by written approval or commencement of work.",
+      "The contractor investigated financing, loaded trucks and sent workers and materials to the home.",
+      "The owners had engaged others and refused performance when the contractor arrived."
+    ],
+    "posture": "The contractor appealed from a judgment rejecting its claim for damages.",
+    "issue": "Did the contractor accept by commencement before the owners communicated withdrawal?",
+    "rule": "The form allowed commencement as acceptance; the court examined reasonable timing, commencement and communicated withdrawal under Louisiana law.",
+    "holding": "The contractor’s mobilization constituted timely commencement before communicated withdrawal.",
+    "analysis": "Credit investigation was contemplated; loading and transporting labor and materials was treated on this record as beginning performance. The competing crew at arrival did not undo an acceptance already made.",
+    "disposition": "Reversed and rendered judgment for $311.37 plus interest and costs, with no attorney fee award.",
+    "doctrine": "Demonstrates the importance of chronology and the form’s chosen acceptance method.",
+    "limits": "Historic Louisiana civil-law provisions appear in the opinion. Do not assume the same result for ordinary preparations, other terms, or later code provisions.",
+    "philosophy": "Clear acceptance conditions help allocate the risk of sunk preparation costs and competing commitments.",
+    "variation": {
+      "prompt": "The form instead expressly requires the contractor to give written notice before any work can accept, and withdrawal arrives first.",
+      "model": "The original commencement rationale is weaker because the specified method and chronology changed; check any separate protective doctrine under applicable law."
+    }
+  },
+  {
+    "id": "jd-case-hoffman",
+    "title": "Hoffman v. Red Owl Stores, Inc.",
+    "cite": "26 Wis. 2d 683, 133 N.W.2d 267",
+    "court": "Supreme Court of Wisconsin",
+    "date": "March 2, 1965",
+    "source": "https://law.justia.com/cases/wisconsin/supreme-court/1965/26-wis-2d-683-6.html",
+    "chapter": "jd-19",
+    "context": "Extended franchise negotiations induced costly steps although significant details of the proposed transaction remained unsettled.",
+    "facts": [
+      "Representatives made assurances and requested steps toward a franchise.",
+      "Hoffman sold businesses and incurred expenses while pursuing the arrangement.",
+      "The proposed franchise’s essential terms were not finalized."
+    ],
+    "posture": "After a jury verdict, a trial court ordered a new trial limited to a disputed damages item. Defendants appealed and plaintiffs sought review of the new-trial ruling.",
+    "issue": "Can precontractual assurances support reliance relief without an offer definite enough to create the contemplated contract?",
+    "rule": "A promise expected to induce substantial action, which actually induces it, can justify relief where required to avoid injustice. Relief is limited to what justice requires.",
+    "holding": "Under the particular facts, promissory estoppel supported some relief without a completed franchise contract.",
+    "analysis": "The jury’s findings about representations and induced steps had evidentiary support. The court separately tested each claimed loss and rejected an automatic expectation measure.",
+    "disposition": "Affirmed the order, including a new trial on the grocery-business damages item.",
+    "doctrine": "Distinguishes precontractual reliance from contractual expectation and requires proof linking expenditures to the assurances.",
+    "limits": "Wisconsin decision on particular facts. Preliminary discussion, disclaimers, and the forum’s definiteness requirements can change the outcome.",
+    "philosophy": "Reliance-based responsibility can arise when assurances shift costs to another person before both parties commit to a bargain.",
+    "variation": {
+      "prompt": "The franchise lead explicitly warns against any spending before committee approval; the applicant spends anyway.",
+      "model": "The warning weakens reasonable reliance and foreseeability, though later contradictory assurances or additional facts could matter."
+    }
+  }
+]
