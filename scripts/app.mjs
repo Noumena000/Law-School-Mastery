@@ -6,6 +6,7 @@ import { writing, flashcards, journal, planner } from './workshops.mjs';
 import { exportGlossary, exportTextbook } from './export.mjs';
 import { compareFormulas } from './logic.mjs';
 import { tracks } from './tracks.mjs';
+import { jdRoutes, jdChapters } from './jd-next.mjs';
 
 const routes={
   platform:'Law School Mastery',
@@ -26,8 +27,9 @@ function addPage(id,title) {
   return article;
 }
 for(const [id,title] of Object.entries(routes))addPage(id,title);
+for(const [id,[title]] of Object.entries(jdRoutes))addPage(id,title);
 for(const track of tracks.filter(item=>!item.available))addPage(track.id,track.title);
-$('#course-menu').innerHTML=Object.entries(routes).filter(([id])=>id!=='platform').map(([id,title])=>link(id,title)).join('');
+$('#course-menu').innerHTML=Object.entries(routes).filter(([id])=>id!=='platform').map(([id,title])=>link(id,title)).join('')+link('jd-next','JD-Next Preparation');
 const initialOld=$$('.chapter').map(a=>({id:a.id,title:$('h1',a).lastChild.textContent.trim(),part:Number(a.id.slice(2))<=4?1:Number(a.id.slice(2))<=12?2:Number(a.id.slice(2))<=19?3:Number(a.id.slice(2))<=29?4:5}));
 let chapters=[...initialOld];
 let state;
@@ -94,17 +96,20 @@ const references={
 };
 function reference(id) {const [title,url]=references[id];return '<a href="'+esc(url)+'">'+esc(title)+'</a>'}
 async function textbook(c) {
-  await indexReady;
+  const [,jd]=await Promise.all([indexReady,jdChapters().catch(()=>[])]);
   if(!c.current())return;
   c.body.innerHTML='<p>Parts I–V preserve the original logic textbook. Parts VI–VIII extend it into interpretation, writing and examination practice.</p>'+
     field('search','Search chapter titles')+'<p>'+link('search','Search original textbook sections')+'</p><div class="course-actions"><button data-glossary>Download glossary</button><button data-export>Download standalone textbook</button></div><p role="status"></p><div data-index></div>';
   const input=$('input',c.body);
   function render() {
     const query=input.value.trim().toLowerCase();
-    $('[data-index]',c.body).innerHTML=sections.map((title,i)=>{
+    const jdMatches=jd.filter(ch=>query&&(ch.id+' '+ch.title).toLowerCase().includes(query));
+    const lsat=sections.map((title,i)=>{
       const matches=chapters.filter(ch=>ch.part===i+1&&(ch.id+' '+ch.title).toLowerCase().includes(query));
       return matches.length?'<h2>'+esc(title)+'</h2>'+list(matches.map(ch=>link(ch.id,ch.id.slice(2)+'. '+ch.title))):'';
-    }).join('')||'<p>No results.</p>';
+    }).join('');
+    const other=jdMatches.length?'<h2>JD-Next Preparation</h2>'+list(jdMatches.map(ch=>link('jd-lesson/'+ch.id,ch.title))):'';
+    $('[data-index]',c.body).innerHTML=lsat+other||'<p>No results.</p>';
   }
   const output=$('[role=status]',c.body);
   $('[data-glossary]',c.body).onclick=async()=>{
@@ -173,32 +178,32 @@ async function lesson(c,id) {
   if(check)$('[data-assessment-slot]',c.body).replaceWith(assessmentPanel(check));
 }
 async function progress(c, resume=false) {
-  await indexReady;
+  const [,jd]=await Promise.all([indexReady,jdChapters().catch(()=>[])]);
   if(!c.current())return;
   const recent=Object.entries(state.viewed).sort((a,b)=>b[1]-a[1]).slice(0,5);
   const legacy=readLegacy(localStorage);
   const marks=[...new Set([...state.marks,...(legacy.marks||[]).map(n=>'ch'+n)])];
   const byArea=area=>state.attempts.filter(a=>a.area===area);
-  const summaries=['LR','RC','lesson'].map(area=>{
+  const summaries=['LR','RC','lesson','JD'].map(area=>{
     const attempts=byArea(area);
     const distinct=new Set(attempts.map(a=>a.id)).size;
-    return esc(({LR:'Logical Reasoning',RC:'Reading Comprehension',lesson:'Chapter assessments'})[area])+
+    return esc(({LR:'Logical Reasoning',RC:'Reading Comprehension',lesson:'Chapter assessments',JD:'JD-Next practice'})[area])+
       ' · '+attempts.length+' attempts on '+distinct+' distinct items'+
       (state.settings.hideScores||!attempts.length?'':' · '+attempts.filter(a=>a.correct).length+' correct');
   });
   const counts={};
   for(const error of state.errors)counts[error.type]=(counts[error.type]||0)+1;
   const firstUnread=chapters.find(ch=>!state.viewed[ch.id]);
-  const titles=id=>chapters.find(ch=>ch.id===id)?.title;
-  const target=id=>titles(id)?link(id,titles(id)):link('reading/'+id,id);
+  const titles=id=>[...chapters,...jd].find(ch=>ch.id===id)?.title;
+  const target=id=>titles(id)?link(id.startsWith('jd-')?'jd-lesson/'+id:id,titles(id)):link('reading/'+id,id);
   const passageNames=new Map();
   if(marks.some(id=>!titles(id))){
     try {for(const p of await readingSets())passageNames.set(p.id,p.title)} catch {}
     if(!c.current())return;
   }
-  c.body.innerHTML=(resume?'<p>'+link(recent[0]?.[0]||'ch1',recent[0]?titles(recent[0][0])||'Open last chapter':'Begin the textbook')+'</p>':'')+
+  c.body.innerHTML=(resume?'<p>'+(recent[0]?target(recent[0][0]):link('ch1','Begin the textbook'))+'</p>':'')+
     '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
-    list(summaries)+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
+    list(summaries)+paragraph('JD-Next chapters viewed · '+jd.filter(ch=>state.viewed[ch.id]).length+' · Case briefs saved · '+Object.keys(state.jdBriefs).length)+'<p>'+link('jd-next','Return to JD-Next')+(state.jdSession&&state.jdSession.phase!=='done'?' · '+link('jd-exam','Resume JD-Next practice'):'')+'</p>'+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
     '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
     '<h2>Recent chapters</h2>'+(recent.length?list(recent.map(([id])=>target(id))):'<p>No chapter history yet.</p>')+
     '<h2>Bookmarks</h2>'+(marks.length?list(marks.map(id=>passageNames.has(id)?link('reading/'+id,passageNames.get(id)):target(id))):'<p>No bookmarks yet.</p>')+
@@ -321,7 +326,7 @@ function route() {
   const body=$('.course-body',page);
   body.innerHTML='<p role="status">Loading course material…</p>';
   const context={body,state,save,log,current:()=>token===active,tick:fn=>timers.push(setInterval(fn,250))};
-  const render=id==='platform'?platform:tracks.some(track=>track.id===id&&!track.available)?c=>plannedTrack(c,id):renderers[id]||((c)=>lesson(c,id));
+  const render=id==='platform'?platform:tracks.some(track=>track.id===id&&!track.available)?c=>plannedTrack(c,id):jdRoutes[id]?.[1]||renderers[id]||((c)=>lesson(c,id));
   Promise.resolve().then(()=>render(context,arg)).catch(error=>{
     if(context.current())body.innerHTML='<p role="alert">'+esc(error.message)+'</p><button data-retry>Retry</button>';
     const retry=$('[data-retry]',body);if(retry)retry.onclick=route;

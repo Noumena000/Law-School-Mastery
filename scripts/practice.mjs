@@ -13,9 +13,9 @@ function explanation(q, selected) {
     '<ol type="A">'+q.explanations.map(e=>'<li>'+esc(e)+'</li>').join('')+'</ol>'+evidence+
     (q.trap?'<p><strong>Common trap</strong> '+esc(q.trap)+'</p>':'')+
     (q.formal?'<pre>'+esc(q.formal)+'</pre>':'')+
-    '<p>'+link(q.chapter,'Review related chapter')+'</p>';
+    '<p>'+link(q.chapter.startsWith('jd-')?'jd-lesson/'+q.chapter:q.chapter,'Review related chapter')+'</p>';
 }
-function entry(c,q,area,onAnswered) {
+export function entry(c,q,area,onAnswered) {
   const form=document.createElement('form');
   let attempt;
   form.innerHTML='<p class="course-metadata">'+esc(q.family)+' · '+esc(q.difficulty)+'</p>'+
@@ -120,19 +120,43 @@ export async function reading(c, selectedId) {
   show();
 }
 
-export async function exams(c) {
-  const [lr,rc,presets,forms]=await Promise.all([logicalItems(),readingSets(),load('data/exam-formats.json'),load('data/exam-forms.json')]);
+export async function exams(c, jd=false) {
+  const [lr,rc,presets,forms]=jd?
+    await Promise.all([load('data/jd-next/questions.json').then(items=>items.filter(q=>q.kind!=='mastery')),[],load('data/jd-next/format.json'),[]]):
+    await Promise.all([logicalItems(),readingSets(),load('data/exam-formats.json'),load('data/exam-forms.json')]);
+  const sessionKey=jd?'jdSession':'session';
   if(!c.current())return;
   const questionMap=new Map(lr.map(q=>[q.id,q]));
   const passageMap=new Map();
   for(const passage of rc)for(const q of passage.questions){questionMap.set(q.id,q);passageMap.set(q.id,passage)}
   function launch(title,sections) {
-    if(c.state.session?.phase==='active'&&!confirm('Replace the active practice examination?'))return;
-    c.state.session=beginExam(title,sections,Date.now());
+    if(['active','break'].includes(c.state[sessionKey]?.phase)&&!confirm('Replace the active practice examination?'))return;
+    c.state[sessionKey]=beginExam(title,sections,Date.now());
     c.save();
     render();
   }
   function choosePage() {
+    if(jd){
+      c.body.innerHTML='<p>Unofficial practice. Work untimed by default or choose a pace and an extended-time multiplier. Answer explanations open after the drill is submitted.</p>'+
+        paragraph(presets.timingNote)+'<p><a href="'+esc(presets.source)+'">Official timing table</a> · '+link('jd-writing','Open legal writing workshop')+'</p>'+
+        '<form class="course-filters">'+field('count','Number of questions','10','number')+
+        field('minutes','Minutes (0 for untimed)','0','number')+
+        select('multiplier','Practice time multiplier',[['1','1×'],['1.5','1.5×'],['2','2×']])+
+        '<button>Start JD-Next practice drill</button></form><p role="status"></p>';
+      $('form',c.body).onsubmit=e=>{
+        e.preventDefault();
+        const fields=new FormData(e.currentTarget);
+        const count=Number(fields.get('count'));
+        const minutes=Number(fields.get('minutes'))*Number(fields.get('multiplier'));
+        if(!Number.isInteger(count)||count<1||count>lr.length||!Number.isFinite(minutes)||minutes<0||minutes>240){
+          $('[role=status]',c.body).textContent='Enter 1–'+lr.length+' questions and a practice duration of at most 240 minutes after the multiplier.';
+          return;
+        }
+        const ids=lr.slice(-count).map(q=>q.id);
+        launch('JD-Next practice drill',[{type:'JD',minutes,breakAfter:0,ids,scored:ids}]);
+      };
+      return;
+    }
     c.body.innerHTML='<p>Unofficial practice. Use untimed exploration or set a timer. Any timing multiplier is a practice preference. For authentic scaled results use <a href="https://lawhub.lsac.org/">LawHub</a>.</p>'+
       '<h2>Practice sections</h2><form data-config class="course-filters">'+select('type','Practice type',[['LR','Logical Reasoning'],['RC','Reading Comprehension'],['mixed','Mixed practice']])+
       field('count','Maximum questions','10','number')+field('time','Minutes (0 for untimed)','0','number')+
@@ -191,12 +215,12 @@ export async function exams(c) {
         (passageMap.has(id)?passageText(passageMap.get(id)):'')+paragraph(questionMap.get(id).stimulus||'')+choices(questionMap.get(id),s.answers[id],true)+explanation(questionMap.get(id),s.answers[id]))).join('');
   };
   function forward(skip=false) {
-    advanceExam(c.state.session,Date.now(),skip);
+    advanceExam(c.state[sessionKey],Date.now(),skip);
     c.save();
     render();
   }
   function render() {
-    const s=c.state.session;
+    const s=c.state[sessionKey];
     if(!s){choosePage();return}
     if(s.sections.some(sec=>sec.ids.some(id=>!questionMap.has(id)))){
       c.body.innerHTML='<p>The saved session refers to questions unavailable in this edition.</p><button data-new>Clear session and choose practice</button>';
@@ -234,13 +258,13 @@ export async function exams(c) {
       $('[data-finish]',c.body).onclick=()=>{if(confirm('Finish this section and lock its answers?'))forward()};
     }
     const reset=$('[data-new]',c.body);
-    if(reset)reset.onclick=()=>{c.state.session=null;c.save();render()};
+    if(reset)reset.onclick=()=>{c.state[sessionKey]=null;c.save();render()};
     updateClock();
   }
   function updateClock() {
     const node=$('[data-clock]',c.body);
     if(!node)return;
-    const s=c.state.session;
+    const s=c.state[sessionKey];
     if(s.deadline!==null&&s.deadline<=Date.now()){forward();return}
     node.textContent=s.deadline===null?'Untimed':formatTime(s.deadline-Date.now())+' remaining';
   }

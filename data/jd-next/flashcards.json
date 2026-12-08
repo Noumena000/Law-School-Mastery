@@ -1,0 +1,303 @@
+[
+  {
+    "id": "jd-card-001",
+    "chapter": "jd-02",
+    "prompt": "Defeasible inference",
+    "answer": "A reasoned conclusion that additional information can defeat without contradiction.",
+    "example": "The inference from apparent assent changes if both parties knew the exchange was staged."
+  },
+  {
+    "id": "jd-card-002",
+    "chapter": "jd-02",
+    "prompt": "Deductive validity",
+    "answer": "No possible interpretation makes the premises true and conclusion false.",
+    "example": "If all accepted timely offers form bargains under specified conditions and the conditions hold, the stated consequence follows."
+  },
+  {
+    "id": "jd-card-003",
+    "chapter": "jd-02",
+    "prompt": "Positive law",
+    "answer": "Legal standards recognized through institutional sources in the relevant system.",
+    "example": "An enacted limitations rule can be valid even when unjust."
+  },
+  {
+    "id": "jd-card-004",
+    "chapter": "jd-02",
+    "prompt": "Legal positivism",
+    "answer": "An approach separating the existence and content of law from its moral merits.",
+    "example": "A recognized statute is analyzed as a legal source before asking if it is morally defensible."
+  },
+  {
+    "id": "jd-card-005",
+    "chapter": "jd-03",
+    "prompt": "Majority opinion",
+    "answer": "The opinion carrying the agreement necessary to speak for the court on the proposition.",
+    "example": "A dissent can identify weaknesses without stating the court’s governing rationale."
+  },
+  {
+    "id": "jd-card-006",
+    "chapter": "jd-03",
+    "prompt": "Dissent",
+    "answer": "An opinion disagreeing with the result or reasoning of the controlling opinion.",
+    "example": "A student may compare why the dissenter characterizes the same facts differently."
+  },
+  {
+    "id": "jd-card-007",
+    "chapter": "jd-04",
+    "prompt": "Procedural posture",
+    "answer": "The path to and question before the deciding tribunal.",
+    "example": "An appeal from pleading dismissal differs from review of a completed trial."
+  },
+  {
+    "id": "jd-card-008",
+    "chapter": "jd-04",
+    "prompt": "Material fact",
+    "answer": "A fact that bears on an element, defense, remedy or decision under review.",
+    "example": "The timing of withdrawal matters to whether an offer had already been accepted."
+  },
+  {
+    "id": "jd-card-009",
+    "chapter": "jd-04",
+    "prompt": "Pleading assumption",
+    "answer": "An allegation taken as true for a legal sufficiency inquiry.",
+    "example": "An assumed signature need not be a fact proved at trial."
+  },
+  {
+    "id": "jd-card-010",
+    "chapter": "jd-04",
+    "prompt": "Remand",
+    "answer": "A return to a lower tribunal for proceedings consistent with the reviewing decision.",
+    "example": "A corrected damages instruction may require a new trial."
+  },
+  {
+    "id": "jd-card-011",
+    "chapter": "jd-05",
+    "prompt": "FIRAC",
+    "answer": "Facts, issue, rule, application or analysis, and conclusion.",
+    "example": "Connect the promised restraint to consideration in the application portion."
+  },
+  {
+    "id": "jd-card-012",
+    "chapter": "jd-05",
+    "prompt": "Disposition",
+    "answer": "The specific action the court takes on the judgment, order or case.",
+    "example": "Reversed and remanded leaves the lower court more work."
+  },
+  {
+    "id": "jd-card-013",
+    "chapter": "jd-06",
+    "prompt": "Holding",
+    "answer": "The controlling answer to a legal issue supporting a decision on the relevant facts.",
+    "example": "A definite one-item advertisement was accepted by the stated first-come performance."
+  },
+  {
+    "id": "jd-card-014",
+    "chapter": "jd-06",
+    "prompt": "Dictum",
+    "answer": "A statement not required to resolve the question decided.",
+    "example": "A hypothetical about all advertisements may exceed the narrow holding."
+  },
+  {
+    "id": "jd-card-015",
+    "chapter": "jd-07",
+    "prompt": "Binding authority",
+    "answer": "A legal source the deciding forum must follow on the applicable issue.",
+    "example": "A controlling state high court construction ordinarily governs a lower state court confronted with the same statute."
+  },
+  {
+    "id": "jd-card-016",
+    "chapter": "jd-07",
+    "prompt": "Persuasive authority",
+    "answer": "A source whose reasons may influence an outcome without controlling it.",
+    "example": "An English historical case can illuminate ambiguity for a U.S. court."
+  },
+  {
+    "id": "jd-card-017",
+    "chapter": "jd-07",
+    "prompt": "Stare decisis",
+    "answer": "Institutional practice of adhering to applicable precedent, subject to legal exceptions and hierarchy.",
+    "example": "Predictability supports following the governing decision if it has not been displaced."
+  },
+  {
+    "id": "jd-card-018",
+    "chapter": "jd-08",
+    "prompt": "Distinguishing",
+    "answer": "Explaining why a factual or legal difference limits the force of a precedent.",
+    "example": "Required accounting duties make the implied undertaking in Wood more plausible than in an unrestricted discretionary deal."
+  },
+  {
+    "id": "jd-card-019",
+    "chapter": "jd-08",
+    "prompt": "Analogical rationale",
+    "answer": "The reason an earlier case supports treating another case similarly.",
+    "example": "Requested exchange rather than kinship links a new restraint case to Hamer."
+  },
+  {
+    "id": "jd-card-020",
+    "chapter": "jd-09",
+    "prompt": "Breach",
+    "answer": "Failure to perform a legally required obligation when due, absent an excuse.",
+    "example": "A contractor who supplies a materially different result may violate a valid specification."
+  },
+  {
+    "id": "jd-card-021",
+    "chapter": "jd-10",
+    "prompt": "Expectation interest",
+    "answer": "Position the claimant would have occupied if the contract had been performed.",
+    "example": "Compare a promised output worth 700 to delivery worth 400."
+  },
+  {
+    "id": "jd-card-022",
+    "chapter": "jd-10",
+    "prompt": "Reliance interest",
+    "answer": "Position the claimant would have occupied without relying on the promise or transaction.",
+    "example": "Reasonably induced preparation expenses may matter, depending on the legal basis."
+  },
+  {
+    "id": "jd-card-023",
+    "chapter": "jd-10",
+    "prompt": "Double recovery",
+    "answer": "Counting the same loss under overlapping measures or items.",
+    "example": "Do not include an already-valued spare both in the expected package and again as a separate loss."
+  },
+  {
+    "id": "jd-card-024",
+    "chapter": "jd-11",
+    "prompt": "Gratuitous promise",
+    "answer": "A promise made without seeking return performance in exchange.",
+    "example": "An offer to give a table if the recipient collects it can be conditional yet gratuitous."
+  },
+  {
+    "id": "jd-card-025",
+    "chapter": "jd-11",
+    "prompt": "Condition",
+    "answer": "An event on which a legal consequence or duty depends.",
+    "example": "Pickup can be a condition of receiving a gift rather than its price."
+  },
+  {
+    "id": "jd-card-026",
+    "chapter": "jd-12",
+    "prompt": "Consideration",
+    "answer": "A bargained-for performance, forbearance, or return promise under the relevant doctrine.",
+    "example": "An aunt requests a month of lawful forbearance in exchange for payment."
+  },
+  {
+    "id": "jd-card-027",
+    "chapter": "jd-12",
+    "prompt": "Forbearance",
+    "answer": "Giving up or delaying exercise of a lawful right.",
+    "example": "A promisor may seek restraint from bringing a lawful claim."
+  },
+  {
+    "id": "jd-card-028",
+    "chapter": "jd-12",
+    "prompt": "Adequacy of consideration",
+    "answer": "The comparative value of what parties exchange.",
+    "example": "Grossly unequal values do not by themselves prove the absence of an actual exchange."
+  },
+  {
+    "id": "jd-card-029",
+    "chapter": "jd-13",
+    "prompt": "Past consideration",
+    "answer": "A previously completed act tendered as the basis for a promise made later.",
+    "example": "A bonus first promised after all services are complete was not exchanged for the already completed work."
+  },
+  {
+    "id": "jd-card-030",
+    "chapter": "jd-13",
+    "prompt": "Illusory promise",
+    "answer": "A purported commitment that reserves unrestricted choice over whether to perform.",
+    "example": "“I will order only if I feel like it” may leave the buyer unbound."
+  },
+  {
+    "id": "jd-card-031",
+    "chapter": "jd-13",
+    "prompt": "Implied reasonable efforts",
+    "answer": "An obligation inferred from the structure and terms of the bargain.",
+    "example": "Exclusivity and compensation only from revenue can support an efforts obligation."
+  },
+  {
+    "id": "jd-card-032",
+    "chapter": "jd-14",
+    "prompt": "Promissory estoppel",
+    "answer": "Reliance-based enforcement when the jurisdiction’s requirements are met and relief is needed to avoid injustice.",
+    "example": "An anticipated retirement may be induced by a definite pension promise."
+  },
+  {
+    "id": "jd-card-033",
+    "chapter": "jd-14",
+    "prompt": "Inducement",
+    "answer": "Causal connection between a promise and another’s change in position.",
+    "example": "An irrevocable retirement election before an assurance cannot have been induced by it."
+  },
+  {
+    "id": "jd-card-034",
+    "chapter": "jd-15",
+    "prompt": "Objective manifestation",
+    "answer": "Observable words or conduct conveying assent in context.",
+    "example": "Repeated revisions and both signatures can signal seriousness to the recipient."
+  },
+  {
+    "id": "jd-card-035",
+    "chapter": "jd-16",
+    "prompt": "Latent ambiguity",
+    "answer": "A text uncertainty revealed by surrounding facts.",
+    "example": "Two vessels legally relevant to shipment share the same name."
+  },
+  {
+    "id": "jd-card-036",
+    "chapter": "jd-16",
+    "prompt": "Mutual mistake",
+    "answer": "A shared materially false assumption, whose legal effect depends on governing rules and allocation of risk.",
+    "example": "Both parties mean the same painting and mistakenly believe it is authentic."
+  },
+  {
+    "id": "jd-card-037",
+    "chapter": "jd-17",
+    "prompt": "Offer",
+    "answer": "A communication inviting an acceptance that can conclude a bargain on its terms.",
+    "example": "A seller specifies the exact goods, price and first-arrival performance."
+  },
+  {
+    "id": "jd-card-038",
+    "chapter": "jd-17",
+    "prompt": "Invitation to negotiate",
+    "answer": "A communication soliciting further action without itself conferring a power of acceptance.",
+    "example": "A general flyer listing price ranges may invite inquiries."
+  },
+  {
+    "id": "jd-card-039",
+    "chapter": "jd-18",
+    "prompt": "Acceptance",
+    "answer": "An assent or performance operating as agreement under the offer and governing rules.",
+    "example": "Timely written assent meets an offer expressly requiring a received signature."
+  },
+  {
+    "id": "jd-card-040",
+    "chapter": "jd-18",
+    "prompt": "Revocation",
+    "answer": "Withdrawal of an offer before acceptance, subject to how withdrawal takes effect and any limits on revocability.",
+    "example": "A withdrawal already communicated can precede purported acceptance."
+  },
+  {
+    "id": "jd-card-041",
+    "chapter": "jd-19",
+    "prompt": "Option contract",
+    "answer": "A legally supported undertaking to keep the offer open.",
+    "example": "A promised window backed by an applicable option doctrine can limit revocation."
+  },
+  {
+    "id": "jd-card-042",
+    "chapter": "jd-19",
+    "prompt": "Precontractual reliance",
+    "answer": "An induced change of position before a final bargain is established.",
+    "example": "A franchise agent requests a costly sale while essential terms remain open."
+  },
+  {
+    "id": "jd-card-043",
+    "chapter": "jd-20",
+    "prompt": "Qualified conclusion",
+    "answer": "A legal judgment stating both the likely outcome and the assumption or fact most likely to alter it.",
+    "example": "Formation is doubtful unless the company had in fact given the promised approval."
+  }
+]

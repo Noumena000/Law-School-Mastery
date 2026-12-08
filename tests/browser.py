@@ -216,13 +216,78 @@ try:
             expect(page.locator("#settings").get_by_role("button", name="Export progress")).to_be_visible()
             assert json.loads(page.evaluate("localStorage.getItem('lawschoolmastery:state:v1')"))["drafts"]["transit-data"]["essay"]
 
+        jd = goto("jd-next")
+        expect(jd.get_by_role("heading", name="Week 8 · Precontractual reliance and synthesis")).to_be_visible()
+        jd.get_by_label("Search JD-Next lessons and cases").fill("Duff-Gordon")
+        expect(jd.get_by_role("link",name="Wood v. Lucy, Lady Duff-Gordon")).to_be_visible()
+        expect(goto("jd-lesson/jd-14").get_by_role("heading",name="Promissory Estoppel",exact=True)).to_be_visible()
+        case = goto("jd-case/jd-case-hawkins")
+        expect(case.get_by_role("link",name="Read the judicial opinion")).to_be_visible()
+        case.get_by_role("link",name="Write your own case brief").click()
+        brief=page.locator("#jd-brief")
+        expect(brief.locator("#jd-brief-model")).to_be_hidden()
+        brief.get_by_role("textbox",name="Issue",exact=True).fill("Was there an enforceable promise as to the result?")
+        brief.get_by_text("Annotate facts",exact=True).click()
+        brief.get_by_role("textbox",name="Annotation for fact 1",exact=True).fill("The assurance bears on undertaking.")
+        brief.get_by_label("Legally material for my issue").first.check()
+        expect(brief.get_by_role("status")).to_contain_text("Brief saved")
+        page.reload()
+        expect(brief.get_by_role("textbox",name="Issue",exact=True)).to_have_value("Was there an enforceable promise as to the result?")
+        brief.get_by_text("Annotate facts",exact=True).click()
+        expect(brief.get_by_role("textbox",name="Annotation for fact 1",exact=True)).to_have_value("The assurance bears on undertaking.")
+        expect(brief.get_by_label("Legally material for my issue").first).to_be_checked()
+        brief.get_by_role("button",name="Reveal model brief").click()
+        expect(brief.locator("#jd-brief-model")).to_contain_text("New trial")
+        with page.expect_download() as receipt:
+            brief.get_by_role("button",name="Export my brief").click()
+        assert "Was there an enforceable promise" in pathlib.Path(receipt.value.path()).read_text()
+        expect(goto("progress")).to_contain_text("Case briefs saved · 1")
+
+        scenario=goto("jd-socratic/jd-variation-07")
+        scenario.get_by_label("State a preliminary answer and one opposing reason").fill("Objective assent is contextual.")
+        scenario.get_by_label("Change the key fact").select_option("1")
+        scenario.get_by_role("button",name="Compare reasoning").click()
+        expect(scenario.locator("[data-socratic-result]")).to_contain_text("shared performance context")
+        jdwrite=goto("jd-writing/jd-writing-jd-20")
+        jdwrite.get_by_label("Essay draft").fill("Separate formation and reliance.")
+        jdwrite.get_by_role("button",name="Save revision").click()
+        expect(jdwrite.locator("[data-words]")).to_contain_text("4 words")
+        cards=goto("jd-flashcards")
+        expect(cards).to_contain_text("43 due of 43 cards")
+        cards.get_by_text("Show explanation",exact=True).click()
+        cards.get_by_role("button",name="Good",exact=True).click()
+        expect(cards).to_contain_text("42 due of 43 cards")
+        assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).cards).some(id=>id.startsWith('jd-'))")
+        jdexam=goto("jd-exam")
+        jdexam.get_by_label("Number of questions").fill("3")
+        jdexam.get_by_role("button",name="Start JD-Next practice drill").click()
+        expect(jdexam).to_contain_text("Question 1 of 3")
+        jdexam.get_by_role("radio").first.check()
+        jdexam.get_by_role("button",name="Flag question").click()
+        jdexam.get_by_role("button",name="Next",exact=True).click()
+        page.reload()
+        expect(jdexam).to_contain_text("Question 2 of 3")
+        expect(jdexam).not_to_contain_text("Best answer")
+        jdexam.get_by_role("button",name="Finish section").click()
+        expect(jdexam).to_contain_text("Raw results")
+        expect(jdexam).to_contain_text("2 unanswered")
+        assert page.evaluate("JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).session.phase") == "done"
+        assert page.evaluate("JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).jdSession.phase") == "done"
+        jd = goto("jd-next")
+        with page.expect_download() as receipt:
+            jd.get_by_role("button",name="Download JD-Next textbook and casebook").click()
+        exported=pathlib.Path(receipt.value.path()).read_text()
+        assert exported.count('<article id=') == 31
+        assert 'Court of Exchequer' in exported
+        print("JD-Next briefing, annotation, writing, independent exam and textbook export checks passed.", flush=True)
+
         for chapter in range(1, 61):
             article = goto(f"ch{chapter}")
             expect(article).to_have_attribute("id", f"ch{chapter}")
             expect(article.get_by_role("heading", level=1)).to_be_visible()
         print("All 60 chapter fragments resolved.", flush=True)
 
-        routes = ["home", "ch1", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings"]
+        routes = ["home", "ch1", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:
@@ -262,6 +327,8 @@ try:
         context.set_offline(True)
         page.reload()
         expect(page.locator("#ch32")).to_contain_text("The interpretive problem")
+        page.goto(url + "#jd-lesson/jd-14")
+        expect(page.locator("#jd-lesson")).to_contain_text("Promissory Estoppel")
         context.set_offline(False)
         assert not errors, errors
         print("Navigation, study workflows, timer, backup, offline and keyboard checks passed.", flush=True)

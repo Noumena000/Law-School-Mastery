@@ -2,7 +2,7 @@
 
 *A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation*
 
-Version 5.0 migration checkpoint. [Open the live course](https://noumena000.github.io/Law-School-Mastery/). LSAT Mastery is the first available track. JD-Next Preparation, Law School Foundations and GRE Mastery are planned. See [migration](MIGRATION.md) and [progress](PROGRESS.md) for tested and pending work.
+Version 5.1 adds independent JD-Next Preparation alongside LSAT Mastery. [Open the live course](https://noumena000.github.io/Law-School-Mastery/) or [start the JD-Next track](https://noumena000.github.io/Law-School-Mastery/#jd-next). The JD-Next track supplements the official program with 20 original lessons, a casebook, briefing and writing editors, and unofficial practice. Law School Foundations and GRE Mastery are planned. See [migration](MIGRATION.md) and [progress](PROGRESS.md) for tested and pending work.
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.lsac.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 
@@ -10,7 +10,7 @@ Open the textbook or choose an untimed practice activity. The Logical Reasoning 
 
 From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/`. Runtime assets use relative URLs and native ES modules. No server-side code, third-party scripts or API keys are required.
 
-Run `node --test tests/course.test.mjs` for content, storage and engine checks. Run `python3 tests/browser.py` with Python Playwright and Chromium for browser tests. Set `LSAT_CHROMIUM` to a locally installed Chromium executable if needed. The browser test starts a local server with the project prefix and a separate legacy-course fixture.
+Run `node --test tests/*.test.mjs` for content, storage and engine checks. Run `python3 tests/browser.py` with Python Playwright and Chromium for browser tests. Set `LSAT_CHROMIUM` to a locally installed Chromium executable if needed. The browser test starts a local server with the project prefix and a separate legacy-course fixture.
 
 ## Course data
 
@@ -22,6 +22,7 @@ Run `node --test tests/course.test.mjs` for content, storage and engine checks. 
 | `data/*lr.json`, `data/logical.json` | An LR record has `id`, `chapter`, `family`, `difficulty`, `stimulus`, `stem`, ordered `choices`, a zero-indexed `answer` and same-order `explanations`. New items also record `skills`, `hint`, `trap` and optional `formal`. Difficulty is an editorial estimate. |
 | `data/*rc.json`, `data/reading.json` | Each set has an `id`, `title`, `groups` of titled passages with paragraph strings, thesis and viewpoints, one `analysis` entry per paragraph, and question records with paragraph `evidence`. IDs are unique across both banks and assessments. |
 | `data/writing.json` | Original scenario ID, title, context, perspectives and task. Optional model paragraphs each include text and the move illustrated. |
+| `data/jd-next/*.json` | Stable `jd-` IDs for chapters, cases, questions, branching hypotheticals, flashcards and verified sources. Open `#jd-next` for the eight-week sequence, casebook links and standalone HTML export. |
 | `data/flashcards.json` | Stable ID, prompt, answer, worked example and chapter ID. |
 | `data/exam-formats.json` | LSAC-aligned formats, verification date, writing settings, section order and lengths, question counts, counted questions, passage allocation and intermissions. |
 | `data/exam-forms.json` | Fixed form ID/title, referenced format, short-form status and ordered sections with question IDs and counted subsets. Use whole RC passages and keep the pretesting designation out of the active UI. Current-format form sections may set a local type and counted subset so the variable section can move. |

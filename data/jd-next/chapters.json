@@ -1,0 +1,412 @@
+[
+  {
+    "id": "jd-01",
+    "title": "Introduction to JD-Next",
+    "week": 1,
+    "references": [
+      "syllabus",
+      "overview",
+      "samples"
+    ],
+    "objective": "Plan a reading–briefing–application cycle. Separate course preparation from official enrollment. Compare admissions-style argument tasks with rule application.",
+    "paragraphs": [
+      "The public syllabus begins with case briefing before moving to formation, consideration and reliance. A useful study cycle reads the opinion before any summary, reconstructs the decision without looking, then tests the reconstruction by changing one fact. Repeated retrieval is more informative than how familiar an opinion looks while rereading it.",
+      "A legal analysis starts with a source of authority and asks how its rule bears on a new problem. An LSAT-style item often supplies all the information needed and asks how premises relate to a conclusion. Both reward precision, but in legal reading an argument's institutional source, jurisdiction and procedural question also matter. Our practice is independent and does not provide enrollment, credit, a score or a substitute for the official course.",
+      "A weekly plan is a pacing aid. It should never replace checking which questions you can answer cold. Start with one short opinion, write down who appealed and what relief the court actually granted, and explain one result-changing fact. Compare your account with the source before moving to contract labels.",
+      "Worked example: A trial judge dismisses a complaint; the reviewing court finds the allegations sufficient and sends the case back. A useful brief says the plaintiff gets a chance to litigate. Counterexample: saying that the reviewing court awarded damages confuses procedural success with the merits."
+    ],
+    "exercise": {
+      "prompt": "Draft two sentences that distinguish a court giving someone a new trial from a court holding that person entitled to judgment.",
+      "model": "A new trial leaves merits and amount for further proceedings. An order directing judgment resolves entitlement at the level and scope specified by the reviewing court."
+    }
+  },
+  {
+    "id": "jd-02",
+    "title": "The Nature of Legal Reasoning",
+    "week": 1,
+    "references": [
+      "positivism",
+      "precedent"
+    ],
+    "objective": "Distinguish deductive application, defeasible judgment and analogy. Separate legal authority from moral justification.",
+    "paragraphs": [
+      "Deduction preserves truth given its premises. A legal rule and established facts can sometimes be stated as premises from which a result follows. The difficult work often occurs earlier: deciding which rule governs, what the words cover, how a disputed fact should be characterized, and whether an exception displaces the general rule.",
+      "A defeasible inference is reasonable on one record and withdrawable when new facts appear. A promise reasonably understood as serious might support assent; evidence that the recipient knew it was theater defeats that characterization. That is different from a formally valid inference becoming invalid. Its legal or factual premise has changed. Analogical reasoning identifies an earlier case's rationale and asks whether the same reason has comparable force now.",
+      "Legal positivism distinguishes questions about the social sources of legal validity from questions about whether a rule deserves moral approval. A binding rule can seem unjust; a morally persuasive proposal can lack authority. Legal analysis can assess both without silently moving from one to the other.",
+      "Worked example: A binding rule denies a remedy to claims filed after one year unless notice was concealed. Eleven months supports timeliness. Thirteen months plus concealed notice calls for the exception. Counterexample: calling every thirteen-month claim barred drops a condition from the rule."
+    ],
+    "exercise": {
+      "prompt": "Given the general filing rule above, explain why concealed notice changes an application without disproving the rule.",
+      "model": "An exception is part of the legal rule set. The new fact can defeat the inference drawn from the general rule alone while leaving the combined rule intact."
+    }
+  },
+  {
+    "id": "jd-03",
+    "title": "Reading Judicial Opinions",
+    "week": 1,
+    "references": [
+      "precedent",
+      "hawkins"
+    ],
+    "objective": "Separate majority reasoning from editorial text. Identify procedural signals and reread the opinion for the court’s reasons.",
+    "paragraphs": [
+      "First find the court, date, parties and last decretal line. Then identify which opinion commanded the relevant majority. A case caption and reporter citation identify a decision; a publisher's summary does not substitute for the opinion. Some opinions quote counsel or a lower court, so attribute statements to their actual speakers.",
+      "Read a second time with a simple ledger: record facts as alleged, found or accepted only for review; identify the issue the court actually answers; and mark the reasoning linking the two. A majority may address separate issues with different standards. A dissent can clarify a point of disagreement yet has no majority holding in that case.",
+      "The budget for detail depends on the task. A case brief usually emphasizes the posture, material facts, issue, rule, analysis and disposition. Historical context may explain why an older record sounds unfamiliar. It does not tell you whether the rule still controls a contemporary dispute.",
+      "Worked example: Hawkins discusses contractual damages; the negligence count had already been nonsuited without exception. A brief focused on negligence would therefore misstate the live appellate issue. Counterexample: the fact that a negligence claim appears in the record does not mean the appellate court decides its merits."
+    ],
+    "exercise": {
+      "prompt": "A paragraph begins “counsel argues” and later reads “we disagree.” Which proposition is the court’s, and how should you check?",
+      "model": "The first belongs to counsel. Trace “we disagree” to its referent, then identify what the majority actually adopts and whether that proposition supports the disposition."
+    }
+  },
+  {
+    "id": "jd-04",
+    "title": "Procedural Posture and Material Facts",
+    "week": 1,
+    "references": [
+      "hawkins",
+      "wood"
+    ],
+    "objective": "Explain the posture in one sentence. Classify facts by source and test materiality by changing a fact.",
+    "paragraphs": [
+      "Procedural posture states what the court is deciding and how it got there. An appeal from dismissal for insufficient allegations asks a different question from review after a jury verdict. A court can accept a pleaded fact for argument's sake without finding that fact true.",
+      "Materiality is relational: a fact matters to a particular element, defense, remedial issue, or standard of review. Ask whether changing the fact would alter a plausible application. If a fact only colors the narrative, omit it unless it explains an inference about a genuinely disputed issue.",
+      "In Wood the adequacy of allegations about an exclusive commercial arrangement mattered to whether the plaintiff could proceed. The decision did not certify that the arrangements had actually been breached. Record both the legal condition for proceeding and the issue that will remain on return to the lower court.",
+      "Worked example: A complaint pleads the buyer signed the agreement. At the pleadings stage the court may assume signature for the motion; at trial the buyer can dispute authenticity. Counterexample: translating the assumed signature into a final finding overstates the record."
+    ],
+    "exercise": {
+      "prompt": "Draft a posture sentence when a defendant appeals a jury verdict and challenges the damages instruction only.",
+      "model": "The defendant appeals the judgment entered after a plaintiff’s verdict, contesting the instruction governing measurement of damages. Identify the limited issue before discussing other merits."
+    }
+  },
+  {
+    "id": "jd-05",
+    "title": "Case Briefing and FIRAC",
+    "week": 2,
+    "references": [
+      "syllabus",
+      "hamer"
+    ],
+    "objective": "Write a standalone FIRAC brief and distinguish the predicted conclusion from the court’s formal order.",
+    "paragraphs": [
+      "FIRAC organizes facts, issue, rule, application or analysis, and conclusion. A usable facts section includes events that make the rule applicable and a separate procedural line. Write the issue as whether a particular legal consequence follows when specified facts are present. A question such as “was it fair?” usually fails to identify the decision.",
+      "The rule is an operational generalization, preserving qualifiers and exceptions. The analysis identifies how concrete facts satisfy or fail elements and why a counterargument matters. A quotation can support a rule but cannot substitute for applying it. A conclusion answers the issue; the disposition says what the tribunal did to the lower judgment or case.",
+      "A study brief can omit facts that do no work. A litigation memo should also record evidentiary gaps, adverse facts and treatment of authority. Try writing one narrow rule and one wider possible rule; justify which level best fits the reasoning necessary for the court's result.",
+      "Worked example: In Hamer, the requested surrender of lawful choices supplies exchange evidence. The amount and named choices identify the agreement. Counterexample: recording “the nephew benefited” as the court's rule gets the reasoning backward; the court did not require economic harm."
+    ],
+    "exercise": {
+      "prompt": "Write Hamer's issue and analysis as two separate sentences.",
+      "model": "Issue: Does requested abstention from lawful conduct supply consideration? Analysis: The uncle requested the restraint in exchange for payment and the nephew performed it, so the bargain did not require a financial loss or material benefit to the uncle."
+    }
+  },
+  {
+    "id": "jd-06",
+    "title": "Issues, Rules, Exceptions, and Holdings",
+    "week": 2,
+    "references": [
+      "precedent",
+      "lefkowitz"
+    ],
+    "objective": "Extract a narrow holding. Distinguish an exception from a counterexample and dicta from necessary reasoning.",
+    "paragraphs": [
+      "An issue is a question; a rule is the standard addressing it; a holding is the court's answer that supports its disposition under the material circumstances. A holding can combine a general proposition with a fact-sensitive boundary. Dicta can be informative without imposing the same precedent obligation. The line is often debatable, especially where the court gives independent alternative grounds.",
+      "A general rule about advertisements can coexist with an exception for definite offers that leave nothing for negotiation. The analyst tests the boundary by comparing advertisements that do and do not specify quantity, price, and how to accept. A feature such as a definite price is evidence, not a formula guaranteeing formation.",
+      "Do not promote a policy observation into an element. Likewise, do not read an exception in one jurisdiction as proof that another court applies it. Always record the rule's source, why this fact satisfies it, and how the result would change if the fact were absent.",
+      "Worked example: A notice promising one named item at a stated price to the first arrival can resemble an offer. Counterexample: a statement that goods usually sell at a given price leaves the seller free to negotiate."
+    ],
+    "exercise": {
+      "prompt": "State a narrow Lefkowitz holding and name one question it leaves open.",
+      "model": "A definite, explicit first-come advertisement could be accepted by the stated performance and a restriction could not then be added. That does not decide whether a generic online price listing is always an offer."
+    }
+  },
+  {
+    "id": "jd-07",
+    "title": "Precedent and Judicial Authority",
+    "week": 3,
+    "references": [
+      "precedent",
+      "positivism"
+    ],
+    "objective": "Rank authority by jurisdiction and hierarchy. Describe why a historically important case may be persuasive rather than governing.",
+    "paragraphs": [
+      "Start with the forum, dispute date and source of applicable law. Check constitution, statutes, regulations or code provisions and subsequent decisions before assuming a common-law opinion governs. A state supreme court decision usually binds lower courts in that state on a controlling state-law question unless displaced. A sister-state decision can persuade without directly binding. Court hierarchy does not erase the question of applicable law.",
+      "Stare decisis can support predictability and equal treatment. It can also perpetuate errors, which is why authority systems distinguish following, distinguishing, limiting and overruling precedent. A lower tribunal may identify a material difference but does not undertake to overrule its superior. A law reform article has a different institutional role from a statute.",
+      "A citation is only the starting point for contemporary research. Verify the source, subsequent history and statutory changes. A historical English case can sharpen a concept in an American classroom even where local positive law takes a different route.",
+      "Worked example: Raffles may illustrate a latent ambiguity problem for a U.S. court. Counterexample: citing it as controlling modern Virginia statutory law skips jurisdiction, hierarchy, topic and time."
+    ],
+    "exercise": {
+      "prompt": "Explain what would make a historical sister-state case useful in a local memo.",
+      "model": "Identify the unsettled local issue, explain the shared rationale and relevant facts, disclose that the authority is persuasive, and check for local statutes and later controlling decisions."
+    }
+  },
+  {
+    "id": "jd-08",
+    "title": "Analogical Legal Reasoning",
+    "week": 3,
+    "references": [
+      "precedent",
+      "hamer",
+      "kirksey"
+    ],
+    "objective": "Make an analogy with a stated rationale, and distinguish a case by explaining why a factual difference matters.",
+    "paragraphs": [
+      "Precedents cannot apply simply because a new case looks familiar. A distinction has force when it changes the reason supporting the earlier outcome. The strongest analogical argument names the source case's rationale, identifies a corresponding fact in the new case and considers whether an apparent difference affects that rationale.",
+      "Hamer and Kirksey both involve family promises and conduct after the promise. But the family relationship is a weak classifier. One promise expressly sought forbearance; the other was read by the majority as gratuitous assistance conditioned on moving. Ask what the promisor asked to receive in return and whether the record suggests an intended exchange.",
+      "Anticipate the strongest distinction before stating the result. When precedents point in different directions, explain which supporting facts align more closely and why. A deduction from a narrow rule can be useful after the analogical work fixes the rule’s scope, but it rarely resolves the source choice by itself.",
+      "Worked example: An aunt asks a nephew to refrain from contacting a competitor in return for payment. That requested restraint resembles Hamer. Counterexample: “If you are ever in town, stay with me for free” may specify how to receive a gift without asking for conduct in exchange."
+    ],
+    "exercise": {
+      "prompt": "Compare both cases if the homeowner asks a relative to move in specifically to run the family store.",
+      "model": "Exchanging housing for running the store is stronger evidence of an intended bargain than the invitation alone. Hamer supports examining the requested reciprocal conduct; Kirksey supplies the contrary reading if the move is merely a condition for receiving aid."
+    }
+  },
+  {
+    "id": "jd-09",
+    "title": "Foundations of Contract Law",
+    "week": 4,
+    "references": [
+      "contract",
+      "hawkins",
+      "hamer"
+    ],
+    "objective": "Map formation, defenses, breach and remedies. Distinguish a bargain analysis from reliance and classify the governing legal regime.",
+    "paragraphs": [
+      "Formation asks whether the parties objectively manifested assent and whether the promise has an enforceable basis. A separate inquiry examines defenses such as incapacity, duress or a writing requirement. Breach asks what duty existed, whether it came due, and whether performance was excused. Remedies require further proof even after liability.",
+      "This track uses simplified U.S. common-law problems unless it says otherwise. Sales of goods may implicate a state's enacted commercial code; a historic Louisiana roofing dispute relies on civil-law sources. Labels such as “Article 2” or “common law” do not tell you which version or local rule applies to every transaction.",
+      "Contract theory asks what justifies enforcement: facilitating exchanges, respecting exercises of autonomy, responding to reliance, or protecting relationships. These explanations may converge in easy cases and diverge in hard ones. Distinguish a theory of justification from the elements a court presently applies.",
+      "Worked example: An agreement for a commissioned performance may be formed, then breached; an award still depends on proof of loss. Counterexample: showing that a promise was breached in everyday speech does not itself establish enforceable contract liability."
+    ],
+    "exercise": {
+      "prompt": "For a paid restoration agreement that was partly performed, list distinct formation, breach and remedy questions.",
+      "model": "Was there an enforceable agreement and what were the agreed specifications? Did partial completion violate a matured duty and were any obligations excused? Which proved losses put the claimant in the proper position without duplication?"
+    }
+  },
+  {
+    "id": "jd-10",
+    "title": "Contractual Promises and Expectation Damages",
+    "week": 4,
+    "references": [
+      "hawkins",
+      "contract"
+    ],
+    "objective": "Separate a guarantee from a prediction and calculate a simple expectation differential subject to limitations.",
+    "paragraphs": [
+      "A professional prediction ordinarily expresses an estimate. A definite assurance made to induce assent may instead be understood as an undertaking. In Hawkins the evidence warranted submitting the issue of a guarantee to the jury. It did not turn every description of likely medical success into a warranty.",
+      "Expectation compares the value of promised performance with the position delivered, plus appropriate additional losses and minus costs or losses avoided. Keep causation, foreseeability, certainty and avoidability in view. Reliance asks a different counterfactual: where would the claimant be had they not relied? The measures should not produce double recovery.",
+      "The anticipated burden of obtaining the bargain can be part of the performed-agreement baseline. Hawkins explains why pain necessarily associated with the promised operation was not itself a proper standalone award on the contract theory. This says little about damages on a distinct tort theory.",
+      "Worked example: Promised performance is worth 1,200 and the actual result 500, with no add-ons, off-sets or proof issues. The simplified differential is 700. Counterexample: subtracting the 300 pre-contract condition from the actual result asks about deterioration, not the promised-versus-delivered gap."
+    ],
+    "exercise": {
+      "prompt": "What changes if the promise was merely an opinion and the tribunal finds no guarantee?",
+      "model": "The asserted contract duty to deliver the outcome may be absent, so the expectation calculation does not independently establish liability. Other theories, if pleaded and supported, require a separate analysis."
+    }
+  },
+  {
+    "id": "jd-11",
+    "title": "Gratuitous Promises",
+    "week": 4,
+    "references": [
+      "kirksey",
+      "hamer",
+      "promises"
+    ],
+    "objective": "Distinguish a condition to claiming a gift from conduct requested as the price of a promise.",
+    "paragraphs": [
+      "A promisor can condition a gift on the recipient's presence without seeking that presence as the price of the gift. The key evidence concerns the function of the condition in the exchange. Ask “What was requested in return?” rather than “Was the recipient inconvenienced?”",
+      "Kirksey illustrates the difficulty. The opinion's author thought the move could be consideration, but the other judges treated the promise as a gratuity and controlled the disposition. The historical result is evidence of one legal interpretation, not a conclusion that sacrifice or reliance is irrelevant inside every contemporary framework.",
+      "Promissory morality and contract doctrine operate at different levels. A gift promise can generate serious interpersonal expectations while falling short of a bargain. A narrower promise supported by reliance may raise a different enforcement question, and a completed gift raises separate property questions.",
+      "Worked example: “Pick up this coat if you want it” ordinarily describes delivery. Counterexample: “Operate my coat-check for the evening and the coat is yours” supports an exchange because the service is sought."
+    ],
+    "exercise": {
+      "prompt": "What evidence would support an exchange if a neighbor promised housing on condition of relocation?",
+      "model": "A request that the recipient relocate to provide identified services or assume a specified restraint as the price of housing supports exchange. Evidence of expense alone is not conclusive."
+    }
+  },
+  {
+    "id": "jd-12",
+    "title": "Consideration and Bargained-for Exchange",
+    "week": 5,
+    "references": [
+      "hamer",
+      "batsakis",
+      "contract"
+    ],
+    "objective": "Identify reciprocal inducement and distinguish sufficiency from market adequacy.",
+    "paragraphs": [
+      "A bargained-for act, forbearance, or return promise can supply consideration. Ask whether the promisor sought the return performance in exchange, and whether the other party gave it in exchange. Hamer shows that surrendering a lawful freedom can count even when the promisee benefits personally and the promisor receives no money.",
+      "Batsakis concerns an exchange actually delivered at a striking disparity in value. The Texas court rejected an argument that inadequate consideration by itself invalidated the undertaking. That does not eliminate independent defenses. Duress, incapacity, unconscionability or illegality must be identified and argued on their own elements where the jurisdiction provides them.",
+      "The law's reluctance to reprice a real exchange can protect autonomy and reduce speculative court inquiries. Conversely an extreme disparity can be morally concerning or be evidence relevant to a separate defense. A careful answer distinguishes sufficiency, adequacy and the fairness of enforcement.",
+      "Worked example: Pay a friend to refrain from a lawful activity for one month. Requested and performed restraint can count. Counterexample: a sham recital of payment that neither party intended as an exchange may not supply a bargain."
+    ],
+    "exercise": {
+      "prompt": "What two distinct arguments should a borrower separate when the repayment far exceeds the value advanced?",
+      "model": "One is whether something was exchanged, which disparity alone ordinarily does not negate. The other is whether a separately recognized defense applies to how the agreement was secured or its terms."
+    }
+  },
+  {
+    "id": "jd-13",
+    "title": "Past Consideration and Illusory Promises",
+    "week": 5,
+    "references": [
+      "feinberg",
+      "wood",
+      "contract"
+    ],
+    "objective": "Diagnose past performance and purely discretionary language. Explain when context supports an implied commitment.",
+    "paragraphs": [
+      "An act already completed before a promise generally was not induced by the promise. Gratitude for past service is not ordinarily reciprocal exchange for a later payment. Do not collapse this into a claim that no legal doctrine ever addresses later promises for earlier benefits. An exception must have a source and factual basis.",
+      "A promise that leaves performance entirely to one's unrestricted choice can fail to commit the promisor. Before calling it illusory, read the entire agreement. Wood inferred reasonable efforts from exclusivity, compensation structure and related duties. The court interpreted the actual arrangement rather than rewriting every discretionary term into a promise.",
+      "These are two different timing questions. In the first there may be no requested return now because the act is past. In the second a purported return commitment now may be empty. Reliance must be evaluated separately from either objection.",
+      "Worked example: A board thanks an employee for past service and promises retirement pay without requesting continued work. Consideration may be absent. Counterexample: a promise conditioned on a future year of service seeks performance not yet given."
+    ],
+    "exercise": {
+      "prompt": "Contrast “I will order if I feel like it” with an exclusive agency paid solely by a share of receipts.",
+      "model": "The first may leave performance wholly optional. The second may imply efforts because an exclusive grant and the pay mechanism otherwise leave the counterparty without the benefit reasonably contemplated."
+    }
+  },
+  {
+    "id": "jd-14",
+    "title": "Promissory Estoppel",
+    "week": 5,
+    "references": [
+      "feinberg",
+      "hoffman",
+      "promises"
+    ],
+    "objective": "Apply expected inducement, actual reliance, and injustice separately. Distinguish enforceability from measure of relief.",
+    "paragraphs": [
+      "A reliance-based theory asks whether a promise should reasonably have been expected to induce action or forbearance, whether it did, and whether relief is needed to avoid injustice. Applications vary by jurisdiction. Mere disappointed hope, a pre-promise expense, or a step the claimant would have taken anyway may fail on different elements.",
+      "In Feinberg a pension resolution did not bargain for past services or continued work; the retirement decision after the promise mattered. In Hoffman ongoing negotiations lacked agreement on essential terms, yet sufficiently supported assurances and induced expense justified relief on the particular record. Neither case says every tentative statement creates a binding obligation.",
+      "Remedy is not automatically the value of the hoped-for transaction. Focus on loss attributable to the induced change of position, benefits retained, support in the evidence, and what justice requires under the governing approach. A promise-based theory of morality may stress consent; a reliance theory can stress responsibility for creating vulnerability.",
+      "Worked example: After an explicit assurance that pension payments will continue, a worker forgoes another job in foreseeable reliance. Counterexample: a worker signed a binding retirement election before hearing the assurance; the election may not have been induced."
+    ],
+    "exercise": {
+      "prompt": "Identify the evidence needed to distinguish actual induced retirement from coincidental timing.",
+      "model": "Compare dates, stated reasons, alternative employment, and testimony about what the employee would have done without the promise. Temporal sequence is evidence but does not by itself show inducement."
+    }
+  },
+  {
+    "id": "jd-15",
+    "title": "Objective Theory of Mutual Assent",
+    "week": 6,
+    "references": [
+      "lucy",
+      "contract"
+    ],
+    "objective": "Identify manifestations of assent and explain how a counterparty’s knowledge of a joke changes the inquiry.",
+    "paragraphs": [
+      "Objective analysis asks what a reasonable recipient in the circumstances could understand from words and conduct. A written instrument, negotiation, signatures, changes in language and delivery can support an inference of seriousness. Context should be included rather than treating an isolated signature as irrebuttable.",
+      "Lucy illustrates why undisclosed intent generally does not defeat outward assent when the counterparty reasonably takes it seriously. If the other party knew of the joke, the justification for protecting the outward understanding weakens. Intoxication as severe incapacity is a different question from whether a person privately meant to joke.",
+      "Autonomy-based arguments pull in different directions here. Protecting hidden reservations respects internal intent but threatens the ability of others to organize around observable conduct. Enforcing reasonable outward commitments protects reciprocal agency but may impose consequences on someone who later disavows the agreement.",
+      "Worked example: Revised written terms and a signed delivery can support a serious offer. Counterexample: two actors read the same signed-looking sheet during a rehearsal known to both."
+    ],
+    "exercise": {
+      "prompt": "Are signatures sufficient to establish formation on their own?",
+      "model": "No. Signatures are strong evidence of manifestation, but context, knowledge, definiteness, defenses and governing formalities can matter. Explain what the signatures communicated to the particular reasonable recipient."
+    }
+  },
+  {
+    "id": "jd-16",
+    "title": "Mutual Mistake and Misunderstanding",
+    "week": 6,
+    "references": [
+      "raffles",
+      "lucy",
+      "contract"
+    ],
+    "objective": "Separate conflicting meanings from a common false factual assumption. Explain how knowledge and risk allocation affect analysis.",
+    "paragraphs": [
+      "In a misunderstanding, parties attach different meanings to a term; in a mutual mistake, they may share a meaning but assume the same material fact incorrectly. Two ships bearing one name illustrate a referential mismatch. Agreement to buy the same painting under a shared false assumption about its provenance raises a different issue, including who bore the risk.",
+      "Objective interpretation does not require literalism. Trade usage, communications and the parties' knowledge may make one reference objectively stronger. If neither knows or has reason to know of the other's materially different meaning, assent may fail under a common teaching approach. If one party knows, an asymmetric rule can protect the innocent understanding.",
+      "Raffles is a short English pleading decision, not a modern universal test. It is useful in explaining why identical strings of words do not guarantee equivalent meaning. It does not establish automatic avoidance whenever there is any textual ambiguity.",
+      "Worked example: Two trains are both labeled North Star and the date mattered to the sale. Counterexample: both parties mean the Tuesday train but believe incorrectly that it has a refrigeration car."
+    ],
+    "exercise": {
+      "prompt": "What fact would weaken the buyer’s misunderstanding defense?",
+      "model": "An advance message unmistakably identifying the intended train, understood by the buyer, would weaken the claim of matching reasonable but different references. Address the evidence and authority required in the forum."
+    }
+  },
+  {
+    "id": "jd-17",
+    "title": "Offers and Advertisements",
+    "week": 7,
+    "references": [
+      "lefkowitz",
+      "contract"
+    ],
+    "objective": "Determine whether a communication confers a power of acceptance. Test specificity and notice of restrictions.",
+    "paragraphs": [
+      "An offer invites assent capable of concluding a bargain without additional discretion. Advertising often invites customers to make offers because inventory, eligibility or terms are open. Look for commitment, quantity, price, performance requested, and the context in which the communication was received.",
+      "Lefkowitz addresses an unusually definite first-come advertisement. The merchant could not rely on an undisclosed limitation after acceptance by the specified conduct. Analyze the precise advertised item and terms rather than assuming every promotion is conclusive. Notice and timing make a restriction legally salient.",
+      "A consequentialist explanation highlights reliance and predictable retail allocation. An autonomy explanation asks what the merchant undertook publicly. Both can support the narrow outcome, but neither eliminates questions about governing consumer law, delivery and whether terms were adequately communicated.",
+      "Worked example: A single identified bag for a stated price to the first attendee presenting exact payment looks definite. Counterexample: “bags from low prices soon” reserves substantial negotiation and selection."
+    ],
+    "exercise": {
+      "prompt": "What changes if a clearly printed eligibility requirement appears in the original ad?",
+      "model": "It becomes part of what the proposed acceptance must satisfy, subject to applicable law. An otherwise prompt claimant who fails that condition may not accept by simply presenting payment."
+    }
+  },
+  {
+    "id": "jd-18",
+    "title": "Acceptance and Acceptance by Performance",
+    "week": 7,
+    "references": [
+      "ever-tite",
+      "lefkowitz"
+    ],
+    "objective": "Identify permitted mode, beginning or completion of performance, timing, notice, and revocation.",
+    "paragraphs": [
+      "Acceptance depends on the offer's terms and governing law. A bilateral exchange may invite a return promise; an offer can require performance or permit commencing work. Distinguish beginning invited performance from preparations and from completing an act. There may be different consequences for formation and an option protecting performance once begun.",
+      "Ever-Tite turned on a contract form allowing acceptance by commencing work, the time taken for credit checks, loading and dispatch under the record, and when the other party communicated refusal. It does not turn any expenditure into acceptance. It uses historical Louisiana law, so state a current common-law analogy as analogy, not binding transfer.",
+      "Construct a chronology before selecting a rule: communication of offer, steps taken, whether those steps were invited, time allowed, transmission of any revocation, and notice. Different rules can govern dispatch and receipt depending on the communication and context.",
+      "Worked example: A form authorizes acceptance by commencement and the contractor mobilizes during a reasonable interval before learning of revocation. Counterexample: an offer expressly requiring signed acceptance and separate notice would direct a different inquiry."
+    ],
+    "exercise": {
+      "prompt": "Which additional fact would most help decide whether buying supplies accepted an offer?",
+      "model": "What the offer authorized and whether the purchase was an actual start of requested performance rather than ordinary internal preparation. Then ask whether local law requires notice and whether withdrawal arrived first."
+    }
+  },
+  {
+    "id": "jd-19",
+    "title": "Reliance on Contract Offers",
+    "week": 8,
+    "references": [
+      "hoffman",
+      "ever-tite",
+      "promises"
+    ],
+    "objective": "Separate an option based on a commitment from reliance relief. Test whether negotiation acts were induced and reasonable.",
+    "paragraphs": [
+      "An offer generally does not itself promise to remain open. A reference to a proposed deadline may be a period for acceptance rather than a commitment not to revoke. Consider separately whether the offer is protected by an option, a statute, beginning invited performance, or reasonable and foreseeable reliance under an applicable rule.",
+      "Hoffman concerned precontractual assurances that led to substantial changes in position while material franchise terms were unsettled. Relief rested on reliance rather than enforcement of a finalized franchise agreement. Negotiations may also include explicit warnings to incur no costs until approval; those warnings affect both commitment and the reasonableness of reliance.",
+      "A rule that protects reliance can prevent opportunistic invitations to invest. A rule that protects negotiation freedom can prevent preliminary talks from becoming unintended guarantees. An answer should identify how each party characterizes the same communication and the narrow remedy supported by the proof.",
+      "Worked example: A franchise representative explicitly tells a candidate to sell a business as a final approved step. Counterexample: a candidate makes the same sale after an express warning that approval may never occur and that no costs should be incurred."
+    ],
+    "exercise": {
+      "prompt": "Explain why providing an offer deadline alone does not ensure irrevocability.",
+      "model": "Identify separate evidence of a binding commitment to hold open or another protective doctrine. Without it, the deadline can indicate when acceptance expires while leaving earlier revocation possible."
+    }
+  },
+  {
+    "id": "jd-20",
+    "title": "Comprehensive Legal Analysis Workshop",
+    "week": 8,
+    "references": [
+      "precedent",
+      "contract",
+      "hoffman"
+    ],
+    "objective": "Produce a qualified legal analysis that separates factual gaps, legal authority, liability and remedies.",
+    "paragraphs": [
+      "Begin with a short answer and identify the forum and posture. Break the dispute into issues such as formation, an independent reliance theory, breach and remedies. State an authority and rule for each issue. Assign relevant facts to particular elements, include a plausible opposing interpretation, and distinguish assumptions from facts stated in the problem.",
+      "An objective memo forecasts and acknowledges uncertainty; advocacy argues for a result while treating adverse authority honestly; an examination answer allocates time among reasonably raised issues and applies the supplied rule; a philosophical essay evaluates the rule's justification rather than merely predicting its use. The same case can be useful in each genre for a different reason.",
+      "Assess your work on issue precision, source hierarchy, use of material facts, genuine counteranalysis, and the fit between liability and requested relief. A strong conclusion says which consideration changes the likely result. It need not pretend that a new fact pattern has a mechanically determined outcome.",
+      "Worked example: A vendor was urged to buy supplies but no price was agreed. Discuss definiteness and reliance separately. Counterexample: awarding expected profits immediately because the purchase was expensive confuses duty, causation and remedy."
+    ],
+    "exercise": {
+      "prompt": "Write a short neutral analysis for the vendor, then add one sentence for the strongest opposing account and a qualified remedy.",
+      "model": "A binding bargain is doubtful if price and other material terms remained open. A concrete instruction to spend may support reasonable reliance, especially if foreseeable and actually induced. The other party can point to unresolved approval. If relief is justified, prove induced loss net of retained value before claiming profits."
+    }
+  }
+]

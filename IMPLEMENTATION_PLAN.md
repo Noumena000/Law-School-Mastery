@@ -1,5 +1,15 @@
-# Law School Mastery v5.0 roadmap
+# Law School Mastery roadmap
 
+## v5.1 · JD-Next development
+
+1. **Tested baseline.** Start from migration commit `c82d9df9a492eeccfadcebdef4aed4832929f7e0` and keep the public LSAT track intact.
+2. **Implemented.** Use the public JD-Next sequence to organize an original 20-chapter textbook, an eleven-opinion casebook, lesson checks, writing exercises and case-briefing laboratory.
+3. **Implemented.** Reuse the current practice, writing, flashcards, error journal and backup infrastructure with namespaced identifiers. Persist the active JD-Next examination session separately from the LSAT session.
+4. **In progress.** Expand the inventory to 200 original questions, 50 hypotheticals and 100 cards. Review item keys and distractors with an independent contracts instructor before assigning questions to fixed forms.
+5. **Pending.** Develop the first unofficial 100-item form and full section sequence, including the separate writing workflow and intermission. Confirm official timing before offering a named format preset. Add two more non-overlapping forms when the bank supports them.
+6. **Pending.** Add printable and EPUB editions for this track, expand model analysis annotations and test with native Safari and assistive technology.
+
+# Law School Mastery v5.0 roadmap
 1. Publish the tested standalone migration to the separate public repository and verify live Pages. Add the approved legacy-site notice afterward.
 2. Extend the track registry with namespaced chapter and assessment identifiers, search, and track-aware progress. Keep existing LSAT identifiers.
 3. Build JD-Next supplementary preparation first. Verify public judicial opinions, distinguish holding and dicta, and build a briefing laboratory and original contract hypotheticals.

@@ -1,5 +1,16 @@
 # Content validation
 
+## v5.1 · JD-Next editorial review
+
+The implementation author separately reviewed the case summaries and original teaching exercises for doctrinal and philosophical accuracy. This pass included checking the facts and procedural posture against each linked reporter opinion and distinguishing the court’s decision from advocacy or instructional interpretation. It carries no independent legal expert or psychometric review.
+
+- The eight-week study sequence uses the publicly available [syllabus](https://jdnext.org/resources/students/syllabus/) alongside the [preparation overview](https://www.jdnext.org/explore-jd-next/preparing-for-law-school/) and [sample questions](https://jdnext.org/explore-jd-next/admissions-test/jd-next-sample-questions/). All lessons, questions, model analyses and variations were written for this course.
+- All eleven case records give a citation, date or term, selecting court, opinion link, rule, holding, disposition, jurisdictional limits and original exercises. The editorial pass distinguishes the majority from Goldthwaite’s view in Kirksey, confines Raffles to its brief pleading disposition, distinguishes acceptance rules from Ever-Tite’s historical Louisiana rule, and treats Hoffman’s recovery and remand as distinct from expectation profits on a finished agreement. See [case sources](data/jd-next/cases.json).
+- Reviewed the 43 keys and per-choice explanations against the stated issue and the assumptions of the hypothetical. Distinguish reliance from a bargain, commencement from preparatory acts, assent from secret reservations, and corrective damages from punishment. The 23 variations illustrate how the analysis changes under stated assumptions. Each model answer should be read as a reasoned application to those assumptions.
+- The official [format page](https://jdnext.org/explore-jd-next/admissions-test/test-format-and-scoring/) places the 45-minute writing sample inside the administration and gives 75- and 110-minute multiple-choice maximums plus a 15-minute intermission. Those values total 245 minutes against its stated four hours. The [overview](https://www.jdnext.org/explore-jd-next/admissions-test/jd-next-overview-of-admissions-test/) reports 100 multiple-choice questions, 70 scored. The practice implementation uses learner-selected timing and raw accuracy. See the [format record](data/jd-next/format.json).
+- Scholarly references address promises, contract theory, precedent and legal positivism. The philosophical account of justification is separate from the legal authority for a rule. See [academic references](data/jd-next/sources.json).
+- Independent review should check whether any alternative choice is defensible under the stated jurisdictional assumptions, assess instructional depth, and review the casebook’s legal analysis against current forum authority before the items appear in fixed examinations.
+
 The project author requested independent reasoning, interpretation and argumentation lessons, plus LSAT practice. This was an internal editorial pass by the implementation agent. Independent expert review, psychometric calibration and comparison against licensed test banks remain outstanding.
 
 | Material | Reviewed in this edition |

@@ -16,7 +16,7 @@ const array = (value, check) => Array.isArray(value) && value.length <= 20000 &&
 const textFields = (value, keys) => object(value) && keys.every(k => isText(value[k]));
 const checks = {
   viewed: value => record(value, date),
-  attempts: value => array(value, a => object(a) && isId(a.id) && ['LR','RC','lesson'].includes(a.area) && choice(a.selected) && typeof a.correct === 'boolean' && date(a.at)),
+  attempts: value => array(value, a => object(a) && isId(a.id) && ['LR','RC','lesson','JD'].includes(a.area) && choice(a.selected) && typeof a.correct === 'boolean' && date(a.at)),
   marks: value => array(value, isId),
   notes: value => record(value, isText),
   highlights: value => record(value, values => array(values, n => Number.isInteger(n) && n > 0 && n <= 100)),
@@ -26,11 +26,14 @@ const checks = {
   errors: value => array(value, e => textFields(e,['id','question','selected','correct','type','reflection','revision','chapter','confidence','status']) && isId(e.id)),
   plan: value => value === null || (textFields(value,['preset','minutes','days','subject','weakness','end']) && typeof value.timed === 'boolean'),
   settings: value => object(value) && typeof value.hideScores === 'boolean' && typeof value.deferFeedback === 'boolean' && Number.isInteger(value.reviewDays) && value.reviewDays >= 1 && value.reviewDays <= 30,
-  session: value => value === null || validSession(value)
+  session: value => value === null || validSession(value),
+  jdSession: value => value === null || validSession(value),
+  jdBriefs: value => record(value, brief => textFields(brief,['facts','issue','rule','analysis','holding','posture','disposition','authority']) &&
+    date(brief.at) && record(brief.annotations, isText) && array(brief.materialFacts, isId))
 };
 
 function validSession(s) {
-  const section = t => object(t) && ['LR','RC','mixed'].includes(t.type) && Number.isFinite(t.minutes) && t.minutes >= 0 && t.minutes <= 240 &&
+  const section = t => object(t) && ['LR','RC','mixed','JD'].includes(t.type) && Number.isFinite(t.minutes) && t.minutes >= 0 && t.minutes <= 240 &&
     Number.isFinite(t.breakAfter) && t.breakAfter >= 0 && t.breakAfter <= 30 && array(t.ids, isId) && t.ids.length > 0 &&
     new Set(t.ids).size === t.ids.length && array(t.scored, id => t.ids.includes(id));
   return textFields(s,['title','id']) && isId(s.id) && array(s.sections, section) && s.sections.length > 0 &&
@@ -42,9 +45,10 @@ function validSession(s) {
 }
 
 export function freshState() {
-  return {version:1, viewed:{}, attempts:[], marks:[], notes:{}, highlights:{}, flags:[], drafts:{}, cards:{}, errors:[], plan:null, settings:{hideScores:false,deferFeedback:false,reviewDays:1}, session:null};
+  return {version:1, viewed:{}, attempts:[], marks:[], notes:{}, highlights:{}, flags:[], drafts:{}, cards:{}, errors:[], plan:null, settings:{hideScores:false,deferFeedback:false,reviewDays:1}, session:null, jdSession:null, jdBriefs:{}};
 }
 export function validateState(value) {
+  if(object(value))value={jdSession:null,jdBriefs:{},...value};
   if (!object(value) || value.version !== 1 || !Object.entries(checks).every(([k, validate]) => validate(value[k]))) {
     throw new Error('This file does not contain a valid version 1 study record.');
   }
