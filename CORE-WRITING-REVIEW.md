@@ -37,3 +37,37 @@ Initial screening of the 30 inline textbook chapters on the instructional-writin
 
 ## Completion gate
 Each chapter needs an individual full-text editorial pass, reasoning and source verification, assessment review, phone-width checks and regression testing before being marked complete. No chapter is certified by this screening alone.
+
+## First editorial development pass
+All 30 inline chapters have now received revisions on this branch: Chapter 1 scholarly framing, Chapters 2–7 expanded foundations, Chapter 8 substantial rewrite, Chapters 9–30 scholarly framing and additional explanatory examples and exercises. This is a first pass, not completion of the full acceptance criteria. Original chapter, practice and demonstration identifiers were compared against main. Remaining work includes deeper chapter-specific development, source verification, additional exercise banks, testing, and separately loaded tracks. Updated approximate word counts:
+
+- Chapter 1: 4640 words
+- Chapter 2: 2226 words
+- Chapter 3: 1958 words
+- Chapter 4: 1902 words
+- Chapter 5: 1208 words
+- Chapter 6: 1135 words
+- Chapter 7: 1229 words
+- Chapter 8: 1944 words
+- Chapter 9: 819 words
+- Chapter 10: 922 words
+- Chapter 11: 931 words
+- Chapter 12: 906 words
+- Chapter 13: 908 words
+- Chapter 14: 925 words
+- Chapter 15: 929 words
+- Chapter 16: 993 words
+- Chapter 17: 821 words
+- Chapter 18: 994 words
+- Chapter 19: 942 words
+- Chapter 20: 989 words
+- Chapter 21: 928 words
+- Chapter 22: 1079 words
+- Chapter 23: 980 words
+- Chapter 24: 960 words
+- Chapter 25: 1057 words
+- Chapter 26: 1070 words
+- Chapter 27: 1005 words
+- Chapter 28: 999 words
+- Chapter 29: 976 words
+- Chapter 30: 1231 words
