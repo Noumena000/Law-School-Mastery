@@ -25,3 +25,8 @@ Audit existing content before rewriting. Preserve deep links and local progress 
 
 ## Implementation status
 Initial branch adds pathway guidance and academic-first naming to the core textbook. Full chapter revision, assessment expansion, platform navigation integration, regression tests and independent review remain outstanding.
+
+## Mandatory phone-only completion standard
+Every required lesson, exercise, proof, assessment and progress-management task must work without a mouse, hardware keyboard or desktop browser. Provide touch targets of at least 44 CSS pixels where practical, visible focus, accessible labels, logical reading order and symbol entry for formal notation. Avoid page-wide horizontal scrolling; allow explicitly labeled local scrolling for wide tables. Use untimed practice by default. Keep browser-local progress compatible and offer backup/export. Verify at 320, 390 and 430 CSS-pixel widths and on physical iOS Safari before claiming complete mobile support. Test installed-mode launch, offline lesson availability and update recovery. External official LSAT simulations may require a desktop and are not required for academic completion.
+
+Initial mobile implementation: symbol-entry controls for existing propositional logic labs and formula comparison, responsive control CSS, and updated offline shell. Physical-device testing, full offline coverage and course-wide accessibility audit are still required.
