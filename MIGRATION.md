@@ -20,7 +20,7 @@ The worker registers only at the project path `/law-school-mastery/`. Its cache 
 
 The independent public repository is [Noumena000/Law-School-Mastery](https://github.com/Noumena000/Law-School-Mastery). The course is on `main`. Each extracted snapshot was replayed through GitHub and verified against its local file tree. The replay retains course changes and messages. Its commit IDs and GitHub author/timestamp metadata differ from the extracted history held in the migration bundle.
 
-Pages must be enabled from `main`, `/(root)` in repository settings. The course includes `.nojekyll` and uses repository-relative URLs. The legacy link remains pending live Pages verification. The naming in the repository URL now uses the capitalization chosen by the owner. The offline worker accepts either casing of this project path.
+GitHub Pages publishes `main` from `/(root)`. The [verified production site](https://noumena000.github.io/Law-School-Mastery/) uses the capitalized repository name. The lowercase project URL returned HTTP 404. The course includes `.nojekyll` and uses repository-relative URLs. The legacy course stays at its original URL.
 
 | Extracted Git commit | GitHub replay commit |
 | --- | --- |

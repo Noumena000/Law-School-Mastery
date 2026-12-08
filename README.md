@@ -2,7 +2,7 @@
 
 *A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation*
 
-Version 5.0 migration checkpoint. LSAT Mastery is the first available track. JD-Next Preparation, Law School Foundations and GRE Mastery are planned. See [migration](MIGRATION.md) and [progress](PROGRESS.md) for tested and pending work.
+Version 5.0 migration checkpoint. [Open the live course](https://noumena000.github.io/Law-School-Mastery/). LSAT Mastery is the first available track. JD-Next Preparation, Law School Foundations and GRE Mastery are planned. See [migration](MIGRATION.md) and [progress](PROGRESS.md) for tested and pending work.
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.lsac.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 

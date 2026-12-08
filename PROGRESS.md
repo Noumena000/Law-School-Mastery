@@ -1,6 +1,6 @@
 # v5.0 migration progress
 
-The migrated LSAT application is runnable and tested locally. See [migration](MIGRATION.md) for publication status. The LSAT inventory below is the verified count inherited from the merged source.
+The migrated LSAT application is live at [Law School Mastery](https://noumena000.github.io/Law-School-Mastery/) and passed local regression tests. See [migration](MIGRATION.md) for publication status. The LSAT inventory below is the verified count inherited from the merged source.
 
 | Workstream | Status | Current result |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ The migrated LSAT application is runnable and tested locally. See [migration](MI
 | Accessibility and mobile | Tested in Chromium | Automated audits, keyboard spot checks and layout checks at 375, 390, 430, 768 and 1366 pixels. Native iPhone Safari and screen-reader testing remain open. |
 | Portable formats | Implemented | Standalone HTML, plain-text glossary, generated PDF and EPUB 3. The textbook formats carry all 60 static mastery checks with answer rationales. |
 | Offline | Tested | Versioned course-scoped caching and reopening a previously visited chapter offline. Device installation behavior remains to be checked. |
-| Production | Pending release | Existing GitHub Pages course remains available. Development changes are staged for review on the dedicated branch. |
+| Production | Pages migration verified locally and on the public site | Existing GitHub Pages course remains available. Development changes are staged for review on the dedicated branch. |
 
 ## Track inventory
 
@@ -30,7 +30,7 @@ The migrated LSAT application is runnable and tested locally. See [migration](MI
 
 ## Next checkpoint
 
-Publish the extracted history and tested migration to independent Pages, verify the live project under its repository prefix, and add the approved non-redirect notice to the original course. Then develop the first JD-Next case-briefing lessons and laboratory using verified public opinions and original fictional exercises.
+Develop the first JD-Next case-briefing lessons and laboratory using verified public opinions and original fictional exercises. Continue building the outstanding LSAT question banks and full-length examinations.
 
 ## Outstanding LSAT work
 

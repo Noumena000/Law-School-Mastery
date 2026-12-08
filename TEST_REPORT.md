@@ -36,3 +36,8 @@ The earlier 93/100 performance and 100/100 accessibility measurements describe t
 - A same-origin fixture retained separate legacy and project service-worker registrations. Obsolete project cache cleanup and offline chapter access were tested alongside preserved old-course and unrelated caches.
 - The original public Pages site returned HTTP 200. The independent repository contains the tested course. Production deployment still requires enabling GitHub Pages. Earlier Lighthouse and axe numbers in this document describe the original course checkpoint and are not new measurements.
 - All 60 chapter fragments resolved individually in Chromium. The content and data trees matched the extracted source checkpoint byte for byte. The edition builder successfully generated HTML, EPUB, PDF and the glossary from the standalone repository. The complete browser suite also passed at the case-preserved `/Law-School-Mastery/` prefix.
+
+
+## Public GitHub Pages verification
+
+The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena000.github.io/Law-School-Mastery/). It returned HTTP 200. A live browser opened chapter 32 directly by fragment, displayed the chapter’s assessment, then navigated to Practice Examinations and loaded the full-length form control. The application module delivered by Pages matched the Git blob for the deployed migration. The earlier storage and offline tests were run locally on the uppercase project path. The original LSAT course returned HTTP 200 at its original URL.

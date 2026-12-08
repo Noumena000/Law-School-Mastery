@@ -3,7 +3,7 @@ import { $, $$, esc, link, load, download, paragraph, disclosure, list, letter }
 const title='LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation';
 const strip=element=>{
   const clone=element.cloneNode(true);
-  $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/law-school-mastery/#journal'});
+  $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/Law-School-Mastery/#journal'});
   clone.removeAttribute('hidden');
   $$('[data-assessment],button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump',clone).forEach(node=>node.remove());
   $$('.practice-feedback[hidden]',clone).forEach(node=>node.removeAttribute('hidden'));
