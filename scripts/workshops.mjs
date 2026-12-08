@@ -15,7 +15,7 @@ const printPage=()=>{document.body.classList.add('print-one');window.print();doc
 export async function writing(c, selectedId, jd=false) {
   const [scenarios,format]=await Promise.all(jd?[
     load('data/jd-next/chapters.json').then(chapters=>chapters.map(ch=>({id:'jd-writing-'+ch.id,title:ch.title,context:'Original legal analysis exercise. Apply the method from the related lesson.',perspectives:[ch.objective],task:ch.exercise.prompt,
-      model:[{text:ch.exercise.model,note:'The model distinguishes the governing issue, exhibits why the facts matter, and qualifies the result where applicable.'}]}))),
+      model:[{text:ch.exercise.model,note:ch.exercise.note??'The model distinguishes the governing issue, shows why the facts matter, and qualifies the result where applicable.'}]}))),
     load('data/jd-next/format.json')
   ]:[load('data/writing.json'),load('data/exam-formats.json')]);
   if(!c.current())return;

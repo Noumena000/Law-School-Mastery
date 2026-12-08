@@ -32,3 +32,9 @@ For each major concept, move through the stages below. A chapter can group close
 Evaluate academic accuracy, concept clarity, prior-knowledge assumptions, sequence, depth, examples, assessment feedback, and the ability to learn independently. Read the revised chapter in order and try each exercise without looking ahead. Identify any point where a beginner must guess what a term means or how a step was obtained. A readability metric can assist editing, but it cannot establish pedagogical quality.
 
 Record the chapter ID and review scope in [CONTENT_VALIDATION.md](CONTENT_VALIDATION.md). Keep screening, completed revision, internal review, learner testing, and independent subject-matter review distinct. Record remaining issues and preserve a chapter-specific continuation point. Use [the instructional review register](INSTRUCTIONAL_REVIEW.md) for track-wide coverage.
+
+## Use beyond the textbook
+
+Apply the same progression and feedback requirements to case studies, laboratories, flashcards, glossaries, study guides and instructional interface text. In legal education, work a simplified dispute before expecting an independent case brief. In reading practice, identify the precise evidence for an interpretation and compare a plausible alternative. In mathematics, justify each operation and make intermediate calculations visible. In writing, annotate the author's choices, provide incremental tasks and explain how to use the rubric.
+
+Use the [reusable pedagogical standard](docs/REUSABLE_PEDAGOGICAL_STANDARD.md) in new course repositories or in a shared course engine. This repository's standard and review register remain authoritative for Law School Mastery. For a released chapter, record its initial screen, deficiency and priority, revision, academic and assessment review, technical testing, and publication as separate facts.

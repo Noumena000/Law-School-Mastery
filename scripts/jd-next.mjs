@@ -25,6 +25,7 @@ const sourceLink=(title,url)=>'<a href="'+esc(url)+'">'+esc(title)+'</a>';
 const opinion=c=>sourceLink('Read the judicial opinion',c.source);
 const isCase=q=>q.kind.startsWith('case:');
 const keyed=(items,id)=>items.find(x=>x.id===id);
+const lessonIndex=ch=>ch.instruction?.sections.flatMap(section=>[section.title,...section.paragraphs])??[];
 
 async function overview(c) {
   const [chapters,cases,sources,format]=await Promise.all([jdChapters(),read('cases'),read('sources'),read('format')]);
@@ -42,7 +43,7 @@ async function overview(c) {
     const needle=query.value.trim().toLowerCase();
     const matches=(...words)=>words.join(' ').toLowerCase().includes(needle);
     if(needle){
-      index.innerHTML=list(chapters.filter(ch=>matches(ch.title,ch.objective,...ch.paragraphs)).map(ch=>chapterLink(ch.id,ch.title))
+      index.innerHTML=list(chapters.filter(ch=>matches(ch.title,ch.objective,...ch.paragraphs,...lessonIndex(ch))).map(ch=>chapterLink(ch.id,ch.title))
         .concat(cases.filter(item=>matches(item.title,item.cite,item.issue,item.rule)).map(item=>caseLink(item.id,item.title))));
       if(!$('li',index))index.textContent='No matching JD-Next lessons or cases.';
     }else{
@@ -59,7 +60,7 @@ async function overview(c) {
       '<h1>JD-Next Preparation</h1>'+scope+'<nav aria-label="Contents">'+list(chapters.map(x=>link(x.id,x.title)).concat(cases.map(x=>link(x.id,x.title))))+'</nav>'+
       chapters.map(ch=>'<article id="'+esc(ch.id)+'"><h2>'+esc(ch.title)+'</h2>'+lessonBody(ch)+references(ch,sources,cases,true)+
         staticQuestions(questions.filter(q=>q.chapter===ch.id&&q.kind==='mastery'))+'</article>').join('')+
-      cases.map(item=>'<article id="'+esc(item.id)+'"><h2>'+esc(item.title)+'</h2>'+caseHeader(item)+facts(item)+summary(item)+
+      cases.map(item=>'<article id="'+esc(item.id)+'"><h2>'+esc(item.title)+'</h2>'+caseHeader(item)+caseReading(item)+facts(item)+summary(item)+
         disclosure('Fictional variation',paragraph(item.variation.prompt)+paragraph(item.variation.model))+
         staticQuestions(questions.filter(q=>q.kind==='case:'+item.id.slice(8)))+'</article>').join('');
     download('Law-School-Mastery-JD-Next.html',html,'text/html');
@@ -78,8 +79,15 @@ function references(ch,sources,cases,offline=false) {
   }));
 }
 function lessonBody(ch) {
-  return '<h2>Learning objectives</h2>'+paragraph(ch.objective)+'<h2>Analysis and examples</h2>'+ch.paragraphs.map(paragraph).join('')+
-    '<h2>Guided exercise</h2>'+paragraph(ch.exercise.prompt)+disclosure('Review model analysis',paragraph(ch.exercise.model));
+  const instruction=ch.instruction;
+  const exposition=instruction
+    ? ch.paragraphs.map(paragraph).join('')+'<h3>Learning objectives</h3>'+paragraph(ch.objective)+
+      instruction.sections.map(section=>'<h3>'+esc(section.title)+'</h3>'+section.paragraphs.map(paragraph).join('')+
+        (section.check?paragraph(section.check.prompt)+disclosure('Read feedback',paragraph(section.check.feedback)):'')
+      ).join('')+'<h3>What to take into the next case</h3>'+paragraph(instruction.takeaway)
+    : '<h3>Learning objectives</h3>'+paragraph(ch.objective)+'<h3>Analysis and examples</h3>'+ch.paragraphs.map(paragraph).join('');
+  return exposition+'<h3>Independent practice</h3>'+paragraph(ch.exercise.prompt)+disclosure('Review model analysis',
+    paragraph(ch.exercise.model)+(ch.exercise.note?paragraph(ch.exercise.note):''));
 }
 async function lesson(c,id) {
   const [chapters,cases,sources,questions]=await Promise.all([jdChapters(),read('cases'),read('sources'),read('questions')]);
@@ -100,6 +108,8 @@ async function lesson(c,id) {
 }
 
 const caseHeader=item=>paragraph(item.cite+' · '+item.court+' · '+item.date)+'<p>'+opinion(item)+'</p>';
+const caseReading=item=>item.readingGuide?'<h3>Read the opinion with a question in mind</h3>'+paragraph(item.readingGuide.prompt)+
+  disclosure('Review the reading notes',paragraph(item.readingGuide.feedback)):'';
 const facts=item=>'<h3>Material facts in the teaching summary</h3>'+list(item.facts.map(esc));
 const summary=item=>summaryFields.map(([key,label])=>'<h3>'+esc(label)+'</h3>'+paragraph(item[key])).join('');
 async function casebook(c,id) {
@@ -108,7 +118,7 @@ async function casebook(c,id) {
   const item=keyed(cases,id);
   if(!item){c.body.innerHTML=scope+list(cases.map(row=>caseLink(row.id,row.title)+' · '+esc(row.cite)));return}
   c.body.innerHTML='<p>'+link('jd-case','All cases')+' · '+chapterLink(item.chapter,'Related lesson')+'</p>'+
-    '<h2>'+esc(item.title)+'</h2>'+caseHeader(item)+paragraph(item.context)+
+    '<h2>'+esc(item.title)+'</h2>'+caseHeader(item)+paragraph(item.context)+caseReading(item)+
     '<p>'+link('jd-brief/'+item.id,'Write your own case brief')+'</p>'+
     disclosure('Open the teaching summary',facts(item)+summary(item))+
     '<h3>Fictional variation</h3>'+paragraph(item.variation.prompt)+
@@ -129,7 +139,8 @@ async function brief(c,id) {
   const record=c.state.jdBriefs[id]||blankBrief();
   c.body.innerHTML='<p>'+caseLink(id,'Back to casebook')+' · '+chapterLink(item.chapter,'Related chapter')+'</p>'+
     '<h2>'+esc(item.title)+'</h2>'+caseHeader(item)+
-    '<p>Read the opinion first. Annotate the numbered teaching facts below and record paragraph or reporter-page references from the linked opinion.</p>'+
+    '<p>Start with the court and its final order. In your brief, distinguish the facts the court assumed from facts it found, then connect each fact that matters to the rule it affects. Open the model after drafting your own answer.</p>'+
+    '<p>'+chapterLink('jd-05','Learn how to write a FIRAC brief')+'</p><p>Use the numbered teaching facts to practice annotation. Record paragraph or reporter-page references alongside your notes.</p>'+
     '<details><summary>Annotate facts</summary><div class="detailbody">'+item.facts.map((fact,i)=>{
       const key='fact-'+(i+1);
       return '<section><h3>Teaching fact '+(i+1)+'</h3>'+paragraph(fact)+'<label><input data-fact="'+key+'" type="checkbox" '+(record.materialFacts.includes(key)?'checked':'')+'> Legally material for my issue</label>'+

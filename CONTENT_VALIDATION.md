@@ -1,5 +1,11 @@
 # Content validation
 
+## Foundational instructional increment
+
+The internal review covered LSAT Chapters 2–4 and JD-Next lessons 2–6. It checked the truth and validity distinction, interpretation and proof steps, the contrast between contrary and contradictory claims, quantifier denial, source attribution, case posture, and the scope of judicial decisions. Simplified disputes precede the opinion applications. Primary opinions checked include [Hawkins](https://opencasebook.org/casebooks/11593-contracts-2024/resources/1.1.1-hawkins-v-mcgee/), [Wood and Hamer](https://opencasebook.org/casebooks/477-contracts-casebook-digital-version/as-printable-html/1/), and [Lefkowitz](https://law.justia.com/cases/minnesota/supreme-court/1957/37-220.html). Logic checks use [forall x: Calgary](https://forallx.openlogicproject.org/html/) and [Logical Consequence](https://plato.stanford.edu/entries/logical-consequence/).
+
+Reviewed feedback for 13 existing assessments or practice items across both tracks, seven JD-Next flashcard examples, and four case reading tasks. See the [instructional review register](INSTRUCTIONAL_REVIEW.md) for itemized chapter scope. Teaching examples and rewritten feedback received internal review. The remaining bank and chapters, independent expert review and learner testing remain open.
+
 ## Instructional clarity review
 
 Chapter 1 was read and revised in teaching order for a beginner who can reason in ordinary language but has no background in logic. The internal review checked all eleven requested concepts, the role of qualified claims, charitable reconstruction, mistaken reversals of a requirement, and the difference between a proposed cause and evidence for that cause. Five formative checks, two independent practice tasks, an advanced reconstruction exercise, and expanded distractor feedback diagnose specific reasoning errors. The existing assessment and visual demonstration retain their identifiers. Scholarly links were checked against [forall x: Calgary](https://forallx.openlogicproject.org/html/Ch1.html) and the [Internet Encyclopedia of Philosophy](https://iep.utm.edu/argument/).

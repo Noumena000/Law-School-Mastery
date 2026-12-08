@@ -4,14 +4,14 @@
     "chapter": "jd-02",
     "prompt": "Defeasible inference",
     "answer": "A reasoned conclusion that additional information can defeat without contradiction.",
-    "example": "The inference from apparent assent changes if both parties knew the exchange was staged."
+    "example": "A shop appears closed because its lights are dark. Learning that its lights failed weakens that reason, even though the observation that they are dark is still true."
   },
   {
     "id": "jd-card-002",
     "chapter": "jd-02",
     "prompt": "Deductive validity",
     "answer": "No possible interpretation makes the premises true and conclusion false.",
-    "example": "If all accepted timely offers form bargains under specified conditions and the conditions hold, the stated consequence follows."
+    "example": "Suppose the policy waives every documented fee and the fee under review is documented. The waiver follows if both claims are true. To call the argument sound you would also need to check the actual policy and documentation."
   },
   {
     "id": "jd-card-003",
@@ -32,7 +32,7 @@
     "chapter": "jd-03",
     "prompt": "Majority opinion",
     "answer": "The opinion carrying the agreement necessary to speak for the court on the proposition.",
-    "example": "A dissent can identify weaknesses without stating the court’s governing rationale."
+    "example": "If five of nine judges adopt the account of what the statute means in Part I, that can be majority reasoning even when the judges split differently about Part II. Check which judges join each part."
   },
   {
     "id": "jd-card-006",
@@ -46,28 +46,28 @@
     "chapter": "jd-04",
     "prompt": "Procedural posture",
     "answer": "The path to and question before the deciding tribunal.",
-    "example": "An appeal from pleading dismissal differs from review of a completed trial."
+    "example": "“The buyer appeals after a jury verdict and challenges only the damages instruction.” This names who challenges the judgment, the earlier decision, and the question now open."
   },
   {
     "id": "jd-card-008",
     "chapter": "jd-04",
     "prompt": "Material fact",
     "answer": "A fact that bears on an element, defense, remedy or decision under review.",
-    "example": "The timing of withdrawal matters to whether an offer had already been accepted."
+    "example": "The return date matters to a fourteen-day refund rule. The jacket the customer wore usually does not matter, unless it helps identify who returned the item."
   },
   {
     "id": "jd-card-009",
     "chapter": "jd-04",
     "prompt": "Pleading assumption",
     "answer": "An allegation taken as true for a legal sufficiency inquiry.",
-    "example": "An assumed signature need not be a fact proved at trial."
+    "example": "A complaint alleges a signed agreement. A court may assume the signature for purposes of testing the complaint, and the other side may still contest it at trial."
   },
   {
     "id": "jd-card-010",
     "chapter": "jd-04",
     "prompt": "Remand",
     "answer": "A return to a lower tribunal for proceedings consistent with the reviewing decision.",
-    "example": "A corrected damages instruction may require a new trial."
+    "example": "An appellate court reverses a dismissal and remands for further proceedings. The lawsuit returns to the lower court, but the order does not establish that the claimant will win."
   },
   {
     "id": "jd-card-011",

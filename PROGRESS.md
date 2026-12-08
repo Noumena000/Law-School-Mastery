@@ -1,5 +1,11 @@
 # Law School Mastery progress
 
+## Foundational instructional increment
+
+Nine of the 80 published chapters now have substantive revisions and internal instructional review, including the previously revised Chapter 1. The remaining 71 retain their initial screening. The latest increment revises LSAT Chapters 2–4 and JD-Next lessons 2–6 and reviews the associated practice, case-reading and writing material. The [instructional review register](INSTRUCTIONAL_REVIEW.md) tracks scope by chapter.
+
+Next checkpoint: LSAT 5–8 on translation, connectives, conditions and inference rules and JD-Next 7–8 on precedent and analogy. Continue to the remaining logic foundations, reading and writing materials, then address the rest of each assessment collection.
+
 ## Instructional clarity
 
 - Revised and internally reviewed LSAT Chapter 1 as a self-contained first lesson.

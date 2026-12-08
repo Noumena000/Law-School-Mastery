@@ -31,9 +31,9 @@
       "The moral worth of the prior rule necessarily changed."
     ],
     "explanations": [
-      "A statutory exception modifies the legal rule set used to reach the conclusion.",
-      "Validity is a relation between premises and a conclusion; it has not changed.",
-      "A legal amendment does not itself prove a moral change."
+      "A case is decided under the legal rule in force, including its exceptions. The new exception changes the rule the decision-maker applies. Test its condition against the facts before taking over a result reached under an earlier rule.",
+      "A valid inference guarantees its conclusion given the premises. Changing the rule changes a premise used in the application. The old pattern can still work on the old premises, even when a later court must use different ones.",
+      "The amendment shows a change in law. The legislature could have acted for reasons of fairness, administration or compromise. Its decision does not establish either rule’s moral merits by itself."
     ],
     "answer": 0
   },
@@ -50,9 +50,9 @@
       "As an argument the majority rejected."
     ],
     "explanations": [
-      "Attribution matters even when the passage appears in the opinion.",
-      "A rejected proposition was not adopted by the court.",
-      "The attribution and explicit rejection identify its role in the opinion."
+      "Judges often recount a party’s proposed rule before evaluating it. A sentence can appear in an opinion without being the court’s rule. Check attribution and read the court’s response before putting it in the rule section.",
+      "Dicta are remarks the court makes without needing them to decide the dispute. A view the court quotes and rejects has not become its own dictum. The words “counsel argues” and the express rejection fix the source and treatment.",
+      "A brief can record this in the analysis as a rejected argument. Pair it with the reason for rejecting it when the opinion states one. That makes the important disagreement clear without giving counsel’s proposal the authority of a holding."
     ],
     "answer": 2
   },
@@ -69,9 +69,9 @@
       "The allegation is immaterial in every case."
     ],
     "explanations": [
-      "The posture determines how the court treats the assertion.",
-      "Assumed allegations are not factual findings after evidence.",
-      "If assent depends on it, a signature may matter substantively."
+      "An assumption on a sufficiency motion lets a court ask what legal result could follow if the assertion is true. It leaves proof open. Preserve the phrase “for purposes of this motion” when recording the signature.",
+      "Being asked to accept an allegation temporarily does not establish authentication or proof. This option confuses a legal test on stated facts with a final resolution of a disputed fact.",
+      "An assertion can be material to whether the pleaded facts support a contract, even though it has not been proved. Materiality and evidential certainty are different questions. Identify the issue first."
     ],
     "answer": 0
   },
@@ -88,9 +88,9 @@
       "The reviewing court reversed."
     ],
     "explanations": [
-      "It identifies the disputed element, relevant fact and consequence.",
-      "It lacks the concrete question the court decided.",
-      "This reports disposition instead of stating the question decided."
+      "The sentence poses a legal question and identifies the fact that matters, the abstention requested in exchange for payment. A reader can now see what the analysis must address.",
+      "This may be a worthwhile philosophical question, but a case brief needs a question about a legal consequence in this dispute. Add a doctrine and the facts that matter to its application.",
+      "This reports what the court did to the earlier decision. It belongs in disposition. Convert it into an issue only by naming the legal question the reviewing court answered."
     ],
     "answer": 0
   },
@@ -107,9 +107,9 @@
       "First arrival cures any ambiguity of product or price."
     ],
     "explanations": [
-      "The statement retains the material limits.",
-      "The generalization drops the definiteness and commitment conditions.",
-      "Arrival alone does not supply missing terms or manifestation."
+      "The answer preserves the facts that made commitment and acceptance sufficiently clear in the stated case. It leaves advertisements that invite negotiation or omit key terms for separate analysis.",
+      "Many ads invite inquiries or leave terms open. The tempting generalization retains the subject matter but discards the qualifying facts. Test it against a “price to be confirmed” notice.",
+      "Arriving first may match the method specified for accepting an offer. It cannot by itself supply missing price or product terms. Check formation and acceptance in that order."
     ],
     "answer": 0
   },
@@ -677,9 +677,9 @@
       "The plaintiff won a specific damages sum."
     ],
     "explanations": [
-      "Procedural sufficiency is different from proof.",
-      "Reversal of dismissal and remand describes procedure, not a final award.",
-      "No amount or entitlement was stated."
+      "A court can set aside a dismissal after taking allegations as given for a limited legal inquiry. The order alone does not resolve the truth of those allegations. Keep the task before the court and the status of facts separate.",
+      "Reversal removes the challenged dismissal and remand sends the case back. The lower court will proceed subject to the appellate ruling. These words tell you what happened to the case, independently of who will eventually prevail.",
+      "A damages award would require a separate statement about the amount and relief granted. Reversing a dismissal gives the claimant another opportunity to proceed, but the quoted order does not award money."
     ],
     "answer": 1
   },

@@ -220,9 +220,20 @@ try:
         expect(jd.get_by_role("heading", name="Week 8 · Precontractual reliance and synthesis")).to_be_visible()
         jd.get_by_label("Search JD-Next lessons and cases").fill("Duff-Gordon")
         expect(jd.get_by_role("link",name="Wood v. Lucy, Lady Duff-Gordon")).to_be_visible()
+        jd.get_by_label("Search JD-Next lessons and cases").fill("headnote")
+        expect(jd.get_by_role("link",name="Reading Judicial Opinions")).to_be_visible()
+        for number in range(2, 7):
+            lesson = goto(f"jd-lesson/jd-{number:02}")
+            expect(lesson.get_by_role("heading",name="What to take into the next case")).to_be_visible()
+            model = lesson.get_by_text("Read feedback",exact=True).first
+            model.focus()
+            page.keyboard.press("Enter")
+            expect(model.locator("..")).to_have_attribute("open", "")
         expect(goto("jd-lesson/jd-14").get_by_role("heading",name="Promissory Estoppel",exact=True)).to_be_visible()
         case = goto("jd-case/jd-case-hawkins")
         expect(case.get_by_role("link",name="Read the judicial opinion")).to_be_visible()
+        case.get_by_text("Review the reading notes",exact=True).click()
+        expect(case.get_by_text("The negligence count was nonsuited without exception.",exact=False).first).to_be_visible()
         case.get_by_role("link",name="Write your own case brief").click()
         brief=page.locator("#jd-brief")
         expect(brief.locator("#jd-brief-model")).to_be_hidden()
@@ -279,6 +290,7 @@ try:
         exported=pathlib.Path(receipt.value.path()).read_text()
         assert exported.count('<article id=') == 31
         assert 'Court of Exchequer' in exported
+        assert 'headnote' in exported and 'Review the reading notes' in exported
         print("JD-Next briefing, annotation, writing, independent exam and textbook export checks passed.", flush=True)
 
         for chapter in range(1, 61):
@@ -290,6 +302,17 @@ try:
         for section in range(1, 11):
             page.goto(url + f"#ch1-s{section}")
             expect(page.locator(f"#ch1-s{section}")).to_be_visible()
+        for number in (2, 3, 4):
+            chapter = goto(f"ch{number}")
+            expect(chapter.get_by_role("heading",name="What you’ll learn")).to_be_visible()
+            expect(chapter.locator(".demo select, .demo input").first).to_be_visible()
+            modal = chapter.get_by_text("Check:",exact=False).first
+            modal.focus()
+            page.keyboard.press("Enter")
+            expect(modal.locator("..")).to_have_attribute("open", "")
+            for section in range(1, 11):
+                page.goto(url + f"#ch{number}-s{section}")
+                expect(page.locator(f"#ch{number}-s{section}")).to_be_visible()
         chapter_one = goto("ch1")
         expect(chapter_one.get_by_role("heading", name="What you’ll learn")).to_be_visible()
         checks = chapter_one.locator("details").filter(has=page.locator("summary", has_text="Check your understanding"))

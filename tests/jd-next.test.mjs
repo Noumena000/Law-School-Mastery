@@ -14,7 +14,17 @@ test('JD-Next curriculum covers eight weeks with traceable authorities and maste
     assert.match(ch.id,/^jd-\d{2}$/);
     assert(!ids.has(ch.id));
     ids.add(ch.id);
-    assert(ch.paragraphs.length>=4&&ch.paragraphs.join(' ').split(/\s+/).length>=130,ch.id);
+    if(ch.instruction){
+      assert(ch.paragraphs.length>=2&&ch.instruction.takeaway&&ch.exercise.note,ch.id);
+      assert(ch.instruction.sections.length>=4,ch.id);
+      assert(ch.instruction.sections.filter(section=>section.check).length>=3,ch.id);
+      for(const section of ch.instruction.sections){
+        assert(section.title&&section.paragraphs.length>0,ch.id);
+        if(section.check)assert(section.check.prompt&&section.check.feedback,ch.id);
+      }
+    } else {
+      assert(ch.paragraphs.length>=4&&ch.paragraphs.join(' ').split(/\s+/).length>=130,ch.id);
+    }
     assert(ch.objective&&ch.exercise.prompt&&ch.exercise.model,ch.id);
     assert(ch.references.every(ref=>sources[ref]||cases.some(item=>item.id==='jd-case-'+ref)),ch.id);
     assert.equal(questions.filter(q=>q.chapter===ch.id&&q.kind==='mastery').length,1,ch.id);
