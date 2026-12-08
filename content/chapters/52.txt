@@ -1,0 +1,15 @@
+52 | Understanding Question Stems and Task Requirements | 20,21 | lsat,argument
+## The requested operation
+A stem defines the task. Inference asks what follows or receives support. Strengthening adds information and asks how it changes warrant. A flaw stem requests a description of the inferential defect. An evaluation stem asks what information would discriminate between support and weakness.
+## Objectives and prerequisites
+Classify the required operation before reading options. Separate a question about the passage from a hypothetical addition to it. Review chapters 20–29.
+## Worked example
+“Membership rose after fees fell, so the reduction caused the rise.” For a flaw question, a plausible answer identifies failure to consider concurrent causes. For a strengthen question, independent variation of fee levels under comparable conditions could matter. For an evaluate question, ask whether a new program began simultaneously. A good answer in one case can be the wrong kind of answer for another.
+## Guided practice
+Which operation is called for by “Which fact, if true, most helps explain the result?”
+:: Add a fact provisionally and assess whether it makes the two observations jointly intelligible. Do not choose merely because a fact is already stated.
+## Independent mastery check
+Compare “Which must be true?” and “Which is an assumption required by the argument?”
+:: The first seeks a consequence of the supplied information. The second seeks a dependency of the proposed reasoning. A consequence can be irrelevant to whether the author's route works.
+## Summary and terms
+Read the stem as a specification of admissible operations. Test each option under that operation.

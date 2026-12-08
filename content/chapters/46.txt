@@ -1,0 +1,15 @@
+46 | Developing and Defending a Thesis | 33,45 | argument,writing
+## Specify the decision
+A thesis should answer the actual question at the smallest level of generality that covers the relevant cases. Conditional positions are legitimate when the conditions do work. State practical thresholds, priorities or exceptions explicitly enough that a reader could identify a case in which your proposal changes.
+## Objectives and prerequisites
+Convert a topic into a disputable thesis, identify its burden, and make limitations operational. Review chapter 33.
+## Worked example
+“Public access matters” supplies a value. “Publish transit reliability data by route, withhold trip-level identifiers, and require an audit channel for complaints” makes a policy choice. It now owes an argument that route aggregates have oversight value and that the audit channel addresses relevant blind spots. If identifiers are necessary to verify a class of complaints, the thesis needs an exception or alternative verifier.
+## Guided practice
+Revise “Universities should promote civic engagement” for a prompt about mandatory service.
+:: “Require a civic project, provided students can choose research, service, or advocacy and receive credit for existing commitments.” This stakes out how to require civic work while handling burdens.
+## Independent mastery check
+What test would reveal whether the limitation “when feasible” is doing real work?
+:: Describe criteria that determine feasibility and a concrete case falling outside them. An exception that applies whenever defense is inconvenient makes the thesis hard to assess.
+## Summary and terms
+A burden of defense consists of what must be shown for a thesis to earn acceptance. A qualification narrows its scope in an identifiable way.

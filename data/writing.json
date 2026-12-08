@@ -1,0 +1,254 @@
+[
+  {
+    "id": "transit-data",
+    "title": "Public transit reliability data",
+    "context": "A transit agency is deciding what real-time reliability records to publish. Route-level aggregates allow comparison but may conceal recurring cancellations at particular stops. Trip-level records can expose travel patterns on low-volume routes.",
+    "perspectives": [
+      "Publish route-level data by default and create a secure audit channel for individual complaints.",
+      "Release de-identified stop-level data with suppression rules to make service disparities visible.",
+      "Collect fewer granular records to reduce reidentification risk, accepting narrower public oversight."
+    ],
+    "task": "Defend a publication policy and explain how it handles both meaningful accountability and privacy.",
+    "model": [
+      {
+        "text": "The agency should publish route and time-band reliability by default, and allow a designated auditor to inspect trip-level records under a narrow authorization. The public should be able to identify chronic service problems. The audit channel would preserve access to the evidence needed to resolve a specific complaint while reducing routine exposure of travel patterns.",
+        "note": "Frames the decision, distinguishes two audiences and states a qualified thesis."
+      },
+      {
+        "text": "Overview statistics can identify persistently underserved routes, which makes them valuable even though they do not tell the entire story. Splitting the measures by time band allows evening riders' experiences to appear separately from commute-hour performance. The reports should define a cancellation and disclose the share of trips whose status is unknown. A figure that omits unknown trips without explanation invites misplaced confidence.",
+        "note": "Defends accountability with an operational design, and shows where a measurement could mislead."
+      },
+      {
+        "text": "An advocate of stop-level disclosure can reasonably object that route measures hide stops that are repeatedly bypassed. The proposal should therefore include public stop-level summaries when sample size is large enough, and a confidential audit trigger for recurrent complaints at low-volume stops. To keep auditing credible, the agency should publish the number of investigations, the dispositions, and a response deadline.",
+        "note": "Concedes missing resolution, adds a conditional remedy and explains how the auditor remains accountable."
+      },
+      {
+        "text": "A policy that collects substantially less data would reduce misuse risk further, but it could destroy the evidence needed for particular investigations. Limited retention and logged access address many of those risks while keeping the possibility of review. If an audit shows that timing and location together still permit identification in a published band, the agency should widen the band even if that reduces precision.",
+        "note": "Engages a rival and specifies the circumstance that would warrant changing the proposed rule."
+      }
+    ]
+  },
+  {
+    "id": "oral-history",
+    "title": "Public memory and oral histories",
+    "context": "A city archive has recordings in which longtime residents make accusations about identifiable neighbors. Some speakers are deceased and others consented to educational use before online publication was common.",
+    "perspectives": [
+      "Publish the full interviews as an archive of historical testimony.",
+      "Publish edited versions with explicit annotations and preserve complete originals for supervised research.",
+      "Delay public release of disputed segments until a review panel makes findings about risk and historical value."
+    ],
+    "task": "Decide what should be available, to whom, and on what terms. Address a serious concern about suppressing testimony or exposing third parties."
+  },
+  {
+    "id": "civic-project",
+    "title": "Civic learning requirement",
+    "context": "A commuter college proposes requiring a civic engagement project. Students have uneven work and caregiving schedules. Local organizations report that short-term volunteers often create supervisory work.",
+    "perspectives": [
+      "Require supervised, semester-long community placements.",
+      "Offer a portfolio of service, policy research, and community design projects.",
+      "Keep civic work elective and fund deeper partnerships for volunteers."
+    ],
+    "task": "Argue for a requirement or alternative, and address who bears the costs of your design."
+  },
+  {
+    "id": "open-court",
+    "title": "Publishing disciplinary decisions",
+    "context": "An agency plans to publish final disciplinary findings. Some findings are reversed on appeal. Publishing decisions promptly can help employees understand precedent.",
+    "perspectives": [
+      "Publish final findings immediately and attach a visible appeal status.",
+      "Delay identifying publication until appeals end, issuing anonymized summaries in the interim.",
+      "Publish only decisions that establish broadly applicable guidance, regardless of appeal outcome."
+    ],
+    "task": "Propose a publication rule and explain which interests are protected at each stage."
+  },
+  {
+    "id": "school-bus",
+    "title": "School transportation allocation",
+    "context": "A district can improve scheduling or add a small number of flexible routes but cannot fund both at scale. Fixed schedules support predictable plans, while some students face unusually long walks.",
+    "perspectives": [
+      "Improve reliability on all existing routes.",
+      "Use targeted flexible routes for students with exceptional access barriers.",
+      "Define a baseline travel standard and allocate remaining resources after compliance is measured."
+    ],
+    "task": "Defend an allocation rule, with a method for evaluating competing transportation needs."
+  },
+  {
+    "id": "maker-space",
+    "title": "Access to public fabrication equipment",
+    "context": "A public library offers equipment that requires safety training and staff supervision. Demand has grown and some experienced groups reserve long blocks.",
+    "perspectives": [
+      "Allocate equipment slots through a rolling lottery.",
+      "Guarantee introductory slots and allow longer reservations after basic demand is met.",
+      "Prioritize sustained projects with outcomes that benefit the public."
+    ],
+    "task": "Recommend a reservation rule and explain how access and responsible operation should be balanced."
+  },
+  {
+    "id": "wetland",
+    "title": "Priorities for wetland restoration",
+    "context": "A region has funds to restore either several small degraded wetlands or one large site. The small sites connect habitats but vary in their likelihood of recovery. The large site protects downstream infrastructure.",
+    "perspectives": [
+      "Prioritize sites with the largest measurable flood-control benefits.",
+      "Prioritize a network with habitat connectivity and recruit partners for follow-up maintenance.",
+      "Fund early monitoring and stage investment according to results."
+    ],
+    "task": "Argue for a restoration strategy, explaining how the decision should respond to uncertain ecological outcomes."
+  },
+  {
+    "id": "museum",
+    "title": "Returning contested objects",
+    "context": "A museum holds objects acquired through transactions documented unevenly. A claimant group wants access to ceremonial objects. The museum worries about losing the ability to present the collection as a whole.",
+    "perspectives": [
+      "Return objects with strong evidence of a valid claim and improve provenance research.",
+      "Use long-term shared stewardship and joint control over display.",
+      "Keep objects in public collections when documents establish lawful purchase, while expanding community interpretation."
+    ],
+    "task": "Defend a decision process that explains what evidence matters and how to handle unresolved provenance."
+  },
+  {
+    "id": "water",
+    "title": "Drought pricing",
+    "context": "A utility must reduce consumption while keeping essential household use affordable. Large buildings and low-income households differ in their ability to replace old fixtures.",
+    "perspectives": [
+      "Use a steep increasing-block tariff after a protected essential-use allowance.",
+      "Fund targeted efficiency upgrades and adopt gradual rate adjustments.",
+      "Impose temporary usage restrictions for selected nonessential activities."
+    ],
+    "task": "Recommend a policy and address how it distributes costs and incentives."
+  },
+  {
+    "id": "district-map",
+    "title": "Local history curriculum",
+    "context": "A school has two weeks for local history. Some teachers favor a shared chronology. Others want students to investigate conflicting oral histories and maps.",
+    "perspectives": [
+      "Teach a common sequence first and reserve final lessons for source comparison.",
+      "Organize the unit around inquiry into one contested event.",
+      "Allow schools to choose their own materials within shared historical reasoning standards."
+    ],
+    "task": "Defend a curriculum structure and address a tradeoff among knowledge, interpretation, and common assessment."
+  },
+  {
+    "id": "work-shift",
+    "title": "Flexible shift scheduling",
+    "context": "A hospital must schedule support staff across busy and quiet periods. Workers want predictability. Unplanned absences leave some departments short.",
+    "perspectives": [
+      "Publish fixed schedules and use paid standby staffing.",
+      "Allow voluntary shift trading under minimum staffing rules.",
+      "Combine fixed core shifts with a rotating set of premium flexible shifts."
+    ],
+    "task": "Defend a design and explain which risks and benefits should fall on workers or the institution."
+  },
+  {
+    "id": "library-fines",
+    "title": "Library late-return policy",
+    "context": "A library observes that small fees can block borrowing for frequent users, while some high-demand materials are returned late.",
+    "perspectives": [
+      "Remove monetary fines and use temporary borrowing restrictions for persistent nonreturn.",
+      "Keep modest fines on limited high-demand items and offer hardship waivers.",
+      "Use reminders and replacement liability while tracking access and return rates."
+    ],
+    "task": "Recommend a return policy that accounts for access and availability. Explain how you would know whether it succeeded.",
+    "model": [
+      {
+        "text": "The library should remove routine late fees and retain graduated limits for patrons who repeatedly keep scarce items beyond their due dates. The goal is to make books available to others while avoiding a rule that blocks low-income patrons from ordinary borrowing.",
+        "note": "States a policy and two criteria for assessing it."
+      },
+      {
+        "text": "A fee changes behavior only if patrons receive reminders and can arrange a return. For borrowers facing work or care obligations, a debt may accumulate without making an earlier return feasible. Reliable notices and convenient drop-off points address obstacles more directly. A temporary restriction on additional high-demand loans can target ongoing depletion of the collection.",
+        "note": "Connects proposed means to plausible mechanisms. The claims about barriers are conditional."
+      },
+      {
+        "text": "Supporters of modest fees can argue that the threat of a consequence makes scarce books available sooner. The library should take that prediction seriously by comparing overdue periods and demand before and after the change. It should also measure accounts blocked and use of hardship options. If delays persist at particular branches, invest first in returns access and adjust restrictions for heavily requested titles.",
+        "note": "Presents the main objection and states measurable criteria for revising the policy."
+      }
+    ]
+  },
+  {
+    "id": "scientific-replication",
+    "title": "Replication and grant funding",
+    "context": "A science agency wants to improve the reliability of small exploratory studies. Funding devoted to replication competes with exploratory work.",
+    "perspectives": [
+      "Reserve an explicit share of funding for independent replication.",
+      "Fund fewer new studies but require preregistered confirmatory stages for strong claims.",
+      "Leave exploratory methods flexible and invest in public reporting of negative results."
+    ],
+    "task": "Defend a funding portfolio and make clear which kinds of uncertainty it addresses."
+  },
+  {
+    "id": "crosswalk",
+    "title": "Evaluating pedestrian crossings",
+    "context": "A town can install several basic crossings or one advanced crossing with sensors. Walking routes and injuries are unevenly distributed. Injury records omit near misses.",
+    "perspectives": [
+      "Use recorded collision severity as the primary funding criterion.",
+      "Combine injury data with resident observations and active travel patterns.",
+      "Fund a small trial before committing to a permanent design."
+    ],
+    "task": "Choose an investment rule and explain how incomplete evidence affects the decision."
+  },
+  {
+    "id": "digital-exhibits",
+    "title": "Interactive museum labels",
+    "context": "A museum can replace some physical exhibit labels with accessible digital layers. Digital labels support multilingual content but some visitors lack devices or prefer short visible context.",
+    "perspectives": [
+      "Retain concise physical labels and add digital layers.",
+      "Provide loan devices and prioritize rich interactive interpretation.",
+      "Invest in multilingual physical exhibits and use digital labels only where updating is necessary."
+    ],
+    "task": "Defend a labeling design with an account of access, maintenance and interpretive depth."
+  },
+  {
+    "id": "public-comments",
+    "title": "Moderating public comments",
+    "context": "A local zoning body moved consultation online. The comment tool increased participation but repeated submissions crowded out some perspectives. Participants disagree about identification requirements.",
+    "perspectives": [
+      "Require identity verification for all commenters.",
+      "Keep pseudonyms but group duplicate submissions and disclose grouping rules.",
+      "Accept public comments through several channels and give written reasons for moderation decisions."
+    ],
+    "task": "Defend a moderation policy and address what should count as genuine participation."
+  },
+  {
+    "id": "ai-feedback",
+    "title": "Automated feedback in writing courses",
+    "context": "An educational department considers software that gives formative writing comments. Students vary in comfort with external data sharing. Instructors already use peer review but turnaround is slow.",
+    "perspectives": [
+      "Offer optional local automated feedback alongside peer review.",
+      "Adopt an institutionally governed feedback tool after testing and disclosure.",
+      "Invest the same resources in instructor-developed exemplars and more peer feedback time."
+    ],
+    "task": "Defend an adoption or nonadoption decision. Address evidence of educational benefit and meaningful consent."
+  },
+  {
+    "id": "cold-storage",
+    "title": "Cold-storage backup power",
+    "context": "A regional food cooperative can share one mobile backup generator or fund permanent storage at selected centers. Outages differ in frequency and travel sometimes becomes impossible.",
+    "perspectives": [
+      "Deploy a shared generator according to the size of the expected loss.",
+      "Install fixed backups at sites whose outages pose the greatest risk to basic food access.",
+      "Create rotating contingency agreements and spread smaller investments widely."
+    ],
+    "task": "Argue for a backup strategy and explain how it should account for rare severe outages."
+  },
+  {
+    "id": "reuse",
+    "title": "Repair and replacement procurement",
+    "context": "A public office is revising its equipment rules. Repair can extend useful life, but downtime sometimes disrupts service. Replacement offers warranties but can increase costs and waste.",
+    "perspectives": [
+      "Require repair when it passes a total-cost test including downtime.",
+      "Require replacement after a defined service-risk threshold.",
+      "Let each office choose under shared reporting and environmental criteria."
+    ],
+    "task": "Defend a procurement rule and describe how exceptions ought to be evaluated."
+  },
+  {
+    "id": "translation",
+    "title": "Translating a public information campaign",
+    "context": "A regional agency must translate an urgent public notice into several languages. Literal translations preserve terminology but can obscure meaning. Community review takes time.",
+    "perspectives": [
+      "Use vetted literal translations for all high-priority terms.",
+      "Adapt examples and idioms through rapid community review.",
+      "Issue a plain-language core message immediately and update local versions as feedback arrives."
+    ],
+    "task": "Defend a translation strategy that addresses urgency, accuracy, and accountability for revisions."
+  }
+]

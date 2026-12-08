@@ -1,0 +1,331 @@
+[
+  {
+    "id": "card-001",
+    "chapter": "ch1",
+    "prompt": "Argument",
+    "answer": "A set of claims in which premises are offered in support of a conclusion.",
+    "example": "A rule and an observed violation can support a recommendation for correction."
+  },
+  {
+    "id": "card-002",
+    "chapter": "ch2",
+    "prompt": "Deductive validity",
+    "answer": "No model makes all premises true and the conclusion false.",
+    "example": "P → Q and P entail Q even when the premises are untrue in the actual world."
+  },
+  {
+    "id": "card-003",
+    "chapter": "ch2",
+    "prompt": "Soundness",
+    "answer": "Deductive validity combined with truth of all premises.",
+    "example": "A valid inference about every member of a class is unsound if its universal premise is false."
+  },
+  {
+    "id": "card-004",
+    "chapter": "ch3",
+    "prompt": "Semantic entailment",
+    "answer": "Γ ⊨ C when every model of Γ is a model of C.",
+    "example": "P ∧ Q ⊨ P."
+  },
+  {
+    "id": "card-005",
+    "chapter": "ch4",
+    "prompt": "Contradictories",
+    "answer": "Claims that cannot both be true and cannot both be false.",
+    "example": "In classical logic, P and ¬P are contradictories."
+  },
+  {
+    "id": "card-006",
+    "chapter": "ch6",
+    "prompt": "Inclusive disjunction",
+    "answer": "P ∨ Q is true when at least one disjunct is true.",
+    "example": "Filing either required form succeeds if the rule also permits both."
+  },
+  {
+    "id": "card-007",
+    "chapter": "ch7",
+    "prompt": "Sufficient condition",
+    "answer": "A condition whose obtaining guarantees the specified result under the rule.",
+    "example": "A documented conflict can be sufficient to trigger review."
+  },
+  {
+    "id": "card-008",
+    "chapter": "ch7",
+    "prompt": "Necessary condition",
+    "answer": "A condition the specified result cannot occur without.",
+    "example": "A quorum may be required for valid approval without guaranteeing approval."
+  },
+  {
+    "id": "card-009",
+    "chapter": "ch8",
+    "prompt": "Modus ponens",
+    "answer": "From P → Q and P infer Q.",
+    "example": "A signed receipt is required after delivery under a stipulated rule. Delivery occurred, so a receipt is required."
+  },
+  {
+    "id": "card-010",
+    "chapter": "ch8",
+    "prompt": "Modus tollens",
+    "answer": "From P → Q and ¬Q infer ¬P.",
+    "example": "If eligible then registered; not registered; therefore not eligible under the rule."
+  },
+  {
+    "id": "card-011",
+    "chapter": "ch9",
+    "prompt": "Contraposition",
+    "answer": "P → Q is equivalent in classical logic to ¬Q → ¬P.",
+    "example": "All admitted visitors have badges. A visitor with no badge was not admitted."
+  },
+  {
+    "id": "card-012",
+    "chapter": "ch9",
+    "prompt": "De Morgan equivalence",
+    "answer": "¬(P ∧ Q) is equivalent to ¬P ∨ ¬Q.",
+    "example": "Lacking both jointly means at least one is absent."
+  },
+  {
+    "id": "card-013",
+    "chapter": "ch10",
+    "prompt": "Universal negation",
+    "answer": "¬∀x F(x) is equivalent to ∃x ¬F(x).",
+    "example": "Not every account was confirmed entails that at least one was unconfirmed."
+  },
+  {
+    "id": "card-014",
+    "chapter": "ch11",
+    "prompt": "Existential import",
+    "answer": "Whether a statement commits to at least one entity of a given kind.",
+    "example": "In modern first-order logic, “All unicorns have horns” gives no unicorn witness."
+  },
+  {
+    "id": "card-015",
+    "chapter": "ch12",
+    "prompt": "Countermodel",
+    "answer": "An interpretation under which all premises are true and the conclusion false.",
+    "example": "P false and Q true refutes P → Q, Q ⊨ P."
+  },
+  {
+    "id": "card-016",
+    "chapter": "ch13",
+    "prompt": "Affirming the consequent",
+    "answer": "Inferring P from P → Q and Q.",
+    "example": "A stamped parcel may be valid, but another procedure could also make it valid."
+  },
+  {
+    "id": "card-017",
+    "chapter": "ch14",
+    "prompt": "Equivocation",
+    "answer": "Changing the meaning of a key expression across steps of an argument.",
+    "example": "Opening a digital file and a legally open record use different senses of open."
+  },
+  {
+    "id": "card-018",
+    "chapter": "ch15",
+    "prompt": "Inductive strength",
+    "answer": "The degree to which premises make a conclusion probable or well supported.",
+    "example": "A large representative sample strengthens a generalization compared with a convenience sample."
+  },
+  {
+    "id": "card-019",
+    "chapter": "ch16",
+    "prompt": "Confounder",
+    "answer": "A factor related to exposure and outcome that can distort a causal comparison.",
+    "example": "Preexisting interest may increase both training attendance and rates of application for promotion."
+  },
+  {
+    "id": "card-020",
+    "chapter": "ch17",
+    "prompt": "Base rate",
+    "answer": "Prior prevalence of a property in the relevant population.",
+    "example": "A rare condition can yield many false positives among positive results even with a useful test."
+  },
+  {
+    "id": "card-021",
+    "chapter": "ch18",
+    "prompt": "Material analogy",
+    "answer": "A comparison in which the shared feature matters to the proposed rationale.",
+    "example": "Exposure to the same wavelength helps justify transferring a lighting policy across habitats."
+  },
+  {
+    "id": "card-022",
+    "chapter": "ch19",
+    "prompt": "Abduction",
+    "answer": "Inference to an explanatory hypothesis from the evidence, typically in comparison with rivals.",
+    "example": "Comparing predictions of a flood and a leaking duct can distinguish explanations of a mineral coating."
+  },
+  {
+    "id": "card-023",
+    "chapter": "ch21",
+    "prompt": "Must be true",
+    "answer": "An inference task requiring a consequence of the given facts.",
+    "example": "If every grant requires a record, one without a record cannot be a grant under the rule."
+  },
+  {
+    "id": "card-024",
+    "chapter": "ch22",
+    "prompt": "Necessary assumption",
+    "answer": "A proposition on which the argument's stated support depends.",
+    "example": "Denying independent access can defeat an argument that a switch preserves all access."
+  },
+  {
+    "id": "card-025",
+    "chapter": "ch23",
+    "prompt": "Sufficient assumption",
+    "answer": "A proposition that, added to the premises, makes the conclusion follow.",
+    "example": "Add Q → R to P, P → Q to establish R."
+  },
+  {
+    "id": "card-026",
+    "chapter": "ch24",
+    "prompt": "Strengthener",
+    "answer": "New information that increases the warrant for the conclusion.",
+    "example": "A randomized comparison supports the claimed effect more directly than a before-and-after trend."
+  },
+  {
+    "id": "card-027",
+    "chapter": "ch25",
+    "prompt": "Flaw description",
+    "answer": "An account of what is defective in the route from premises to conclusion.",
+    "example": "Counts of awardees alone omit the denominators needed to compare award rates."
+  },
+  {
+    "id": "card-028",
+    "chapter": "ch27",
+    "prompt": "Principle application",
+    "answer": "Apply a stated general rule while preserving its conditions and exceptions.",
+    "example": "An exception for masked identities requires checking whether masking actually prevents identification."
+  },
+  {
+    "id": "card-029",
+    "chapter": "ch28",
+    "prompt": "Resolve or explain",
+    "answer": "Bring apparently surprising observations together using an additional fact.",
+    "example": "The average can rise even when every class improves if more cases shift into the slower class."
+  },
+  {
+    "id": "card-030",
+    "chapter": "ch29",
+    "prompt": "Point at issue",
+    "answer": "The same proposition affirmed by one speaker and denied by another.",
+    "example": "One favors release during review; the other explicitly restricts release to after review."
+  },
+  {
+    "id": "card-031",
+    "chapter": "ch31",
+    "prompt": "Undercutting evidence",
+    "answer": "Evidence against the reliability of the offered support rather than directly against the conclusion.",
+    "example": "Multiple accounts copied from one ledger offer little independent corroboration."
+  },
+  {
+    "id": "card-032",
+    "chapter": "ch32",
+    "prompt": "Lexical ambiguity",
+    "answer": "An expression has more than one conventional meaning.",
+    "example": "“Draft” can refer to a preliminary text or a current of air."
+  },
+  {
+    "id": "card-033",
+    "chapter": "ch32",
+    "prompt": "Implicature",
+    "answer": "A contextual and often defeasible inference about what is conveyed.",
+    "example": "“Some attended” often suggests fewer than all attended, but that is cancelable."
+  },
+  {
+    "id": "card-034",
+    "chapter": "ch32",
+    "prompt": "Hermeneutic circle",
+    "answer": "The iterative relation between interpreting a text's parts and its whole.",
+    "example": "A final distinction can revise how the first paragraph's ambiguous term is read."
+  },
+  {
+    "id": "card-035",
+    "chapter": "ch33",
+    "prompt": "Controlling thesis",
+    "answer": "The central claim around which a passage's parts are organized.",
+    "example": "Evidence about risks and solutions can support a qualified policy recommendation."
+  },
+  {
+    "id": "card-036",
+    "chapter": "ch34",
+    "prompt": "Paragraph role",
+    "answer": "What a paragraph contributes to the passage's overall movement.",
+    "example": "A new study may undercut the explanation introduced by the previous paragraph."
+  },
+  {
+    "id": "card-037",
+    "chapter": "ch36",
+    "prompt": "Hedge",
+    "answer": "Language that restricts the force, scope or certainty of a claim.",
+    "example": "“The evidence provisionally supports a trial” expresses bounded endorsement."
+  },
+  {
+    "id": "card-038",
+    "chapter": "ch39",
+    "prompt": "Illustration",
+    "answer": "A concrete case used to clarify how a claim or distinction works.",
+    "example": "A hypothetical record can illustrate a privacy risk without estimating its prevalence."
+  },
+  {
+    "id": "card-039",
+    "chapter": "ch40",
+    "prompt": "Comparative commitment ledger",
+    "answer": "A record of what each author affirms, denies or leaves open about a shared proposition.",
+    "example": "Both favor access; one favors immediate release and the other favors delay."
+  },
+  {
+    "id": "card-040",
+    "chapter": "ch42",
+    "prompt": "Operational measure",
+    "answer": "An observable proxy used to represent a construct.",
+    "example": "A heat sensor's surface reading can proxy one aspect of outdoor conditions."
+  },
+  {
+    "id": "card-041",
+    "chapter": "ch43",
+    "prompt": "Scope",
+    "answer": "The portion of an expression governed by an operator.",
+    "example": "“Not required” differs from “required not to.”"
+  },
+  {
+    "id": "card-042",
+    "chapter": "ch46",
+    "prompt": "Qualified thesis",
+    "answer": "A position with explicit scope or conditions for exceptions.",
+    "example": "Publish aggregated data unless the small cell still permits identification."
+  },
+  {
+    "id": "card-043",
+    "chapter": "ch47",
+    "prompt": "Normative bridge",
+    "answer": "A value premise that connects descriptive information to a recommendation.",
+    "example": "If an essential service excludes qualified users, that is a reason to change access."
+  },
+  {
+    "id": "card-044",
+    "chapter": "ch49",
+    "prompt": "Rebuttal",
+    "answer": "A reason that targets a claim with grounds for its denial.",
+    "example": "A verified dated record can directly contradict a witness's timeline."
+  },
+  {
+    "id": "card-045",
+    "chapter": "ch50",
+    "prompt": "Reverse outline",
+    "answer": "A post-draft description of each paragraph's function.",
+    "example": "Label paragraphs by what they contribute, then find unsupported transitions."
+  },
+  {
+    "id": "card-046",
+    "chapter": "ch57",
+    "prompt": "Error diagnosis",
+    "answer": "A specific account of how a reasoning procedure failed.",
+    "example": "Confusing the denominator is more actionable than writing “careless.”"
+  },
+  {
+    "id": "card-047",
+    "chapter": "ch59",
+    "prompt": "Raw accuracy",
+    "answer": "The share of counted items answered correctly.",
+    "example": "60 correct of 77 counted measures this practice performance without an official scaled score."
+  }
+]

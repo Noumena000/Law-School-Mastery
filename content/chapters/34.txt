@@ -1,0 +1,15 @@
+34 | Passage Structure and Organization | 1,33 | argument
+## From sequence to function
+A structural outline records the contribution each paragraph makes. Many arguments establish a problem, introduce a distinction, apply it, and acknowledge a limit. Other passages compare rival explanations or organize historical evidence chronologically. A chronology can still perform an argumentative function if the order of events excludes one proposed cause.
+## Objectives and prerequisites
+Assign a verb to each paragraph's role, identify turning points, and distinguish narrative sequence from inferential dependence. Review main and intermediate conclusions.
+## Worked example
+Paragraph 1 reports that a museum treated every duplicate print as surplus. Paragraph 2 explains how prints from one plate can evidence different revisions. Paragraph 3 proposes cataloging them by plate state before disposal. An accurate outline is “introduces a policy, identifies its false equivalence, proposes an operational correction.” “Describes printing, catalogs prints, assesses a museum” uses topics with too little relation among them.
+## Guided practice
+If paragraph 3 instead examined a museum where the policy preserved every known plate state, what changes?
+:: The paragraph would test or qualify the criticism by introducing an apparent counterexample. It would no longer present a remedy, even if the topic stayed museum cataloging.
+## Independent mastery check
+An essay sketches a popular rule, identifies an exception, and then defends a narrowed rule that allows the exception. Choose between “a rule is stated and replaced by its opposite” and “a rule is revised in light of a limiting case.”
+:: The second description fits. Allowing a limiting case can preserve the rule for its original domain apart from that case.
+## Summary and terms
+A transition signals a change in argumentative role. A qualification restricts a claim. Justify an outline with the contribution each part makes to the whole.

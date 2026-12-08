@@ -1,0 +1,15 @@
+59 | Full-Length Practice Examinations | 52,58 | formats,lsat,lawhub
+## Format-aware practice
+Through June 2027, LSAC uses four 35-minute sections with three scored sections and one variable unscored section. An intermission follows section two. From August 2027, the announced order is a 52-minute RC section followed by two 45-minute LR sections. Ten-minute breaks follow sections one and two. Unscored material is embedded, including two whole RC passages.
+## Objectives and prerequisites
+Select the configuration for the intended administration, distinguish raw accuracy from official scaled scores, and plan post-test review.
+## Worked example
+Consider a practice form that includes 32 LR questions, seven marked unscored in answer review. If a learner gets 19 of the 25 counted correct, the raw section result is 19/25. Scoring all questions would answer a different question. An educational form lacks the evidence needed to map its raw accuracy onto the LSAC scale.
+## Guided practice
+What should you do if the course does not yet have sufficient original passages for your format?
+:: Use the corresponding official practice in LawHub when available. Use the course engine for section drills and review skill-level feedback separately.
+## Independent mastery check
+Why should the simulation withhold explanations during a section?
+:: Explanations can alter the learner's approach or supply clues to later items. Deferred review isolates uninterrupted performance from feedback-assisted practice.
+## Summary and terms
+A fixed form preserves a defined item sequence. Raw accuracy describes counted items. Use official LawHub PrepTests for scaled results and the official testing interface.

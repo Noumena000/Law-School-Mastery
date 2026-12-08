@@ -1,0 +1,15 @@
+41 | Legal and Humanities Passages | 18,40 | hermeneutics,lsat
+## Reading a practice from inside its distinctions
+Legal passages often distinguish holdings, reasons, proposed rules and applications. Humanities passages often compare interpretations and criteria of significance. In both domains, recover the rule or interpretive standard that makes the selected details relevant. Use the passage's hypothetical jurisdiction and assumptions.
+## Objectives and prerequisites
+Find the rationale of a precedent, identify a material similarity, and track competing readings of cultural evidence. Review analogy and contextual interpretation.
+## Worked example
+A tribunal protected a worker's notes because they documented a safety complaint. A later writer claims the decision protects all personal notes kept at work. The common feature “notes” is too general if the rationale concerns evidence of safety reporting. A case involving an audio record of a hazard might share the rationale more clearly despite the changed medium.
+## Guided practice
+A critic links a novel's repeated map imagery to official boundaries. What makes this interpretive claim stronger than a thematic association?
+:: Evidence that the relevant maps recur at boundary disputes or that the narration contrasts different maps at those points. Repetition alone is compatible with decorative use.
+## Independent mastery check
+A historical essay argues a public memorial allocates recognition through names omitted from the inscription. What evidence would clarify whether omission supports the argument?
+:: Evidence about eligibility criteria, the comparison group of included names, and records indicating that the omissions were patterned or deliberate. Generic knowledge that memorials omit people is insufficient.
+## Summary and terms
+A precedent supplies an earlier decision for comparison. Its rationale identifies why it matters. Interpretive criteria separate patterned relevance from coincidence.

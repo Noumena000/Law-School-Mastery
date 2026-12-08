@@ -1,0 +1,15 @@
+43 | Ambiguity, Scope, and Interpretive Constraints | 10,32 | ambiguity,compositionality
+## Where scope changes conclusions
+A quantifier, negation, or modal operator can affect more or less of an expression depending on its scope. Maintain the domain of a claim and label deontic or epistemic modals. When the text supports a narrow and a broad reading, prefer consequences that survive both for a must-be-true question.
+## Objectives and prerequisites
+Formalize competing scope readings, find a distinguishing case, and use surrounding text to resolve or preserve ambiguity. Review quantification.
+## Worked example
+“Every applicant consulted an adviser” permits a distinct adviser per applicant, represented as ∀x(Ax → ∃y(Dy ∧ Cxy)). The claim that one adviser met every applicant has the stronger form ∃y(Dy ∧ ∀x(Ax → Cxy)). Two applicants with disjoint advisers distinguish the readings. A later sentence that the office assigned everyone to one adviser may resolve the issue if the assignment is shown to govern actual consultations.
+## Guided practice
+“Employees are not required to work weekends.” Does the sentence forbid weekend work?
+:: No. Absence of an obligation leaves permission open. A prohibition would impose an obligation not to work, a different modal and negation scope.
+## Independent mastery check
+“Few trials with corrected instruments failed.” Does “few trials failed” follow?
+:: No. The restricted subset could have a low failure rate while uncorrected trials fail frequently or make up most trials.
+## Summary and terms
+Domain fixes the objects quantified over. Scope fixes the material an operator governs. A distinguishing case reveals how candidate readings differ.

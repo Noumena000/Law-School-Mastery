@@ -1,0 +1,15 @@
+58 | Pacing and Examination Strategies | 44,55,57 | lsat,formats,lawhub
+## Introduce time after strategy
+Untimed study gives you space to test a representation and examine competing answers. Add timing gradually after your procedure becomes repeatable. Pacing is an allocation decision: balance remaining time, unfinished items and what another minute is likely to buy.
+## Objectives and prerequisites
+Set an optional pacing experiment, record results and separate timing failures from conceptual ones. Review the error journal.
+## Worked example
+A learner repeatedly spends several minutes choosing between two causal answers while getting early inference questions right. A useful intervention is to flag the uncertain causal item after articulating the dispute, finish easier items, then return with a comparison question. The intervention preserves reasoning quality and changes allocation.
+## Guided practice
+Compare an untimed set and a short timed set using different items with similar skill demands. What should be recorded?
+:: Item count, correct and unanswered items, time where relevant, confidence, and what failed in the reasoning path. Note that imperfect matching limits causal interpretation.
+## Independent mastery check
+A learner's RC accuracy falls only on the third passage during timed work. What two explanations should be separated?
+:: Time spent earlier may leave too little for the third passage, or its difficulty/genre may account for the decline. Compare sets varying order or genre.
+## Summary and terms
+A pacing experiment alters a timing or allocation decision deliberately. Practice timing preferences are separate from LSAC accommodation approval.

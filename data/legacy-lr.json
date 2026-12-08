@@ -1,0 +1,692 @@
+[
+  {
+    "id": "original1",
+    "choices": [
+      "The ordinance exempts wealthy residents.",
+      "The ordinance is inconsistent with equal treatment.",
+      "The ordinance should be revised.",
+      "All exemptions are unjust.",
+      "Equal treatment is impossible."
+    ],
+    "answer": 2,
+    "explanations": [
+      "This is a stated reason.",
+      "This is an intermediate conclusion.",
+      "Correct. It is the endpoint supported by the intermediate conclusion and normative premise.",
+      "This universal statement is not asserted.",
+      "No such claim appears."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Main conclusion",
+    "chapter": "ch1",
+    "stimulus": "A council member argues: “The ordinance is inconsistent with equal treatment because it exempts wealthy residents. Since rules inconsistent with equal treatment should be revised, the ordinance should be revised.”",
+    "stem": "Which claim is the main conclusion?"
+  },
+  {
+    "id": "original2",
+    "choices": [
+      "It is invalid because the conclusion is controversial.",
+      "It is sound merely because it is valid.",
+      "Its second premise is logically contradictory.",
+      "It is valid, and its soundness depends on the premises' truth.",
+      "Its conclusion must be false."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Controversy concerns truth, not form.",
+      "Soundness also requires true premises.",
+      "It may be false but is not a contradiction in form.",
+      "Correct. The two inclusions compose.",
+      "Validity alone does not determine actual truth."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Method of reasoning",
+    "chapter": "ch2",
+    "stimulus": "All acts of civil disobedience are illegal. All illegal acts are morally wrong. Therefore all acts of civil disobedience are morally wrong.",
+    "stem": "What follows about the reasoning?"
+  },
+  {
+    "id": "original3",
+    "choices": [
+      "Every true proposition is known.",
+      "At least one proposition is true.",
+      "No proposition is known.",
+      "Every false proposition is believed.",
+      "All known propositions are false."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Contradicted by the second premise.",
+      "Correct. The existential premise supplies a witness.",
+      "Compatible but not forced.",
+      "Belief is not specified.",
+      "Not entailed; a model with known true propositions refutes it."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch3",
+    "stimulus": "Every known proposition is true. Some true propositions are not known by anyone.",
+    "stem": "Which must follow?"
+  },
+  {
+    "id": "original4",
+    "choices": [
+      "They are contradictory.",
+      "They are equivalent.",
+      "They are necessarily false.",
+      "They are contrary.",
+      "They are consistent but neither entails the other."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Both can hold.",
+      "One does not entail the other.",
+      "A mixed domain makes both true.",
+      "Contraries cannot both hold.",
+      "Correct. Different regulations can witness each assertion."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Evaluate the argument",
+    "chapter": "ch4",
+    "stimulus": "One theorist claims some regulations are justified. Another claims some regulations are unjustified.",
+    "stem": "Which describes their positions?"
+  },
+  {
+    "id": "original5",
+    "choices": [
+      "Each by itself fails to guarantee well-being.",
+      "Pleasure and preference satisfaction never coexist.",
+      "Well-being requires both pleasure and satisfaction.",
+      "Together they guarantee well-being.",
+      "Well-being is impossible."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Correct. It denies each proposed sufficiency relation.",
+      "No claim about coexistence.",
+      "Necessity is not established.",
+      "Joint sufficiency is open.",
+      "The denial of two guarantees does not preclude well-being."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch5",
+    "stimulus": "A philosopher asserts that neither pleasure nor preference satisfaction is sufficient by itself for well-being.",
+    "stem": "Which best preserves the assertion?"
+  },
+  {
+    "id": "original6",
+    "choices": [
+      "Declaration only.",
+      "Certificate only.",
+      "Neither document.",
+      "Both documents.",
+      "Any record with a declaration."
+    ],
+    "answer": 2,
+    "explanations": [
+      "One disjunct is true.",
+      "One disjunct is true.",
+      "Correct. Both disjuncts are false.",
+      "Inclusive disjunction permits this.",
+      "A declaration meets the stated requirement."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch6",
+    "stimulus": "A code requires that an applicant submit a declaration or a certificate, and explicitly permits both.",
+    "stem": "Which record violates this requirement?"
+  },
+  {
+    "id": "original7",
+    "choices": [
+      "It is legitimate.",
+      "All proportionate sanctions are legitimate.",
+      "No legitimate sanction exists.",
+      "This sanction is not legitimate.",
+      "Proportionality is sufficient for legitimacy."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The necessary condition fails.",
+      "Reverses the relation.",
+      "Too general.",
+      "Correct. Modus tollens applies.",
+      "Not established."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch7",
+    "stimulus": "A theory states that a sanction is legitimate only if it is proportionate. A sanction is disproportionate.",
+    "stem": "What follows under the theory?"
+  },
+  {
+    "id": "original8",
+    "choices": [
+      "The hearing is fair.",
+      "A transcript would guarantee fairness.",
+      "Both parties responded.",
+      "All hearings lack transcripts.",
+      "The hearing is not fair."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Contradicts the derived denial.",
+      "Converse not licensed.",
+      "Their opportunity is ruled out; actual responses are not established.",
+      "No universal claim follows.",
+      "Correct. Two applications of modus tollens."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch8",
+    "stimulus": "If a hearing is fair, both parties can respond. If both parties can respond, a transcript is available. No transcript is available.",
+    "stem": "Which follows?"
+  },
+  {
+    "id": "original9",
+    "choices": [
+      "It satisfies neither.",
+      "It fails transparency or fails proportionality, possibly both.",
+      "It satisfies exactly one.",
+      "It satisfies both.",
+      "It fails transparency specifically."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Stronger than the original.",
+      "Correct. De Morgan's law.",
+      "Both may fail.",
+      "Contradictory.",
+      "Proportionality alone might fail."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch9",
+    "stimulus": "A policy fails to satisfy both transparency and proportionality together.",
+    "stem": "Which is equivalent to this claim?"
+  },
+  {
+    "id": "original10",
+    "choices": [
+      "Most lawyers are teachers.",
+      "Every teacher is a lawyer.",
+      "No lawyer is a teacher.",
+      "At least one committee member is both.",
+      "Most committee members are both."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The relevant denominator changes.",
+      "Not required.",
+      "Impossible for two strict majorities of the same finite committee.",
+      "Correct. The two subsets must overlap.",
+      "Overlap may be small; e.g., two sets of six among ten overlap in two."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch10",
+    "stimulus": "Most members of a committee are lawyers, and most members of that same committee are teachers.",
+    "stem": "What must follow?"
+  },
+  {
+    "id": "original11",
+    "choices": [
+      "Some valid contracts are unenforceable.",
+      "All agreements are valid contracts.",
+      "Some unenforceable things are agreements.",
+      "No valid contract is enforceable.",
+      "Some valid contracts exist."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The existential witness need not be a valid contract.",
+      "Converse error.",
+      "Correct. Existential conjunction converts.",
+      "Not supported.",
+      "The universal premise supplies no witness."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch11",
+    "stimulus": "Every valid contract is an agreement. Some agreements are unenforceable.",
+    "stem": "Which claim must follow?"
+  },
+  {
+    "id": "original12",
+    "choices": [
+      "One person who is reviewer, reader and editor.",
+      "One reviewer who is a reader but not an editor, and no other people.",
+      "A reviewer who is not a reader.",
+      "An editor who is not a reader.",
+      "An empty reviewer class with one reader."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Conclusion holds in that model.",
+      "Correct. Both universals true, conclusion false.",
+      "Violates premise one.",
+      "Violates premise two.",
+      "Conclusion holds vacuously."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Flaw",
+    "chapter": "ch12",
+    "stimulus": "All reviewers are readers. All editors are readers. Therefore all reviewers are editors.",
+    "stem": "Which countermodel refutes the inference?"
+  },
+  {
+    "id": "original13",
+    "choices": [
+      "It assumes criticism is sufficient when only necessity was stated.",
+      "It denies the consequent.",
+      "It equivocates on institution.",
+      "It relies on a sample of institutions.",
+      "It assumes no democracy exists."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Correct. Affirming the consequent.",
+      "The consequent is affirmed.",
+      "No shift of meaning is shown.",
+      "No sample inference occurs.",
+      "No existential denial occurs."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Flaw",
+    "chapter": "ch13",
+    "stimulus": "If an institution is democratic, it permits criticism. This institution permits criticism. Therefore it is democratic.",
+    "stem": "What is the defect?"
+  },
+  {
+    "id": "original14",
+    "choices": [
+      "Circularity.",
+      "Denying the antecedent.",
+      "A statistical sampling error.",
+      "Misrepresenting the critic's position.",
+      "Appealing to an expert."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The conclusion is not used as a premise.",
+      "No such conditional inference.",
+      "No sampling occurs.",
+      "Correct. A limited approval requirement is replaced by a total prohibition.",
+      "No expert is cited."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Flaw",
+    "chapter": "ch14",
+    "stimulus": "A critic proposes that some surveillance requires judicial approval. A respondent says, “My opponent wants all surveillance abolished; that would prevent lawful investigations, so her proposal is wrong.”",
+    "stem": "What is the central defect?"
+  },
+  {
+    "id": "original15",
+    "choices": [
+      "The survey had clear instructions.",
+      "The scholar is a law student.",
+      "Advocacy-group members are substantially more likely than other students to favor reform.",
+      "Some students oppose reform.",
+      "The survey contained ten questions."
+    ],
+    "answer": 2,
+    "explanations": [
+      "May improve measurement.",
+      "Does not show bias in this sample by itself.",
+      "Correct. Direct evidence of selection bias.",
+      "Compatible with a majority.",
+      "Length alone does not undermine representativeness."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Weaken",
+    "chapter": "ch15",
+    "stimulus": "A scholar concludes that most law students favor reform because 80% of respondents to a voluntary survey in a reform advocacy group favor it.",
+    "stem": "Which most weakens the inference?"
+  },
+  {
+    "id": "original16",
+    "choices": [
+      "Courts that already had shorter delays were the only ones eligible to adopt the system.",
+      "The system has a user manual.",
+      "Some courts have unusually long delays.",
+      "The system was designed to reduce delays.",
+      "Shorter delays benefit litigants."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Correct. Selection based on prior outcome supplies an alternative explanation.",
+      "Irrelevant to the association.",
+      "No relation to adoption is specified.",
+      "Intention does not weaken.",
+      "Value of outcome is irrelevant to causal identification."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Weaken",
+    "chapter": "ch16",
+    "stimulus": "Courts adopting a new filing system have shorter delays. An analyst concludes the system reduces delays.",
+    "stem": "Which most weakens this inference?"
+  },
+  {
+    "id": "original17",
+    "choices": [
+      "15/20.",
+      "20/100.",
+      "10/80.",
+      "15/100.",
+      "15/25."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Sensitivity, not posterior.",
+      "Base rate.",
+      "False-positive rate.",
+      "Joint fraction of all records.",
+      "Correct. There are 25 flagged records, 15 with E."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Evaluate the argument",
+    "chapter": "ch17",
+    "stimulus": "In 100 records, 20 have error E. An indicator flags 15 of those and also flags 10 records without E.",
+    "stem": "Among flagged records, what fraction have E?"
+  },
+  {
+    "id": "original18",
+    "choices": [
+      "The digital message uses a different alphabet.",
+      "Its sender expressly authorized public distribution.",
+      "The message is longer than a typical letter.",
+      "Letters and digital messages both use language.",
+      "Digital communication is common."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Unrelated to confidentiality.",
+      "Correct. Undermines the limited-audience feature grounding the transfer.",
+      "Length is irrelevant here.",
+      "Additional resemblance, not weakening.",
+      "Frequency does not address the relevant feature."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Weaken",
+    "chapter": "ch18",
+    "stimulus": "A writer argues that private digital correspondence deserves confidentiality like sealed letters because both contain communications intended for a limited audience.",
+    "stem": "Which most weakens that analogy for a particular digital message?"
+  },
+  {
+    "id": "original19",
+    "choices": [
+      "Both manuscripts are old.",
+      "The error is uncommon.",
+      "The scholar has read both manuscripts.",
+      "A widely circulated source predating both manuscripts contains that same error.",
+      "The manuscripts discuss similar topics."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Compatible with both explanations.",
+      "Supports some shared origin but does not distinguish strongly.",
+      "No relevant weakening.",
+      "Correct. Supplies a specific alternative explaining the evidence without common authorship.",
+      "Compatible with common authorship."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Weaken",
+    "chapter": "ch19",
+    "stimulus": "Two manuscripts contain the same unusual error. A scholar attributes them to one author.",
+    "stem": "Which most weakens this explanation relative to a competing one?"
+  },
+  {
+    "id": "original20",
+    "choices": [
+      "Deriving a statistical generalization.",
+      "Showing benefits never matter.",
+      "Offering a counterexample to a universal principle.",
+      "Proving all rights violations harmful.",
+      "Attacking the proponents' motives."
+    ],
+    "answer": 2,
+    "explanations": [
+      "No sample is used.",
+      "The conclusion targets sufficiency, not relevance.",
+      "Correct. One beneficial impermissible act refutes the universal.",
+      "Not asserted.",
+      "No personal criticism occurs."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Method of reasoning",
+    "chapter": "ch20",
+    "stimulus": "A theorist rejects the principle that every beneficial action is permissible by describing a beneficial action that violates an innocent person's rights and is impermissible.",
+    "stem": "What method does the theorist use?"
+  },
+  {
+    "id": "original21",
+    "choices": [
+      "All contentious hearings are public.",
+      "Some secret hearings are public.",
+      "Every nonsecret hearing is recorded.",
+      "Some contentious hearings are not secret.",
+      "Most hearings are recorded."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The witness does not establish a universal.",
+      "Impossible under the premises.",
+      "Converse of the exclusion relation is not licensed.",
+      "Correct. Follow the existential witness through both universal rules.",
+      "No population frequency is given."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Must be true",
+    "chapter": "ch21",
+    "stimulus": "Every public hearing is recorded; no recorded hearing is secret; some public hearings are contentious.",
+    "stem": "Which must follow?"
+  },
+  {
+    "id": "original22",
+    "choices": [
+      "A has a better interface.",
+      "The committee's total annual licensing expenditure on A would be lower than on B.",
+      "No database is ever free.",
+      "A is the cheapest database in the world.",
+      "B's publisher is dishonest."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Not required by a cost-only rationale.",
+      "Correct. A lower unit price must translate to the relevant total expenditure for this particular rationale.",
+      "Irrelevant to comparison.",
+      "Only two alternatives are at issue.",
+      "Unnecessary personal claim."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Necessary assumption",
+    "chapter": "ch22",
+    "stimulus": "A committee recommends purchasing the cheaper of two databases solely to reduce its annual licensing expenditure. It states that database A costs less per annual license than B.",
+    "stem": "Which assumption is required for that stated reason to justify choosing A, given the committee must license one database?"
+  },
+  {
+    "id": "original23",
+    "choices": [
+      "Some threats are coercive.",
+      "All coercion involves threats.",
+      "Some excluded testimony is true.",
+      "The witness dislikes the rule.",
+      "All testimony obtained under a threat is obtained through coercion."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The particular threat need not qualify.",
+      "Reverse direction.",
+      "Does not connect threat to coercion.",
+      "Irrelevant.",
+      "Correct. Threat → coercion → exclusion."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Sufficient assumption",
+    "chapter": "ch23",
+    "stimulus": "A rule excludes all testimony obtained through coercion. This witness's testimony was obtained under a threat. Therefore the rule excludes it.",
+    "stem": "Which assumption guarantees the conclusion?"
+  },
+  {
+    "id": "original24",
+    "choices": [
+      "The procedure has a new name.",
+      "The number of appeals filed increased.",
+      "Independent reviewers found that the additional successful appeals corrected decisions that had violated the governing fairness standard.",
+      "Some unsuccessful appeals were filed late.",
+      "The researcher favors reform."
+    ],
+    "answer": 2,
+    "explanations": [
+      "No evidential connection.",
+      "May explain counts without improved fairness.",
+      "Correct. Connects the measured increase to genuine correction of unfair decisions.",
+      "No comparison or relevant effect is given.",
+      "Does not establish fairness."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Strengthen",
+    "chapter": "ch24",
+    "stimulus": "A researcher concludes that a new appeals procedure improves fairness because successful appeals increased.",
+    "stem": "Which fact most strengthens the inference?"
+  },
+  {
+    "id": "original25",
+    "choices": [
+      "It treats a required condition as sufficient.",
+      "It assumes every reversal was fair.",
+      "It attacks the tribunal's motives.",
+      "It compares counts without knowing last year's number of appeals.",
+      "It denies that reversals occurred last year."
+    ],
+    "answer": 3,
+    "explanations": [
+      "No conditional relation is the main issue.",
+      "Not necessary to compare reversal rates.",
+      "No motive is mentioned.",
+      "Correct. Last year's denominator is needed.",
+      "The passage reports 30."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Flaw",
+    "chapter": "ch25",
+    "stimulus": "A tribunal reviewed 200 appeals this year and reversed 40. Last year it reversed 30. A commentator concludes the reversal rate increased.",
+    "stem": "What is the flaw?"
+  },
+  {
+    "id": "original26",
+    "choices": [
+      "If a contract is valid it is an agreement; this is a valid contract; therefore it is an agreement.",
+      "If a rule is legitimate it is public; this rule is public; therefore it is legitimate.",
+      "If a rule is legitimate it is public; it is not public; therefore it is not legitimate.",
+      "If a rule is legitimate it is public; it is not legitimate; therefore it is not public.",
+      "A rule is legitimate iff public; it is public; therefore legitimate."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Modus ponens, valid.",
+      "Correct. Same affirming-the-consequent form.",
+      "Modus tollens.",
+      "Denying the antecedent, a distinct error.",
+      "Biconditional licenses the conclusion."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Parallel flaw",
+    "chapter": "ch26",
+    "stimulus": "“If a belief is knowledge, it is true. This belief is true. Therefore it is knowledge.”",
+    "stem": "Which most closely parallels the reasoning?"
+  },
+  {
+    "id": "original27",
+    "choices": [
+      "Financial interest, waiver granted.",
+      "No financial interest, no waiver.",
+      "Personal disagreement, no financial interest.",
+      "Financial interest, waiver status unknown.",
+      "Financial interest, no waiver granted."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The exception applies.",
+      "One required antecedent is absent.",
+      "The rule concerns financial interest.",
+      "The required conjunction is not established.",
+      "Correct. Both antecedent conditions hold."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Principle application",
+    "chapter": "ch27",
+    "stimulus": "A stipulated rule requires recusal when a decision-maker has a financial interest in the outcome and no independent waiver has been granted.",
+    "stem": "Which case must require recusal under this rule?"
+  },
+  {
+    "id": "original28",
+    "choices": [
+      "The proportion of cases belonging to the slower type increased substantially.",
+      "Both types became faster.",
+      "The overall average actually fell.",
+      "The tribunal changed its logo.",
+      "The share of each case type remained identical."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Correct. The weighted average can rise as the mix shifts toward slow cases.",
+      "Restates the surprise.",
+      "Denies a stated fact.",
+      "No explanatory link.",
+      "With fixed shares and both means falling, the aggregate must fall."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Resolve or explain",
+    "chapter": "ch28",
+    "stimulus": "A tribunal's average case duration rose although the average duration for each of its two case types fell.",
+    "stem": "Which best explains this?"
+  },
+  {
+    "id": "original29",
+    "choices": [
+      "Rights have value.",
+      "All rights-protecting restrictions are justified.",
+      "At least one justified restriction fails to protect rights.",
+      "No restrictions are justified.",
+      "Every restriction is justified."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Neither stance settles that proposition.",
+      "Neither states that converse.",
+      "Correct. A denies it; B affirms it.",
+      "B denies it but A need not affirm it.",
+      "Not settled by either speaker."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "stimulus": "A: Every justified restriction protects rights. B: Some justified restrictions protect no rights.",
+    "stem": "What proposition do they disagree about?"
+  },
+  {
+    "id": "original30",
+    "choices": [
+      "Both conclusions follow deductively.",
+      "The causal claim is valid because the decline followed adoption.",
+      "The legitimacy claim is false because appeal is irrelevant.",
+      "The legitimacy inference reverses a necessary condition, and the causal inference neglects alternative explanations.",
+      "The argument is circular because complaints are mentioned."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Neither is guaranteed.",
+      "Temporal sequence does not establish causation.",
+      "Appeal is relevant under the stated necessary-condition rule; falsity is not shown.",
+      "Correct. Two distinct inferential gaps must be evaluated separately.",
+      "No premise presupposes the conclusion in the stated form."
+    ],
+    "difficulty": "Unclassified",
+    "family": "Evaluate the argument",
+    "chapter": "ch30",
+    "stimulus": "A committee argues: “Legitimate disciplinary systems must allow appeal. Our new system allows appeal, and complaints have declined since its adoption. Therefore it is legitimate and caused the decline.”",
+    "stem": "Which evaluation is most accurate?"
+  }
+]

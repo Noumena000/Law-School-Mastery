@@ -1,0 +1,153 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { logicParse,logicEval,logicRule,logicRows,compareFormulas,countermodel } from '../scripts/logic.mjs';
+import { advanceExam,beginExam,examMetrics,freshState,key,parseBackup,readLegacy,readState,scheduleCard,families,validateState } from '../scripts/state.mjs';
+
+const read = path => readFileSync(new URL('../'+path,import.meta.url),'utf8');
+const data = file => JSON.parse(read('data/'+file+'.json'));
+const legacy = read('index.html');
+const levels = ['Introductory','Intermediate','Advanced','Unclassified'];
+const index = JSON.parse(read('content/index.json'));
+const chapterIds = [...legacy.matchAll(/<article class="chapter" id="(ch[0-9]+)"/g)].map(m=>m[1]).concat(index.map(x=>x.id));
+const lr = [...data('legacy-lr'),...data('logical')];
+const rc = [...data('legacy-rc'),...data('reading')];
+const assessments = data('assessments');
+const forms = data('exam-forms');
+
+test('chapter identifiers, references, prerequisites and assessments resolve',()=>{
+  assert.equal(chapterIds.length,60);
+  assert.equal(new Set(chapterIds).size,60);
+  const app=read('scripts/app.mjs');
+  for(const chapter of index){
+    const [header,...sections]=read('content/chapters/'+chapter.id.slice(2)+'.txt').trim().split('\n## ');
+    const [n,title,prerequisites,references] = header.split(' | ');
+    assert.equal(chapter.id,'ch'+n);
+    assert.equal(chapter.title,title);
+    for(const pre of prerequisites.split(','))assert(chapterIds.includes('ch'+pre));
+    for(const ref of references.split(','))assert(app.includes('  '+ref+':['));
+    for(const expected of ['Objectives and prerequisites','Worked','Guided practice','Independent mastery check','Summary and terms']){
+      assert(sections.some(s=>s.startsWith(expected)),chapter.id+' missing '+expected);
+    }
+    assert.equal(assessments.filter(q=>q.chapter===chapter.id).length,1);
+  }
+});
+
+test('all questions have valid keys, rationales, types and unique stable identifiers',()=>{
+  const all=[...lr,...rc.flatMap(p=>p.questions),...assessments];
+  assert.equal(all.length,new Set(all.map(q=>q.id)).size);
+  for(const q of all){
+    assert(q.stem.trim().length>0,q.id);
+    assert(chapterIds.includes(q.chapter),q.id);
+    assert(q.choices.length===5||q.id.startsWith('assessment-')&&q.choices.length===3,q.id);
+    assert.equal(new Set(q.choices).size,q.choices.length,q.id);
+    assert(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.choices.length,q.id);
+    assert.equal(q.explanations.length,q.choices.length,q.id);
+    assert(q.explanations.every(x=>x.trim().length>0),q.id);
+  }
+  assert(lr.every(q=>families.includes(q.family)&&levels.includes(q.difficulty)&&q.stimulus.trim().length>0));
+  assert(families.every(f=>lr.some(q=>q.family===f)));
+  const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+  assert.equal(new Set(lr.map(q=>normalize(q.stimulus+q.stem))).size,lr.length);
+  for(const p of rc){
+    assert.equal(p.analysis.length,p.groups.flatMap(g=>g.paragraphs).length);
+    assert(p.thesis.length>20&&p.viewpoints.length>20);
+    assert(p.questions.every(q=>q.evidence?.includes('¶')));
+  }
+  assert.equal(new Set(rc.map(p=>p.id)).size,rc.length);
+});
+
+test('writing scenarios and flashcards connect to the curriculum',()=>{
+  const scenarios=data('writing');
+  assert.equal(new Set(scenarios.map(s=>s.id)).size,scenarios.length);
+  assert(scenarios.every(s=>s.task.length>20&&s.context.length>60&&s.perspectives.length>=3));
+  const cards=data('flashcards');
+  assert.equal(new Set(cards.map(c=>c.id)).size,cards.length);
+  assert(cards.every(c=>chapterIds.includes(c.chapter)&&c.example.trim().length>0&&c.answer.length>20));
+});
+
+test('format specifications and fixed forms have coherent and non-reused items',()=>{
+  const [current,future]=data('exam-formats').formats;
+  assert.deepEqual(current.sections.map(s=>s.minutes),[35,35,35,35]);
+  assert.deepEqual(future.sections.map(s=>[s.type,s.minutes,s.count,s.scored,s.breakAfter]),[['RC',52,40,27,10],['LR',45,32,25,10],['LR',45,32,25,0]]);
+  const allIds=new Set();
+  for(const form of forms){
+    const format=[current,future].find(f=>f.id===form.format);
+    assert(format);
+    assert.equal(form.sections.length,format.sections.length);
+    form.sections.forEach((section,i)=>{
+      const preset=format.sections[i];
+      const items=preset.type==='LR'?lr:rc.flatMap(p=>p.questions);
+      assert(section.ids.every(id=>items.some(q=>q.id===id)));
+      if(!form.short)assert.equal(section.ids.length,preset.count);
+      assert(section.scored.every(id=>section.ids.includes(id)));
+      assert.equal(section.scored.length===0,preset.scored===0);
+      for(const id of section.ids){
+        assert(!allIds.has(id));
+        allIds.add(id);
+      }
+      if(preset.type==='RC') for(const passage of rc){
+        const ids=passage.questions.map(q=>q.id);
+        assert(ids.every(id=>section.ids.includes(id))||ids.every(id=>!section.ids.includes(id)));
+        assert(ids.every(id=>section.scored.includes(id))||ids.every(id=>!section.scored.includes(id)));
+      }
+    });
+  }
+});
+
+test('operator precedence, semantic equivalence and countermodels',()=>{
+  assert.deepEqual(logicParse('P -> Q -> R'),['→',['atom','P'],['→',['atom','Q'],['atom','R']]]);
+  assert.deepEqual(logicRows(['P','Q']).map(v=>logicEval(logicParse('P → Q'),v)),[true,false,true,true]);
+  assert(compareFormulas('P → Q','¬Q → ¬P').equivalent);
+  assert(compareFormulas('¬(P ∨ Q)','¬P ∧ ¬Q').equivalent);
+  assert.deepEqual(compareFormulas('P → Q','Q → P').witness,{P:true,Q:false});
+  assert.deepEqual(countermodel(['P → Q','Q'],'P'),{P:false,Q:true});
+  assert.equal(countermodel(['P → Q','P'],'Q'),undefined);
+  assert.equal(countermodel(['P','¬P'],'Q'),undefined);
+  for(const bad of ['P ↔ Q ↔ R','((P)','p','∀x P(x)','P Q',''])assert.throws(()=>logicParse(bad));
+});
+test('the direct inference rules accept valid instances and reject reversed implications',()=>{
+  const checks=[
+    ['MP','Q',['P → Q','P']],['MT','¬P',['P → Q','¬Q']],['HS','P → R',['P → Q','Q → R']],
+    ['ANDI','P ∧ Q',['P','Q']],['ANDE','Q',['P ∧ Q']],['ORI','Q ∨ P',['P']],['DS','Q',['P ∨ Q','¬P']],['DN','P',['¬¬P']]
+  ];
+  for(const [rule,out,refs] of checks)assert(logicRule(rule,logicParse(out),refs.map(logicParse)),rule);
+  assert(!logicRule('MP',logicParse('P'),['P → Q','Q'].map(logicParse)));
+  assert(!logicRule('MT',logicParse('¬Q'),['P → Q','¬P'].map(logicParse)));
+});
+
+test('legacy data is preserved, backups are version-checked, and schedules are deterministic',()=>{
+  const store=new Map([['lsatlogic:journal','"private note"'],['lsatlogic:marks','[2,4]'],['unrelated','true']]);
+  const storage={getItem:k=>store.get(k)??null};
+  assert.deepEqual(readState(storage),freshState());
+  const old=readLegacy(storage);
+  assert.deepEqual(old,{marks:[2,4],journal:'private note'});
+  assert.deepEqual(parseBackup(JSON.stringify({format:'lsat-mastery-backup',legacy:old,state:freshState()})).legacy,old);
+  assert.throws(()=>parseBackup('{"format":"lsat-mastery-backup","legacy":{"theme":"injected"},"state":{}}'));
+  store.set(key,JSON.stringify({...freshState(),version:2}));
+  assert.throws(()=>readState(storage));
+  assert.equal(scheduleCard(null,'Again',0).due,600000);
+  assert.equal(scheduleCard(null,'Good',0).due,86400000);
+  assert.equal(scheduleCard({box:3},'Easy',0,2).due,42*86400000);
+});
+
+test('timing, intermissions, session resumption and counted results',()=>{
+  const s=beginExam('Test',[
+    {type:'LR',minutes:1,breakAfter:10,ids:['one','two'],scored:['one']},
+    {type:'RC',minutes:0,breakAfter:0,ids:['three'],scored:['three']}
+  ],1000);
+  assert.equal(s.deadline,61000);
+  s.answers.one=0;s.answers.two=4;s.flags.push('one');
+  const backup=validateState(JSON.parse(JSON.stringify({...freshState(),session:s}))).session;
+  assert.deepEqual(backup,s);
+  advanceExam(backup,62000);
+  assert.equal(backup.phase,'break');
+  assert.equal(backup.elapsed[0],60000);
+  advanceExam(backup,67000);
+  assert.equal(backup.index,1);
+  assert.equal(backup.deadline,null);
+  advanceExam(backup,71000);
+  assert.equal(backup.phase,'done');
+  const summary=examMetrics(backup,new Map([['one',{answer:0}],['three',{answer:2}]]));
+  assert.deepEqual([summary.correct,summary.total,summary.unanswered],[1,2,1]);
+});

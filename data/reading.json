@@ -1,0 +1,858 @@
+[
+  {
+    "id": "classification",
+    "title": "Technology · Linking local archives",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A project to unify a region's municipal archives began with the observation that people rarely know which office created a record. A search limited to one council's archive can miss copies held in adjacent districts. The designers proposed a common vocabulary for classification, so a reader could query all districts using one phrase.",
+          "Local archivists agreed that wider discovery mattered. They objected that one official vocabulary could hide distinctions that governed the creation and disposition of records. In one district, late petitions and withdrawn petitions had historically been retained under different obligations. Treating both simply as incomplete applications would make a neighboring archive easier to search, while making this archive's regulatory history harder to investigate.",
+          "The revised design retained local terms as official descriptions and linked them to broader terms used only in regional search. A user encountering a broad result could then inspect the local category and the rationale for the link. Success depends on maintaining those mappings when local usage changes. The design moves a recurring interpretive task from the searcher to the catalog, and its advantages depend on exposing that task to scrutiny."
+        ]
+      }
+    ],
+    "thesis": "The author presents a shared search layer that preserves local descriptions and makes the mapping open to scrutiny.",
+    "viewpoints": "The designers and archivists agree on broader discovery, while the archivists resist making broad labels authoritative local descriptions.",
+    "analysis": [
+      "Introduces the discovery problem and the proposal of uniform categories.",
+      "Concedes discovery value and grounds the objection in the history encoded in local terminology.",
+      "Introduces a layered design and specifies the maintenance condition."
+    ],
+    "questions": [
+      {
+        "id": "rc-classification-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "Which statement best expresses the passage's main point?",
+        "evidence": "¶1 gives the discovery problem, ¶2 establishes the objection and ¶3 offers a design accommodating both.",
+        "choices": [
+          "A common search system can broaden access while retaining local classifications if its links are inspectable and maintained.",
+          "Local archives should keep catalogs entirely separate.",
+          "A regional system should use broad labels as official descriptions.",
+          "The creation of records follows the same rules in neighboring districts.",
+          "Regional archives should retain only records that have been indexed twice."
+        ],
+        "explanations": [
+          "This captures the revised design and its condition.",
+          "The passage supports regional discovery.",
+          "The last paragraph separates the functions.",
+          "The example shows a distinction relevant in one district.",
+          "No retention rule of this kind is proposed."
+        ]
+      },
+      {
+        "id": "rc-classification-2",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "answer": 1,
+        "stem": "What role do the late and withdrawn petitions play?",
+        "evidence": "¶2 uses the two petition categories to show what uniform terms could hide.",
+        "choices": [
+          "They demonstrate that regional searches locate lost records.",
+          "They establish an instance in which a broad label would obscure a historically meaningful local distinction.",
+          "They describe two labels introduced by the revised regional system.",
+          "They show that local archivists reject access by regional researchers.",
+          "They demonstrate that the maps used by the search system had already drifted."
+        ],
+        "explanations": [
+          "The example concerns local meaning, not a retrieval result.",
+          "The difference in retention obligations explains why local precision matters.",
+          "Both categories were used historically within one district.",
+          "The opening of ¶2 states agreement on wider discovery.",
+          "The example precedes the revised design and provides no time series."
+        ]
+      },
+      {
+        "id": "rc-classification-3",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "answer": 2,
+        "stem": "Which proposal would be most consistent with the last paragraph?",
+        "evidence": "¶3 conditions success on maintaining the mappings when usage changes.",
+        "choices": [
+          "Make every mapping permanent once a regional term is assigned.",
+          "Hide all local terms from regional users to simplify results.",
+          "Establish a documented process for revising links when a district changes its category definitions.",
+          "Let only regional users determine the official term for each district.",
+          "Discard records when a mapping is disputed."
+        ],
+        "explanations": [
+          "That prevents adaptation to changing local usage.",
+          "Users are supposed to inspect both terms and rationales.",
+          "This preserves the difference in functions and keeps links inspectable over time.",
+          "The design retains local terms as official descriptions.",
+          "The passage refers to review of a relation between terms, not removal of records."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heat-map",
+    "title": "Natural science · Measuring urban heat",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "Many urban heat maps begin with airborne or satellite observations of surface temperature. These measurements make broad comparisons practical and can reveal how areas near vegetation differ from otherwise similar built surfaces. Their broad coverage helps a city identify areas worth examining before it has resources for an extensive network of ground instruments.",
+          "Yet a surface-temperature map does not directly record the heat pedestrians experience. A dark roof can heat substantially during the day while a street beneath it remains shaded. Conversely, a plaza with moderate surface temperature can expose people to reflected radiation and little airflow. The relevant measurement depends on whether the city is identifying hot materials, estimating indoor conditions, or protecting people walking outdoors.",
+          "The researchers propose testing a sample of ground sites selected from different temperatures and land uses. A convenience sample of sites already equipped with sensors would be cheaper, but it could omit precisely the settings where the map is a poor guide. Their goal is to learn when the spatial proxy is informative and when complementary observations are needed."
+        ]
+      }
+    ],
+    "thesis": "Surface-temperature maps are valuable for screening, but ground validation is needed to determine when they represent pedestrian exposure.",
+    "viewpoints": "The researchers favor a diverse validation sample and distinguish several goals that would require different measures.",
+    "analysis": [
+      "Introduces a valuable screening method and explains why it is used.",
+      "Separates the measured variable from several possible policy targets.",
+      "Proposes a targeted validation design and contrasts it with a convenience sample."
+    ],
+    "questions": [
+      {
+        "id": "rc-heat-map-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "answer": 3,
+        "stem": "Which statement best expresses the central recommendation?",
+        "evidence": "¶1 values spatial coverage; ¶2 distinguishes targets; ¶3 proposes validation.",
+        "choices": [
+          "Abandon surface observations wherever trees shade streets.",
+          "Assume that use of satellite measurements guarantees reasonable estimates of indoor conditions.",
+          "Use only sites that are already equipped with sensors.",
+          "Validate a broadly useful surface-temperature proxy at diverse sites before using it to estimate pedestrian exposure.",
+          "Treat all walking environments with moderate surface temperatures as safe."
+        ],
+        "explanations": [
+          "The authors preserve a screening role for the maps.",
+          "Indoor conditions are distinguished from the observed temperatures.",
+          "The researchers explicitly identify a problem with that option.",
+          "The passage endorses screening and asks where translation to exposure works.",
+          "The plaza example counters that treatment."
+        ]
+      },
+      {
+        "id": "rc-heat-map-2",
+        "family": "Application",
+        "chapter": "ch42",
+        "difficulty": "Intermediate",
+        "answer": 4,
+        "stem": "Which finding would most directly illustrate why the proposed ground sample matters?",
+        "evidence": "¶2 distinguishes exposure and surface temperature; ¶3 asks for cases across different land uses and temperatures.",
+        "choices": [
+          "The city's map uses recognizable neighborhood borders.",
+          "Producing another map would use the same satellite equipment.",
+          "One of the data analysts previously worked on floods.",
+          "Identical conditions were recorded at all instrumented sites of one type.",
+          "Pedestrians at partly shaded transit stops experience different heat exposure despite surface readings similar to those on open commercial streets."
+        ],
+        "explanations": [
+          "Border recognition does not test the relationship.",
+          "Equipment reuse does not show a proxy failure.",
+          "The biography is irrelevant.",
+          "That cannot isolate a difference across types of site.",
+          "Matching surface readings coexist with differences in the target variable across settings."
+        ]
+      },
+      {
+        "id": "rc-heat-map-3",
+        "family": "Author attitude",
+        "chapter": "ch36",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "How does the author regard the initial method?",
+        "evidence": "¶1 affirms broad screening value; ¶2 and ¶3 identify limits and propose validation.",
+        "choices": [
+          "As promising for some purposes and insufficiently validated for others.",
+          "As inherently fraudulent whenever used in public planning.",
+          "As entirely adequate for estimating every relevant kind of heat.",
+          "As useful only after every ground site is instrumented.",
+          "As methodologically irrelevant to material temperatures."
+        ],
+        "explanations": [
+          "Positive utility and limitations both appear.",
+          "There is no attribution of deception.",
+          "Several kinds are distinguished.",
+          "The proposal uses a sample.",
+          "It begins with observations of surface temperature."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ledger",
+    "title": "History · Interpreting a discontinued ledger series",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A historian examining wage registers found that a recurring category disappeared after a factory merged its payroll offices. The disappearance was initially taken to show that the work itself had ended. Several senior employees recalled a simultaneous change in organization, so a causal account seemed readily available.",
+          "A newly located set of invoices traced payments for substantially similar work beyond the merger. It did not show that every former employee continued in the role. Instead, it revealed that at least some of the tasks shifted to workers paid through vendors and recorded outside the payroll series. The surviving registers were accurate for the category their designers cared about: direct employees.",
+          "The historian suggests treating the merger as a discontinuity in the evidential record. Comparing the earlier and later numbers as if they tracked one stable population could misdescribe the effect of managerial change. Whether the total labor devoted to the tasks rose or fell requires evidence from both payment channels."
+        ]
+      }
+    ],
+    "thesis": "Disappearance from the payroll series reflects at least some change in recording population; the direction of the total labor change remains unresolved.",
+    "viewpoints": "The historian revises an initial reading using invoices while retaining the registers as evidence about direct employees.",
+    "analysis": [
+      "Introduces the disappearance and an initially plausible reading.",
+      "Introduces a discovery that distinguishes cessation from relocation outside the register.",
+      "Draws a methodological conclusion and leaves the total change open."
+    ],
+    "questions": [
+      {
+        "id": "rc-ledger-1",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "answer": 1,
+        "stem": "Which claim is supported?",
+        "evidence": "¶2 identifies post-merger invoices as a witness to continued tasks.",
+        "choices": [
+          "Every worker who previously did the work kept the same job.",
+          "At least some comparable work continued through payments recorded outside the payroll series.",
+          "The factory's total labor costs fell after the merger.",
+          "The historian showed that the payroll registers were intentionally falsified.",
+          "No direct employee performed any similar work after the merger."
+        ],
+        "explanations": [
+          "The invoices do not track all former workers.",
+          "Vendor invoices supply that witness.",
+          "Cost aggregates are absent.",
+          "Their narrower scope explains their accuracy and limits.",
+          "The evidence about vendors does not exclude every direct employee."
+        ]
+      },
+      {
+        "id": "rc-ledger-2",
+        "family": "Structure",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "answer": 2,
+        "stem": "How is the passage organized?",
+        "evidence": "¶1 gives the first interpretation, ¶2 introduces evidence for a different account and ¶3 draws a methodological conclusion.",
+        "choices": [
+          "It describes two unrelated administrative systems and favors one on moral grounds.",
+          "It announces a research policy and derives all of its consequences from a definition.",
+          "It presents an initial interpretation, introduces additional evidence, and explains a revised approach to quantitative comparison.",
+          "It traces a continuous set of similar measures and concludes that their values are stable.",
+          "It lists objections to the invoices before defending the original view."
+        ],
+        "explanations": [
+          "The systems bear on an evidential and historical question.",
+          "New documentary evidence changes the interpretation.",
+          "This preserves the sequence and function of all three paragraphs.",
+          "The passage identifies a discontinuity in measurement.",
+          "The new invoices qualify the original interpretation."
+        ]
+      },
+      {
+        "id": "rc-ledger-3",
+        "family": "Application",
+        "chapter": "ch41",
+        "difficulty": "Intermediate",
+        "answer": 3,
+        "stem": "Which additional information would best address the remaining quantitative question?",
+        "evidence": "¶3 says combining payment channels is required to estimate total labor across the discontinuity.",
+        "choices": [
+          "A new copy of a single payroll form with better handwriting.",
+          "A memoir that confirms the administrative merger's date.",
+          "A count of invoices without any measure of labor supplied.",
+          "Comparable labor-hour totals from direct payroll and vendor records before and after the merger.",
+          "A list of workers who objected to the merger."
+        ],
+        "explanations": [
+          "Legibility alone does not supply the missing channel.",
+          "Date confirmation leaves the total quantity open.",
+          "The count can change even if total labor does not.",
+          "The matched totals would allow an aggregate comparison across channels.",
+          "Objections are no substitute for comparable labor quantities."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shared-gate",
+    "title": "Law · Comparing rationales for a disclosure rule",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A tribunal held that the map of a shared industrial gate should be disclosed. Its opinion emphasized that members of the public needed enough information to identify which business controlled emergency access. The opinion did not require disclosure of employee schedules, and a gate map that placed control in a general office role could satisfy the reasoning without naming the worker on duty.",
+          "A later request seeks to disclose the names of employees permitted to use a different gate. In most cases, according to the first commentator, the list would add nothing to a map showing which employer is responsible. The later request should succeed under the earlier reasoning only where the names are needed to connect the employer to its responsibility."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "The second commentator reads the tribunal's ruling as a response to selective enforcement. In the original dispute, businesses complained that some tenants could block the gate without consequences while others were disciplined. On this reading, disclosure was warranted because it would allow outsiders to compare enforcement across uses of the gate.",
+          "The second commentator recommends releasing data about uses and sanctions, with employee identities obscured unless they are necessary for a meaningful comparison. Even when the responsible employer already appears on a map, the rule that makes its conduct visible need not establish that it is disciplined the same way as its neighbors."
+        ]
+      }
+    ],
+    "thesis": "Both commentators make disclosure instrumentally relevant to an identified public objective, while differing about which objective explains the precedent.",
+    "viewpoints": "A emphasizes accountability for emergency access; B emphasizes equal enforcement and would release use and sanction data when responsibility alone is known.",
+    "analysis": [
+      "States the first rationale: disclosure enables the public to identify emergency responsibility.",
+      "Applies and limits the earlier rationale.",
+      "Restates the precedent under a fairness and enforcement rationale.",
+      "Applies the alternative rationale and distinguishes enforcement from responsibility."
+    ],
+    "questions": [
+      {
+        "id": "rc-shared-gate-1",
+        "family": "Relationship",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "answer": 3,
+        "stem": "Which statement best expresses the relationship between the two passages?",
+        "evidence": "¶1–2 connect disclosure with responsibility; ¶3–4 connect it with comparative enforcement.",
+        "choices": [
+          "They dispute whether the earlier tribunal issued a ruling.",
+          "They agree that employee identities should always be released.",
+          "They defend incompatible facts about the physical location of the gates.",
+          "They give different accounts of the public objective that justifies disclosure under the precedent.",
+          "They disagree about whether employers can own gate maps."
+        ],
+        "explanations": [
+          "Both accept that the ruling occurred.",
+          "Both specify circumstances for limiting identity disclosure.",
+          "Location does not drive the dispute.",
+          "The two rationales center on different ends and can yield different disclosures.",
+          "Ownership of maps is outside the inquiry."
+        ]
+      },
+      {
+        "id": "rc-shared-gate-2",
+        "family": "Viewpoint comparison",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "Which proposition would both authors be most likely to accept?",
+        "evidence": "Both ¶2 and ¶4 treat names as unnecessary when less identifying information meets the relevant reason for disclosure.",
+        "choices": [
+          "The need to disclose individual names depends on whether the names contribute to the public objective justifying disclosure.",
+          "Sanction data should always remain private.",
+          "A map always suffices to meet the tribunal's purposes.",
+          "Employee privacy always outweighs the public interest.",
+          "Showing different patterns of enforcement was the tribunal's only objective."
+        ],
+        "explanations": [
+          "Both authors consider names functionally and accept less identifying information where it suffices.",
+          "B favors disclosure of relevant sanction data.",
+          "A allows exceptions, and B identifies a separate purpose.",
+          "Both envision circumstances despite privacy concerns in which identities could matter.",
+          "Only B proposes that account."
+        ]
+      },
+      {
+        "id": "rc-shared-gate-3",
+        "family": "Application",
+        "chapter": "ch41",
+        "difficulty": "Intermediate",
+        "answer": 1,
+        "stem": "Which new case most clearly separates the recommendations?",
+        "evidence": "¶4 recommends use and sanction data; ¶2 treats them as irrelevant unless responsibility is hard to identify.",
+        "choices": [
+          "No employer can be associated with either gate and both bodies agree to commission a site survey.",
+          "A map already identifies the employer responsible for each gate, while anonymized logs expose a pattern of selective discipline.",
+          "The names of responsible employers and every individual sanction have already been released in a form acceptable to both commentators.",
+          "A gate in a private garage is never used for emergency access or by tenants.",
+          "The tribunal changes its filing address."
+        ],
+        "explanations": [
+          "The scenario does not isolate the rationale for disclosing an existing record.",
+          "The logs serve B's aim even when A's stated aim is already met by the map.",
+          "The information sought under the two readings is already available.",
+          "The circumstances driving both arguments are absent.",
+          "Administration does not affect either rationale."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wait-time",
+    "title": "Economics · Reporting time and access",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A policy analyst reports average waiting time at city clinics as a measure of patient burden. The statistic is interpretable when the population of patients seeking care remains comparable. A decline in waiting is ordinarily welcome because it saves time and can reduce the risk of missed appointments.",
+          "After two clinics introduced a web-only scheduling system, average waiting time fell. Staff interviews indicated that many patients without reliable internet stopped scheduling visits. A separate telephone survey found that the patients who disappeared from the clinic schedule tended to have less predictable work hours. The analyst argues that the change in the measured average can reflect changes in who reaches the queue as well as changes in operational speed."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "A second analyst agrees that web-only scheduling can exclude patients, but defends publishing mean waits for people in the queue. The figure answers an operational question about delays after a request is registered. They propose publishing it with the estimated number of unsuccessful attempts to obtain a booking, including attempts through other channels.",
+          "Their recommendation gives the clinic two responsibilities: improving the process after a booking attempt succeeds and reducing barriers to appearing in the system. A dashboard obscures those responsibilities when it treats either number as a complete measure of performance."
+        ]
+      }
+    ],
+    "thesis": "The two analysts accept the selection concern. The second preserves a narrowly interpreted wait measure and proposes joint reporting.",
+    "viewpoints": "A emphasizes the interpretive risk of changed composition. B distinguishes two operational questions and recommends two measures.",
+    "analysis": [
+      "Introduces wait time and states a comparability condition.",
+      "Supplies a case in which measured performance can improve as access falls.",
+      "Defends a narrower use and proposes a second reporting measure.",
+      "Explains why both numbers should remain visible."
+    ],
+    "questions": [
+      {
+        "id": "rc-wait-time-1",
+        "family": "Viewpoint comparison",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "answer": 3,
+        "stem": "Which claim do both analysts accept?",
+        "evidence": "¶2 and ¶3 both accept that the web-only policy can leave would-be patients outside the recorded queue.",
+        "choices": [
+          "A fall in measured waits always establishes a fall in total patient burden.",
+          "The city must permanently abandon mean wait time as a statistic.",
+          "Telephone surveys measure the operational time after a booking.",
+          "Some people needing care may fail to enter a recorded web-only queue.",
+          "The clinic has demonstrated an increase in staff productivity."
+        ],
+        "explanations": [
+          "Both give reasons it need not.",
+          "B explicitly retains it.",
+          "The survey is discussed as evidence about excluded patients.",
+          "Both endorse that possibility.",
+          "Neither concludes this from the reported decline."
+        ]
+      },
+      {
+        "id": "rc-wait-time-2",
+        "family": "Purpose",
+        "chapter": "ch35",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "Why does the second author recommend reporting unsuccessful booking attempts alongside mean wait times?",
+        "evidence": "¶3–4 explain a measure limited to registered requests, paired with an indicator of unsuccessful access.",
+        "choices": [
+          "To make access barriers visible while preserving a measure of delay for those in the queue.",
+          "To count an unregistered attempt as an exceptionally long registered wait.",
+          "To ensure all booking attempts use the same technology.",
+          "To show that mean wait time is statistically meaningless even when the queue is fixed.",
+          "To establish whether work schedules changed after the new system."
+        ],
+        "explanations": [
+          "This is the reason for the two complementary figures.",
+          "The proposed indicators remain distinct.",
+          "The author explicitly includes other channels.",
+          "The author defends its bounded interpretation.",
+          "This narrower causal question is outside the dashboard's aim."
+        ]
+      },
+      {
+        "id": "rc-wait-time-3",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "answer": 4,
+        "stem": "Which result could coexist with the new mean?",
+        "evidence": "¶2 offers composition as one explanation. ¶4 treats speed and access as separate responsibilities.",
+        "choices": [
+          "Waiting fell because every excluded patient had already received care.",
+          "Average waits must have increased whenever appointments were booked on paper.",
+          "The total volume of people needing care must have declined.",
+          "An improved average proves no change in staffing efficiency was possible.",
+          "Some remaining patients got appointments faster while other patients lost access altogether."
+        ],
+        "explanations": [
+          "The passage does not state that they received care.",
+          "Nothing licenses a universal historical comparison.",
+          "Observed bookings do not identify need.",
+          "A change in composition leaves staffing effects open.",
+          "Operational improvements and barriers to entry are compatible with the cited pattern."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "variants",
+    "title": "Literature · Reading variant endings",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "The first printed edition of a play ends with a magistrate returning a deed to its holder. A later edition gives the same lines to a clerk. A critic treats the change as evidence that the later editor wanted to portray a legal outcome as routine administration rather than a personalized act of magistracy.",
+          "The critic's claim about the effect of the change is separable from the claim about how it arose. Read aloud, the words sound more procedural when spoken by the clerk, who has spent the play filing and entering documents. But an actor's marginal cue on a surviving copy credited the lines to the clerk too, and the later edition generally followed stage cues when it had access to them.",
+          "One can accept the effect without concluding that the later editor intended it. If stage cues were copied routinely, the change may result from a production convention that had no encompassing interpretive aim. A stronger claim about editorial intention would require evidence of intervention specifically aimed at this ending, such as correspondence or a pattern of deliberate role reassignments."
+        ]
+      }
+    ],
+    "thesis": "A variant can plausibly change dramatic effect while the editorial intention behind it remains uncertain.",
+    "viewpoints": "The author accepts the critic's possible construal of the effect and questions the inference about the editor's purpose.",
+    "analysis": [
+      "Presents the variant and the proposed interpretation.",
+      "Supplies textual evidence for the effect and production evidence for an alternate explanation.",
+      "Distinguishes warranted effect from uncertain intention and identifies discriminating evidence."
+    ],
+    "questions": [
+      {
+        "id": "rc-variants-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "answer": 3,
+        "stem": "Which choice states the main argument?",
+        "evidence": "¶2–3 distinguish how the change reads from the process and intention behind it.",
+        "choices": [
+          "An edition following stage cues always discloses its process.",
+          "Stage cues never change an audience's interpretation.",
+          "The magistrate's version could not have been performed.",
+          "The role reassignment creates a plausible interpretive effect without sufficient evidence of a deliberate editorial aim.",
+          "The critic's theory is false because the clerk filed documents earlier."
+        ],
+        "explanations": [
+          "No such general disclosure practice is described.",
+          "The effect can differ regardless of origin.",
+          "No performance evidence rules that out.",
+          "This preserves the two distinct claims and their evidential statuses.",
+          "Filing supports the perceived effect. The intention claim remains open rather than disproven."
+        ]
+      },
+      {
+        "id": "rc-variants-2",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "Why does the author mention the actor's marginal cue?",
+        "evidence": "¶2 links the marginal cue and editorial practice, giving a mechanism other than the one proposed by the critic.",
+        "choices": [
+          "It supports a possible derivation of the variant without an intention to alter its dramatic effect.",
+          "It establishes the editor personally wrote the cue.",
+          "It shows the clerk was a less experienced actor.",
+          "It proves the first printed edition contained a typographical error.",
+          "It supplies a second magistrate's deed in the plot."
+        ],
+        "explanations": [
+          "Routine copying could account for the changed actor assignment.",
+          "No authorship link is stated.",
+          "The passage never rates performance.",
+          "The mere existence of another assignment does not settle priority or error.",
+          "It concerns who speaks the existing lines."
+        ]
+      },
+      {
+        "id": "rc-variants-3",
+        "family": "Application",
+        "chapter": "ch32",
+        "difficulty": "Intermediate",
+        "answer": 1,
+        "stem": "Which finding would most strengthen the critic's disputed claim?",
+        "evidence": "¶3 asks for evidence of intervention specific to the ending.",
+        "choices": [
+          "The play was printed using a different typeface in the later edition.",
+          "The editor wrote a letter explaining that the clerk's closing speech would present the decision as ordinary administrative work.",
+          "A reviewer recently found the clerk's ending more persuasive.",
+          "The clerk character is older in the later edition's illustration.",
+          "The editor often copied all available actor cues mechanically."
+        ],
+        "explanations": [
+          "Typography provides no specific evidence of that editorial aim.",
+          "A contemporaneous explanation cites the exact intended effect.",
+          "A reader's response does not establish the editor's intent.",
+          "Illustration age is unconnected to the specific role reassignment.",
+          "Mechanical copying gives an alternative explanation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "risk-panel",
+    "title": "Public policy · Identifying risks and justifying thresholds",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A budget committee wants to assign equipment inspectors to projects according to likely failure. Its statistical model ranks high-volume installations near the top because failures are more often observed where equipment runs continuously. Its authors propose using the ranking as the principal guide to inspection frequency. They train the model on historical reports, and note that firms inspected more frequently have more opportunities for faults to be recorded.",
+          "The committee's counsel favors ranking projects by publicly stated risk criteria. In the counsel's view, the statistical estimate is useful evidence but cannot by itself decide how much residual risk is acceptable. That judgment depends on potential severity, exposure and the distribution of harm. A remote device and a device near a crowded loading bay could be equally likely to fail but deserve different priorities.",
+          "The committee pilots a combined approach: record why an installation crosses the review threshold, cite the variables behind the probability estimate, and periodically sample low-priority sites. Sampling can reveal whether sparse reports signal low risk or a low chance of observation. Recording decisions lets affected groups challenge the priority criterion and the probability estimate separately."
+        ]
+      }
+    ],
+    "thesis": "Inspection priority should combine transparent risk judgments with estimates whose data are checked for observation bias.",
+    "viewpoints": "The model authors favor prediction as a guide; counsel accepts predictive relevance while adding standards for acceptable risk.",
+    "analysis": [
+      "Introduces the model and an observation-process problem.",
+      "Distinguishes predictive probability from a normative placement decision.",
+      "Describes a pilot addressing the empirical and normative problems through different mechanisms."
+    ],
+    "questions": [
+      {
+        "id": "rc-risk-panel-1",
+        "family": "Specific detail",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "answer": 4,
+        "stem": "Why might installations with sparse reports still need inspectors?",
+        "evidence": "¶1 notes observation opportunities and ¶3 separates low reporting from low actual risk.",
+        "choices": [
+          "They necessarily use the most expensive equipment.",
+          "All low-priority projects are in crowded loading bays.",
+          "Historical reports are always fraudulent.",
+          "Low reporting definitively means more failures than high reporting.",
+          "Faults may be observed less often at installations that seldom receive inspection."
+        ],
+        "explanations": [
+          "Expense is outside the argument.",
+          "The loading bay illustrates a separate distinction.",
+          "The issue arises even when all filed reports are accurate.",
+          "The evidence does not settle that comparative claim.",
+          "A low probability of observation can suppress reports despite faults."
+        ]
+      },
+      {
+        "id": "rc-risk-panel-2",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "What function does the comparison between the two devices serve?",
+        "evidence": "¶2 keeps probability constant while changing the consequences of failure.",
+        "choices": [
+          "It shows why failure probability alone may not determine inspection priority.",
+          "It establishes the model estimates overtly favor remote devices.",
+          "It proves the loading bay device is defective.",
+          "It shows that statistical prediction is completely irrelevant.",
+          "It measures how much each inspection costs."
+        ],
+        "explanations": [
+          "The likely harms differ even when estimated probabilities are equal.",
+          "No comparative model rankings are given there.",
+          "The example is about possible failures and their stakes.",
+          "Counsel explicitly says it remains useful.",
+          "No cost observations are supplied."
+        ]
+      },
+      {
+        "id": "rc-risk-panel-3",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "answer": 1,
+        "stem": "What is the passage primarily concerned to show?",
+        "evidence": "¶1 identifies recording bias, ¶2 raises the priority criterion, and ¶3 addresses both.",
+        "choices": [
+          "Equal probabilities imply equal public risk in every installation.",
+          "A defensible inspection policy can use predictions while separately justifying priorities and testing for missing observations.",
+          "The agency already knows which projects cause the most harm.",
+          "Oversight should be based entirely on public complaints.",
+          "Failure likelihood can never be estimated."
+        ],
+        "explanations": [
+          "The comparison rejects the sufficiency of probability.",
+          "The pilot addresses those distinct concerns.",
+          "The pilot is meant to learn about risk and observation.",
+          "The combined design uses model evidence and sampling.",
+          "The passage reviews how to improve and interpret estimates."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apology",
+    "title": "Ethics and philosophy · Moral repair",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "Some administrators defend formal apologies because they acknowledge that an institution breached a duty rather than merely produced an outcome it regrets. A director could regret that guests were turned away because the event was poorly attended afterward. An apology for denying entry on improper grounds, by contrast, recognizes the guests' standing to object to the decision itself.",
+          "The first writer therefore recommends recording which duty was breached and who was affected. A generic expression of regret can become a substitute for publicly identifying the error. A precise apology has value even before the institution can establish how to undo all the harms."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "The second writer studies promises of procedural reform made in public apologies. The announcements often affect expectations. People may forgo outside complaint mechanisms because they anticipate a new internal review channel. An institutional statement can thereby create responsibilities even when the organization did not cause the initial harm being discussed.",
+          "The second writer recommends distinguishing what the institution now undertakes to do from the facts it acknowledges. A detailed acknowledgment by itself leaves the listener unable to tell whether an independent review will occur. Similarly, a credible plan can bind the institution even when the acknowledgment of a historical account remains qualified."
+        ]
+      }
+    ],
+    "thesis": "Acknowledging a wrong and undertaking future repair are distinct functions of apologetic statements.",
+    "viewpoints": "A emphasizes recognition of duties and affected parties. B emphasizes expectations and the commitments a statement can create.",
+    "analysis": [
+      "Establishes a difference between acknowledging a wrong and regretting consequences.",
+      "Draws a recommendation about specifying the wrong and makes its value partly independent of compensation.",
+      "Introduces an expectation-based obligation independent of initial causal responsibility.",
+      "Separates prospective commitments from retrospective acknowledgments."
+    ],
+    "questions": [
+      {
+        "id": "rc-apology-1",
+        "family": "Relationship",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "How do the passages primarily relate?",
+        "evidence": "¶1–2 develop acknowledgment; ¶3–4 develop the prospective function.",
+        "choices": [
+          "They examine different responsibilities that can be implicated by the same institutional statement.",
+          "B argues that the standing claimed by guests in A is incoherent.",
+          "A argues that apologies can never create expectations.",
+          "Both suggest that institutional harm should remain unnamed.",
+          "B treats all factual acknowledgment as already a promise of reform."
+        ],
+        "explanations": [
+          "A discusses identifying a wrong and B discusses what the institution undertakes.",
+          "B does not discuss that example or reject guests' standing.",
+          "A does not address that question.",
+          "A argues for specifying the duty and those affected.",
+          "B explicitly distinguishes those functions."
+        ]
+      },
+      {
+        "id": "rc-apology-2",
+        "family": "Application",
+        "chapter": "ch41",
+        "difficulty": "Intermediate",
+        "answer": 1,
+        "stem": "Which example illustrates B's distinctive concern?",
+        "evidence": "¶3 treats expectations of review as relevant even when the institution did not cause the initial harm.",
+        "choices": [
+          "A director privately wishes that an event were better attended.",
+          "An office promises to process reconsideration requests and some complainants therefore abandon a different review channel.",
+          "A report describes the old seating policy but says nothing about future action.",
+          "An institution lists guests who were not admitted.",
+          "An editorial speculates about attendance before the event takes place."
+        ],
+        "explanations": [
+          "Private regret creates no institutional undertaking of the sort described.",
+          "The promise creates a predictable reliance interest concerning future procedure.",
+          "This describes a practice without a prospective commitment.",
+          "A list can document the affected people but need not invite future reliance.",
+          "The speculation makes no institutional promise."
+        ]
+      },
+      {
+        "id": "rc-apology-3",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "answer": 2,
+        "stem": "What would A likely say about identifying who was wronged before compensation is arranged?",
+        "evidence": "¶2 assigns value to recognition even before repair; ¶4 treats the functions as distinct.",
+        "choices": [
+          "It is valuable only after every injury has been quantified.",
+          "It should be replaced by a promise made to no particular group.",
+          "It can be worthwhile independently of a complete compensation plan.",
+          "It establishes that no further institutional action is necessary.",
+          "It proves the wrong was accidental."
+        ],
+        "explanations": [
+          "A explicitly places some value before complete remedy.",
+          "A recommends naming those affected.",
+          "A attributes value to a precise acknowledgment even before repair can be specified.",
+          "The value of recognition leaves further duties open.",
+          "Identifying the duty and victims does not determine intent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "translation-ethics",
+    "title": "Humanities · A disagreement about explanatory glosses",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A translator preparing a new edition of a collection of political speeches keeps unfamiliar legal terms in the text. Readers can find historical definitions in short notes. The translator argues that substituting a modern category can make the text seem to endorse distinctions that became familiar only later. Retaining an unfamiliar term alerts readers that the original author organized the subject differently.",
+          "The notes are integral to this strategy. They describe rival period uses where an expression was contested, preventing a reader from assuming that there was a single lost equivalent. The translator sees that uncertainty as part of the historical evidence."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "A second translator agrees that apparent modern equivalents can mislead, but argues that leaving every unfamiliar term in the main text may produce a different error. Readers may treat unfamiliarity as a sign of exotic or esoteric subject matter even when the originals use ordinary phrases. A translation that preserves every unfamiliar form can therefore amplify distance beyond what readers of the original would have experienced.",
+          "For ordinary phrases, the second translator prefers natural wording where the relevant contrast can be preserved. When an indispensable distinction is lost, the translator retains and explains the original term. This policy depends on evidence about which uses were ordinary and which were controversial in their setting."
+        ]
+      }
+    ],
+    "thesis": "Both authors worry that a translation can distort its subject, but they weigh the signaling effects of unfamiliarity differently.",
+    "viewpoints": "A makes unfamiliar terms visible where they reveal historical conceptual differences. B warns against using unfamiliar forms when originals had ordinary force.",
+    "analysis": [
+      "Presents a preservation strategy and its historical purpose.",
+      "Explains how annotations preserve interpretive uncertainty.",
+      "Introduces a competing risk while sharing one premise with A.",
+      "Proposes a conditional translation policy based on period usage."
+    ],
+    "questions": [
+      {
+        "id": "rc-translation-ethics-1",
+        "family": "Viewpoint comparison",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "answer": 3,
+        "stem": "Which proposition do both authors accept?",
+        "evidence": "¶1 and ¶3 both warn about misleading effects of apparent contemporary equivalents.",
+        "choices": [
+          "Every historically unfamiliar word belongs in the main translated text.",
+          "Natural wording is never suitable in translation.",
+          "Notes should provide exactly one historical definition per word.",
+          "A familiar modern term can suggest conceptual distinctions foreign to the original text.",
+          "All original readers knew the precise meaning of every legal term."
+        ],
+        "explanations": [
+          "B rejects such an unrestricted policy.",
+          "B endorses it for some uses.",
+          "A explicitly warns that there may be rival period uses.",
+          "Both writers identify this danger.",
+          "A recognizes contested terms."
+        ]
+      },
+      {
+        "id": "rc-translation-ethics-2",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "answer": 4,
+        "stem": "Why does A discuss contested period uses?",
+        "evidence": "¶2 says notes identify competing period uses and preserve uncertainty.",
+        "choices": [
+          "To show that modern translators manufactured all historical uncertainty.",
+          "To establish that unfamiliarity alone is sufficient to diagnose controversy.",
+          "To require translators to use technical modern replacements in every case.",
+          "To show that notes should be removed once readers understand a text's translation.",
+          "To illustrate that an unfamiliar term may preserve a historical dispute for readers to examine."
+        ],
+        "explanations": [
+          "The notes report authentic competing uses in the period.",
+          "A adds historical evidence through notes.",
+          "A defends retaining particular unfamiliar terms.",
+          "The notes are integral to the proposal.",
+          "The rival uses are evidence central to the interpretive aim."
+        ]
+      },
+      {
+        "id": "rc-translation-ethics-3",
+        "family": "Application",
+        "chapter": "ch35",
+        "difficulty": "Intermediate",
+        "answer": 0,
+        "stem": "When would B be most likely to prefer natural contemporary wording?",
+        "evidence": "¶4 favors ordinary wording where a phrase was ordinary and the important distinctions survive.",
+        "choices": [
+          "Evidence shows that an ordinary phrase can be translated without changing its relevant contrast.",
+          "Every modern counterpart collapses a distinction central to the speeches.",
+          "The word was deliberately marked as rare by the speaker.",
+          "There is no evidence about period application and each modern option adds new commitments.",
+          "A technical term has no workable equivalent and was disputed at the time."
+        ],
+        "explanations": [
+          "Both explicit conditions in B's recommendation are met.",
+          "B allows retaining the original where an indispensable distinction would be lost.",
+          "That makes unusual wording relevant to the translation.",
+          "The reported policy depends on evidence about period use.",
+          "This case fits B's exception for retaining and explaining terms."
+        ]
+      }
+    ]
+  }
+]

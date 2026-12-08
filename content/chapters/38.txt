@@ -1,0 +1,15 @@
+38 | Textual Inference and Entailment | 3,37 | logic,lsat
+## Testing consequences
+A conclusion is entailed if no admissible interpretation makes the relevant premises true and that conclusion false. A strongly supported inference may admit counterinstances. For an LSAT stem, identify whether strict consequence or comparative evidential support is demanded. Preserve quantifier scope, modality, and who holds the view.
+## Objectives and prerequisites
+Build a counterexample to proposed necessity and compare the relative support for defeasible inferences. Review validity and countermodels.
+## Worked example
+“Every decision overturned on appeal included an unpublished dissent. Several published dissents concerned claims denied at trial.” The first claim does entail that any decision lacking an unpublished dissent was not overturned, given the stated domain. It does not entail that every decision with an unpublished dissent was overturned. Nor does the second sentence establish whether any of those decisions were appealed. A world in which a dissent accompanies an affirmed decision is enough to refute the converse.
+## Guided practice
+“Most researchers in the sample endorsed restricted access.” Does that entail at least one endorsement? Does it entail that someone opposed restriction?
+:: A nonempty majority entails at least one endorsement. Unanimity is compatible with “most” in its lower-bound logical reading.
+## Independent mastery check
+“The revision can reduce inconsistency in simple cases.” Which substitution is warranted, “reduces all inconsistency” or “can reduce inconsistency in at least some simple cases”?
+:: The latter retains the modality and scope. The first adds actual success and universalizes it.
+## Summary and terms
+An entailment is robust across admissible counterfactual models. Support makes one interpretation better evidenced than alternatives.

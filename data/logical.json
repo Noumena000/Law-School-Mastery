@@ -1,0 +1,615 @@
+[
+  {
+    "id": "lr-001",
+    "family": "Main conclusion",
+    "chapter": "ch21",
+    "difficulty": "Intermediate",
+    "skills": [
+      "argument endpoint",
+      "concession"
+    ],
+    "stimulus": "Retrofitting the market hall will cost more than replacing it. Yet its location lets nearby merchants keep trading during a phased retrofit. Keeping those merchants open is more important than minimizing up-front expense. The council should therefore retrofit the hall.",
+    "stem": "Which choice most accurately states the argument's main conclusion?",
+    "choices": [
+      "The council should retrofit the market hall.",
+      "A retrofit is the cheaper option.",
+      "Keeping the merchants open matters more than minimizing initial expense.",
+      "Merchants can trade during a phased retrofit.",
+      "Replacing public buildings always disrupts business."
+    ],
+    "explanations": [
+      "This is the recommendation the cost concession and continuity argument support.",
+      "The opening sentence says it costs more.",
+      "This prioritization supports the recommendation.",
+      "This is a supporting prediction about the method.",
+      "The conclusion addresses one hall and asserts no such universal."
+    ],
+    "answer": 0,
+    "hint": "Locate the recommendation the other claims support.",
+    "trap": "Selecting an intermediate priority judgment."
+  },
+  {
+    "id": "lr-002",
+    "family": "Argument role",
+    "chapter": "ch1",
+    "difficulty": "Intermediate",
+    "skills": [
+      "intermediate conclusion",
+      "independent reasons"
+    ],
+    "stimulus": "The city has evidence that fewer than half of applicants can visit its offices in business hours. The application procedure therefore excludes many applicants who otherwise qualify. Because a public grant should be accessible to qualified applicants, the city should add an evening appointment option.",
+    "stem": "What role does the statement about exclusion play?",
+    "choices": [
+      "It states a principle governing every public grant.",
+      "It draws a conclusion from an observation and supports a policy recommendation.",
+      "It offers an objection the author leaves unanswered.",
+      "It describes the specific policy the author favors.",
+      "It concedes that the existing hours are adequate."
+    ],
+    "explanations": [
+      "The principle is given in the final sentence and concerns accessibility.",
+      "It is an intermediate claim that links the observed hours problem to the recommendation.",
+      "The author relies on the claim.",
+      "The policy is evening appointments.",
+      "It raises a problem with existing hours."
+    ],
+    "answer": 1,
+    "hint": "Ask whether the claim has both incoming and outgoing support.",
+    "trap": "Confusing the recommendation with an intermediate step."
+  },
+  {
+    "id": "lr-003",
+    "family": "Method of reasoning",
+    "chapter": "ch20",
+    "difficulty": "Intermediate",
+    "skills": [
+      "counterexample",
+      "quantifier scope"
+    ],
+    "stimulus": "“Some claim that a transit network with no overnight rail service cannot serve overnight workers well. In Port Hale, overnight bus lines follow the rail routes and offer frequent service to workplaces. Workers there consistently report few difficulties getting to their overnight shifts.”",
+    "stem": "The author proceeds primarily by doing which of the following?",
+    "choices": [
+      "Deducing a system's likely cost from its geographic size.",
+      "Appealing to the popularity of a claim as evidence of its truth.",
+      "Citing a case that apparently meets a goal without an alleged prerequisite.",
+      "Showing that a position is internally contradictory.",
+      "Refuting a view by questioning the competence of its defenders."
+    ],
+    "explanations": [
+      "No cost inference is made.",
+      "Worker reports bear on the quality of the service rather than on popularity of the claim.",
+      "Port Hale appears to serve overnight workers well without overnight rail.",
+      "The writer challenges the position with a case from outside its stated reasoning.",
+      "No personal criticism is offered."
+    ],
+    "answer": 2,
+    "hint": "Try expressing the target claim as a universal.",
+    "trap": "Treating a counterexample as an accusation of internal contradiction."
+  },
+  {
+    "id": "lr-004",
+    "family": "Necessary assumption",
+    "chapter": "ch22",
+    "difficulty": "Intermediate",
+    "skills": [
+      "causal pathway",
+      "negation test"
+    ],
+    "stimulus": "The archive will replace its only working microfilm reader with a digital terminal tomorrow. Its manager argues that this change will give researchers next week access to at least as many of the archive's filmed documents as they could read this week.",
+    "stem": "Which assumption is required by this prediction?",
+    "choices": [
+      "Every archive researcher prefers a digital interface.",
+      "The terminal is located in the same room as the old reader.",
+      "The archive will digitize every film it acquires in the future.",
+      "Next week the terminal or another available means will provide access to at least as many of those documents as researchers could read this week.",
+      "The switch will lower operating costs."
+    ],
+    "explanations": [
+      "Access can remain constant without any such preference.",
+      "Location can change without reducing the document count.",
+      "The prediction concerns next week and already filmed documents.",
+      "If all available means together fall short of this count, the claimed comparison cannot hold.",
+      "Costs play no required role in the predicted count."
+    ],
+    "answer": 3,
+    "hint": "Negate the total access comparison.",
+    "trap": "Mistaking an implementation preference for a required condition."
+  },
+  {
+    "id": "lr-005",
+    "family": "Sufficient assumption",
+    "chapter": "ch23",
+    "difficulty": "Introductory",
+    "skills": [
+      "conditional bridge",
+      "principle"
+    ],
+    "stimulus": "Every detached plaque is listed in the restoration log. The east gate plaque is detached. The curator therefore concludes that it will receive a condition report.",
+    "stem": "Which statement, if assumed, makes that conclusion follow logically?",
+    "choices": [
+      "Every plaque receiving a condition report is listed in the restoration log.",
+      "Only damaged plaques receive condition reports.",
+      "At least one logged plaque will receive a report.",
+      "Every gate has at least one plaque.",
+      "Every plaque listed in the restoration log will receive a condition report."
+    ],
+    "explanations": [
+      "This reverses the needed link. The east gate plaque can be listed with no report.",
+      "The premises do not say the plaque is damaged, and damage would still be merely necessary.",
+      "That plaque may be elsewhere.",
+      "The claim concerns the particular plaque receiving a report.",
+      "Detachment gives listing, and listing gives a report. Both premises can be applied to the same plaque."
+    ],
+    "answer": 4,
+    "hint": "Chain the predicates describing the east gate plaque.",
+    "trap": "Reversing a conditional or choosing a witness that could be another plaque.",
+    "formal": "∀x(Dx → Lx), D(e), ∀x(Lx → Rx) ⊨ R(e)"
+  },
+  {
+    "id": "lr-006",
+    "family": "Strengthen",
+    "chapter": "ch24",
+    "difficulty": "Intermediate",
+    "skills": [
+      "causal inference",
+      "controlled comparison"
+    ],
+    "stimulus": "A municipal office moved renewal reminders from ordinary mail to text messages. Managers attribute the subsequent rise in on-time renewals to the new delivery method.",
+    "stem": "Which finding most strengthens the managers' causal inference?",
+    "choices": [
+      "Residents randomly assigned to text rather than otherwise identical mailed reminders renewed on time more often during the same period.",
+      "The managers approved the change unanimously.",
+      "Ordinary mail volume fell citywide that year.",
+      "Applications for first-time licenses also increased.",
+      "The office saved money on printing."
+    ],
+    "explanations": [
+      "Random assignment and equivalent content address several alternative explanations for the difference.",
+      "Agreement among decision makers does not identify the cause.",
+      "This does not show how reminder delivery affected renewal in the relevant population.",
+      "This could indicate a concurrent cause and concerns a different outcome.",
+      "Lower printing costs give no reason to attribute renewal timing to reminder delivery."
+    ],
+    "answer": 0,
+    "hint": "Look for observations that compare only the delivery method.",
+    "trap": "Inferring causation from acceptance or operating savings."
+  },
+  {
+    "id": "lr-007",
+    "family": "Weaken",
+    "chapter": "ch16",
+    "difficulty": "Intermediate",
+    "skills": [
+      "common cause",
+      "comparison"
+    ],
+    "stimulus": "After a lighthouse museum repainted its entrance, average visitor stays increased. The director concludes that the color of the entrance caused people to stay longer.",
+    "stem": "Which finding is strongest evidence against the director's inference?",
+    "choices": [
+      "Visitors answered survey questions about the color without difficulty.",
+      "A ferry timetable changed at the same time, and the largest duration increases occurred among ferry riders waiting for the new later departure.",
+      "The museum considered several entrance colors before repainting.",
+      "Visitors generally said they liked the new color.",
+      "The same staff managed the museum in both periods."
+    ],
+    "explanations": [
+      "Ease of answering does not bear directly on visit duration.",
+      "The timing and concentration of the increase support a specific alternative explanation.",
+      "This is consistent with either causal account.",
+      "This is compatible with the director's account and does not explain whether duration changed because of color.",
+      "It removes one possible staffing change and supplies no competing cause."
+    ],
+    "answer": 1,
+    "hint": "Look for a concurrent cause that tracks the affected subgroup.",
+    "trap": "Assuming that liking a design establishes its causal influence."
+  },
+  {
+    "id": "lr-008",
+    "family": "Must be true",
+    "chapter": "ch10",
+    "difficulty": "Introductory",
+    "skills": [
+      "quantification",
+      "modus tollens"
+    ],
+    "stimulus": "Every seed sample that was both unsealed and collected before June was quarantined. One sample from the north plot was unsealed but was not quarantined.",
+    "stem": "Which claim must be true?",
+    "choices": [
+      "No sample from the north plot was collected before June.",
+      "All quarantined samples were unsealed.",
+      "At least one unsealed sample from the north plot was collected in June or later.",
+      "Every sample collected in June or later escaped quarantine.",
+      "At least one sample from another plot was quarantined."
+    ],
+    "explanations": [
+      "The premises describe just one sample from the north plot.",
+      "No converse of the rule is given.",
+      "The unsealed nonquarantined witness cannot also be from before June.",
+      "The rule supplies a sufficient condition for quarantine, leaving others possible.",
+      "Nothing requires a witness from another plot."
+    ],
+    "answer": 2,
+    "hint": "Keep the north-plot sample fixed.",
+    "trap": "Universalizing from one witness.",
+    "formal": "∀x((Ux ∧ Bx) → Qx), U(a), ¬Q(a) ⊨ ¬B(a)"
+  },
+  {
+    "id": "lr-009",
+    "family": "Most strongly supported",
+    "chapter": "ch21",
+    "difficulty": "Intermediate",
+    "skills": [
+      "evidential scope",
+      "language force"
+    ],
+    "stimulus": "In a pilot, paper copies of municipal alarms reached residents with outdated phone numbers more often than text alerts did. Text alerts reached residents with current phone numbers sooner than paper copies did. The report measured receipt and timing.",
+    "stem": "Which conclusion is most strongly supported?",
+    "choices": [
+      "Paper alarms should replace all text alerts.",
+      "The pilot established how alarm receipt changes evacuation rates.",
+      "Outdated phone numbers were more common than current ones.",
+      "The strengths of each alert channel depended in part on whether the listed number was current.",
+      "Paper copies always arrived after text messages."
+    ],
+    "explanations": [
+      "The reported advantage of texts in one group remains relevant.",
+      "The report measured no evacuations.",
+      "The study reports no comparative population counts.",
+      "The two reported results give distinct advantages under differing contact conditions.",
+      "The timing result applies to one group and does not justify “always.”"
+    ],
+    "answer": 3,
+    "hint": "Compare outcomes within the specified contact groups.",
+    "trap": "Substituting evacuation for the measured outcome."
+  },
+  {
+    "id": "lr-010",
+    "family": "Flaw",
+    "chapter": "ch25",
+    "difficulty": "Intermediate",
+    "skills": [
+      "comparison groups",
+      "denominator"
+    ],
+    "stimulus": "A nonprofit reviews a scholarship program and finds that more recipients used public transportation than drove. It concludes that applicants who used public transportation were more likely to receive the scholarship than applicants who drove.",
+    "stem": "The reasoning is most vulnerable to which criticism?",
+    "choices": [
+      "It assumes that transportation cannot change during the program.",
+      "It concludes that no driver received the scholarship.",
+      "It takes the scholarship to be responsible for the recipients' travel choices.",
+      "It treats reliable estimates as exact counts.",
+      "It compares counts among recipients without considering the total number of applicants in each travel group."
+    ],
+    "explanations": [
+      "No timing or change issue is needed to expose the inference.",
+      "The premise explicitly compares counts of recipient modes.",
+      "The conclusion compares success rates without claiming the award causes transport choice.",
+      "The problem would persist with exact recipient counts.",
+      "The award rate requires group denominators. More awards can coexist with a lower award rate when the applicant group is larger."
+    ],
+    "answer": 4,
+    "hint": "Translate the conclusion into two fractions.",
+    "trap": "Treating recipient counts as award rates."
+  },
+  {
+    "id": "lr-011",
+    "family": "Parallel reasoning",
+    "chapter": "ch26",
+    "difficulty": "Advanced",
+    "skills": [
+      "conditional chain",
+      "affirmative inference"
+    ],
+    "stimulus": "Any grant conferred by the trust requires a public report. Any project with a public report receives an entry in the annual index. A grant was conferred on the ferry study, so the study's entry will be in the annual index.",
+    "stem": "Which argument uses the most similar reasoning?",
+    "choices": [
+      "Any recyclable package goes in the blue bin, and anything in the blue bin is weighed. This package is recyclable, so it is weighed.",
+      "Any well-irrigated field stays green, and this field is green, so it is well irrigated.",
+      "All catalogue entries have a record number. This item has no record number, so it has no catalogue entry.",
+      "Some maps are historical records, and some historical records are indexed, so some maps are indexed.",
+      "Every athlete and every coach is registered. Lina is registered, so she is either an athlete or a coach."
+    ],
+    "explanations": [
+      "Both establish A → B and B → C, then use A to conclude C.",
+      "This affirms a consequent with only one conditional.",
+      "This is modus tollens without a two-link chain.",
+      "The witnesses need not overlap and the reasoning is not deductively valid.",
+      "The reasoning reverses the stated sufficiency relationship."
+    ],
+    "answer": 0,
+    "hint": "Map each claim to one, two, or three conditions.",
+    "trap": "Matching subject matter or an isolated conditional.",
+    "formal": "P → Q, Q → R, P ⊨ R"
+  },
+  {
+    "id": "lr-012",
+    "family": "Parallel flaw",
+    "chapter": "ch26",
+    "difficulty": "Advanced",
+    "skills": [
+      "quantifier witnesses",
+      "invalid overlap"
+    ],
+    "stimulus": "Some community murals were painted before 1990. Some publicly funded artworks were painted before 1990. So some community murals received public funding.",
+    "stem": "Which argument exhibits the same flaw?",
+    "choices": [
+      "Some plays are comedies. All comedies raise questions about decorum. Therefore some plays raise questions about decorum.",
+      "Some night buses run on electric power. Some airport shuttles run on electric power. So some night buses are airport shuttles.",
+      "Every screened delegate was admitted. Every admitted delegate received a badge. Therefore every screened delegate received a badge.",
+      "Some donated notebooks are unreadable. Therefore some notebooks are unreadable.",
+      "No recorded interview was edited. This interview was edited, so it is not recorded."
+    ],
+    "explanations": [
+      "A universal carries the existential witness through.",
+      "The argument conflates potentially different witnesses sharing a property.",
+      "Universal implications compose validly.",
+      "Dropping a restriction preserves existence.",
+      "This follows from the disjointness of the two categories."
+    ],
+    "answer": 1,
+    "hint": "Represent each statement of existence with a separate possible witness.",
+    "trap": "Assuming that groups overlap because they share a property.",
+    "formal": "∃x(Mx ∧ Px), ∃x(Fx ∧ Px) ⊭ ∃x(Mx ∧ Fx)"
+  },
+  {
+    "id": "lr-013",
+    "family": "Principle application",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "skills": [
+      "exceptions",
+      "classification"
+    ],
+    "stimulus": "A city rule permits publishing names in a procurement database if and only if the name is needed to identify a conflict of interest and there is no equally effective, less identifying way to show that conflict.",
+    "stem": "Which publication is permitted under the rule?",
+    "choices": [
+      "Posting every supplier's name to make the database interesting to readers.",
+      "Posting a name to identify a conflict that a unique role code would reveal equally well.",
+      "Posting the name of an official whose other role cannot be matched publicly by any less identifying method, if the match is needed to reveal the conflict.",
+      "Posting a name already familiar to newspaper readers even though no conflict is alleged.",
+      "Posting a name before checking whether a role code would work equally well."
+    ],
+    "explanations": [
+      "Reader interest is unrelated to either stated condition.",
+      "An alternative satisfies the same purpose with less identification.",
+      "The case meets both necessity conditions.",
+      "Familiarity does not make publication necessary to identify a conflict.",
+      "The required absence of an effective, less identifying choice is not established."
+    ],
+    "answer": 2,
+    "hint": "Check both conditions given by the rule.",
+    "trap": "Testing only whether a conflict exists."
+  },
+  {
+    "id": "lr-014",
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "skills": [
+      "normative bridge",
+      "scope"
+    ],
+    "stimulus": "A city agreement commits a nonprofit to keep a community meeting open to the public. Canceling all open meetings this month would violate that commitment. The director concludes that cancellation should be avoided unless honoring the commitment would impose a substantially greater harm.",
+    "stem": "Which principle most directly supports the conclusion?",
+    "choices": [
+      "Every public meeting should take place onsite.",
+      "An organization may disregard a commitment whenever doing so is convenient.",
+      "Any decision involving public access should be made by a vote.",
+      "An organization should fulfill a voluntary commitment unless doing so would cause substantially greater harm.",
+      "Public commitments are always legally enforceable."
+    ],
+    "explanations": [
+      "The agreement concerns public access and supplies no location requirement.",
+      "That makes convenience sufficient and fails to support the proposed exception.",
+      "A procedural rule does not justify avoiding cancellation.",
+      "The principle gives the stated reason to avoid breaching the commitment while preserving the exception.",
+      "Legal enforceability is neither established nor sufficient to yield the precise normative conclusion."
+    ],
+    "answer": 3,
+    "hint": "Find a general rule preserving the proposed exception.",
+    "trap": "Converting a moral reason into a claim about legal enforceability."
+  },
+  {
+    "id": "lr-015",
+    "family": "Resolve or explain",
+    "chapter": "ch28",
+    "difficulty": "Intermediate",
+    "skills": [
+      "aggregation",
+      "reference groups"
+    ],
+    "stimulus": "A news site reduced the time needed to load each version of its home page. Yet the mean load time across all home-page visits rose after the change.",
+    "stem": "Which fact best explains both observations?",
+    "choices": [
+      "Readers said they liked the new layout.",
+      "The site's font changed at the same time.",
+      "Some readers never visited a home page.",
+      "The lightest version remained faster than the heaviest.",
+      "A change in referral links shifted many visits from the light, fast version to the much heavier version."
+    ],
+    "explanations": [
+      "Preference does not explain measured load times.",
+      "A font change alone does not show why the aggregate behaves differently from every group.",
+      "They contribute no observed visits to the reported mean.",
+      "This establishes a ranking but no change in relative usage.",
+      "Shifts in the mix toward a slower version can increase the overall mean while every version individually improves."
+    ],
+    "answer": 4,
+    "hint": "An aggregate also depends on the mix of visits.",
+    "trap": "Presuming every group trend must determine the aggregate trend."
+  },
+  {
+    "id": "lr-016",
+    "family": "Evaluate the argument",
+    "chapter": "ch29",
+    "difficulty": "Intermediate",
+    "skills": [
+      "selection bias",
+      "causal test"
+    ],
+    "stimulus": "Workshop participants advanced to supervisor roles more often than employees who did not attend. The organizers credit the workshop with producing the difference.",
+    "stem": "An answer to which question would be most helpful in assessing that explanation?",
+    "choices": [
+      "How did participants' prior recommendations for promotion compare with those of nonparticipants?",
+      "What color was the workshop registration page?",
+      "Were supervisors and managers assigned different office furniture?",
+      "Does the office define supervisors by formal title?",
+      "Was food served at headquarters when the first session was held?"
+    ],
+    "explanations": [
+      "A difference before the workshop could account for later promotions. Similar prior recommendations would reduce that concern.",
+      "Its color does not bear on the inference without further facts.",
+      "Furniture differences do not address attendee selection or promotion.",
+      "The comparison already uses a defined outcome and this does not address its cause.",
+      "The menu does not address why the groups differed."
+    ],
+    "answer": 0,
+    "hint": "Look for a measurable difference that might precede attendance.",
+    "trap": "Selecting a background detail with no impact on the inference."
+  },
+  {
+    "id": "lr-017",
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "difficulty": "Intermediate",
+    "skills": [
+      "speaker commitments",
+      "proposition matching"
+    ],
+    "stimulus": "Anika says the school should publish one schoolwide vacancy count, since program-level counts could reveal confidential plans. Ben says program-level vacancy counts should be published with delays, since a single schoolwide figure hides important disparities.",
+    "stem": "Which proposition do Anika and Ben disagree about?",
+    "choices": [
+      "A vacancy count can be computed.",
+      "The school should publish program-level vacancy counts at least after a delay.",
+      "Confidential plans are valuable to every student.",
+      "An immediate program-level count is preferable to a delayed one.",
+      "Disparities in vacancies are always unfair."
+    ],
+    "explanations": [
+      "Both speakers discuss publication rather than disputing feasibility of computation.",
+      "Anika's one-count restriction excludes them, whereas Ben explicitly endorses delayed program-level disclosure.",
+      "Neither expresses this universal.",
+      "Ben favors delay and Anika advocates the aggregated count. The proposition does not distinguish their stated views.",
+      "Ben says aggregates obscure disparities without assessing their fairness, and Anika does not address it."
+    ],
+    "answer": 1,
+    "hint": "Give each speaker a stance on the same proposed action.",
+    "trap": "Treating shared discussion of a topic as agreement or disagreement on a proposition."
+  },
+  {
+    "id": "lr-018",
+    "family": "Flaw",
+    "chapter": "ch14",
+    "difficulty": "Advanced",
+    "skills": [
+      "equivocation",
+      "semantic role"
+    ],
+    "stimulus": "The archives director says that all “open records” are legally available for public inspection. A hardware box shipped to the archives bears the note “open records on laptop before installation.” An intern concludes that all records on the laptop are legally available for inspection.",
+    "stem": "Which criticism is most precise?",
+    "choices": [
+      "It assumes that a direction to open files uses “open” in the same sense as the policy's term describing legal availability.",
+      "It assumes that all legally available records are already stored on the laptop.",
+      "It cites an exception to a legal rule without justifying it.",
+      "It reasons that because some inspection happened earlier, further inspection is impossible.",
+      "It leaves out the date of the legislation, making any claim about current policy inconsistent."
+    ],
+    "explanations": [
+      "The shipment note uses an imperative about accessing files and does not classify the records as legally public.",
+      "That inverse scope claim is not needed for the intern's conclusion.",
+      "The intern purports to apply the rule rather than give an exception.",
+      "The argument makes no such claim.",
+      "No inconsistent dates are given."
+    ],
+    "answer": 2,
+    "hint": "Identify the grammatical job of each use of “open.”",
+    "trap": "Carrying a legal meaning into an instruction for using a device."
+  },
+  {
+    "id": "lr-019",
+    "family": "Most strongly supported",
+    "chapter": "ch17",
+    "difficulty": "Advanced",
+    "skills": [
+      "denominator",
+      "probability"
+    ],
+    "stimulus": "A commuter survey found that, among regular users of the bridge, cyclists were a small minority of all users but comprised a majority of those who reported feeling unsafe. The account does not give the absolute number of survey responses.",
+    "stem": "Which conclusion is most strongly supported by this account?",
+    "choices": [
+      "More than half of all cyclists felt unsafe.",
+      "Most bridge users avoid cycling because they feel unsafe.",
+      "Cyclists were overrepresented among users who reported feeling unsafe relative to their share of regular users.",
+      "More noncyclists than cyclists felt unsafe.",
+      "Feeling unsafe caused a reduction in bridge use."
+    ],
+    "explanations": [
+      "The composition of the reporting group does not give a majority within cyclists.",
+      "The survey does not report any motivation for transportation choices.",
+      "A minority share of users and a majority share of reports directly establish overrepresentation in the surveyed comparison.",
+      "The reported split points the other way for those who reported feeling unsafe.",
+      "No change in use or causal evidence is reported."
+    ],
+    "answer": 3,
+    "hint": "Compare each share across the two reference groups.",
+    "trap": "Reversing the condition when interpreting a group proportion."
+  },
+  {
+    "id": "lr-020",
+    "family": "Strengthen",
+    "chapter": "ch18",
+    "difficulty": "Advanced",
+    "skills": [
+      "analogy",
+      "mechanism"
+    ],
+    "stimulus": "An ordinance prohibiting bright signs reduced nighttime habitat disruption near a wetland. A researcher proposes a similar restriction near a coastal dune on the basis that both places host vulnerable nocturnal species.",
+    "stem": "Which fact most strengthens the analogy?",
+    "choices": [
+      "The wetland was designated a nature reserve earlier than the dune.",
+      "A coastal dune usually attracts more daytime visitors than a wetland.",
+      "The proposed dune ordinance uses a different numbering scheme.",
+      "In both habitats the vulnerable species avoid the particular wavelengths the regulated signs emit.",
+      "Nearby villages disagree about the preferred color of signs."
+    ],
+    "explanations": [
+      "The chronology does not identify a shared mechanism.",
+      "Daytime traffic has no stated link to nighttime sign effects.",
+      "Numbering is incidental to the relevant outcome.",
+      "The fact supplies a common mechanism connecting the regulated exposure to the proposed benefit.",
+      "Village preferences do not address disruption to the relevant species."
+    ],
+    "answer": 4,
+    "hint": "Find a shared feature tied causally to the effect.",
+    "trap": "Matching surface features that have no bearing on the outcome."
+  },
+  {
+    "id": "lr-021",
+    "family": "Weaken",
+    "chapter": "ch19",
+    "difficulty": "Advanced",
+    "skills": [
+      "abduction",
+      "independent predictions"
+    ],
+    "stimulus": "Geologists found a coating rich in mineral X near an old tunnel. Their preferred explanation is that floodwater deposited it, because X can precipitate from slow-moving floodwater.",
+    "stem": "Which fact most weakens the proposed explanation?",
+    "choices": [
+      "Mineral X can have a metallic appearance.",
+      "The tunnel has a stone entrance.",
+      "Some nearby streams flow slowly.",
+      "The coating has been catalogued by more than one geologist.",
+      "The coating occurs only where ventilation ducts once leaked a solution containing X, including on insulated elevated surfaces never reached by floodwater."
+    ],
+    "explanations": [
+      "Appearance neither distinguishes mechanisms nor establishes conditions in the tunnel.",
+      "The entrance material says little about coating formation.",
+      "This could be consistent with the proposed mechanism.",
+      "Corroboration of its presence leaves its cause open.",
+      "The distribution supports a competing mechanism and places part of the coating beyond the proposed exposure."
+    ],
+    "answer": 0,
+    "hint": "Ask what findings could distinguish the two deposition mechanisms.",
+    "trap": "Treating confirmation of the coating as confirmation of how it formed."
+  }
+]

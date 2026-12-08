@@ -1,0 +1,16 @@
+44 | Advanced Reading Comprehension Workshop | 34,40,43 | lsat,lawhub
+## An evidence-centered reading cycle
+Pass one identifies the question and each paragraph's job. Pass two follows the demands of a question to specific evidence. Record which alternatives fail by wrong voice, excessive scope, incompatible chronology, or unsupported extrapolation. A useful review explains how the distractor initially appeared plausible.
+## Objectives and prerequisites
+Produce a structural trace, answer from cited evidence and diagnose a wrong answer. Apply thesis, comparison, and scope analysis.
+## Worked passage
+P1. A city offered grants to neighborhood archives that agreed to a common catalog. Its staff defended the catalog because records otherwise went undiscovered across districts.
+P2. Some archivists supported discovery but objected that mandatory categories erased distinctions central to their collections. A proposal preserved local categories and linked them to broader search terms through a mapping layer. Under that proposal, a search could find a local record without making the broad term its official description.
+## Guided practice
+Which claim describes the proposal: that local descriptions should replace search terms, or that a mapping layer can serve discovery while preserving local description?
+:: The second. Paragraph 2 explicitly assigns different roles to the mapping and the official description. Removing the broad terms reverses part of the proposal.
+## Independent mastery check
+Does the passage establish that the mapping layer is cheaper than a common catalog? Identify the strongest inference it does support about the archivists.
+:: Prices are absent. They support discovery and criticize a particular requirement, so their disagreement concerns how to achieve discovery while preserving local distinctions.
+## Summary and terms
+A structural trace records paragraph roles. An evidence citation anchors the answer. Begin the Reading Comprehension laboratory with no timer, and explain a choice before checking it.

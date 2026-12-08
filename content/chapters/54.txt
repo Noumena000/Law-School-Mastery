@@ -1,0 +1,15 @@
+54 | Eliminating Incorrect Answers | 3,53 | lsat,logic
+## Make eliminations accountable
+Elimination works when each rejection identifies a reason visible in the text or argument form. A first pass can remove wrong-task options. A second pass compares finalists on directness, required assumptions and scope. For a strict inference, search for a countermodel; for a strengthen problem, look for an actual change in support.
+## Objectives and prerequisites
+Justify eliminations with specific text, and compare remaining choices using the operation in the stem. Review countermodels and distractors.
+## Worked example
+“Every successful appeal filed online has a confirmation code. Lee's appeal lacks a code.” From these premises Lee's appeal was not both successful and filed online. “Lee never filed” overstates. “Lee filed on paper” selects one possibility without excluding an unsuccessful online submission. A proposed must-be-true answer survives both possibilities only if it preserves the negated conjunction.
+## Guided practice
+What question helps compare two necessary-assumption finalists?
+:: Deny each statement precisely and inspect whether the argument's stated route still works. A denial that only makes an independent point irrelevant is not enough.
+## Independent mastery check
+For a strengthen stem, one option restates the conclusion and another removes a plausible rival cause. Explain the elimination.
+:: Restating the conclusion offers no independent evidence. Removing a rival can increase support for the proposed causal explanation without proving it.
+## Summary and terms
+A defensible elimination identifies a counterexample or mismatch. The final choice must do the requested work even if all competitors are weak.

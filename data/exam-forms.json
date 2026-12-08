@@ -1,0 +1,127 @@
+[
+  {
+    "id": "sample-current",
+    "format": "current",
+    "title": "Four-section format rehearsal (short form)",
+    "short": true,
+    "sections": [
+      {
+        "ids": [
+          "lr-001",
+          "lr-002",
+          "lr-003"
+        ],
+        "scored": [
+          "lr-001",
+          "lr-002",
+          "lr-003"
+        ],
+        "minutes": 5,
+        "breakAfter": 0
+      },
+      {
+        "ids": [
+          "rc-classification-1",
+          "rc-classification-2",
+          "rc-classification-3",
+          "rc-heat-map-1",
+          "rc-heat-map-2",
+          "rc-heat-map-3"
+        ],
+        "scored": [
+          "rc-classification-1",
+          "rc-classification-2",
+          "rc-classification-3",
+          "rc-heat-map-1",
+          "rc-heat-map-2",
+          "rc-heat-map-3"
+        ],
+        "minutes": 8,
+        "breakAfter": 10
+      },
+      {
+        "ids": [
+          "lr-004",
+          "lr-005",
+          "lr-006"
+        ],
+        "scored": [
+          "lr-004",
+          "lr-005",
+          "lr-006"
+        ],
+        "minutes": 5,
+        "breakAfter": 0
+      },
+      {
+        "ids": [
+          "lr-007",
+          "lr-008",
+          "lr-009"
+        ],
+        "scored": [],
+        "minutes": 5,
+        "breakAfter": 0
+      }
+    ]
+  },
+  {
+    "id": "sample-2027",
+    "format": "aug-2027",
+    "title": "Embedded-pretesting rehearsal (short form)",
+    "short": true,
+    "sections": [
+      {
+        "ids": [
+          "rc-shared-gate-1",
+          "rc-shared-gate-2",
+          "rc-shared-gate-3",
+          "rc-wait-time-1",
+          "rc-wait-time-2",
+          "rc-wait-time-3"
+        ],
+        "scored": [
+          "rc-wait-time-1",
+          "rc-wait-time-2",
+          "rc-wait-time-3"
+        ],
+        "minutes": 8,
+        "breakAfter": 10
+      },
+      {
+        "ids": [
+          "lr-010",
+          "lr-011",
+          "lr-012",
+          "lr-013",
+          "lr-014"
+        ],
+        "scored": [
+          "lr-010",
+          "lr-011",
+          "lr-013",
+          "lr-014"
+        ],
+        "minutes": 7,
+        "breakAfter": 10
+      },
+      {
+        "ids": [
+          "lr-015",
+          "lr-016",
+          "lr-017",
+          "lr-018",
+          "lr-019"
+        ],
+        "scored": [
+          "lr-015",
+          "lr-017",
+          "lr-018",
+          "lr-019"
+        ],
+        "minutes": 7,
+        "breakAfter": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+57 | Error Analysis and Metacognition | 53,55 | argument,prep
+## Learn from the reasoning path
+Accuracy alone does not distinguish secure understanding, lucky guesses and fragile habits. Record your interpretation, the evidence you noticed, what you omitted, and how you would decide next time. Reviewing causes instead of only answers supports transfer.
+## Objectives and prerequisites
+Classify a miss, articulate a corrected procedure and choose a follow-up item that isolates the same skill. Review distractor analysis.
+## Worked example
+A learner chose “all” after reading “several” because both options mentioned the right population. “Careless” names the result vaguely. “Expanded the quantifier and never tested a remaining counterexample” identifies a repair. On the next item compare the quantity words before comparing content.
+## Guided practice
+An incorrect answer took 12 seconds, and the correct one would use 30. What should you diagnose before calling it a pacing problem?
+:: Determine whether additional time would have changed the method. If you would still reverse the conditional, the primary gap is conceptual.
+## Independent mastery check
+Explain why five correct repetitions on the same recalled item supply limited evidence of mastery.
+:: Recall of the answer and repeated exposure can explain success. Fresh items using the same distinction provide stronger evidence of transferable reasoning.
+## Summary and terms
+An error journal records a mechanism and a revised procedure. Confidence can be compared with outcomes across fresh items, using sample size as context.

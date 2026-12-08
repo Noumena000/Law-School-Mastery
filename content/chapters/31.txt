@@ -1,0 +1,15 @@
+31 | The Epistemology of Reading | 3,15 | pragmatics,argument
+## What successful reading establishes
+Reading an argumentative passage yields several different kinds of knowledge. You can learn that a writer asserts a proposition, that the writer has offered a reason for it, or that it is supported by the passage as a whole. Only the first of those follows directly from an unqualified assertion in the author's voice. The writer could make a claim without establishing it. Conversely, the passage could support an implication that the writer never states in a single sentence.
+## Objectives and prerequisites
+Distinguish content attribution, inference, and evaluation. Rank interpretations by their textual support. Review semantic entailment and inductive strength before using them as categories of support.
+## Worked comparison
+A historian writes that affidavits give consistent dates, then notes that all the witnesses consulted the same ledger. We may attribute the consistency claim to the historian. We can reasonably infer that the historian wants readers to qualify the apparent convergence. We cannot infer that the dates are wrong. A common source defeats one reason to increase confidence, while leaving the truth of the claim open. This is an undercutting consideration, unlike a contradictory dated record, which would directly rebut the claim.
+## Guided practice
+Suppose an added line says that no independent record survives. Does the historian now establish that the ledger is false? Explain the difference between failure to corroborate and evidence of error.
+:: No. An accurate ledger could be the only surviving record. The new line rules out one route to corroboration, while leaving both accuracy and inaccuracy possible.
+## Independent mastery check
+A critic writes, “The diagram is useful for orientation. That is no basis for trusting its distances.” Separate the critic’s commitment from a stronger view that the diagram gives false distances.
+:: The critic affirms orientation value and rejects one inference to reliable distances. False distances are compatible with the criticism but receive no affirmative support.
+## Summary and terms
+Attribution concerns what someone says or endorses. A rebuttal gives grounds against a proposition. An undercutter calls into question the connection between a proposition and the offered grounds.

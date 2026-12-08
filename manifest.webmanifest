@@ -1,0 +1,9 @@
+{
+  "name": "LSAT Mastery",
+  "short_name": "LSAT Mastery",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9faf7",
+  "theme_color": "#205e52"
+}

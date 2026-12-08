@@ -1,0 +1,17 @@
+{
+  "verified": "2026-12-07",
+  "writing": {"analysisMinutes": 15, "earliestTransitionMinutes": 5, "essayMinutes": 35, "source": "https://www.lsac.org/lsat/about/lsat-argumentative-writing"},
+  "formats": [
+    {"id":"current","title":"Current four-section LSAT","through":"June 2027","source":"https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing","notes":"This preset illustrates one order and an LR variable section. In the official format the unscored section can be LR or RC and appear in any position. The question counts shown are practice defaults.","sections":[
+      {"type":"LR","minutes":35,"count":25,"scored":25,"breakAfter":0},
+      {"type":"RC","minutes":35,"count":27,"scored":27,"passages":4,"breakAfter":10},
+      {"type":"LR","minutes":35,"count":25,"scored":25,"breakAfter":0},
+      {"type":"LR","minutes":35,"count":25,"scored":0,"breakAfter":0}
+    ]},
+    {"id":"aug-2027","title":"August 2027 three-section LSAT","from":"August 2027","source":"https://www.lsac.org/lsat-will-look-little-different-starting-august-2027","notes":"Unscored questions are embedded. In Reading Comprehension, four scored passages contain 27 questions and two unscored passages contain 13 questions.","sections":[
+      {"type":"RC","minutes":52,"count":40,"scored":27,"passages":6,"scoredPassages":4,"breakAfter":10},
+      {"type":"LR","minutes":45,"count":32,"scored":25,"breakAfter":10},
+      {"type":"LR","minutes":45,"count":32,"scored":25,"breakAfter":0}
+    ]}
+  ]
+}

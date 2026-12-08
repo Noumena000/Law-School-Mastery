@@ -1,0 +1,15 @@
+33 | Main Ideas and Central Theses | 1,31 | argument
+## Thesis and topic
+A topic names what a passage is about. A thesis states its controlling claim about that topic. A survey can have a controlling organizing idea with little advocacy. A polemic usually has a position whose support determines why several paragraphs are included. Ask what the author would lose if the passage's strongest recurring claim were removed.
+## Objectives and prerequisites
+Write a one-sentence thesis that preserves qualification, distinguish it from a representative example, and reject alternatives with the wrong scope. Review intermediate and main conclusions in chapter 1.
+## Worked example
+A passage describes three failures to reconstruct flood histories from tree rings, then shows how combining tree rings with sediment records can correct each failure. “Tree rings vary with moisture” is topical detail. “Combining complementary proxies can make flood reconstruction more reliable” describes the controlling claim. “Sediment always corrects error” strengthens a qualified claim into a guarantee. The examples illustrate the thesis without establishing it universally.
+## Guided practice
+An essay introduces objections to public oral histories, then defends retaining contested recordings with contextual annotations. Is its main point that oral histories are often disputed?
+:: Dispute motivates the inquiry, while the defended policy is to preserve recordings and annotate disagreement. A topic-level answer omits the resolution.
+## Independent mastery check
+A review notes that translating a pun often preserves either its sound or its point. It examines two translations and concludes that different editions can reasonably choose different priorities. Write a thesis and reject “Translating a pun is impossible.”
+:: Competing legitimate priorities can justify different translations of a pun. The review allows preservation of different features, so impossibility overstates the difficulty.
+## Summary and terms
+Topic names the subject, thesis supplies the central claim, and scope fixes what cases it covers. A strong paraphrase accounts for the beginning, middle, and end.

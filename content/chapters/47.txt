@@ -1,0 +1,15 @@
+47 | Constructing Coherent Arguments | 1,14,46 | argument,writing
+## Build the bridge
+A coherent essay links premises to a conclusion through reasons, principles and appropriate evidence. A useful paragraph names a supporting claim, identifies its grounds, and explains why it bears on the thesis. Mark any unstated value premise so it can be defended or qualified.
+## Objectives and prerequisites
+Reconstruct a paragraph as an argument and distinguish independent support from premises working together. Review assumptions.
+## Worked example
+“Users differ in access to devices. Therefore the city should retain a staffed counter.” The missing normative connection is that essential services should be reachable through a workable channel for people without devices. The argument still needs a practical premise that the staffed counter actually serves those residents. A phone line could compete with the proposal, so acknowledge why the proposed channel serves the unmet need.
+## Guided practice
+Add an independent consideration in favor of keeping the counter.
+:: The counter may allow staff to identify patterns of failed applications that automated forms hide. It offers a distinct diagnostic reason alongside access.
+## Independent mastery check
+Why is “the policy is fair because it treats users fairly” an inadequate argument, and how can it be repaired?
+:: It restates the conclusion. Supply a substantive criterion of fairness and facts explaining how the policy meets it compared with alternatives.
+## Summary and terms
+A bridge connects support to a conclusion. Convergent reasons can stand separately. Linked premises jointly make a case.

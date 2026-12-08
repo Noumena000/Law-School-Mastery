@@ -1,0 +1,15 @@
+35 | Authorial Intention and Rhetorical Purpose | 32,34 | hermeneutics,pragmatics
+## Communicative functions
+An author may introduce a story to motivate a distinction, cite a rival to expose a dilemma, or concede a point to isolate disagreement. Purpose questions ask about publicly recoverable functions. Inferring a private motive such as embarrassment requires different and usually unavailable evidence.
+## Objectives and prerequisites
+Explain a detail's purpose at the right level of scope. Distinguish a deliberately framed contrast from an incidental effect on a reader. Review contextual inference and structure.
+## Worked example
+A legal essay begins with two hypothetical buildings carrying identical facade restrictions. One has occupants with only one exit. The essay then argues that facially uniform rules may impose unequal burdens. The buildings function as a controlled contrast. They are hypothetical and provide no estimate of the prevalence of the problem. Their role is to make the mechanism inspectable by holding the written rule fixed.
+## Guided practice
+The author grants that the rule is easier to enforce when uniform. Why include the concession?
+:: The concession recognizes a reason for uniformity and narrows the disagreement to how that benefit should be weighed against burdens. It does not establish that the author endorses the rule overall.
+## Independent mastery check
+A report quotes an advocate calling a dataset “complete,” then compares that use with a stricter agency definition. Why quote the advocate?
+:: To give a concrete instance of the looser meaning before distinguishing the standards. The contrast gives evidence of rhetorical function. It supplies no evidence that the advocate knowingly misled anyone.
+## Summary and terms
+A controlled contrast holds one feature fixed to isolate another. A concession grants a limited point. Purpose pertains to what the passage makes a textual move do.

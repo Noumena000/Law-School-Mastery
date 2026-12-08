@@ -1,0 +1,15 @@
+40 | Comparative Reading and Multiple Perspectives | 32,39 | argument,lsat
+## Read separately, then compare
+Track each author's question, thesis, grounds, and qualification before drawing links. A shared topic does not establish agreement. Disagreement on one proposition requires that each author take an incompatible stance on that same proposition, using comparable scope and standards.
+## Objectives and prerequisites
+Build a two-column commitment ledger and distinguish continuity, criticism and complementary emphasis. Review point-at-issue reasoning.
+## Worked example
+Author A says agencies should publish every final disciplinary decision to establish precedent even when appeals remain possible. Author B argues agencies should delay publication until appeals end because premature disclosure can stigmatize an employee. Both can accept transparency in principle. They differ on whether publication should occur during the appeal window, and offer distinct grounds for their policy.
+## Guided practice
+B also says summaries of employment law should be public. Is that the point of agreement?
+:: A's commitment concerns disciplinary decisions. Unless A addresses legal summaries, their positions on summaries cannot be compared directly.
+## Independent mastery check
+A describes how a repair was made. B investigates whether the repair helped, and concludes the evidence remains inconclusive. Describe their relationship without inventing an opposition.
+:: A reports procedure and B evaluates efficacy. The inquiries are complementary unless A also commits to an efficacy conclusion.
+## Summary and terms
+A commitment ledger records same-proposition affirmations, denials, and silence. Compare policy, values, method, or explanation only after aligning the object of comparison.

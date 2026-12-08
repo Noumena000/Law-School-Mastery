@@ -1,0 +1,15 @@
+37 | Explicit and Implicit Claims | 31,32 | pragmatics,argument
+## Commitments and gaps
+Assertion places a claim in the foreground. Presupposition presents background as already in place. Implicature is a context-sensitive inference about what a speaker conveys. Distinguish all three from an implicit premise supplied by a reader to make an argument work. A missing premise may explain an inference without being a claim the passage actually supports.
+## Objectives and prerequisites
+Classify a claim as stated, presupposed, defeasibly conveyed or merely supplied. Use cancellation and changes in voice when testing the classification. Review chapter 32.
+## Worked example
+“The survey stopped recording letters returned unopened.” The verb suggests that the survey previously recorded such letters. “The survey did not stop recording them” commonly retains that background. An implication that the researchers disliked the returns can be canceled without tension. A premise that they lacked funding may explain the choice, but the sentence supplies no grounds for it.
+## Guided practice
+“The editor managed to meet the deadline.” What follows, and what is open?
+:: Meeting the deadline follows from this ordinary affirmative use of “managed.” The nature and severity of the difficulty remain open.
+## Independent mastery check
+A witness says an agency “finally responded.” Distinguish the timing claim from what the statement conveys about the wait.
+:: The agency responded. “Finally” suggests a perceived delay relative to a background expectation, without fixing the length or proving a violation.
+## Summary and terms
+Assertion, presupposition, implicature, and reconstruction express different relationships between words and commitments.

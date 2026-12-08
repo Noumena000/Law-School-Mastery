@@ -1,0 +1,15 @@
+53 | Distractor Analysis and Common Traps | 25,52 | lsat,argument
+## Diagnose attraction
+A distractor can state a true fact while missing the question, mirror key vocabulary with a changed target, or offer a stronger claim than the evidence warrants. Track the particular word or scope shift that makes the tempting choice different from the supported one.
+## Objectives and prerequisites
+Classify wrong answers by failure mechanism and invent a counterexample to an overstatement. Review scope and question types.
+## Worked example
+A report indicates a mentoring program may have raised retention among first-year hires. “The program improved productivity across departments” repeats the favorable direction but changes outcome, population and certainty. Even a real productivity increase would not make that option a warranted paraphrase of the report.
+## Guided practice
+For a causal flaw question, why might “the argument ignores that outcomes matter” be an attractive but poor answer?
+:: It resembles a criticism but supplies no specific gap between the cited evidence and the causal conclusion. Look for an actual competing explanation or identification problem.
+## Independent mastery check
+A normative principle exempts harmful disclosures. An answer says the principle always prohibits disclosures. Which trap appears?
+:: It erases the distinction between harmful disclosures and disclosure in general. Build a case in which harmless publication is permitted.
+## Summary and terms
+Common failure mechanisms include unsupported extrapolation, stronger modality, wrong voice and a task mismatch. Precision beats recognition of repeated language.

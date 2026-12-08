@@ -1,0 +1,15 @@
+45 | Understanding LSAT Argumentative Writing | 1,31 | writing
+## The task
+LSAT Argumentative Writing is administered separately and is unscored. LSAC's standard timing is 15 minutes of prewriting analysis and 35 minutes of essay writing. The option to advance early opens after five minutes. The task calls for a position that engages ideas from the provided perspectives. Check current official instructions before scheduling.
+## Objectives and prerequisites
+Identify the central issue and planning constraints. Explain how an essay can advance a thesis while taking another perspective seriously. Review the anatomy of an argument.
+## Worked example
+A discussion on closing public records after a fixed period offers values of privacy and oversight. A viable thesis preserves confidential access and releases aggregates. The writer should explain how aggregate publication supports oversight, then address the objection that aggregates can conceal discriminatory treatment. A position earns its force from what it explains and what risks it acknowledges.
+## Guided practice
+During analysis, write one sentence that turns an issue into a contestable question.
+:: For the records scenario, ask “Under what conditions should identifiable records remain accessible after the oversight deadline?” This fixes an object, a decision and a relevant condition.
+## Independent mastery check
+Why would a well-written summary of all perspectives still fall short of developing an argument?
+:: It attributes views without defending a claim. A defense needs reasons linked to a thesis and an explanation of why they survive relevant objections.
+## Summary and terms
+A prompt frames an issue. A perspective provides a position or value. A thesis gives the writer's defensible answer with an appropriate scope.

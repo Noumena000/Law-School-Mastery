@@ -1,0 +1,15 @@
+48 | Evaluating Competing Perspectives | 29,46 | argument,writing
+## Find the genuine difference
+Rival perspectives may dispute facts, predictions, value priorities, or implementation. Classify the disagreement before evaluating it. A strong essay can accept another perspective's premise and show that it supports a different tradeoff in the circumstances.
+## Objectives and prerequisites
+Paraphrase a rival fairly, identify the proposition in dispute and name the evidence or principle that would matter. Review point-at-issue questions.
+## Worked example
+Two advocates agree that public maps help cyclists. One favors releasing all close-call reports to reveal hazards, the other favors delays to avoid identifying vulnerable reporters. The disagreement centers on the release policy, with a factual dependency about reidentification and a value dependency about the cost of delay. Masking locations at residential addresses might preserve both priorities in some cases.
+## Guided practice
+What would a fair account of the privacy advocate avoid?
+:: It would avoid attributing opposition to safe routes. The position as described concerns publication risks and timing.
+## Independent mastery check
+An account claims a critic “opposes evidence-based decisions” because the critic rejects one survey. Identify an intellectually adequate reconstruction.
+:: The critic could object to sample selection, wording, or an unrepresentative population. Examine objections to this evidence before attributing a general stance about evidence.
+## Summary and terms
+Charity seeks a coherent reading with textual support. The disagreement may concern a factual premise, priority, or rule of action.

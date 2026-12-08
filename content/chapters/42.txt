@@ -1,0 +1,15 @@
+42 | Scientific and Social Science Passages | 16,17 | abduction,lsat
+## Evidence and design
+Read scientific passages as organized inquiries. Identify the phenomenon, the hypothesis, the evidence, and the inferential limit. A measurement is an operational stand-in for a construct; whether it measures the relevant construct can matter as much as precision.
+## Objectives and prerequisites
+Distinguish mechanism from association and recover the design feature introduced to address a concern. Review confounding and base rates.
+## Worked example
+A city reports higher library visits after extending hours. A second town provides a comparison because it saw the same school calendar change and retained its hours. If visits also rose there, the evidence for the first city's causal interpretation weakens. A remaining difference could still reflect differences in municipal programs, so comparison improves a design without guaranteeing identification.
+## Guided practice
+The passage says the instrument detects salt concentrations accurately in clear water but was used in cloudy samples. What concern is raised?
+:: Validity of measurement in the application context. Precision under one condition can coexist with systematic bias under another.
+## Independent mastery check
+Researchers used citations as a proxy for influence. The number of self-citations rose while external citations fell. What would a precise passage summary preserve?
+:: The citation measure changed in composition. Whether intellectual influence increased depends on how self-citations and external citations relate differently to that construct.
+## Summary and terms
+An operational measure represents a construct. A confounder can create association. Strong RC answers preserve what the design did and what remains unresolved.

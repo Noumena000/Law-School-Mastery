@@ -1,0 +1,15 @@
+51 | Model Essays and Argumentative Writing Workshop | 45,46,49 | writing,argument
+## Reading a model for decisions
+A model essay demonstrates a sequence of intellectual decisions. Identify its issue framing, thesis, inferential bridge, strongest objection, reply and qualification. Compare with your draft after writing to avoid mistaking imitation for independent reasoning.
+## Objectives and prerequisites
+Diagnose one model move, draft a different valid position, and use an educational rubric to choose a revision. Review argument and objections.
+## Worked example
+For a prompt about public transit data, a model advocates publishing route-level reliability plus a secure audit process. Its principal move is to separate broadly distributed information from information needed for targeted oversight. The proposal depends on an audit channel with authority and response deadlines. Without those features, a privacy compromise can become a shield against scrutiny.
+## Guided practice
+Create a thesis challenging the model while accepting its privacy concern.
+:: “Release de-identified trip-level data under suppression rules, because route averages conceal cancellations on late shifts, and retain secure access only for the small subset of records that remain identifying.”
+## Independent mastery check
+Name one revision that improves the model's engagement with a perspective without repeating its argument.
+:: Specify when a route average would hide a systematic gap. Explain why audit access or a richer public measure would be sufficient in that case, or qualify the thesis.
+## Summary and terms
+A model illustrates a defensible option. A rubric names criteria for revision. Use the writing workshop for original scenarios, annotated models and saved drafts.

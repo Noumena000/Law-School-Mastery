@@ -1,0 +1,370 @@
+[
+  {
+    "id": "legacy-rc-1",
+    "title": "Ethics · Moral obligation and exceptions",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "A moral theorist argues that promises create a presumptive obligation to perform the promised act. This obligation arises from the expectations and reliance that promises can generate, not simply from the fact that words were uttered.",
+          "However, the theorist rejects the claim that every promise must be kept regardless of circumstances. When fulfilling a promise would cause grave, avoidable harm to someone who did not consent to that risk, the obligation may be outweighed by competing duties.",
+          "A critic objects that allowing exceptions makes promises morally meaningless. The theorist responds that a defeasible obligation is still an obligation: a promise can supply a genuine reason for action even when that reason is outweighed in a particular case."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "passage-0-0",
+        "choices": [
+          "Promises establish an absolute duty whenever another person relies on them.",
+          "Promises create genuine reasons for performance that can be outweighed.",
+          "Promises matter only if fulfilling them prevents harm.",
+          "The presence of an exception makes the underlying rule false.",
+          "The critic’s objection establishes that promises cannot generate obligations."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The theorist rejects exceptionless obligation.",
+          "This integrates the presumptive duty and the possibility of overriding duties.",
+          "Reliance, not harm prevention alone, explains their force.",
+          "A defeasible rule is not presented as exceptionless.",
+          "The theorist explicitly responds to the objection."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Main idea",
+        "chapter": "ch44",
+        "stem": "Which claim best expresses the theorist’s main position?",
+        "evidence": "¶1 and ¶3 track the continuing force of a promise."
+      },
+      {
+        "id": "passage-0-1",
+        "choices": [
+          "It supplies a premise supporting an exceptionless duty.",
+          "It introduces evidence that promises never generate reliance.",
+          "It states the conclusion the theorist ultimately endorses.",
+          "It presents a challenge to the theorist’s distinction between defeasible and meaningless duties.",
+          "It defines the meaning of consent."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The theorist reports rather than endorses the claim.",
+          "No such evidence appears.",
+          "The theorist rejects it.",
+          "The objection challenges whether exceptions are compatible with real moral force.",
+          "Consent is not being defined."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Argumentative role",
+        "chapter": "ch44",
+        "stem": "What role does the critic’s objection play?",
+        "evidence": "¶3 presents the objection to exceptions and the response."
+      },
+      {
+        "id": "passage-0-2",
+        "choices": [
+          "People regard a breached promise as requiring an explanation even when preventing serious harm justifies the breach.",
+          "People disagree about the meaning of grave harm.",
+          "Some promises are made without witnesses.",
+          "People sometimes forget that they made a promise.",
+          "Some actions are independently obligatory."
+        ],
+        "answer": 0,
+        "explanations": [
+          "This illustrates continuing normative force despite a justified exception.",
+          "Disagreement about threshold does not establish continuing force.",
+          "Witnesses are not at issue.",
+          "Forgetting does not address the objection.",
+          "Independent duties alone do not show that promises retain force."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Application",
+        "chapter": "ch44",
+        "stem": "Which finding would most directly support the theorist’s response?",
+        "evidence": "¶3 distinguishes outweighing a reason from its disappearance."
+      }
+    ],
+    "thesis": "Promises give defeasible reasons for action. Competing duties can outweigh those reasons without making them meaningless.",
+    "viewpoints": "The theorist reconciles real duties with justified exceptions. A critic worries that exceptions undermine meaningful obligation.",
+    "analysis": [
+      "Explains moral force in terms of expectations and reliance.",
+      "Creates a limiting case involving greater harm.",
+      "Addresses the objection that a defeasible obligation has no force."
+    ]
+  },
+  {
+    "id": "legacy-rc-2",
+    "title": "Epistemology · Testimony and defeaters",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "A researcher believes a report because it comes from a source that has generally been reliable. A colleague discovers that, on this occasion, the source copied an unverified rumor rather than independently investigating the matter.",
+          "The discovery does not establish that the report is false. It does, however, undermine the researcher’s original reason for trusting it. The report might subsequently be confirmed by independent evidence.",
+          "The researcher distinguishes evidence against a proposition from evidence against a particular route to believing it. An epistemically responsible response may involve suspending judgment while seeking another source, rather than immediately believing the negation."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "passage-1-0",
+        "choices": [
+          "A deductive contradiction of the report.",
+          "A proof that the source has never been reliable.",
+          "An undercutting defeater for the original testimonial support.",
+          "A sufficient condition for believing the report’s negation.",
+          "An independent confirmation of the report."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The report may be true.",
+          "The general track record is not disproved.",
+          "It attacks the evidential connection rather than directly refuting the proposition.",
+          "The negation does not follow.",
+          "No new supporting evidence is supplied."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Inference",
+        "chapter": "ch44",
+        "stem": "The discovery about the copied rumor is primarily an example of:",
+        "evidence": "¶2–3 distinguish loss of warrant from contradiction."
+      },
+      {
+        "id": "passage-1-1",
+        "choices": [
+          "Every report from the source is true.",
+          "The report cannot be independently checked.",
+          "The colleague has never made a mistake.",
+          "All rumors are false.",
+          "The source’s general reliability is relevant to the way this particular report was produced."
+        ],
+        "answer": 4,
+        "explanations": [
+          "This is much stronger than defeasible support requires.",
+          "Independent checking is compatible with reliance.",
+          "The colleague's infallibility is not required.",
+          "Rumors can be true.",
+          "Without relevance to this occasion, the general track record no longer supports the same inference."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Inference",
+        "chapter": "ch44",
+        "stem": "Which assumption would the researcher need for the original reliability-based inference to retain its force in this case?",
+        "evidence": "¶1–2 connect a general reliability claim to the origin of this report."
+      },
+      {
+        "id": "passage-1-2",
+        "choices": [
+          "The source apologizes for copying the rumor.",
+          "An independent investigation produces evidence confirming the reported event.",
+          "The colleague admits disliking the source.",
+          "The report receives more online attention.",
+          "The researcher learns the report was written in good faith."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Apology does not verify the content.",
+          "This supplies new, independent grounds for belief.",
+          "Dislike does not establish the proposition.",
+          "Attention is not independent confirmation.",
+          "Sincerity does not resolve lack of verification."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Inference",
+        "chapter": "ch44",
+        "stem": "Which fact would most directly restore support for the proposition without restoring the original testimonial route?",
+        "evidence": "¶3 recommends seeking another source."
+      }
+    ],
+    "thesis": "Defeating one route to justified testimonial belief does not establish the falsity of the reported claim.",
+    "viewpoints": "The researcher revises the justification initially drawn from a track record once the particular report’s source becomes known.",
+    "analysis": [
+      "Introduces reliance on a normally credible source.",
+      "Identifies a source-specific problem with this report.",
+      "Separates a defeater for justification from grounds for believing the negation."
+    ]
+  },
+  {
+    "id": "legacy-rc-3",
+    "title": "Philosophy of law · Precedent and relevant similarity",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "A hypothetical court has held that a public agency may not disclose medical records without consent. The judgment emphasizes the intimate nature of the information and the risk of exposing individuals to serious personal harm.",
+          "A later case concerns disclosure of aggregate statistics from which no individual can reasonably be identified. One advocate argues that the precedent applies because the information originated in medical records. Another argues that the rationale of the precedent concerns identifiable personal information, not every statistic derived from it.",
+          "The question is not whether the cases share any feature. It is whether the feature they share is relevant to the principle that justified the earlier judgment. The answer depends in part on how narrowly the precedent is interpreted."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "passage-2-0",
+        "choices": [
+          "Rejecting the earlier decision as factually impossible.",
+          "Inferring a universal conclusion from a random sample.",
+          "Arguing that the court’s motives were improper.",
+          "Distinguishing the cases by reference to the earlier judgment’s rationale.",
+          "Claiming that identical facts always yield different decisions."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The earlier judgment is accepted as given.",
+          "No statistical generalization is made.",
+          "The court’s motives are not challenged.",
+          "The advocate identifies a difference relevant to the rationale.",
+          "The advocate relies on a difference between cases."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Argumentative role",
+        "chapter": "ch44",
+        "stem": "The second advocate primarily argues by:",
+        "evidence": "¶2 gives the opposing advocates’ arguments."
+      },
+      {
+        "id": "passage-2-1",
+        "choices": [
+          "The aggregate statistics can be combined with public data to identify particular patients.",
+          "The statistics were compiled on a different date.",
+          "The earlier case was decided by a different judge.",
+          "The agency uses a new computer system.",
+          "The later case has attracted little publicity."
+        ],
+        "answer": 0,
+        "explanations": [
+          "Identification would reintroduce the privacy risk emphasized in the precedent.",
+          "The date does not establish relevant similarity.",
+          "Judge identity does not establish the substantive link.",
+          "Technology alone is irrelevant unless it changes identification risk.",
+          "Publicity does not establish the principle’s scope."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Application",
+        "chapter": "ch44",
+        "stem": "Which additional fact would most strengthen the first advocate’s analogy?",
+        "evidence": "¶1–2 identify privacy as the hinge of the analogy."
+      },
+      {
+        "id": "passage-2-2",
+        "choices": [
+          "How many pages long was the original judgment?",
+          "Which advocate spoke first?",
+          "Was the earlier prohibition grounded in the origin of the data or in the disclosure of identifiable sensitive information?",
+          "Are aggregate statistics always mathematically accurate?",
+          "Did the agency publish other documents that year?"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Length does not resolve the rationale.",
+          "Order is irrelevant.",
+          "This distinguishes the competing accounts of the rule’s relevant scope.",
+          "Accuracy is not the stated dispute.",
+          "Other documents need not illuminate the precedent."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Main idea",
+        "chapter": "ch44",
+        "stem": "Which question is most important when evaluating the competing interpretations?",
+        "evidence": "¶3 states the general lesson."
+      }
+    ],
+    "thesis": "Whether a precedent extends depends on the relevance of the similarity to its supporting principle.",
+    "viewpoints": "The first advocate generalizes the precedent and the second distinguishes the privacy implications.",
+    "analysis": [
+      "Introduces the decision and its rationale.",
+      "Contrasts two approaches to the later case.",
+      "States the author’s principle of material similarity."
+    ]
+  },
+  {
+    "id": "legacy-rc-4",
+    "title": "Political philosophy · Evidence and causal explanation",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "A city introduces a participatory budgeting process. In the following year, reported trust in city government rises. An advocate concludes that the new process caused the improvement because participants had greater influence over decisions.",
+          "A critic notes that the city simultaneously improved public transport and reduced a controversial fee. These reforms could also influence trust. Furthermore, people who already trusted the city may have been especially likely to participate in the budgeting process.",
+          "The critic does not conclude that participatory budgeting had no effect. Rather, the evidence cited does not yet isolate its effect. A comparison designed to distinguish these alternative explanations would improve the argument."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "passage-3-0",
+        "choices": [
+          "Participatory budgeting necessarily reduces trust.",
+          "The observed rise in trust does not isolate the causal effect of participatory budgeting.",
+          "Public transport improvements caused the entire increase.",
+          "Reported trust can never be measured.",
+          "Participation has no moral value."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The critic expressly avoids a conclusion of no effect.",
+          "This captures the distinction between alternative explanations and disproof.",
+          "The transport reform is a possibility, not an established sole cause.",
+          "Measurement is not declared impossible.",
+          "Moral value is not the causal claim."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Main idea",
+        "chapter": "ch44",
+        "stem": "What is the critic’s principal claim?",
+        "evidence": "¶3 states the limit of the evidence."
+      },
+      {
+        "id": "passage-3-1",
+        "choices": [
+          "Measure trust only among people who participated.",
+          "Ask participants whether they liked the process.",
+          "Compare trust after implementation with an unrelated historical election.",
+          "Count how often the process was mentioned in newspapers.",
+          "Randomly assign comparable districts an invitation to participate and measure trust consistently, while tracking concurrent reforms."
+        ],
+        "answer": 4,
+        "explanations": [
+          "Selection into participation remains a problem.",
+          "Satisfaction does not isolate effect on trust.",
+          "Unrelated historical comparison does not control alternatives.",
+          "Media mentions do not isolate causation.",
+          "Randomized invitations can identify effects of the offer under suitable assumptions; tracking reforms addresses concurrent changes."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Application",
+        "chapter": "ch44",
+        "stem": "Which research design would most directly address the critic’s concerns?",
+        "evidence": "¶2–3 motivate controls for selection and simultaneous reforms."
+      },
+      {
+        "id": "passage-3-2",
+        "choices": [
+          "A selection mechanism that could distort comparisons of participants with nonparticipants.",
+          "A logical contradiction in the definition of trust.",
+          "An exception to the law of excluded middle.",
+          "A deductive proof that the policy failed.",
+          "A demonstration that the fee reduction was ineffective."
+        ],
+        "answer": 0,
+        "explanations": [
+          "Prior trust may influence participation and subsequent trust.",
+          "No definitional contradiction is stated.",
+          "Classical logic is not at issue.",
+          "Selection is an alternative explanation, not proof of failure.",
+          "The observation concerns participation, not the fee."
+        ],
+        "difficulty": "Unclassified",
+        "family": "Inference",
+        "chapter": "ch44",
+        "stem": "The critic’s observation about preexisting trust and participation introduces which possibility?",
+        "evidence": "¶2 introduces preexisting trust as a source of selection."
+      }
+    ],
+    "thesis": "The cited comparison does not isolate the causal effect of participatory budgeting on trust.",
+    "viewpoints": "The proponent draws a causal conclusion; the critic raises selection and concurrent causes, leaving the true effect open.",
+    "analysis": [
+      "Introduces the policy and observational association.",
+      "Identifies causal competitors including preexisting trust.",
+      "Limits the methodological conclusion and suggests a better comparison."
+    ]
+  }
+]

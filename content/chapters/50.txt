@@ -1,0 +1,15 @@
+50 | Organization, Clarity, Precision, and Revision | 34,47 | argument,writing
+## Revise the argument before polishing
+Make a reverse outline by writing each paragraph's function after drafting. Locate duplicate work, unsupported transitions, buried definitions and shifts in the meaning of a central term. Fix reasoning and scope before editing sentences for fluency.
+## Objectives and prerequisites
+Reverse-outline a draft and repair a scope shift without discarding legitimate qualifications. Review structure and coherence.
+## Worked example
+An essay begins by defending remote access to public meetings and concludes that all deliberation should occur online. Access to streamed meetings can coexist with physical deliberation. The conclusion expanded from public observation to the committee's decision-making environment. Repair the conclusion or supply new reasons for online-only deliberation.
+## Guided practice
+Replace “The policy will obviously help participation” with an evaluable claim.
+:: “An evening comment window would let shift workers respond outside office hours. Its effect depends on whether written comments are read before decisions.” This makes both mechanism and condition available for evaluation.
+## Independent mastery check
+Two paragraphs provide useful evidence but neither says why the evidence supports the thesis. What kind of revision is needed?
+:: Make the inferential bridge explicit in each case. Reordering may help, but a transition word alone does not supply a reason.
+## Summary and terms
+A reverse outline records paragraph function. Precision preserves domain, quantity and modality. Revision can improve the argument even when prose is already fluent.

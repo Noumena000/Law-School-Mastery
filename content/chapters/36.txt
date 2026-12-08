@@ -1,0 +1,15 @@
+36 | Tone, Attitude, and Perspective | 32,35 | pragmatics
+## Calibrating attitude
+Tone is the manner in which an evaluation or description is expressed. Look for evaluative predicates, hedges, modal verbs, contrasts, and the distribution of praise and criticism. Record whose voice each cue belongs to and what object it evaluates. An author can endorse a goal and be skeptical of its proposed implementation.
+## Objectives and prerequisites
+Infer an attitude at the appropriate intensity. Attribute evaluative wording to its speaker and target. Use contrast markers to resolve competing readings.
+## Worked example
+“The model offers an elegant picture of price formation. Its elegance is purchased at the cost of treating all contracts as reversible, an assumption that matters in several common markets.” This is appreciative but critical. “Dismissive” is too intense because the favorable evaluation remains. “Enthusiastic” neglects the substantive qualification. The text gives the target as a model and the basis of criticism as a simplifying assumption.
+## Guided practice
+An author says, “The committee calls the revision transformative. The publication dates establish that the same procedure was already in force.” Is “transformative” the author's own assessment?
+:: It is attributed to the committee. The contrast casts doubt on the committee's assessment without requiring an inference about its sincerity.
+## Independent mastery check
+Explain the difference between “tentative approval” and “unqualified approval” for a claim introduced with “The early results justify a trial, provided independent monitoring is feasible.”
+:: The approval is provisional and conditional. The author supports a trial under a monitoring condition, leaving general adoption and unmonitored use open.
+## Summary and terms
+A hedge restricts confidence or scope. Attribution tracks voice. Tone is best inferred from multiple cues and can change with the evaluated object.

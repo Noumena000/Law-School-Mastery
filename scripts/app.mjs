@@ -1,0 +1,300 @@
+import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
+import { key, legacyKeys, freshState, readState, readLegacy, parseBackup } from './state.mjs';
+import { initTextbook } from './textbook.mjs';
+import { choices, logical, reading, exams, readingSets } from './practice.mjs';
+import { writing, flashcards, journal, planner } from './workshops.mjs';
+import { exportGlossary, exportTextbook } from './export.mjs';
+import { compareFormulas } from './logic.mjs';
+
+const routes={
+  continue:'Continue Learning',textbook:'Textbook',logical:'Logical Reasoning',reading:'Reading Comprehension',
+  writing:'Argumentative Writing',laboratory:'Logic Laboratory',practice:'Practice Questions',exams:'Practice Examinations',
+  flashcards:'Flashcards',errors:'Error Journal',planner:'Study Planner',progress:'Progress',
+  resources:'Resources',settings:'Settings'
+};
+const template=$('#course-page-template');
+const pages=new Map();
+function addPage(id,title) {
+  const article=template.content.firstElementChild.cloneNode(true);
+  article.id=id;
+  $('h1',article).textContent=title;
+  $('nav span',article).textContent=title;
+  $('#main').append(article);
+  pages.set(id,article);
+  return article;
+}
+for(const [id,title] of Object.entries(routes))addPage(id,title);
+$('#course-menu').innerHTML=Object.entries(routes).map(([id,title])=>link(id,title)).join('');
+$('#course-menu a[href="#resources"]').insertAdjacentHTML('beforebegin',link('glossary','Glossary'));
+const initialOld=$$('.chapter').map(a=>({id:a.id,title:$('h1',a).lastChild.textContent.trim(),part:Number(a.id.slice(2))<=4?1:Number(a.id.slice(2))<=12?2:Number(a.id.slice(2))<=19?3:Number(a.id.slice(2))<=29?4:5}));
+let chapters=[...initialOld];
+let state;
+let warning='';
+try {state=readState(localStorage)} catch {state=freshState();warning='Saved study data could not be read. Export before resetting or importing.'}
+const storageStatus=document.createElement('p');
+storageStatus.className='course-metadata';
+storageStatus.setAttribute('role','status');
+$('#main').prepend(storageStatus);
+function save(){
+  try {
+    if(warning.startsWith('Saved study data could not be read'))throw new Error(warning);
+    localStorage.setItem(key, JSON.stringify(state));
+    storageStatus.textContent='';
+    return true;
+  } catch {
+    storageStatus.textContent=warning||'Browser storage is unavailable or full. Export your progress before leaving.';
+    return false;
+  }
+}
+if(warning)storageStatus.textContent=warning;
+function log(q,selected) {
+  state.errors.unshift({id:'error-'+Date.now()+'-'+state.errors.length,question:q.id,selected:q.choices[selected],correct:q.choices[q.answer],
+    type:'Other',reflection:'',revision:'',chapter:q.chapter,confidence:'Unrated',status:'Open'});
+  save();
+  location.hash='errors';
+}
+const sections=['Foundations of Logical Reasoning','Formal Logic','Informal and Inductive Logic','LSAT Logical Reasoning','Integration and Advanced Critical Reasoning','Reading Comprehension','Argumentative Writing','Advanced LSAT Preparation'];
+const indexReady=load('content/index.json').then(newChapters=>{
+  chapters=[...initialOld,...newChapters];
+  for(const ch of newChapters)addPage(ch.id,ch.title);
+  const anchor=$('a[href="#ch30"]',$('#sidebar'));
+  anchor.insertAdjacentHTML('afterend',sections.slice(5).map((title,i)=>'<div class="navpart">'+esc(title)+'</div>'+
+    newChapters.filter(ch=>ch.part===i+6).map(ch=>link(ch.id,ch.id.slice(2)+' · '+ch.title)).join('')).join(''));
+  const end=$('#ch30 .nextprev');
+  if(end&&newChapters.length)end.insertAdjacentHTML('beforeend',link(newChapters[0].id,'Next chapter →'));
+  const requested=location.hash.slice(1);
+  if(newChapters.some(ch=>ch.id===requested))window.dispatchEvent(new HashChangeEvent('hashchange'));
+  return chapters;
+}).catch(error=>{storageStatus.textContent=error.message;return chapters});
+
+const references={
+  ambiguity:['Ambiguity · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/ambiguity/'],
+  pragmatics:['Pragmatics · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/pragmatics/'],
+  hermeneutics:['Hermeneutics · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/hermeneutics/'],
+  compositionality:['Compositionality · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/compositionality/'],
+  argument:['Argument and Argumentation · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/argument/'],
+  abduction:['Abduction · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/abduction/'],
+  logic:['Open Logic Project','https://openlogicproject.org/'],
+  lsat:['LSAC · Types of LSAT Questions','https://www.lsac.org/lsat/prepare/types-lsat-questions'],
+  writing:['LSAC · Argumentative Writing','https://www.lsac.org/lsat/about/lsat-argumentative-writing'],
+  formats:['LSAC · August 2027 format','https://www.lsac.org/lsat-will-look-little-different-starting-august-2027'],
+  prep:['LSAC · Prepare for the LSAT','https://www.lsac.org/lsat/prepare'],
+  lawhub:['Official LawHub preparation','https://lawhub.lsac.org/']
+};
+function reference(id) {const [title,url]=references[id];return '<a href="'+esc(url)+'">'+esc(title)+'</a>'}
+async function textbook(c) {
+  await indexReady;
+  if(!c.current())return;
+  c.body.innerHTML='<p>Parts I–V preserve the original logic textbook. Parts VI–VIII extend it into interpretation, writing and examination practice.</p>'+
+    field('search','Search chapter titles')+'<p>'+link('search','Search original textbook sections')+'</p><div class="course-actions"><button data-glossary>Download glossary</button><button data-export>Download standalone textbook</button></div><p role="status"></p><div data-index></div>';
+  const input=$('input',c.body);
+  function render() {
+    const query=input.value.trim().toLowerCase();
+    $('[data-index]',c.body).innerHTML=sections.map((title,i)=>{
+      const matches=chapters.filter(ch=>ch.part===i+1&&(ch.id+' '+ch.title).toLowerCase().includes(query));
+      return matches.length?'<h2>'+esc(title)+'</h2>'+list(matches.map(ch=>link(ch.id,ch.id.slice(2)+'. '+ch.title))):'';
+    }).join('')||'<p>No results.</p>';
+  }
+  const output=$('[role=status]',c.body);
+  $('[data-glossary]',c.body).onclick=async()=>{
+    try {exportGlossary(await load('data/flashcards.json'));output.textContent='Glossary ready.'}
+    catch(error){output.textContent=error.message}
+  };
+  $('[data-export]',c.body).onclick=async()=>{
+    output.textContent='Preparing textbook…';
+    try{await exportTextbook(references);output.textContent='Textbook ready.'}
+    catch(error){output.textContent=error.message}
+  };
+  input.oninput=render;render();
+}
+async function lesson(c,id) {
+  const [raw,assessments]=await Promise.all([load('content/chapters/'+id.slice(2)+'.txt','text'),load('data/assessments.json')]);
+  if(!c.current())return;
+  const [metadata,...parts]=raw.trim().split(/\n## /);
+  const [, , prerequisites, sources]=metadata.split(' | ');
+  const titles=n=>chapters.find(ch=>ch.id==='ch'+n)?.title||'Chapter '+n;
+  const previous=Number(id.slice(2))-1,next=previous+2;
+  const check=assessments.find(a=>a.chapter===id);
+  c.body.innerHTML='<div class="course-actions print-exclude"><button data-mark>Bookmark chapter</button><button data-print>Print chapter</button></div>'+
+    '<p>Related foundations · '+prerequisites.split(',').map(n=>link('ch'+n,titles(n))).join(' · ')+'</p>'+
+    parts.map(block=>{
+      const [head,...lines]=block.split('\n');
+      const [content,answer]=lines.join('\n').split(/\n:: /);
+      return '<section><h2>'+esc(head)+'</h2>'+content.split('\n').filter(Boolean).map(paragraph).join('')+
+        (answer?disclosure('Review reasoning',paragraph(answer)):'')+'</section>';
+    }).join('')+(check?'<section class="course-panel"><h2>Record a mastery check</h2><form>'+choices(check)+
+      '<button>Submit answer</button><div role="status"></div></form></section>':'')+
+    '<h2>References</h2>'+list(sources.trim().split(',').map(reference))+
+    '<div class="nextprev">'+link('ch'+previous,'← '+titles(previous))+(next<=60&&chapters.some(ch=>ch.id==='ch'+next)?link('ch'+next,titles(next)+' →'):'')+'</div>';
+  const marker=$('[data-mark]',c.body);
+  function markState(){const marked=state.marks.includes(id);marker.textContent=marked?'Remove chapter bookmark':'Bookmark chapter';marker.setAttribute('aria-pressed',marked)}
+  markState();
+  marker.onclick=()=>{state.marks=state.marks.includes(id)?state.marks.filter(ch=>ch!==id):[...state.marks,id];save();markState()};
+  $('[data-print]',c.body).onclick=()=>{document.body.classList.add('print-one');window.print();document.body.classList.remove('print-one')};
+  const form=$('form',c.body);
+  if(form)form.onsubmit=e=>{
+    e.preventDefault();
+    const selected=Number(new FormData(form).get('choice'));
+    state.attempts.push({id:check.id,area:'lesson',selected,correct:selected===check.answer,at:Date.now()});
+    save();
+    $('[role=status]',form).textContent=(selected===check.answer?'Correct. ':'Revisit this distinction. ')+check.explanations[selected];
+  };
+}
+async function progress(c, resume=false) {
+  await indexReady;
+  if(!c.current())return;
+  const recent=Object.entries(state.viewed).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  const legacy=readLegacy(localStorage);
+  const marks=[...new Set([...state.marks,...(legacy.marks||[]).map(n=>'ch'+n)])];
+  const byArea=area=>state.attempts.filter(a=>a.area===area);
+  const summaries=['LR','RC','lesson'].map(area=>{
+    const attempts=byArea(area);
+    const distinct=new Set(attempts.map(a=>a.id)).size;
+    return esc(({LR:'Logical Reasoning',RC:'Reading Comprehension',lesson:'Chapter assessments'})[area])+
+      ' · '+attempts.length+' attempts on '+distinct+' distinct items'+
+      (state.settings.hideScores||!attempts.length?'':' · '+attempts.filter(a=>a.correct).length+' correct');
+  });
+  const counts={};
+  for(const error of state.errors)counts[error.type]=(counts[error.type]||0)+1;
+  const firstUnread=chapters.find(ch=>!state.viewed[ch.id]);
+  const titles=id=>chapters.find(ch=>ch.id===id)?.title;
+  const target=id=>titles(id)?link(id,titles(id)):link('reading/'+id,id);
+  const passageNames=new Map();
+  if(marks.some(id=>!titles(id))){
+    try {for(const p of await readingSets())passageNames.set(p.id,p.title)} catch {}
+    if(!c.current())return;
+  }
+  c.body.innerHTML=(resume?'<p>'+link(recent[0]?.[0]||'ch1',recent[0]?titles(recent[0][0])||'Open last chapter':'Begin the textbook')+'</p>':'')+
+    '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
+    list(summaries)+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
+    '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
+    '<h2>Recent chapters</h2>'+(recent.length?list(recent.map(([id])=>target(id))):'<p>No chapter history yet.</p>')+
+    '<h2>Bookmarks</h2>'+(marks.length?list(marks.map(id=>passageNames.has(id)?link('reading/'+id,passageNames.get(id)):target(id))):'<p>No bookmarks yet.</p>')+
+    '<h2>Error patterns</h2>'+(state.errors.length?list(Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([name,count])=>esc(name)+' · '+count)):'<p>No errors logged.</p>')+
+    '<h2>Next activities</h2>'+list([firstUnread?link(firstUnread.id,'Read '+firstUnread.title):link('textbook','Revisit the textbook'),
+      state.session&&state.session.phase!=='done'?link('exams','Resume practice examination'):link('reading','Practice reading comprehension'),
+      state.errors.some(e=>e.status==='Open')?link('errors','Revisit an open error'):link('flashcards','Review flashcards')]);
+}
+function settings(c) {
+  c.body.innerHTML='<p>Progress, notes, settings and drafts are saved in this browser. Use a backup to move them between devices or before clearing site data.</p>'+
+    '<form class="course-panel"><label><input name="scores" type="checkbox" '+(state.settings.hideScores?'checked':'')+'> Hide practice scores on dashboard</label>'+
+    '<label><input name="defer" type="checkbox" '+(state.settings.deferFeedback?'checked':'')+'> Let me open answer feedback when ready</label>'+
+    field('days','Flashcard interval multiplier in days',state.settings.reviewDays,'number')+'<button>Save preferences</button><p role="status"></p></form>'+
+    '<h2>Local data</h2><div class="course-actions"><button data-export>Export progress</button><button data-reset>Reset version 4 progress</button></div>'+
+    '<label>Import backup <input type="file" accept="application/json,.json"></label><p data-import role="status"></p>'+
+    '<h2>Offline content</h2><p>Previously opened materials can be available offline in a supported browser. Use the standalone textbook for an independent copy.</p>';
+  const form=$('form',c.body);
+  form.elements.days.min=1;form.elements.days.max=30;
+  form.onsubmit=e=>{
+    e.preventDefault();state.settings={hideScores:form.elements.scores.checked,deferFeedback:form.elements.defer.checked,reviewDays:Number(form.elements.days.value)};
+    $('[role=status]',form).textContent=save()?'Preferences saved.':'Preferences could not be saved.';
+  };
+  $('[data-export]',c.body).onclick=()=>download('lsat-mastery-progress.json',JSON.stringify({format:'lsat-mastery-backup',state,legacy:readLegacy(localStorage)},null,2),'application/json');
+  $('[data-reset]',c.body).onclick=()=>{
+    if(!confirm('Delete version 4 progress, draft writing, reviews, and any examination session? Original textbook settings and journal remain.'))return;
+    try {localStorage.removeItem(key);location.reload()}catch(error){$('[data-import]',c.body).textContent=error.message}
+  };
+  $('[type=file]',c.body).onchange=async e=>{
+    const file=e.target.files[0];
+    const status=$('[data-import]',c.body);
+    if(!file)return;
+    try{
+      if(file.size>8000000)throw new Error('The backup exceeds the 8 MB import limit.');
+      const backup=parseBackup(await file.text());
+      if(!confirm('Replace version 4 progress and any matching original textbook settings in this backup?'))return;
+      const replacements=[[key,JSON.stringify(backup.state)],...legacyKeys.filter(k=>Object.hasOwn(backup.legacy,k)).map(k=>['lsatlogic:'+k,JSON.stringify(backup.legacy[k])])];
+      const previous=replacements.map(([k])=>[k,localStorage.getItem(k)]);
+      try {for(const [k,value] of replacements)localStorage.setItem(k,value)}
+      catch(error){for(const [k,value] of previous)value===null?localStorage.removeItem(k):localStorage.setItem(k,value);throw error}
+      location.reload();
+    }catch(error){status.textContent=error.message}
+    finally{e.target.value=''}
+  };
+}
+async function resources(c) {
+  const formats=await load('data/exam-formats.json');
+  if(!c.current())return;
+  c.body.innerHTML='<p>Independent educational course. LSAC and LawHub do not sponsor or endorse it. Course practice is original and unofficial. Use LawHub PrepTests for official scaled results.</p>'+
+    '<p class="course-metadata">Official examination information verified '+esc(formats.verified)+'</p><h2>Official LSAC resources</h2>'+
+    list(['lsat','prep','formats','writing','lawhub'].map(reference).concat([
+      '<a href="https://www.lsac.org/lsat/register-lsat">Registration and dates</a>',
+      '<a href="https://www.lsac.org/lsat/frequently-asked-questions-about-lsat">Examination policies and FAQs</a>',
+      '<a href="https://www.lsac.org/lsat/prepare/official-lsat-practice-tests">Official practice exams</a>',
+      link('official','Original official practice guide')]))+
+    '<p>The scored multiple-choice disciplines are Logical Reasoning and Reading Comprehension. Analytical Reasoning belongs to older test formats.</p>'+
+    '<h2>Academic reading</h2>'+list(['logic','argument','ambiguity','pragmatics','hermeneutics','compositionality','abduction'].map(reference))+
+    '<p>'+link('bibliography','Original textbook bibliography')+'</p>';
+}
+function laboratory(c) {
+  c.body.innerHTML=list([link('lab-truth','Truth tables and formula evaluation'),link('lab-proof','Guided inference rules'),
+    link('lab-counter','Validity and countermodels'),link('lab-passages','Original laboratory passages'),
+    link('ch11-s4','Categorical reasoning diagram'),link('ch16-s4','Causal reasoning visualization'),link('ch17-s4','Bayesian reasoning demonstration')])+
+    '<h2>Propositional equivalence</h2><p>Compare classical truth conditions for up to five uppercase atoms using ¬, ∧, ∨, → and ↔.</p><form class="course-panel">'+
+    field('left','First formula','P → Q')+field('right','Second formula','¬Q → ¬P')+'<button>Compare formulas</button><p role="status"></p></form>';
+  $('form',c.body).onsubmit=e=>{
+    e.preventDefault();const values=new FormData(e.currentTarget);
+    const output=$('[role=status]',c.body);
+    try {
+      const result=compareFormulas(values.get('left'),values.get('right'));
+      output.textContent=result.equivalent?'Equivalent under every valuation.':'They differ when '+Object.entries(result.witness).map(([a,v])=>a+' is '+(v?'true':'false')).join(', ')+'.';
+    }catch(error){output.textContent=error.message}
+  };
+}
+
+const renderers={continue:c=>progress(c,true),textbook,logical,practice:logical,reading,writing,laboratory,exams,flashcards,errors:journal,planner,progress,resources,settings};
+let active=0, timers=[];
+let glossaryAdded=false;
+function route() {
+  timers.forEach(clearInterval);
+  timers=[];
+  const token=++active;
+  const legacy=readLegacy(localStorage);
+  const raw=location.hash.slice(1)||legacy.last||'home';
+  const [id,arg]=raw.split('/');
+  if(/^ch[1-9][0-9]?(?:-s[0-9]+)?$/.test(id)){
+    state.viewed[id.split('-')[0]]=Date.now();
+    save();
+  }
+  if(id==='main')return;
+  if(id==='glossary'&&!glossaryAdded){
+    glossaryAdded=true;
+    load('data/flashcards.json').then(cards=>{
+      const existing=new Set($$('.glossentry strong').map(el=>el.textContent.toLowerCase()));
+      const terms=cards.filter(card=>!existing.has(card.prompt.toLowerCase()));
+      $('#glossary').insertAdjacentHTML('beforeend',terms.map(card=>'<div class="glossentry"><strong>'+esc(card.prompt)+'</strong><p>'+esc(card.answer)+' '+link(card.chapter,'Related chapter')+'</p></div>').join(''));
+      $('#glosssearch').dispatchEvent(new Event('input'));
+    }).catch(()=>{glossaryAdded=false});
+  }
+  if(!pages.has(id))return;
+  const page=pages.get(id);
+  $$('main > article').forEach(article=>article.hidden=article!==page);
+  $$('#sidebar a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const title=$('h1',page);
+  title.tabIndex=-1;title.focus({preventScroll:true});
+  window.scrollTo(0,0);
+  document.title=title.textContent+' | LSAT Mastery';
+  const body=$('.course-body',page);
+  body.innerHTML='<p role="status">Loading course material…</p>';
+  const context={body,state,save,log,current:()=>token===active,tick:fn=>timers.push(setInterval(fn,250))};
+  const render=renderers[id]||((c)=>lesson(c,id));
+  Promise.resolve().then(()=>render(context,arg)).catch(error=>{
+    if(context.current())body.innerHTML='<p role="alert">'+esc(error.message)+'</p><button data-retry>Retry</button>';
+    const retry=$('[data-retry]',body);if(retry)retry.onclick=route;
+  });
+}
+initTextbook();
+window.addEventListener('hashchange',route);
+route();
+
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('./sw.js').then(registration=>{
+    registration.addEventListener('updatefound',()=>{
+      const worker=registration.installing;
+      worker?.addEventListener('statechange',()=>{
+        if(worker.state==='installed'&&navigator.serviceWorker.controller){
+          storageStatus.textContent='A course update is available. Save your work and reopen all course tabs to use it.';
+        }
+      });
+    });
+  }).catch(()=>{});
+}

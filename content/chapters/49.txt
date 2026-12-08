@@ -1,0 +1,15 @@
+49 | Objections, Counterarguments, and Rebuttals | 31,47 | argument,writing
+## Pressure-test the case
+A counterargument supports an incompatible position. An objection can challenge a premise, expose a missing bridge, or show that a principle yields a troubling application. Answer the strongest objection you can state fairly, then decide whether to defend the original thesis or revise it.
+## Objectives and prerequisites
+Distinguish rebuttal from undercutting, formulate a strong objection, and show how a reply changes the burden. Review chapter 31.
+## Worked example
+A writer recommends waiving library fines to improve access. A critic predicts fewer returns, reducing access for other patrons. A responsive reply recognizes the cost and gives a reason longer loan blocks for repeated nonreturn would address it. A survey showing patrons dislike fines answers neither the return prediction nor the proposed comparison.
+## Guided practice
+Name an objection that targets the policy inference without rejecting the value of access.
+:: If an alternative achieves the same access improvement with fewer unreturned books, the case for this policy weakens even if access matters.
+## Independent mastery check
+When is a concession stronger than a categorical denial?
+:: When the objection identifies a real cost but the relevant conclusion can be qualified, offset, or adjusted. Earn the remaining thesis by explaining which cases survive and why.
+## Summary and terms
+A rebuttal targets a claim. An undercutter attacks a link. A concession acknowledges a point and must be integrated into the revised case.

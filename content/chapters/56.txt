@@ -1,0 +1,15 @@
+56 | Mixed Reading Comprehension Workshop | 35,40,44 | lsat,lawhub
+## Transfer between disciplines
+A legal comparison may turn on the rationale of a rule. A scientific comparison may turn on a measurement decision. The mental operation is similar: locate the distinction that explains why otherwise similar claims diverge. Alternate prose from multiple disciplines so the method remains available under unfamiliar vocabulary.
+## Objectives and prerequisites
+Track structural roles across domains and explain how passage evidence ranks competing interpretations. Review comparative reading.
+## Worked example
+Passage A uses repeated instrument readings to argue that measurement error is small. Passage B argues the instrument uses a fixed calibration that drifts after temperature changes. The claims can coexist: repeated readings can be consistent while all are biased. “B denies that the readings agree” mistakes criticism of accuracy for criticism of agreement.
+## Guided practice
+Find a legal analogue to the distinction between consistency and accuracy.
+:: An agency can apply an incorrect standard consistently. Consistency tells us how decisions resemble one another, while accuracy concerns how they relate to the governing standard.
+## Independent mastery check
+A passage endorses broader sampling “to estimate incidence.” Which interpretation is better supported: the writer wants to estimate how widespread the event is, or wants to prove its cause?
+:: The first fits the stated purpose of estimating incidence. A broader sample can support causal research in some designs, but the quoted aim supplies no such commitment here.
+## Summary and terms
+Map the passage, locate the evidence and preserve qualifications. Use separate commitments where a comparative passage asks about agreement.
