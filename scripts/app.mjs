@@ -106,6 +106,35 @@ async function textbook(c) {
   };
   input.oninput=render;render();
 }
+function assessmentPanel(check) {
+  const section=document.createElement('section');
+  section.className='course-panel';
+  section.dataset.assessment=check.id;
+  section.innerHTML='<h2>Record a mastery check</h2><form>'+choices(check)+
+    '<button>Submit answer</button><div role="status"></div></form>';
+  const form=$('form',section);
+  form.onsubmit=e=>{
+    e.preventDefault();
+    const selected=Number(new FormData(form).get('choice'));
+    state.attempts.push({id:check.id,area:'lesson',selected,correct:selected===check.answer,at:Date.now()});
+    save();
+    $('[role=status]',form).textContent=(selected===check.answer?'Correct. ':'Revisit this distinction. ')+check.explanations[selected];
+  };
+  return section;
+}
+async function addLegacyAssessment(id,token) {
+  const article=document.getElementById(id);
+  if(!article?.classList.contains('chapter')||$('[data-assessment]',article))return;
+  const checks=await load('data/assessments.json');
+  if(token!==active)return;
+  const check=checks.find(item=>item.chapter===id);
+  if(!check)return;
+  const navigation=$('.nextprev',article);
+  const panel=assessmentPanel(check);
+  panel.classList.add('course-body');
+  if(navigation)navigation.before(panel);
+  else article.append(panel);
+}
 async function lesson(c,id) {
   const [raw,assessments]=await Promise.all([load('content/chapters/'+id.slice(2)+'.txt','text'),load('data/assessments.json')]);
   if(!c.current())return;
@@ -121,8 +150,7 @@ async function lesson(c,id) {
       const [content,answer]=lines.join('\n').split(/\n:: /);
       return '<section><h2>'+esc(head)+'</h2>'+content.split('\n').filter(Boolean).map(paragraph).join('')+
         (answer?disclosure('Review reasoning',paragraph(answer)):'')+'</section>';
-    }).join('')+(check?'<section class="course-panel"><h2>Record a mastery check</h2><form>'+choices(check)+
-      '<button>Submit answer</button><div role="status"></div></form></section>':'')+
+    }).join('')+'<div data-assessment-slot></div>'+
     '<h2>References</h2>'+list(sources.trim().split(',').map(reference))+
     '<div class="nextprev">'+link('ch'+previous,'← '+titles(previous))+(next<=60&&chapters.some(ch=>ch.id==='ch'+next)?link('ch'+next,titles(next)+' →'):'')+'</div>';
   const marker=$('[data-mark]',c.body);
@@ -130,14 +158,7 @@ async function lesson(c,id) {
   markState();
   marker.onclick=()=>{state.marks=state.marks.includes(id)?state.marks.filter(ch=>ch!==id):[...state.marks,id];save();markState()};
   $('[data-print]',c.body).onclick=()=>{document.body.classList.add('print-one');window.print();document.body.classList.remove('print-one')};
-  const form=$('form',c.body);
-  if(form)form.onsubmit=e=>{
-    e.preventDefault();
-    const selected=Number(new FormData(form).get('choice'));
-    state.attempts.push({id:check.id,area:'lesson',selected,correct:selected===check.answer,at:Date.now()});
-    save();
-    $('[role=status]',form).textContent=(selected===check.answer?'Correct. ':'Revisit this distinction. ')+check.explanations[selected];
-  };
+  if(check)$('[data-assessment-slot]',c.body).replaceWith(assessmentPanel(check));
 }
 async function progress(c, resume=false) {
   await indexReady;
@@ -251,8 +272,10 @@ function route() {
   const raw=location.hash.slice(1)||legacy.last||'home';
   const [id,arg]=raw.split('/');
   if(/^ch[1-9][0-9]?(?:-s[0-9]+)?$/.test(id)){
-    state.viewed[id.split('-')[0]]=Date.now();
+    const chapter=id.split('-')[0];
+    state.viewed[chapter]=Date.now();
     save();
+    if(!pages.has(chapter))addLegacyAssessment(chapter,token).catch(()=>{});
   }
   if(id==='main')return;
   if(id==='glossary'&&!glossaryAdded){

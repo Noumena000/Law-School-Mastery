@@ -139,7 +139,9 @@ export async function exams(c) {
       '<label><input name="random" type="checkbox"> Shuffle questions or passage groups</label><button>Start custom practice</button></form><p role="status"></p>'+
       '<h2>Verified LSAT formats</h2><p class="course-metadata">Verified '+esc(presets.verified)+'</p>'+
       '<label>Fixed-form timing <select name="multiplier"><option value="0">Untimed</option><option value="1">Standard practice</option><option value="1.5">1.5× practice</option><option value="2">2× practice</option></select></label>'+
-      presets.formats.map(p=>panel('<h3>'+esc(p.title)+'</h3>'+paragraph(p.notes)+list(p.sections.map((s,i)=>'Section '+(i+1)+' · '+s.type+' · '+s.minutes+' minutes · '+s.count+' questions, '+s.scored+' counted'+(s.breakAfter?' · '+s.breakAfter+' minute break follows':'')))+
+      presets.formats.map(p=>panel('<h3>'+esc(p.title)+'</h3>'+paragraph(p.notes)+
+        (p.id==='current'?'<p>Four 35-minute sections with a 10-minute break after section two. Two Logical Reasoning sections and one Reading Comprehension section count toward the practice result. The remaining section is identified in answer review.</p>':
+          list(p.sections.map((s,i)=>'Section '+(i+1)+' · '+s.type+' · '+s.minutes+' minutes · '+s.count+' questions, '+s.scored+' counted'+(s.breakAfter?' · '+s.breakAfter+' minute break follows':''))))+
         '<p><a href="'+esc(p.source)+'">LSAC format specifications</a></p>'+
         (!forms.some(f=>f.format===p.id&&!f.short)?'<p>Full-length form pending a sufficient reviewed item pool.</p>':'')+
         (forms.filter(f=>f.format===p.id).map(f=>'<button data-form="'+esc(f.id)+'">'+esc(f.title)+'</button>').join('')))).join('');
@@ -170,7 +172,7 @@ export async function exams(c) {
       const form=forms.find(x=>x.id===button.dataset.form);
       const preset=presets.formats.find(p=>p.id===form.format);
       const multiplier=Number($('[name=multiplier]',c.body).value);
-      const sections=form.sections.map((section,i)=>({...section,type:preset.sections[i].type,
+      const sections=form.sections.map((section,i)=>({...section,type:section.type||preset.sections[i].type,
         minutes:(form.short?section.minutes:preset.sections[i].minutes)*multiplier,breakAfter:multiplier?preset.sections[i].breakAfter:0}));
       launch(form.title,sections);
     });

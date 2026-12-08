@@ -854,5 +854,1271 @@
         ]
       }
     ]
+  },
+  {
+    "id": "glass-marks",
+    "title": "Material history · The evidence in discarded glass",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A city archaeology team sorted the glass from two nineteenth-century workshops. The original inventory counted intact vessels and cataloged fragments only when they bore a label. On that basis the second workshop seemed to have abandoned a traditional finishing process much earlier than the first. The team described the second workshop as an unusually early adopter of industrial methods.",
+          "A conservator later noticed a curved abrasion on shards from the second workshop that had been left out of the inventory. The same mark appeared on intact vessels already known to have been finished by hand. The mark did not show that a shard came from a saleable vessel, and it could not establish the number of finished vessels. It did, however, indicate that the older process was still being performed in the second workshop. A chronology based exclusively on intact vessels therefore recorded the persistence of some products, rather than the persistence of all production practices.",
+          "The point is not that every discarded object offers better evidence than every complete object. The conservator used complete vessels with documented origins to interpret the marks on discarded ones. A catalogue of intact objects can be indispensable for determining what a particular mark means even when it cannot reveal how widespread the practice producing the mark remained. If investigators ask when a piece began selling in a new form, intact vessels can answer questions the shards leave unresolved.",
+          "The team’s revised report gives a range for the end of the older production process and a separate date for the last surviving intact example. The two entries make a visible distinction between events that were once treated as simultaneous. Future investigators might narrow the first interval by uncovering dated workshop refuse, while their evidence for the second date could remain exactly the same."
+        ]
+      }
+    ],
+    "thesis": "The revised account distinguishes the duration of a production practice from the surviving record of its complete products.",
+    "viewpoints": "The initial inventory supports a chronology of intact products; the conservator uses fragments in conjunction with those products to reconstruct the production practice.",
+    "analysis": [
+      "The inventory classes produce an apparently early date for the second workshop.",
+      "Uncataloged shards provide evidence of continued hand finishing without establishing output.",
+      "The author explains complementary uses of complete and discarded artifacts.",
+      "The revised report separates two chronological claims with different evidentiary requirements."
+    ],
+    "questions": [
+      {
+        "id": "rc-glass-marks-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best expresses the passage’s main point?",
+        "evidence": "¶2–4 distinguish the chronology of a practice from the surviving product record and explain their evidentiary connection.",
+        "choices": [
+          "Evidence from discarded fragments can change a chronology of production without supplanting the distinct uses of complete artifacts.",
+          "Complete products need not be retained if a conservation team has documented their surface markings.",
+          "Inventories should rank objects according to their commercial value before counting them.",
+          "Once an intact object has been cataloged, fragments are unnecessary for drawing chronological conclusions.",
+          "The second workshop was no more industrialized than the first by the end of the century."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The discovery revises the production timeline while complete pieces help interpret marks and answer questions about product appearance.",
+          "Retention policy is not the subject, and complete vessels have independent evidentiary uses.",
+          "The author distinguishes evidence types rather than proposing a price-based inventory.",
+          "The fragments reveal that a process persisted past the appearance of its last surviving intact product.",
+          "The evidence corrects the timing assigned to one practice without settling overall industrialization."
+        ]
+      },
+      {
+        "id": "rc-glass-marks-2",
+        "family": "Specific detail",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "stem": "What does the investigators’ interpretation of the marked shards expressly leave unresolved?",
+        "evidence": "¶2 explicitly limits what the abrasion establishes.",
+        "choices": [
+          "Whether this kind of mark was observed on shards excluded from the earlier inventory.",
+          "The number of completed vessels the second workshop produced.",
+          "Whether the second workshop used the older method at all during the period indicated by the shards.",
+          "Whether the mark is curved.",
+          "Whether some documented hand-finished vessels bore a matching mark."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The conservator's observation of those shards establishes this.",
+          "The passage explicitly denies that the abrasion establishes a finished-vessel count.",
+          "Once the mark is interpreted in context, that is the inference the author expressly endorses.",
+          "Its shape is the reported identifying feature.",
+          "The known complete examples themselves establish the match."
+        ]
+      },
+      {
+        "id": "rc-glass-marks-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "Why does the passage refer to intact vessels whose origins were documented?",
+        "evidence": "¶2–3 use known complete vessels to interpret ambiguous marks on discarded shards.",
+        "choices": [
+          "To demonstrate that ash and abrasion are the same physical trace.",
+          "To identify a reference group that made it possible to interpret the fragments.",
+          "To reveal that the late dated shards were part of one complete vessel.",
+          "To suggest that intact vessels prove how widespread the older practice remained.",
+          "To show that documented vessels were absent from all industrial workshops."
+        ],
+        "answer": 1,
+        "explanations": [
+          "No such comparison is made.",
+          "Known hand-finished objects connect the mark to the finishing practice.",
+          "Matching marks do not identify one shared vessel.",
+          "Paragraph three expressly distinguishes identification from prevalence.",
+          "The reference establishes the meaning of a mark, not an absence."
+        ]
+      },
+      {
+        "id": "rc-glass-marks-4",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "Which outcome is most consistent with the revised report?",
+        "evidence": "¶4 assigns different evidentiary sources to the end of the practice and to the latest intact specimen.",
+        "choices": [
+          "The second workshop’s intact production necessarily ended when the traditional process ended.",
+          "A new finished vessel must be found whenever the age of a shard is revised.",
+          "All dated refuse must come from only one period of workshop activity.",
+          "A newly dated shard could extend the known range of the old process without changing the date of the most recent intact example.",
+          "A later intact specimen could never bear a mark already visible on a shard."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The text separates the two claims and does not make either necessary for the other.",
+          "The sources can change independently.",
+          "The report uses refuse to refine an interval; it does not impose uniform origin.",
+          "This is the distinction the final paragraph preserves.",
+          "Nothing prohibits both objects from carrying the same diagnostic mark."
+        ]
+      },
+      {
+        "id": "rc-glass-marks-5",
+        "family": "Organization",
+        "chapter": "ch34",
+        "difficulty": "Advanced",
+        "stem": "How is the passage organized?",
+        "evidence": "¶1 introduces an interpretation, ¶2 supplies corrective evidence, ¶3 qualifies the implication, and ¶4 describes the revised reporting method.",
+        "choices": [
+          "It begins with two rival historical theories and rejects them both using an experimental test.",
+          "It defends the original chronology through progressively stronger evidence.",
+          "It states a conclusion drawn from selected evidence, describes additional evidence that changes it, and explains how to report the revised chronology.",
+          "It explains one modern manufacturing method, then argues it was used unchanged historically.",
+          "It compares cataloging budgets before proposing to centralize both workshops’ records."
+        ],
+        "answer": 2,
+        "explanations": [
+          "There is an initial inference and a correction, not a two-theory experiment.",
+          "The chronological claim about the practice is revised.",
+          "This follows the four paragraphs and includes the evidentiary qualification.",
+          "The text is about inferring continuity and change from evidence, not describing a current production method.",
+          "Budgets and administrative centralization are absent."
+        ]
+      },
+      {
+        "id": "rc-glass-marks-6",
+        "family": "Author attitude",
+        "chapter": "ch36",
+        "difficulty": "Advanced",
+        "stem": "Which description best fits the author’s attitude toward catalogues of complete objects?",
+        "evidence": "¶3 calls the complete-vessel catalogue potentially indispensable while specifying its limits.",
+        "choices": [
+          "Unqualified approval of their use to date every workshop activity.",
+          "Reluctance to admit that complete objects can carry traces of hand finishing.",
+          "Respectful of their interpretive value and alert to the limits of the evidence they contain.",
+          "Neutral about whether any chronology can be reconstructed.",
+          "Dismissive because their contents cannot be checked against other sources."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The passage rejects that broad inference.",
+          "The signed provenance of the complete objects supports the diagnostic identification.",
+          "Paragraph three states both the value and the inferential boundary.",
+          "The author positively endorses a more precise reporting practice.",
+          "The conservator uses them as a point of comparison."
+        ]
+      },
+      {
+        "id": "rc-glass-marks-7",
+        "family": "Application",
+        "chapter": "ch33",
+        "difficulty": "Advanced",
+        "stem": "Which hypothetical finding illustrates the same distinction?",
+        "evidence": "¶2 separates evidence of continued activity from evidence of a commercial product output date.",
+        "choices": [
+          "A manufactured coin remains in circulation for many years after minting ends.",
+          "A diary corrects the inventor’s birthplace using a contemporary baptism register.",
+          "A fishing fleet keeps all its haul records but releases only the largest ones in its annual report.",
+          "A florist’s dated receipt lists the same flowers as a surviving sales ledger from the same day.",
+          "A bakery’s test loaves show it still prepared a traditional dough after the latest surviving invoice for a sale of that bread."
+        ],
+        "answer": 4,
+        "explanations": [
+          "This describes the persistence of a product beyond its manufacture, in the opposite inferential direction.",
+          "It corrects a fact without the practice-versus-product distinction.",
+          "Selective reporting is related, but the example does not distinguish evidence of an activity from the record of resulting products.",
+          "Corroboration of coincident commercial records does not extend a practice beyond product evidence.",
+          "Test pieces extend evidence of production practice without demonstrating a later sale."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moth-routes",
+    "title": "Natural science · Finding a larval host",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "An ecological survey recorded adult moths in a network of railway verges. Some adults were observed feeding on flowers in a narrow strip that the railway planned to mow. Conservationists quickly treated the strip as essential breeding habitat, arguing that the large number of visiting adults showed that many moths were reproducing there.",
+          "A follow-up study tested that inference. Adults can feed on more plant species than their larvae can use. The investigators therefore marked individual adults and separately searched for eggs and larvae on host plants. Most marked adults returned to the narrow strip to feed. The larvae they found, however, lived mainly on a host growing in intermittent patches on a neighboring embankment. In years when flowers in the strip faded early, the adults were observed feeding in a series of gardens on the other side of the line.",
+          "These observations have two practical implications. The embankment is directly implicated in breeding and should not be removed merely because few adults feed there. On the other hand, the presence of substitute feeding sites does not show that mowing the strip would be harmless. Its nectar might become especially important in dry years when garden flowers fail. Answering that question would require a comparison of survival or reproduction across years with different nectar availability, while accounting for conditions on the host patches.",
+          "The railway adopted a mowing schedule that leaves some flowering areas during the flight period while excluding the host patches from mowing. The policy is a provisional judgment under uncertainty. It acknowledges that feeding and breeding evidence bears on different questions, and allows the investigators to track whether their earlier observations persist under new weather conditions."
+        ]
+      }
+    ],
+    "thesis": "Observers should distinguish evidence about adult feeding from evidence about larval breeding habitat and preserve room to revise protection decisions.",
+    "viewpoints": "The initial survey treats abundant adults as a proxy for breeding; the follow-up locates larval hosts independently and leaves uncertainty about the value of alternate nectar sites.",
+    "analysis": [
+      "Adult sightings motivate an inference about the narrow strip.",
+      "Host-specific larval evidence differs from adult feeding observations.",
+      "The author identifies what is warranted now and what an additional comparison would need to show.",
+      "The railway acts provisionally while preserving the ability to learn."
+    ],
+    "questions": [
+      {
+        "id": "rc-moth-routes-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "stem": "What central claim does the passage advance?",
+        "evidence": "¶2–4 distinguish the resources needed in two life stages and use that distinction to guide conservation under uncertainty.",
+        "choices": [
+          "A single uniform mowing date is likely to protect every moth species.",
+          "The authors argue that railway managers must take no action until every uncertainty is resolved.",
+          "Once breeding patches are found, feeding sites can all be mowed without risk.",
+          "Adult feeding sites are always more valuable than larval hosts.",
+          "Conservation decisions should distinguish habitat evidence for feeding and breeding, and treat uncertain resources with appropriate caution."
+        ],
+        "answer": 4,
+        "explanations": [
+          "No universal species claim is advanced.",
+          "They describe and defend a provisional decision.",
+          "The text explicitly keeps open the importance of strip nectar.",
+          "The direct evidence about larvae supports protection of the embankment.",
+          "This captures the study’s correction and the qualified policy that follows."
+        ]
+      },
+      {
+        "id": "rc-moth-routes-2",
+        "family": "Specific detail",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "stem": "Where did investigators find most larvae?",
+        "evidence": "¶2 identifies the usual locations for observed larvae and feeding adults.",
+        "choices": [
+          "On the flowers used by adults in the narrow strip.",
+          "In the gardens across the line.",
+          "Under the tracks in the absence of host plants.",
+          "On a host plant in patches on the neighboring embankment.",
+          "In equal numbers at every sampled site."
+        ],
+        "answer": 3,
+        "explanations": [
+          "That strip is identified mainly as a feeding site.",
+          "The gardens supported adult feeding in years when strip flowers faded early.",
+          "No such observations are reported.",
+          "This is the location expressly reported in the follow-up.",
+          "The passage reports concentration on the embankment."
+        ]
+      },
+      {
+        "id": "rc-moth-routes-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "What does the example of the gardens show?",
+        "evidence": "¶2 mentions the gardens as substitute food sources in some observed years; ¶3 qualifies what can be inferred from that substitution.",
+        "choices": [
+          "Visitors planted gardens in response to the scheduled mowing.",
+          "Moths can breed on any plant that produces nectar.",
+          "The adults sometimes fed elsewhere when the strip’s flowers faded.",
+          "The strip never supplies nectar adults could not find elsewhere.",
+          "The gardens remain productive during every drought."
+        ],
+        "answer": 2,
+        "explanations": [
+          "No purpose or date of garden planting is given.",
+          "The study emphasizes that larval host use is more limited than adult feeding.",
+          "The alternative location provides evidence of flexibility under observed conditions.",
+          "Temporary substitution in some years does not establish a general guarantee.",
+          "The next paragraph expressly considers failure of garden flowers."
+        ]
+      },
+      {
+        "id": "rc-moth-routes-4",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "Which conclusion is best supported?",
+        "evidence": "¶2 gives independent evidence for different resources and ¶3 notes that substitutes may fail in a dry year.",
+        "choices": [
+          "Marking adults made it possible to identify every larval host plant.",
+          "All gardens will fail in the next dry year.",
+          "Counts of adult moths are never useful for conservation.",
+          "Mowing the strip necessarily causes larval mortality in the strip.",
+          "A site with few observed feeding adults can still support a life stage important to the population."
+        ],
+        "answer": 4,
+        "explanations": [
+          "The larval search is separate from adult marking and no completeness claim is made.",
+          "The passage presents this as a possibility, not a prediction.",
+          "They provide evidence of feeding behavior and possible resource use.",
+          "Most larvae were on the embankment, and no strip effect is established.",
+          "The embankment provides the direct illustration."
+        ]
+      },
+      {
+        "id": "rc-moth-routes-5",
+        "family": "Application",
+        "chapter": "ch33",
+        "difficulty": "Advanced",
+        "stem": "Which study design best addresses the unresolved question about the strip?",
+        "evidence": "¶3 proposes comparing outcomes across different nectar availability while accounting for host-patch conditions.",
+        "choices": [
+          "Interview railway workers about how many butterflies they remember.",
+          "Repeat the original adult count only during times the strip has the same nectar supply.",
+          "Compare survival or reproduction when strip nectar differs, while recording changes in gardens and host patches.",
+          "Remove the host plants and test whether strip flowers remain in bloom.",
+          "Count only the adults feeding in gardens on one afternoon of a wet year."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Recall of other insects supplies no controlled measure of the moth population.",
+          "Holding nectar availability the same while measuring only visitation does not test its population effects.",
+          "This measures the relevant outcomes and tracks both substitution and breeding resources.",
+          "Flower persistence does not estimate how loss of strip nectar affects the moths.",
+          "It offers no outcome comparison across resource conditions."
+        ]
+      },
+      {
+        "id": "rc-moth-routes-6",
+        "family": "Organization",
+        "chapter": "ch34",
+        "difficulty": "Advanced",
+        "stem": "Which description matches the organization?",
+        "evidence": "¶1 presents the initial inference, ¶2 reports discriminating evidence, ¶3 draws consequences, and ¶4 shows the resulting adaptive decision.",
+        "choices": [
+          "An initial habitat inference is tested, its policy implications are qualified, and a revisable response is described.",
+          "Two unrelated kinds of field instruments are described, then their calibration is compared.",
+          "A policy is derived from a complete set of ecological laws without reference to observations.",
+          "The authors identify a conflict between two species and propose protecting only one.",
+          "The authors first present their recommendation and then show that it proved entirely ineffective."
+        ],
+        "answer": 0,
+        "explanations": [
+          "These steps track the progression from survey through decision.",
+          "No calibration comparison appears.",
+          "Field observations are central.",
+          "The distinction concerns life stages and resources for the moths.",
+          "The policy appears last and its long-term effect is still being monitored."
+        ]
+      },
+      {
+        "id": "rc-moth-routes-7",
+        "family": "Author attitude",
+        "chapter": "ch36",
+        "difficulty": "Advanced",
+        "stem": "How does the author view the railway’s response?",
+        "evidence": "¶4 calls the policy provisional and links it to monitoring under new weather conditions.",
+        "choices": [
+          "As an exhaustive solution guaranteeing the species’ recovery.",
+          "As essentially a decision to disregard uncertain feeding needs.",
+          "As defensible under present evidence and subject to revision as more is learned.",
+          "As a refusal to make any intervention during the flight period.",
+          "As unjustified because there was no evidence of larval host use."
+        ],
+        "answer": 2,
+        "explanations": [
+          "No guarantee is offered.",
+          "Leaving flowering areas is an answer to, rather than dismissal of, the uncertainty.",
+          "The action safeguards known host sites and retains feeding areas while further evidence is collected.",
+          "The policy permits mowing under constraints.",
+          "The follow-up documented larval use."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "filing-time",
+    "title": "Law and institutions · What a timestamp can prove",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "The statute governing a fictional appeals board gives a claimant a right to submit a statement before a deadline but leaves the board to select an electronic filing system. The board originally treated the time printed on a receipt as conclusive. This rule made disputes quick to resolve, and worked tolerably well when a single server generated both the receipt and the docket entry.",
+          "A new platform queues submissions at a gateway before writing them to the docket. Under heavy traffic, some files that reach the gateway before midnight are written to the docket after midnight. Receipts are produced only at the second event. For these files the printed time is accurate as a record of docketing; the problem concerns what fact the board takes that time to establish. A reform panel proposes asking when a complete, readable statement reached the gateway, using internal logs if a receipt time falls close to the deadline.",
+          "Some board members worry that this change will encourage parties to submit corrupted fragments at the last moment and later insist they tried to comply. The panel answers that evidence of an attempted upload differs from evidence that a complete statement reached the gateway. Its proposal preserves the latter requirement. An additional worry is that detailed gateway records will be lost or will differ in reliability. The panel recommends preserving the conclusive-receipt rule for ordinary filings and opening the gateway inquiry only in identified intervals of heavy processing delay.",
+          "The proposed revision illustrates a general danger of treating evidence selected for administrative convenience as a definition of the underlying event. It does not follow that timestamps are unintelligible or that uniform procedures should be abandoned. The challenge is to have the procedure track the fact that matters without converting every minor dispute into a technical investigation."
+        ]
+      }
+    ],
+    "thesis": "An efficient evidentiary shortcut should be narrowly revisable when a platform change breaks its link to the event the rule is intended to measure.",
+    "viewpoints": "Some board members defend an administrable receipt rule and raise gaming and reliability concerns; the reform panel preserves completeness and uses logged exceptions for identified delays.",
+    "analysis": [
+      "Introduces the purpose and original conditions of the shortcut.",
+      "Explains the infrastructure change and the proposed evidentiary target.",
+      "Considers objections and defines safeguards.",
+      "Generalizes from the case and keeps administrative efficiency in view."
+    ],
+    "questions": [
+      {
+        "id": "rc-filing-time-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best captures the passage’s main idea?",
+        "evidence": "¶2 separates event and proxy; ¶3–4 justify a narrowly tailored exception to retain efficiency.",
+        "choices": [
+          "The board’s only policy objective is to preserve gateway records.",
+          "Electronic clocks cannot be trusted to record when any event took place.",
+          "A receipt may remain useful evidence of timeliness, but a queue-induced gap warrants a limited inquiry into when a complete submission actually arrived.",
+          "Strict uniform procedures should always be discarded when a technical change occurs.",
+          "A board should accept any late file whenever records show that its sender tried to upload it."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Record preservation enables an inquiry; the objective is timely, administrable adjudication.",
+          "The receipt accurately records docketing.",
+          "The author preserves the shortcut for ordinary cases and corrects it where it ceases to track the material fact.",
+          "The proposal retains the ordinary rule and restricts exceptions.",
+          "The panel maintains the complete-file requirement."
+        ]
+      },
+      {
+        "id": "rc-filing-time-2",
+        "family": "Specific detail",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "stem": "What event does the new platform’s receipt timestamp directly record?",
+        "evidence": "¶2 identifies docket insertion as the event that generates the receipt.",
+        "choices": [
+          "The claimant first opening an upload window.",
+          "Issuing an appeals decision.",
+          "A human reviewer first reading a statement.",
+          "Writing the submission to the docket.",
+          "The beginning of a filer's attempt to transmit."
+        ],
+        "answer": 3,
+        "explanations": [
+          "Opening the window can occur well before any submission.",
+          "The receipt concerns filing, not adjudication.",
+          "Docketing does not require human review in the account given.",
+          "It is generated at the second event in the process.",
+          "The platform receipts are generated later."
+        ]
+      },
+      {
+        "id": "rc-filing-time-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "Why does the author discuss the possibility of corrupted fragments?",
+        "evidence": "¶3 uses corrupted fragments to frame the concern about gaming and distinguishes them from complete items.",
+        "choices": [
+          "It supplies proof that the board has already found widespread abuse.",
+          "It is an example showing that complete files always provoke gateway delay.",
+          "It demonstrates that preserving gateway logs cannot assist disputes.",
+          "It poses an objection that clarifies the proposed rule’s completeness requirement.",
+          "It is the panel’s principal reason that all late receipts should be rejected."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The passage presents a concern, not established misconduct.",
+          "A corrupted fragment is not a complete file, and no universal relationship is proposed.",
+          "Reliable logs can assist in identifying successful arrival.",
+          "The objection prompts the panel to distinguish an attempt from receipt of a usable statement.",
+          "The panel keeps a gateway exception for complete submissions."
+        ]
+      },
+      {
+        "id": "rc-filing-time-4",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "What could occur under the panel’s proposal?",
+        "evidence": "¶2–3 distinguish an accurate event record from its limited relevance and limit exceptions to delayed intervals.",
+        "choices": [
+          "An early receipt would invariably become irrelevant.",
+          "Every file with an after-midnight receipt would automatically be accepted.",
+          "A receipt after midnight could coexist with an accepted timely filing when logs show a complete file reached the gateway in time during an identified delay.",
+          "The statutory deadline would vary for each filer according to internet speed.",
+          "A board could classify a corrupted fragment as complete solely because its sender intended to finish uploading it."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The ordinary receipt rule remains in place.",
+          "The exception requires evidence of a complete timely submission in the relevant circumstances.",
+          "This is precisely the carefully bounded departure from treating a receipt as conclusive.",
+          "The focus is which event met the same deadline.",
+          "Attempt alone does not satisfy completeness."
+        ]
+      },
+      {
+        "id": "rc-filing-time-5",
+        "family": "Viewpoint",
+        "chapter": "ch36",
+        "difficulty": "Advanced",
+        "stem": "Which concern do the text and the reform panel explicitly take seriously?",
+        "evidence": "¶3 presents two concerns about exceptions; ¶4 endorses retaining institutional efficiency.",
+        "choices": [
+          "All processing delays are caused by claimants’ misconduct.",
+          "An attempted upload should ordinarily receive greater weight than a complete statement.",
+          "Gateway investigations can impose burdens and rely on records of varying reliability.",
+          "People should not have legal access to administrative appeal at all.",
+          "Docket receipts have deliberately misstated every timestamp since launch."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The account gives heavy traffic as a possible cause.",
+          "The panel expressly maintains the distinction.",
+          "The limited exception preserves efficiency and responds to the reliability concern.",
+          "The filing right is a premise of the case.",
+          "The author agrees they can be accurate about docket insertion."
+        ]
+      },
+      {
+        "id": "rc-filing-time-6",
+        "family": "Application",
+        "chapter": "ch33",
+        "difficulty": "Advanced",
+        "stem": "Which example is most analogous?",
+        "evidence": "¶4 distinguishes the target event from a convenient indicator whose relationship to it has changed.",
+        "choices": [
+          "A grant office lengthens a deadline after learning applications are difficult to write.",
+          "A printer restores an accurate internal clock after discovering it was always five minutes slow.",
+          "A benefits office uses entry into a records database to show when documents arrived, then allows mailroom logs when a new overnight batch process separates arrival from database entry.",
+          "An agency decides that filing late must always be sanctioned more severely than before.",
+          "A clerk discards all dated records because handwriting is sometimes difficult to read."
+        ],
+        "answer": 2,
+        "explanations": [
+          "That changes the substantive deadline rather than the evidence of meeting it.",
+          "Repairing inaccurate measurement of the same event differs from an accurate record of a different event.",
+          "It has the same target-versus-proxy distinction and a narrow correction after a process change.",
+          "It specifies a penalty without addressing proof of timeliness.",
+          "This wholesale response does not preserve a useful proxy with a tailored exception."
+        ]
+      },
+      {
+        "id": "rc-filing-time-7",
+        "family": "Organization",
+        "chapter": "ch34",
+        "difficulty": "Advanced",
+        "stem": "How does the argument proceed?",
+        "evidence": "¶1 introduces the original rule, ¶2 shows a platform problem, ¶3 responds to objections, and ¶4 provides the broader lesson.",
+        "choices": [
+          "It compares two fictional statutes and concludes that one affords no right to file.",
+          "It proves that the board’s system has always been inappropriate, even on its original server.",
+          "It surveys different definitions of midnight and selects one on grounds of fairness.",
+          "It traces a proxy’s loss of fit to changed conditions, addresses objections to a limited correction, and draws a broader lesson about administrative evidence.",
+          "It first lists cases of bad faith and then establishes that each was intentional."
+        ],
+        "answer": 3,
+        "explanations": [
+          "One statute is stipulated and its filing right is unchallenged.",
+          "The original rule worked tolerably well when the events coincided.",
+          "Midnight is fixed; the dispute concerns the timestamped event.",
+          "This describes the progression and why the correction is bounded.",
+          "The abuse example is a hypothetical objection."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civic-reconstruction",
+    "title": "Comparative passages · Preserving an industrial bridge",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A public authority plans to reopen an industrial bridge as a pedestrian crossing. Many of its riveted members have lost carrying capacity, though the joints remain intact enough to reveal the original assembly sequence. Its engineers propose replacing most structural members with unobtrusive reproductions and saving a small representative joint in a museum. Their aim is to enable a safe daily crossing while preserving a legible outline of the bridge.",
+          "For the district this approach preserves an important kind of continuity. Generations of residents used the bridge as the most direct route between the river and the market. A protected exhibit can make the joint accessible to close study, but it could not connect the places whose relation gave the crossing public significance. The engineers should document replaced members so future readers can distinguish reconstruction from original fabrication."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "A reconstructed crossing can renew a useful route, but use is not the only thing a bridge can transmit. When intact joints remain in their original positions, their sequence provides evidence of the coordination of trades. An isolated sample cannot show whether successive crews changed tooling when they reached different panels. Much of that evidence survives in the relations among original materials rather than in any one object.",
+          "If embedded originals must be unloaded for safety, the authority could keep a short connected span in place with an independent deck carrying pedestrians around it. This is more expensive than preserving a representative joint in a museum and will narrow the walking path. The choice is warranted if the joint sequence is unusually informative and can survive outdoors. If exposure would destroy it within a few years, the case for moving samples to controlled storage would be stronger."
+        ]
+      }
+    ],
+    "thesis": "The disagreement concerns what kind of continuity preservation prioritizes and which materials must remain in context to convey evidence.",
+    "viewpoints": "A values the historical function of the crossing and favors safe renewal with documentation. B argues that spatial relationships among originals can carry evidence and favors retaining a continuous segment when feasible.",
+    "analysis": [
+      "Proposes functional reconstruction with an exhibit sample.",
+      "Defends preservation of public route continuity and documentation.",
+      "Explains information provided by connected original joints.",
+      "Proposes conditional in-place retention and acknowledges cost and deterioration."
+    ],
+    "questions": [
+      {
+        "id": "rc-civic-reconstruction-1",
+        "family": "Relationship",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which best describes the relationship between the two passages?",
+        "evidence": "¶1–2 prioritize continuity of public use; ¶3–4 address information lost through isolating the surviving material.",
+        "choices": [
+          "Passage B accepts an aim discussed in Passage A but argues that A’s preservation method would sacrifice a different form of historical evidence.",
+          "Passage A and Passage B disagree about whether a museum sample can show any feature of a joint.",
+          "Passage B accepts A’s method without qualification and supplies historical evidence about which groups crossed.",
+          "Passage A rejects any retaining of original bridge material, and Passage B rejects any pedestrian access.",
+          "Passage B claims A’s proposed replacements would leave the bridge unsafe for pedestrians."
+        ],
+        "answer": 0,
+        "explanations": [
+          "Both recognize route value; B emphasizes spatial relations among original joints.",
+          "B’s point concerns spatial and sequential context, rather than denying features are visible in a sample.",
+          "B proposes a rival treatment for original material and does not identify crossing groups.",
+          "A saves a sample and B designs around a walking deck.",
+          "B acknowledges the replacement could create a useful route and raises a preservation objection."
+        ]
+      },
+      {
+        "id": "rc-civic-reconstruction-2",
+        "family": "Agreement",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "What proposition would both authors most likely accept?",
+        "evidence": "¶2 endorses route significance and ¶3 grants that renewal of a useful route is possible.",
+        "choices": [
+          "Only a functioning crossing preserves any historic value.",
+          "A detached joint conveys every important feature of an assembly sequence.",
+          "Outdoor retention of original members is desirable in all climates.",
+          "Documentation of every replaced piece is a substitute for all further inquiry.",
+          "Reopening a crossing could help preserve a historically meaningful connection between places."
+        ],
+        "answer": 4,
+        "explanations": [
+          "B argues for a distinct historical value of connected material.",
+          "B explicitly rejects this, and A makes no exhaustive claim.",
+          "B’s support depends on surviving exposure.",
+          "A recommends documentation without claiming it exhausts historical knowledge.",
+          "A defends that value and B explicitly concedes functional renewal."
+        ]
+      },
+      {
+        "id": "rc-civic-reconstruction-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "What purpose does the reference to the river and the market serve in Passage A?",
+        "evidence": "¶2 contrasts museum accessibility with the geography of the crossing.",
+        "choices": [
+          "It illustrates a relationship among places that would not be preserved by a detached museum object.",
+          "It identifies the safest place to store an original joint.",
+          "It explains why different metalworking trades fabricated the original joints.",
+          "It gives a reason to reject opening a pedestrian route.",
+          "It indicates that crossing traffic has ceased permanently."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The route’s importance depends on what it connects.",
+          "Storage safety is not linked to those places.",
+          "That technical topic appears in B, and the places do not explain it.",
+          "It provides a reason to reopen the connection.",
+          "The passage proposes renewal."
+        ]
+      },
+      {
+        "id": "rc-civic-reconstruction-4",
+        "family": "Inference",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which discovery would most support B’s objection to preserving only a representative joint?",
+        "evidence": "¶3 explains evidence in relations between original joints and connects those relations with tooling practices.",
+        "choices": [
+          "Modern members can be color-matched to the originals.",
+          "The bridge appears on many historic maps.",
+          "A museum case would be better lit than the river walkway.",
+          "The route between river and market is shorter over the bridge.",
+          "Tool marks change at panel boundaries, revealing a construction handoff that would be invisible in an isolated sample."
+        ],
+        "answer": 4,
+        "explanations": [
+          "Visual similarity does not supply evidence of the original tooling sequence.",
+          "Cartographic presence does not show what would be lost by moving a joint.",
+          "Better lighting aids study of the sample but does not preserve relational information.",
+          "This supports A’s argument about use and is consistent with B.",
+          "A pattern across adjacent joints conveys the relational evidence B values."
+        ]
+      },
+      {
+        "id": "rc-civic-reconstruction-5",
+        "family": "Application",
+        "chapter": "ch40",
+        "difficulty": "Advanced",
+        "stem": "Under which condition would Passage B’s author most likely favor moving samples to a museum?",
+        "evidence": "¶4 makes in-place preservation conditional on significance and survival outdoors.",
+        "choices": [
+          "The authority can afford independent pedestrian support without narrowing the path.",
+          "A pedestrian deck could be fitted beside the original segment without overloading the joints.",
+          "Reliable conservation assessment finds the informative sequence would deteriorate rapidly even in a protected outdoor installation.",
+          "The sequence remains inspectable outdoors and shows unusually clear changes in tooling.",
+          "The most important information is the order in which successive crews assembled the panels."
+        ],
+        "answer": 2,
+        "explanations": [
+          "This largely removes rather than strengthens a reason to move the material.",
+          "This removes one practical obstacle to B’s preferred conditional plan.",
+          "The final sentence explicitly strengthens the controlled-storage case in these conditions.",
+          "This combination supports retaining it in context.",
+          "That informational objective favors continuity of connected material when feasible."
+        ]
+      },
+      {
+        "id": "rc-civic-reconstruction-6",
+        "family": "Viewpoint",
+        "chapter": "ch40",
+        "difficulty": "Advanced",
+        "stem": "Which criticism would B most likely make of A’s recommendation to document replacements?",
+        "evidence": "¶2 describes reconstruction documentation; ¶3 locates distinct evidence in spatial relations.",
+        "choices": [
+          "A reconstructed route cannot serve any social function.",
+          "Documentation would itself necessarily damage the riveted members.",
+          "A museum’s lighting would prevent visitors from seeing any marks.",
+          "A record identifying what was replaced may still fail to preserve evidence of how the original parts related to one another.",
+          "Documents should never identify reconstructed pieces."
+        ],
+        "answer": 3,
+        "explanations": [
+          "B explicitly concedes potential use value.",
+          "B does not raise this causal concern.",
+          "The first sample’s visual accessibility is not disputed.",
+          "B would distinguish labeling reconstructed pieces from conserving relational evidence.",
+          "No objection to the identification function is given."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plural-judgment",
+    "title": "Political philosophy · Why a unanimous vote can be misleading",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A neighborhood assembly unanimously recommends preserving a later evening bus. One delegate cites the need for night workers to travel home. Another says keeping the later bus will make it possible to end a more expensive shuttle program. A commentator describes the vote as proof that a single shared principle guided the decision. A political philosopher argues that the vote settles the assembly’s recommendation without measuring that sort of agreement.",
+          "The distinction matters when circumstances change. Suppose the shuttle is financed by a separate organization and cannot be ended by the assembly. The first delegate’s reason for retaining the bus remains. The second delegate would no longer have the same cost-saving argument. That does not prove the second delegate would vote to cut the bus. It shows instead that one motive cited in support of the decision depends on a fact that leaves the other motive untouched. Agreement in a vote can be broad even where the reasoning supporting it has limited portability.",
+          "Some critics infer that a body with such plural reasons cannot justify its decisions publicly. The philosopher considers this too strong. Members can state the reasons they actually advanced, identify which empirical circumstances those reasons depend on, and explain why the convergence was enough to recommend the action under the conditions then known. They need not attribute one controlling principle to every supporter. Conversely, publicly listing reasons does not show every voter endorsed each listed reason.",
+          "An accurate record therefore ought to preserve both the result and the separate grounds offered for it. Such a record would aid later decision-makers who must judge whether the same recommendation still has support once its factual setting changes. It can also reveal genuine common commitments when the individual arguments supply evidence of them."
+        ]
+      }
+    ],
+    "thesis": "A shared recommendation can rest on different reasons; recording those reasons helps a public body explain and revisit its decision.",
+    "viewpoints": "The commentator infers a common principle from unanimity. The philosopher distinguishes outcome consensus, individual grounds, and public justification.",
+    "analysis": [
+      "Introduces grounds that converge on an action without establishing agreement in principle.",
+      "Uses a changed factual circumstance to distinguish the dependencies of the two arguments.",
+      "Responds to the claim that plural reasons prevent public justification.",
+      "Explains why records should preserve both the result and the reason structure."
+    ],
+    "questions": [
+      {
+        "id": "rc-plural-judgment-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best captures the philosopher’s argument?",
+        "evidence": "¶1 separates endorsement from grounds, ¶3 explains public justification under plural reasons, and ¶4 proposes recording both.",
+        "choices": [
+          "A unanimous decision need not express a single justification, and reporting distinct grounds makes the decision easier to explain and reassess.",
+          "Decisions motivated by cost savings are inherently less defensible than decisions based on access needs.",
+          "Public bodies must choose a single principle before they can have a valid vote.",
+          "The results of unanimous votes should not be used to determine whether any action was endorsed.",
+          "The later bus could not have been preserved if the shuttle had independent funding."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The author challenges the inference to shared principle while preserving the value of giving public reasons.",
+          "The text compares dependencies, not their inherent moral worth.",
+          "The objection that plural reasons prevent justification is expressly rejected.",
+          "The author accepts the vote as evidence of the shared recommendation.",
+          "The example leaves the second delegate’s future vote open."
+        ]
+      },
+      {
+        "id": "rc-plural-judgment-2",
+        "family": "Specific detail",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "stem": "What does the hypothetical independent shuttle funding remove?",
+        "evidence": "¶2 keeps the transport-access reason in place while removing the shuttle-related cost argument.",
+        "choices": [
+          "The possibility that decisions can be justified publicly.",
+          "Any possible reason either delegate could have given for the same result.",
+          "The fact that the original vote was unanimous.",
+          "The second delegate’s stated reason for thinking that the assembly’s action would save money by ending the shuttle.",
+          "The first delegate’s concern about night workers."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The next paragraph explains how the body can give a public account of its reasons.",
+          "Only one stated dependency was removed.",
+          "A hypothetical reassessment does not undo the reported past decision.",
+          "The body cannot end the independent program under the supposition.",
+          "The bus continues to serve this function."
+        ]
+      },
+      {
+        "id": "rc-plural-judgment-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "Why does the author imagine that the shuttle can no longer be ended by the assembly?",
+        "evidence": "¶2 tests whether different reasons remain relevant under a change that affects just one of them.",
+        "choices": [
+          "To establish that the delegate who mentioned savings would necessarily reverse the vote.",
+          "To predict that employees would no longer use evening transportation.",
+          "To illustrate that the delegates’ reasons are sensitive to different changes in circumstances.",
+          "To demonstrate that every cost-based argument is unsound.",
+          "To supply factual evidence that the shuttle was privately funded during the actual vote."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The paragraph explicitly declines to predict that reversal.",
+          "Employee demand is not changed in the example.",
+          "The scenario leaves one argument intact while removing the factual basis of the other.",
+          "The conclusion concerns this particular premise under new facts.",
+          "The example is introduced by a supposition, not an observation."
+        ]
+      },
+      {
+        "id": "rc-plural-judgment-4",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "What claim can the philosopher reasonably infer from a record listing the two reasons and the unanimous outcome?",
+        "evidence": "¶3 separates reporting public reasons from attributing all reasons to each member.",
+        "choices": [
+          "A third reason could never have influenced any voter.",
+          "Both reasons were offered, but unanimity does not by itself establish each delegate’s acceptance of both.",
+          "The first delegate implicitly opposed financial savings.",
+          "Each delegate agreed that a collective vote with different grounds was illegitimate.",
+          "The second delegate rejected the needs of night workers."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Listing public grounds does not exhaust private motives or unstated considerations.",
+          "The vote and record show different things, and the author warns against distributing all reasons to every member.",
+          "No rejection of that goal is established.",
+          "No such position is attributed to either delegate.",
+          "Offering one reason does not prove rejection of another."
+        ]
+      },
+      {
+        "id": "rc-plural-judgment-5",
+        "family": "Application",
+        "chapter": "ch33",
+        "difficulty": "Advanced",
+        "stem": "Which example best illustrates the recommended approach?",
+        "evidence": "¶2–4 preserve individual rationales to assess what survives changed assumptions.",
+        "choices": [
+          "A committee combines all comments into a claim of universal agreement on one doctrine.",
+          "A court posts only a case number and result to avoid confusing observers with arguments.",
+          "An advisory board decides against recording reasons because the ballot was unanimous.",
+          "A neighborhood board treats every speculative future change as a reason to void its past decision.",
+          "A recreation board’s minutes separately record noise reduction and playground safety as reasons for gating a path, so members can revisit the decision after noise levels fall."
+        ],
+        "answer": 4,
+        "explanations": [
+          "This commits the inference the philosopher challenges.",
+          "This preserves the result while omitting the reason structure.",
+          "The author recommends recording reasons even in unanimous cases.",
+          "Revisiting reasons is not automatic invalidation.",
+          "The record preserves grounds that a changed fact could affect differently."
+        ]
+      },
+      {
+        "id": "rc-plural-judgment-6",
+        "family": "Organization",
+        "chapter": "ch34",
+        "difficulty": "Advanced",
+        "stem": "How is the passage organized?",
+        "evidence": "¶1 offers a disagreement over the meaning of a vote, ¶2 illustrates distinct grounds, ¶3 responds to an objection, and ¶4 draws an institutional implication.",
+        "choices": [
+          "It introduces a disputed inference, tests it with a changed fact, rebuts a broader objection, and recommends a way to keep records.",
+          "It reports a collapse of consensus and recommends suspending the use of unanimous votes.",
+          "It derives a schedule from first principles and then estimates its implementation cost.",
+          "It surveys several assembly rules and ranks their democratic legitimacy.",
+          "It infers one motive from a repeated action and confirms it with interviews."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The description follows the successive argumentative roles.",
+          "The vote remains evidence of shared action and no voting procedure is suspended.",
+          "The examples are evidential and conceptual, not a transportation plan.",
+          "The point is how to interpret reasons, not how to rank voting systems.",
+          "The single motive inference is challenged and no interviews are given."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coal-receipts",
+    "title": "Economic history · Receipts as evidence of trade",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A town historian found a large run of receipts recording coal purchases for small workshops. Several dozen carry amounts ending in the same two digits. The historian proposed that the matching amounts reveal a municipal price rule: the coal dealers had been required to adopt a standard price per delivery, regardless of distance.",
+          "A second researcher compared the receipts with the ledger kept by a carrier. The carrier’s ledger records dispatch dates and final amounts collected. At the height of the season, the carrier collected an initial amount from the workshop and the dealer added a distance surcharge after the route was reconciled. The receipts in the historian’s file corresponded to the initial amount, while some reconciled ledger entries recorded larger sums. On deliveries close to the depot the final amount sometimes matched the initial amount. This matches a deposit plus variable surcharge much more closely than an invariant delivery price.",
+          "The matching receipt amounts are still informative. In the absence of a posted list, a repeated initial amount helps identify a standardized deposit. Moreover, receipts whose dates and destinations match ledger entries help uncover which charges were added and when. Receipts with no matching ledger entry provide little basis for estimating the total its buyer actually paid. The second researcher recommends reporting the deposit series independently and marking estimates of final price by the kind of record that supports them.",
+          "The two researchers agree that fragments of business records can tell a great deal about systems whose complete archives are lost. They disagree about which transaction stage the fragment records. That disagreement matters whenever the surviving evidence is used to infer regulation, market structure, or what customers actually spent."
+        ]
+      }
+    ],
+    "thesis": "Records of a standardized deposit can illuminate one stage of a transaction without showing a fixed total price.",
+    "viewpoints": "The historian infers price regulation from repeated receipt amounts; the carrier records support a standardized deposit followed by a distance-dependent adjustment.",
+    "analysis": [
+      "Establishes the initial price-rule inference.",
+      "Introduces carrier evidence and the alternative transaction model.",
+      "States the continued but limited evidentiary uses of receipts.",
+      "Explains the economic significance of identifying the correct transaction stage."
+    ],
+    "questions": [
+      {
+        "id": "rc-coal-receipts-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best states the passage’s point?",
+        "evidence": "¶2 supplies a transaction-stage alternative and ¶3 explains how to preserve the receipts’ evidentiary value.",
+        "choices": [
+          "Matching receipt amounts likely identify a standardized deposit, while final prices must be reconstructed from evidence of later adjustments.",
+          "The carrier’s ledger must be discarded whenever a receipt has the same date.",
+          "Workshop owners were never asked to pay an initial amount before delivery.",
+          "All historians should abandon price estimates when even one receipt is missing.",
+          "A municipal price rule applied only to shipments beyond the depot."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The shared initial amounts and diverging reconciled amounts support the stage distinction.",
+          "The paired records are useful for interpreting adjustments.",
+          "The ledger evidence supports precisely such a payment.",
+          "The recommendation labels evidence types rather than banning estimates.",
+          "Neither researcher establishes a rule limited in that manner."
+        ]
+      },
+      {
+        "id": "rc-coal-receipts-2",
+        "family": "Specific detail",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "stem": "When was the additional charge recorded in the carrier account?",
+        "evidence": "¶2 says distance surcharges were added after the routes were reconciled.",
+        "choices": [
+          "After the carrier’s route was reconciled.",
+          "Only when workshops refused delivery.",
+          "In every case regardless of distance.",
+          "At the start of an unrelated delivery season.",
+          "Before the initial amount was collected."
+        ],
+        "answer": 0,
+        "explanations": [
+          "This is the event separating the initial from the later figure.",
+          "The factor identified is distance, not refusal.",
+          "Some nearby deliveries had a matching initial and final amount.",
+          "No such delay is described.",
+          "The surcharge follows the deposit."
+        ]
+      },
+      {
+        "id": "rc-coal-receipts-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "What does the comparison with the ledger accomplish?",
+        "evidence": "¶2 gives a mechanism allowing identical initial amounts to accompany different actual prices.",
+        "choices": [
+          "It proves that every missing receipt should be reconstructed from the median ledger figure.",
+          "It establishes a legal duty to use the same initial amount.",
+          "It supplies evidence against treating repeated receipt figures as conclusive evidence of fixed final prices.",
+          "It reveals that the town never had an organized carrier.",
+          "It supports the claim that only nearby workshops purchased coal."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Missing counterpart documents are treated cautiously.",
+          "A standardized practice need not be legally imposed.",
+          "The final amounts diverge in matched records.",
+          "The evidence comes from a carrier’s ledger.",
+          "Some records include surcharges that vary with distance."
+        ]
+      },
+      {
+        "id": "rc-coal-receipts-4",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "What can the researcher most reasonably infer about a delivery with only an initial receipt?",
+        "evidence": "¶3 distinguishes reliance on receipt-only and matched receipt-ledger records.",
+        "choices": [
+          "It necessarily cost only the amount recorded.",
+          "It can contribute to evidence about the deposit series while leaving the final amount uncertain.",
+          "It was exempt from every municipal trade rule.",
+          "It must have gone to the nearest available workshop.",
+          "It did not use the carrier whose records survive."
+        ],
+        "answer": 1,
+        "explanations": [
+          "A later adjustment remains possible.",
+          "A receipt identifies an initial figure and lacks a later corroborating source.",
+          "No regulatory status follows from the absence of additional records.",
+          "Destination distance cannot be inferred from an initial amount.",
+          "A missing match does not establish the carrier’s identity."
+        ]
+      },
+      {
+        "id": "rc-coal-receipts-5",
+        "family": "Application",
+        "chapter": "ch33",
+        "difficulty": "Advanced",
+        "stem": "Which example most closely illustrates the second researcher’s reasoning?",
+        "evidence": "¶2–4 distinguish standardized opening terms from later adjusted payments.",
+        "choices": [
+          "An insurer copies five unvarying premiums into a table without checking who paid them.",
+          "An energy company establishes that two departments report the same price using independently certified final invoices.",
+          "Identical hospital intake deposits are compared with bills that include variable charges after treatment; the deposits alone do not establish one price for all cases.",
+          "An architect compares two floor plans and concludes both buildings have four entrances.",
+          "A library uses only first editions to study how a later edition changed."
+        ],
+        "answer": 2,
+        "explanations": [
+          "This repeats values but does not uncover a later adjustment mechanism.",
+          "The comparison involves what are explicitly final figures and corroborates equality.",
+          "The opening amounts coexist with adjusted payments and must be assigned to the proper stage.",
+          "The comparison finds shared physical properties rather than two transaction stages.",
+          "This is incomplete evidence but does not centrally involve provisional and final charges."
+        ]
+      },
+      {
+        "id": "rc-coal-receipts-6",
+        "family": "Author attitude",
+        "chapter": "ch36",
+        "difficulty": "Advanced",
+        "stem": "How does the author regard the surviving receipts?",
+        "evidence": "¶3 states that initial receipts are still informative and defines their limits.",
+        "choices": [
+          "They establish dishonesty by the carrier.",
+          "They are unimportant once any ledger is found.",
+          "They should be treated as final bills except in the rarest cases.",
+          "They are valuable within a specific evidentiary range and should be used with care for broader inferences.",
+          "They are unreliable even for the amounts customers initially paid."
+        ],
+        "answer": 3,
+        "explanations": [
+          "Matching amounts and surcharges show the structure of payments, not fraud.",
+          "The recommendation includes retaining and reporting them.",
+          "That default is exactly what the carrier comparison undermines.",
+          "The receipts illuminate standard deposits and aid matching but cannot alone prove total prices.",
+          "The author uses them positively for the deposit series."
+        ]
+      },
+      {
+        "id": "rc-coal-receipts-7",
+        "family": "Organization",
+        "chapter": "ch34",
+        "difficulty": "Advanced",
+        "stem": "Which summary best describes the organization?",
+        "evidence": "¶1 presents a claim; ¶2 checks it against a different source; ¶3 retains the limited value of the original source; ¶4 frames the broader issue.",
+        "choices": [
+          "The writer first states a methodological law and then rejects it as universally inapplicable.",
+          "The passage only lists different forms of evidence without comparing their force.",
+          "The historian uses final receipts to prove that a tax caused price movement across centuries.",
+          "Two researchers agree end to end about the interpretation of the entries.",
+          "An inference from one record type is challenged by a second record type, after which the surviving uses of both are explained."
+        ],
+        "answer": 4,
+        "explanations": [
+          "No abstract law opens the argument.",
+          "The inferential force of the two records is central.",
+          "Neither the tax nor this comparison appears.",
+          "They disagree over which transaction stage the entries represent.",
+          "This states the progression from apparent standard price to a more differentiated evidentiary practice."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "draft-voice",
+    "title": "Comparative passages · How to attribute a disputed voice",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A series of unsigned editorials calls for an economic boycott and uses a turn of phrase strongly associated with a particular newspaper columnist. An attribution based on the phrase has been accepted widely. A philologist contends that this clue is helpful only if writers contemporary with the columnist rarely used the expression. The relevant comparison is among people with an opportunity to write for the paper, including editors who might have adopted a popular expression.",
+          "A comparison archive confirms that the phrase was rarer among these editors than among the columnist’s signed writings. Nevertheless three editors used it in internal notes from the same period. The expression increases the plausibility of the familiar attribution but does not establish it. A comparison over time or across unrelated publications could misrepresent how distinctive the phrase would have been at the relevant desk."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "An editor reviewing the same case points to the routing stamps on the drafts. The newspaper’s normal practice was to stamp incoming copy with the writer’s staff number before sending it to a copy desk. The disputed set carries one number. The correspondent bearing that number was not the columnist, but a different member of staff whose published writing often expressed contrary views.",
+          "A routing number is not necessarily an author’s signature. Assignments were sometimes entered under staff members who merely forwarded materials, and copy editors could alter wording after stamping. The editor therefore treats the number as evidence that should re-open inquiry, especially into how these items reached the desk. The author’s belief about boycott policy is a separate question from responsibility for the final published words."
+        ]
+      }
+    ],
+    "thesis": "One author evaluates stylistic usage against a relevant candidate pool; the other uses document routing evidence while distinguishing transmission, authorship and endorsement.",
+    "viewpoints": "A thinks the phrase modestly favors the familiar attribution; B finds the routing evidence warrants inquiry into a competing production path.",
+    "analysis": [
+      "Contextualizes a distinctive expression by candidate opportunity.",
+      "Finds the phrase probative but shared and cautions against the wrong comparison class.",
+      "Presents contrary workflow evidence on the draft’s route.",
+      "Identifies limits to interpreting routing and separates expression from belief."
+    ],
+    "questions": [
+      {
+        "id": "rc-draft-voice-1",
+        "family": "Relationship",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which description best captures the relationship?",
+        "evidence": "¶1–2 evaluate a stylistic clue; ¶3–4 evaluate a workflow clue and its limits.",
+        "choices": [
+          "B accepts A’s attribution and explains how the columnist chose a more persuasive style.",
+          "A claims that routing stamps always identify authors, and B refutes that theory.",
+          "B argues that all stylistic evidence is irrelevant to historical authorship.",
+          "They assess different types of evidence bearing on attribution and explain why neither type alone decides the case.",
+          "A and B disagree about whether the writings were actually unsigned."
+        ],
+        "answer": 3,
+        "explanations": [
+          "B raises alternate paths without establishing attribution or stylistic intent.",
+          "A deals with phrase distribution, not the definition of stamps.",
+          "B discusses routing and workflow without dismissing all style evidence.",
+          "Both see value in the clue they examine and identify conditions that limit its force.",
+          "The status of the documents is not disputed."
+        ]
+      },
+      {
+        "id": "rc-draft-voice-2",
+        "family": "Agreement",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which proposition would both authors most likely accept?",
+        "evidence": "¶2 allows rival writers’ use of the phrase; ¶4 allows a routing number to identify a forwarder.",
+        "choices": [
+          "The three editors who used the phrase necessarily wrote the disputed series jointly.",
+          "Evidence that links a document to one person can remain compatible with another person’s authorship.",
+          "The routing stamp’s number is no evidence at all about how the drafts reached the copy desk.",
+          "The columnist should be deemed the writer only if the newspaper’s filing rules were illegal.",
+          "Anyone using the phrase had to favor a boycott."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Common usage provides no joint authorship inference.",
+          "A cites shared stylistic usage and B identifies forwarding as an alternative.",
+          "B treats it as evidence warranting further inquiry.",
+          "Neither mentions legality as an evidentiary criterion.",
+          "The two kinds of attribution discussed do not support this universal."
+        ]
+      },
+      {
+        "id": "rc-draft-voice-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "Why does A emphasize opportunity to write for the paper?",
+        "evidence": "¶1 confines the relevant comparison to contemporaries with access to writing for the newspaper.",
+        "choices": [
+          "It helps determine which alternative authors belong in the comparison group for distinctiveness.",
+          "It shows that each editor actually submitted a boycott editorial.",
+          "It demonstrates that the phrase entered the language long after the editorials.",
+          "It substitutes for locating any documentation of phrase use.",
+          "It rules out the columnist as a possible author."
+        ],
+        "answer": 0,
+        "explanations": [
+          "Frequency among plausible contemporary authors is the appropriate background measure.",
+          "Opportunity does not establish actual submission.",
+          "Chronological impossibility is not argued.",
+          "The next paragraph examines documentation from the selected group.",
+          "The columnist remains a plausible member of the comparison pool."
+        ]
+      },
+      {
+        "id": "rc-draft-voice-4",
+        "family": "Inference",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which discovery best illustrates B’s caution?",
+        "evidence": "¶4 distinguishes the person identified by paperwork from the author and from the holder of the view.",
+        "choices": [
+          "The newspaper closed decades after the boycott.",
+          "A reader saved a clipping because she opposed boycotts.",
+          "A draft with the same stamp was forwarded by the numbered correspondent but had been marked “written by a visiting contributor.”",
+          "The signed columnist’s stationery bore the newspaper’s emblem.",
+          "The stamp’s number corresponded to the only person ever able to work at that desk."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Its history after the matter does not clarify the clue.",
+          "A reader’s attitude does not bear on the process B discusses.",
+          "The discovery distinguishes who routed a draft from who composed it.",
+          "Shared branding does not reveal routing or authorship.",
+          "This would narrow the candidates rather than exemplify ordinary forwarding."
+        ]
+      },
+      {
+        "id": "rc-draft-voice-5",
+        "family": "Specific detail",
+        "chapter": "ch34",
+        "difficulty": "Advanced",
+        "stem": "What does Passage A report about the expression?",
+        "evidence": "¶2 gives the comparison archive result and notes three editors who used the expression.",
+        "choices": [
+          "The expression was never found in the columnist’s signed work.",
+          "All plausible authors used the expression equally often.",
+          "The expression was invented years after the newspaper folded.",
+          "The stylistic clue points conclusively to one of the editors.",
+          "The expression was relatively rare among the comparison editors but was present in notes by three of them."
+        ],
+        "answer": 4,
+        "explanations": [
+          "It is associated with the columnist and occurs in those writings.",
+          "The comparison shows a difference in rate.",
+          "Contemporary usage is part of the evidence.",
+          "A says it favors the columnist without establishing the matter.",
+          "This is the reported frequency contrast and exception."
+        ]
+      },
+      {
+        "id": "rc-draft-voice-6",
+        "family": "Application",
+        "chapter": "ch40",
+        "difficulty": "Advanced",
+        "stem": "Which pair of discoveries would most directly strengthen both lines of inquiry?",
+        "evidence": "¶2 shows that A needs a better contemporary comparison; ¶4 says B needs process evidence about who forwarded the draft and when text changed.",
+        "choices": [
+          "A later article celebrating the newspaper’s anniversary and a modern typesetter’s pricing sheet.",
+          "A design specification for the stamps and a list of political boycotts in other cities.",
+          "A dated sample of writings from people eligible to submit columns, and a surviving intake log distinguishing writers from staff who forwarded copy.",
+          "A dictionary entry listing possible definitions and a staff payroll lacking assignment records.",
+          "An additional unattributed clipping using the phrase and a receipt for replacing desk furniture."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Neither addresses contemporary usage or the old routing rules.",
+          "These would not reveal how the number was applied or how the phrase was distributed among candidates.",
+          "The first refines the stylistic comparison and the second discriminates between routing roles.",
+          "Definitions and mere employment details do not establish usage among candidates or document roles.",
+          "Neither directly identifies an author or interprets the stamp."
+        ]
+      },
+      {
+        "id": "rc-draft-voice-7",
+        "family": "Viewpoint",
+        "chapter": "ch40",
+        "difficulty": "Advanced",
+        "stem": "Which claim would B most likely make about the numbered staff member’s contrary views?",
+        "evidence": "¶3 cites contradictory published views and ¶4 separates belief from responsibility for published wording.",
+        "choices": [
+          "They are relevant background but are compatible with the person having forwarded, drafted, or otherwise handled the disputed material.",
+          "They prove the person authored the editorials insincerely.",
+          "They make later editorial modification impossible.",
+          "They invalidate the possibility of a boycott taking place.",
+          "They prove the staff member could not have had any involvement with the drafts."
+        ],
+        "answer": 0,
+        "explanations": [
+          "Belief and production roles are separate, so contrary views do not settle the route or authorship.",
+          "The staff number and stated views do not establish authorship or sincerity.",
+          "Copy editors’ treatment is an independent part of the workflow.",
+          "Authorship and belief are distinct from whether the proposed action occurred.",
+          "B explicitly allows staff to forward copy they did not write or endorse."
+        ]
+      }
+    ]
   }
 ]

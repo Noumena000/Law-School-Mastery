@@ -611,5 +611,1623 @@
     "answer": 0,
     "hint": "Ask what findings could distinguish the two deposition mechanisms.",
     "trap": "Treating confirmation of the coating as confirmation of how it formed."
+  },
+  {
+    "id": "lr-022",
+    "family": "Main conclusion",
+    "chapter": "ch21",
+    "difficulty": "Intermediate",
+    "skills": [
+      "concession",
+      "recommendation"
+    ],
+    "stimulus": "The aquarium can display more species if it converts its quarantine tanks into exhibits. However, a failure to separate newly arrived animals could force the closure of entire exhibits. A temporary increase in the number of species on display would not justify that risk. The aquarium should therefore retain its separate quarantine tanks.",
+    "stem": "Which choice states the main conclusion?",
+    "choices": [
+      "A failure to separate new arrivals could close exhibits.",
+      "A temporary increase in species does not justify the risk.",
+      "Conversion would increase the number of species on display.",
+      "The aquarium should retain separate quarantine tanks.",
+      "The aquarium should reduce the total number of exhibits."
+    ],
+    "answer": 3,
+    "explanations": [
+      "This is a premise describing the risk.",
+      "This value judgment supports the final recommendation.",
+      "This is a concession in favor of the rejected alternative.",
+      "This recommendation is what the risk and comparative judgment support.",
+      "Retaining quarantine does not require reducing current exhibits."
+    ]
+  },
+  {
+    "id": "lr-023",
+    "family": "Argument role",
+    "chapter": "ch1",
+    "difficulty": "Intermediate",
+    "skills": [
+      "intermediate conclusion",
+      "observation"
+    ],
+    "stimulus": "The sound on each interview recording cuts out precisely when the battery indicator dims. The cuts are thus probably power interruptions. Since power interruptions can usually be addressed with a separate power supply, a technician should try a separate supply before replacing the recording software.",
+    "stem": "The claim that the cuts are probably power interruptions plays which role?",
+    "choices": [
+      "It is the recommendation the final sentence seeks to establish.",
+      "It states a general principle about how technicians should prioritize repairs.",
+      "It is an alternative explanation that the author dismisses.",
+      "It is supported by an observation and in turn supports a proposed diagnostic step.",
+      "It is a prediction used to refute the observation."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Trying a separate supply is the recommendation.",
+      "It concerns this particular set of recordings.",
+      "The author relies on it.",
+      "The recording pattern supports the diagnosis, which with the general premise supports the recommended step.",
+      "It explains the observed timing rather than challenging it."
+    ]
+  },
+  {
+    "id": "lr-024",
+    "family": "Method of reasoning",
+    "chapter": "ch20",
+    "difficulty": "Intermediate",
+    "skills": [
+      "rival explanations",
+      "discriminating evidence"
+    ],
+    "stimulus": "A rival attributes the unusual warmth of a hillside to underground steam. But the sensors on opposite sides of an impermeable wall began reporting higher temperatures on the same afternoon, precisely when direct sunlight first struck their housings. Exposure to sun can affect both sensors on this schedule. The timing gives a better reason to suspect the housings than to infer a new source of steam.",
+    "stem": "Which description best captures the argument's method?",
+    "choices": [
+      "It deduces a cause from a complete list of possible causes.",
+      "It establishes that the same observer gave contradictory reports.",
+      "It argues that an unusual effect must always have an ordinary cause.",
+      "It replaces a rival's measurement with a direct measurement of the proposed cause.",
+      "It compares the ability of two proposed explanations to account for the timing and distribution of observations."
+    ],
+    "answer": 4,
+    "explanations": [
+      "No exhaustive list or deduction appears.",
+      "The two reports agree in timing.",
+      "The preference depends on facts about this case.",
+      "The evidence concerns the sensors and their exposure.",
+      "The simultaneity and solar exposure are offered as reasons to prefer one explanation."
+    ]
+  },
+  {
+    "id": "lr-025",
+    "family": "Necessary assumption",
+    "chapter": "ch22",
+    "difficulty": "Advanced",
+    "skills": [
+      "causal coverage",
+      "negation"
+    ],
+    "stimulus": "Manager: Installing motion-activated switches in the corridor will lower the building's annual electricity use. The existing lamps draw substantial power when nobody is there, and the installation will leave all electricity use outside the corridor unchanged.",
+    "stem": "Which assumption is required by the prediction?",
+    "choices": [
+      "The switches and the corridor lamps together will use less annual electricity than the corridor lamps use now.",
+      "The cost of the switches will be less than the dollar value of the first year's savings.",
+      "The same switches would save electricity in every other corridor.",
+      "The switches will use no electricity while the corridor is empty.",
+      "The corridor is empty for most of the year."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Since the rest of the building is stipulated to remain unchanged, the prediction fails if total corridor use does not fall.",
+      "The prediction concerns consumption, not financial payback.",
+      "The prediction is about the particular installation.",
+      "They can draw some electricity while producing a net reduction.",
+      "A reduction can occur even if it is empty for a minority of hours."
+    ]
+  },
+  {
+    "id": "lr-026",
+    "family": "Sufficient assumption",
+    "chapter": "ch23",
+    "difficulty": "Intermediate",
+    "skills": [
+      "conditional bridge",
+      "constrained conclusion"
+    ],
+    "stimulus": "All donated photographs from the expedition were scanned. The cataloger found a donated photograph from the expedition that lacks a description. She concludes that at least one scanned photograph will be held from public release.",
+    "stem": "Which assumption allows the conclusion to follow?",
+    "choices": [
+      "Every photograph not donated was held from release.",
+      "Every photograph held from release lacks a description.",
+      "Some expedition photographs lack descriptions because their donors were anonymous.",
+      "Some scanned photographs will receive descriptions later.",
+      "Every scanned photograph lacking a description will be held from public release."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The given witness was donated.",
+      "This makes missing description necessary, not sufficient, for a hold.",
+      "That provides a possible cause of missing descriptions, not a reason for holds.",
+      "Nothing about that later step entails a hold.",
+      "The described witness is scanned and lacks a description."
+    ]
+  },
+  {
+    "id": "lr-027",
+    "family": "Strengthen",
+    "chapter": "ch24",
+    "difficulty": "Intermediate",
+    "skills": [
+      "differences in trends",
+      "causal controls"
+    ],
+    "stimulus": "An office introduced plain-language instructions on one batch of application forms. Errors per completed application fell compared with the preceding month. A manager concludes that the new wording reduced errors.",
+    "stem": "Which finding most strengthens that conclusion?",
+    "choices": [
+      "Staff liked the tone of the old instructions.",
+      "Some errors still occurred after the revision.",
+      "The new instructions use a larger typeface on a decorative cover sheet.",
+      "The number of forms received increased after the revision.",
+      "During the same period, otherwise comparable applicants randomly sent the old wording made more errors than those sent the new wording."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Staff preference is different from applicant performance.",
+      "A continuing error rate is compatible with a benefit or no benefit.",
+      "The cover detail supplies no evidence that wording changed errors.",
+      "Volume alone does not establish why error rates fell.",
+      "A concurrent randomized comparison controls for month-to-month changes and selection."
+    ]
+  },
+  {
+    "id": "lr-028",
+    "family": "Weaken",
+    "chapter": "ch16",
+    "difficulty": "Intermediate",
+    "skills": [
+      "composition change",
+      "labor measures"
+    ],
+    "stimulus": "A plant introduced a new maintenance checklist in April. The number of defects per unit fell afterward. The plant manager claims the checklist accounts for most of the decline.",
+    "stem": "Which information most weakens the claim?",
+    "choices": [
+      "Defects still occurred on both models after April.",
+      "An employee proposed the checklist before April.",
+      "Maintenance employees took several days to learn the new checklist.",
+      "The new checklist uses the same headings as the earlier version.",
+      "In April the plant shifted most production to a simpler model that had a very low defect rate under the old checklist."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The conclusion concerns the amount of decline, not elimination.",
+      "The proposal date does not supply an alternative cause.",
+      "A short learning period is compatible with a later benefit.",
+      "Similar headings can coexist with meaningful procedural changes.",
+      "Product mix can explain the aggregate decline independently of checklist effectiveness."
+    ]
+  },
+  {
+    "id": "lr-029",
+    "family": "Must be true",
+    "chapter": "ch21",
+    "difficulty": "Intermediate",
+    "skills": [
+      "quantifier witness",
+      "negation"
+    ],
+    "stimulus": "Every item sealed by the chief technician was entered in the blue register. None of the items entered in that register were put on sale. At least one sealed item was put on sale.",
+    "stem": "Which statement must be true?",
+    "choices": [
+      "At least one item in the blue register was sealed by the chief technician.",
+      "At least one item was sealed by someone other than the chief technician.",
+      "Only items entered in the register escaped sale.",
+      "At least one unsealed item was put on sale.",
+      "Every item sold was sealed."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The universal relation does not imply existence.",
+      "The sold sealed item cannot have been sealed by the chief because that would imply entry and hence no sale.",
+      "The rules do not exclude unsold items outside the register.",
+      "Only a sealed sold item is assured.",
+      "One witness does not justify a universal statement."
+    ]
+  },
+  {
+    "id": "lr-030",
+    "family": "Most strongly supported",
+    "chapter": "ch21",
+    "difficulty": "Intermediate",
+    "skills": [
+      "bounded evidence",
+      "observation versus cause"
+    ],
+    "stimulus": "In a weeklong equipment trial, all errors recorded on humid days occurred during overnight shifts. On dry days the equipment ran overnight without recorded errors. The equipment also ran during the day on humid days.",
+    "stem": "Which statement is most strongly supported?",
+    "choices": [
+      "The trial established that working overnight causes errors.",
+      "No daytime errors occurred at any point in the trial.",
+      "In the observed week, an overnight shift alone did not guarantee an error.",
+      "Humidity alone guaranteed an error whenever the equipment ran.",
+      "Every shift in the trial was humid."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The reports show patterns, not causal identification.",
+      "The first statement rules out daytime errors on humid days, not on dry days.",
+      "The equipment ran overnight on dry days without recorded errors, providing a counterexample to the guarantee. ",
+      "The daytime operation on humid days had no recorded errors.",
+      "Dry days are part of the reported comparison."
+    ]
+  },
+  {
+    "id": "lr-031",
+    "family": "Flaw",
+    "chapter": "ch25",
+    "difficulty": "Intermediate",
+    "skills": [
+      "necessary and sufficient conditions"
+    ],
+    "stimulus": "A restoration log states that only signed requests can qualify for priority review. Rowan submitted a signed request. Therefore Rowan's request qualifies for priority review.",
+    "stem": "The reasoning is vulnerable because it does which thing?",
+    "choices": [
+      "It presumes that an unsigned request was reviewed on time.",
+      "It assumes the log is unreliable merely because Rowan signed.",
+      "It treats a prediction as an established historical event.",
+      "It applies an average outcome to a single case.",
+      "It treats signing as enough to qualify although the log makes it a requirement for qualifying."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The argument concerns a signed request.",
+      "The author relies on the log.",
+      "The defect is the direction of implication.",
+      "No average is cited.",
+      "Qualifying implies signing; signing could occur without satisfying other rules."
+    ]
+  },
+  {
+    "id": "lr-032",
+    "family": "Parallel reasoning",
+    "chapter": "ch20",
+    "difficulty": "Advanced",
+    "skills": [
+      "disjunctive elimination",
+      "cases"
+    ],
+    "stimulus": "Either the signal was relayed by the hill station or the river station. The hill station was offline and could not have relayed it. Therefore the river station relayed it.",
+    "stem": "Which option uses the most similar reasoning?",
+    "choices": [
+      "The invoice was issued by North Office or South Office. North Office issued no invoices that day, when this invoice was issued. Therefore South Office issued it.",
+      "The lock opens with a code or a key. It opened, so somebody used a key.",
+      "A letter goes out only if signed. This letter was unsigned, so it stayed in.",
+      "The stamp came from East or West. East and West operated simultaneously, so it might have come from either.",
+      "If the signal passes the bridge, the monitor flashes. The monitor flashed, so the signal passed the bridge."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Each argument eliminates one of two stated possibilities and infers the other.",
+      "No evidence eliminates the code.",
+      "This is modus tollens without expressly exhaustive alternatives.",
+      "Neither branch is eliminated.",
+      "This affirms the consequent of a conditional."
+    ]
+  },
+  {
+    "id": "lr-033",
+    "family": "Parallel flaw",
+    "chapter": "ch25",
+    "difficulty": "Advanced",
+    "skills": [
+      "existential witnesses",
+      "invalid overlap"
+    ],
+    "stimulus": "Some steel tools in the cabinet are defective. Some defective tools are borrowed. It follows that some steel tools in the cabinet are borrowed.",
+    "stem": "Which argument has the same flaw?",
+    "choices": [
+      "No gravel roads are closed, and this road is closed. Therefore it is not gravel.",
+      "All island roads are gravel and some island roads require permits. Therefore some gravel roads require permits.",
+      "Some island roads are gravel and some paved roads require permits. Therefore no island roads require permits.",
+      "Some island roads are gravel and some gravel roads require permits. Therefore some island roads require permits.",
+      "Every gravel road requires a permit and this road is gravel. Therefore it requires a permit."
+    ],
+    "answer": 3,
+    "explanations": [
+      "This is valid exclusion.",
+      "A single witness for the second premise also satisfies the first.",
+      "This infers a negative conclusion from two unrelated existential claims.",
+      "The two existential claims can have different witnesses within the shared middle class.",
+      "This is valid conditional application."
+    ]
+  },
+  {
+    "id": "lr-034",
+    "family": "Principle application",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "skills": [
+      "exception",
+      "rule application"
+    ],
+    "stimulus": "A library will lend a reference volume for off-site use if and only if the requester presents a valid institutional card and either the volume has a digital duplicate or an authorized curator approves the loan.",
+    "stem": "Which request must the library grant under this policy?",
+    "choices": [
+      "A requester with a valid card seeks a volume with no digital duplicate, and no curator was asked.",
+      "A requester without a card seeks a volume with a digital duplicate and receives curator approval.",
+      "A requester with a valid card knows that a second print copy exists, and curator approval is pending.",
+      "A requester with a valid card seeks a volume with no digital duplicate, and an authorized curator approves the loan.",
+      "A requester with an expired card seeks a volume with a digital duplicate and an administrator has reserved it."
+    ],
+    "answer": 3,
+    "explanations": [
+      "No alternative route is established.",
+      "Both routes still require the card.",
+      "Neither a digital duplicate nor current approval is established.",
+      "The valid card satisfies the mandatory condition; approval satisfies one permitted route.",
+      "An expired card does not satisfy the valid-card condition."
+    ]
+  },
+  {
+    "id": "lr-035",
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "skills": [
+      "normative bridge",
+      "comparable alternatives"
+    ],
+    "stimulus": "A hall can charge a deposit or require a free identity check when lending room keys. A pilot found both approaches deterred key loss equally well. Only the deposit prevented some legitimate users from borrowing keys. The hall should require the identity check.",
+    "stem": "Which principle most helps justify the recommendation?",
+    "choices": [
+      "No public hall should verify any borrower's identity.",
+      "Whenever keys are lost, users should pay the full cost.",
+      "Among available policies that meet the same legitimate objective equally well, prefer one that excludes fewer legitimate users when no other relevant difference is given.",
+      "People who can afford a deposit are more likely to return keys.",
+      "An institution should always adopt the policy that raises the most money."
+    ],
+    "answer": 2,
+    "explanations": [
+      "This conflicts with the recommendation.",
+      "No comparison of the two prevention policies follows.",
+      "This supplies the comparative normative bridge invoked by the two findings.",
+      "This empirical generalization would not justify choosing the identity check over an equally effective policy.",
+      "No equal-success access reasoning follows, and the policies' revenue is unstated."
+    ]
+  },
+  {
+    "id": "lr-036",
+    "family": "Resolve or explain",
+    "chapter": "ch28",
+    "difficulty": "Intermediate",
+    "skills": [
+      "denominator",
+      "level versus rate"
+    ],
+    "stimulus": "A station reports that the number of late departures rose this year even though the percentage of all departures that were late fell.",
+    "stem": "Which fact most helps reconcile the reported changes?",
+    "choices": [
+      "The station operated substantially more departures this year.",
+      "Most punctual departures took place in the morning.",
+      "The station checked its records twice before reporting.",
+      "The total number of departures remained unchanged.",
+      "The scheduler used exactly the same definition of late in both years."
+    ],
+    "answer": 0,
+    "explanations": [
+      "More departures can yield a larger number of late events at a lower rate, for example 11 of 200 instead of 10 of 100.",
+      "Timing within one category does not explain opposite changes.",
+      "Checking does not supply the missing circumstance.",
+      "At a fixed denominator a higher count would imply a higher rate.",
+      "Consistent measurement does not show how count and rate diverged."
+    ]
+  },
+  {
+    "id": "lr-037",
+    "family": "Evaluate the argument",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "skills": [
+      "intervention",
+      "substitution"
+    ],
+    "stimulus": "A district argues that providing free bicycles near train stations will reduce car journeys to those stations. It points to an intercept survey in which many train riders said they would use free bicycles.",
+    "stem": "Which question would be most useful in evaluating the inference?",
+    "choices": [
+      "Did respondents prefer the morning or evening train in general?",
+      "Can the bicycles be painted to match the trains?",
+      "How many residents own helmets in other districts?",
+      "How many station platforms are uncovered?",
+      "How do the respondents who say they would use the bicycles currently travel to the stations?"
+    ],
+    "answer": 4,
+    "explanations": [
+      "The preference alone does not identify displaced car journeys.",
+      "Appearance does not reveal which trips are displaced.",
+      "Ownership elsewhere is remote from the survey and the prediction.",
+      "Platform cover is unrelated to the stated substitution inference.",
+      "Switching from driving would support the claim, whereas switching entirely from walking or buses would not."
+    ]
+  },
+  {
+    "id": "lr-038",
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "difficulty": "Intermediate",
+    "skills": [
+      "commitment comparison"
+    ],
+    "stimulus": "Ari: The city should make every draft spending schedule public when it circulates it to committee members, because early comment can influence the final schedule. Bea: Early comment is valuable, but the city should keep circulation drafts private and solicit comment on a separate summary until figures are checked.",
+    "stem": "On which issue do Ari and Bea disagree?",
+    "choices": [
+      "Whether a committee exists to handle schedules.",
+      "Whether the city should publish the circulation drafts when it sends them to committee members.",
+      "Whether checked figures should ever be disclosed.",
+      "Whether public comment can be valuable.",
+      "Whether municipal budgets should always decline."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Neither disputes that institutional fact.",
+      "Ari endorses that release timing; Bea specifically rejects it.",
+      "Bea addresses withholding drafts and Ari does not oppose eventual disclosure.",
+      "Both acknowledge its value.",
+      "Neither addresses spending levels as such."
+    ]
+  },
+  {
+    "id": "lr-039",
+    "family": "Main conclusion",
+    "chapter": "ch21",
+    "difficulty": "Advanced",
+    "skills": [
+      "intermediate judgment",
+      "recommendation"
+    ],
+    "stimulus": "Adding a fourth queue would shorten the wait for tickets. But the biggest source of complaints is uncertainty about whether reserved seats will still be available by the time people reach the counter. A display of remaining seats is more directly responsive to that uncertainty than an extra queue. The theater should install such a display before paying for another queue.",
+    "stem": "Which assertion is the argument's main conclusion?",
+    "choices": [
+      "A new queue should never be considered.",
+      "The theater should install a remaining-seats display before paying for an additional queue.",
+      "The display responds more directly to uncertainty.",
+      "Uncertainty is the greatest source of complaints.",
+      "A fourth queue would shorten the wait."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The ordering recommendation leaves later adoption open.",
+      "This priority recommendation is supported by the cause of complaints and the comparative responsiveness.",
+      "This intermediate comparison supplies a reason for prioritizing it.",
+      "This diagnostic claim supports the recommendation.",
+      "This grants a benefit of the lower-priority option."
+    ]
+  },
+  {
+    "id": "lr-040",
+    "family": "Argument role",
+    "chapter": "ch1",
+    "difficulty": "Intermediate",
+    "skills": [
+      "concession",
+      "counterconsideration"
+    ],
+    "stimulus": "An arboretum can save money by closing its nursery and purchasing trees externally. But its nursery is the only local site able to propagate several trees the institution has promised to conserve. It should keep the nursery open at least until a dependable second site exists.",
+    "stem": "Why does the author mention the possible savings?",
+    "choices": [
+      "To show that a second site already exists.",
+      "To acknowledge a consideration favoring closure before giving a reason to postpone it.",
+      "To establish that purchase is impossible under all conditions.",
+      "To identify the arboretum's conservation commitment.",
+      "To conclude that the nursery is financially self-sustaining."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The argument indicates that the nursery is currently unique locally.",
+      "Savings support closure, while conservation supplies the overriding reason for now.",
+      "The first sentence assumes purchase is feasible.",
+      "The obligation is introduced separately.",
+      "The savings are available if it closes."
+    ]
+  },
+  {
+    "id": "lr-041",
+    "family": "Method of reasoning",
+    "chapter": "ch20",
+    "difficulty": "Advanced",
+    "skills": [
+      "counterexample to universal",
+      "practice"
+    ],
+    "stimulus": "A consultant says no team can learn which submissions need revision if reviewers work anonymously. Yet in a trial, anonymous reviewers gave every submission a review number, and the team matched revision requests to submissions using those numbers. In that trial, the identities of reviewers were unknown and the team still identified the submissions needing revision.",
+    "stem": "How does the passage respond to the consultant?",
+    "choices": [
+      "It defines anonymity to include identifying information about reviewers.",
+      "It attacks the consultant's expertise.",
+      "It offers a statistical estimate of the frequency of successful reviews.",
+      "It claims anonymity is required for revision and shows that the consultant lacked it.",
+      "It gives a case that satisfies the alleged obstacle while achieving the supposedly impossible result."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The numbers identify submissions, not reviewers.",
+      "It addresses the generalization with evidence.",
+      "The passage presents a particular trial.",
+      "Nothing says anonymity is necessary or concerns the consultant's own practice.",
+      "The anonymous trial achieved what the consultant said anonymity prevents."
+    ]
+  },
+  {
+    "id": "lr-042",
+    "family": "Necessary assumption",
+    "chapter": "ch22",
+    "difficulty": "Advanced",
+    "skills": [
+      "set overlap",
+      "indirect evidence"
+    ],
+    "stimulus": "All finalists for the design prize include a working prototype in their entry. Jules's prototype was displayed under a finalist's name. The coordinator concludes that Jules submitted a prototype as part of a finalist entry.",
+    "stem": "Which claim must be assumed for the displayed name to support that conclusion?",
+    "choices": [
+      "Jules was the sole finalist whose prototype was displayed.",
+      "Every finalist attended the display in person.",
+      "The display credits correspond to entries that used the displayed prototypes.",
+      "Every displayed prototype was made entirely by a single designer.",
+      "Finalists win more often when their prototypes are displayed."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Other displays do not matter.",
+      "Attendance is irrelevant to what was included.",
+      "If names credit something other than the associated entry, this display could fail to connect the prototype to a finalist entry.",
+      "Coauthorship would not rule out the conclusion.",
+      "The argument concerns entry contents rather than winning."
+    ]
+  },
+  {
+    "id": "lr-043",
+    "family": "Sufficient assumption",
+    "chapter": "ch23",
+    "difficulty": "Advanced",
+    "skills": [
+      "intersection",
+      "existence"
+    ],
+    "stimulus": "At least one member of the harbor committee has a survey license. Every member of the harbor committee completed the training. The chair concludes that at least one trained person is entitled to certify the new map.",
+    "stem": "Which assumption is sufficient?",
+    "choices": [
+      "Some licensed surveyors did not complete the training.",
+      "At least one licensed person outside the committee may certify a different map.",
+      "Anyone who is entitled to certify the map completed the training.",
+      "Anyone with a survey license who completed the training is entitled to certify the new map.",
+      "Only harbor committee members are entitled to certify the map."
+    ],
+    "answer": 3,
+    "explanations": [
+      "These surveyors need not be the harbor member and confer no entitlement.",
+      "The conclusion concerns this map and training.",
+      "This runs from entitlement to training, leaving all trained people unentitled possible.",
+      "The licensed member completed training, so that person meets both sufficient conditions.",
+      "Membership is necessary under this assumption, not sufficient."
+    ]
+  },
+  {
+    "id": "lr-044",
+    "family": "Strengthen",
+    "chapter": "ch24",
+    "difficulty": "Advanced",
+    "skills": [
+      "natural experiment",
+      "confounding"
+    ],
+    "stimulus": "A solar observatory's control-room staff began taking short breaks on a fixed schedule. Their data-entry correction rate declined. A supervisor attributes the decline to the breaks rather than to a new input form introduced the same week.",
+    "stem": "Which result most strengthens the supervisor's account?",
+    "choices": [
+      "The staff reported finding the new form pleasant to read.",
+      "Both interventions were announced at the same meeting.",
+      "The observatory collects several kinds of measurements.",
+      "Teams that started scheduled breaks before getting the new form saw a decline, while teams that got the new form before starting breaks did not see a decline until breaks began.",
+      "Some staff reported being more tired on weekends."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Pleasantness neither isolates the breaks nor measures errors.",
+      "The joint announcement leaves the effects confounded.",
+      "Variety alone does not separate interventions.",
+      "The staggered changes distinguish break effects from form effects.",
+      "A weekend report does not compare the two interventions."
+    ]
+  },
+  {
+    "id": "lr-045",
+    "family": "Weaken",
+    "chapter": "ch16",
+    "difficulty": "Advanced",
+    "skills": [
+      "reverse causation",
+      "temporal order"
+    ],
+    "stimulus": "A survey found that professionals who held regular critique meetings were more likely to submit award-winning work. The authors conclude that such meetings are an important cause of their award wins.",
+    "stem": "Which finding most weakens the conclusion?",
+    "choices": [
+      "Some recipients pursued two types of award.",
+      "Several unsuccessful participants also held meetings.",
+      "The critiques sometimes focused on projects from prior years.",
+      "Many award recipients first adopted regular critique meetings after winning, as a way to induct newer colleagues into their practice.",
+      "The award judges did not know which applicants held meetings."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Award variety does not establish the timing or effect of meetings.",
+      "A contributing cause need not guarantee success.",
+      "Prior projects can still teach lessons relevant to future work.",
+      "This establishes reverse timing for many cases and offers a source of the correlation.",
+      "The meetings could still affect quality rather than judges' preferences."
+    ]
+  },
+  {
+    "id": "lr-046",
+    "family": "Must be true",
+    "chapter": "ch21",
+    "difficulty": "Advanced",
+    "skills": [
+      "intersection",
+      "complements"
+    ],
+    "stimulus": "Every shortlisted plan uses modular framing or recycled insulation. No plan using recycled insulation stays under the initial budget. Some shortlisted plans stay under the initial budget.",
+    "stem": "Which statement must be true?",
+    "choices": [
+      "Some plans that use modular framing stay under the initial budget.",
+      "Every plan with modular framing was shortlisted.",
+      "All budget-compliant plans were shortlisted.",
+      "Some plans using recycled insulation stay under the initial budget.",
+      "All shortlisted plans use recycled insulation."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A budget-compliant shortlisted plan cannot use recycled insulation, so it must meet the framing alternative.",
+      "The first premise does not establish the converse.",
+      "The witness does not support a universal or exclude other plans.",
+      "This contradicts the second premise.",
+      "This would rule out the stated budget-compliant plans."
+    ]
+  },
+  {
+    "id": "lr-047",
+    "family": "Most strongly supported",
+    "chapter": "ch21",
+    "difficulty": "Intermediate",
+    "skills": [
+      "measured outcome",
+      "boundary"
+    ],
+    "stimulus": "A field station had the same number of scheduled radio checks in two months. It completed more checks in the second month. The reports do not give the length or quality of the completed transmissions.",
+    "stem": "Which claim is best supported?",
+    "choices": [
+      "The station exchanged a greater total amount of information.",
+      "Average transmission quality improved in the second month.",
+      "The completion rate for scheduled checks rose in the second month.",
+      "Fewer radio checks were scheduled in the second month.",
+      "The station's equipment improved between months."
+    ],
+    "answer": 2,
+    "explanations": [
+      "More transmissions could each carry much less information.",
+      "The quality data are absent.",
+      "The number completed rose with the same denominator.",
+      "The reports stipulate equal scheduling.",
+      "No cause is identified."
+    ]
+  },
+  {
+    "id": "lr-048",
+    "family": "Flaw",
+    "chapter": "ch25",
+    "difficulty": "Advanced",
+    "skills": [
+      "representativeness",
+      "sampling frame"
+    ],
+    "stimulus": "Seventy percent of visitors who left a comment in the sculpture gallery asked for longer opening hours. Therefore most of the museum's annual visitors would choose longer opening hours if polled.",
+    "stem": "Which criticism is most relevant?",
+    "choices": [
+      "It concludes that long hours always increase attendance.",
+      "It needs to show that seventy percent is smaller than a majority.",
+      "It assumes that every gallery visitor left a comment.",
+      "Visitors who went to the sculpture gallery and chose to leave a comment may differ systematically from the museum's annual visitors as a whole.",
+      "It draws its conclusion from a sample containing more than one person."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The conclusion concerns preferences, not attendance.",
+      "Seventy percent is a majority of the sampled comments, not necessarily of the target population.",
+      "The argument need not claim universal participation; it extrapolates from participants.",
+      "Two selection steps narrow the sample in potentially preference-related ways.",
+      "Sample size above one is not the problem."
+    ]
+  },
+  {
+    "id": "lr-049",
+    "family": "Parallel reasoning",
+    "chapter": "ch20",
+    "difficulty": "Advanced",
+    "skills": [
+      "categorical inclusion",
+      "counterexample"
+    ],
+    "stimulus": "No sealed drum leaks. Some containers at the loading bay leak. Therefore some containers at the loading bay are not sealed drums.",
+    "stem": "Which argument most closely matches?",
+    "choices": [
+      "No verified entry lacks a date. This entry has a date. Therefore it was verified.",
+      "No verified entry lacks a date. Some entries in the appendix lack dates. Therefore some entries in the appendix are not verified entries.",
+      "Every entry in the appendix is verified, and none is dated. Therefore every entry is complete.",
+      "All verified entries are in the appendix. Therefore all appendix entries are verified.",
+      "Some verified entries cite a date. Some appendix entries cite dates. Therefore some appendix entries are verified."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A date is necessary but may not be sufficient.",
+      "A witness with a property prohibited in one category cannot belong to it.",
+      "This uses a new predicate without a supporting premise.",
+      "This reverses a universal.",
+      "The existential witnesses may differ."
+    ]
+  },
+  {
+    "id": "lr-050",
+    "family": "Parallel flaw",
+    "chapter": "ch25",
+    "difficulty": "Advanced",
+    "skills": [
+      "exclusive possibilities",
+      "inclusive disjunction"
+    ],
+    "stimulus": "Rules allow payment by cash or card. I have seen a customer pay by cash. So I know that customer did not make any portion of the payment by card.",
+    "stem": "Which choice contains the same reasoning error?",
+    "choices": [
+      "Sam can travel only by rail. Therefore Sam cannot make this trip by ferry.",
+      "Entry requires a reservation or ticket. Sam has neither. Therefore Sam cannot enter under the stated rule.",
+      "Sam traveled by rail or ferry. Service records rule out any rail travel by Sam. Therefore Sam traveled by ferry.",
+      "The trip can include rail or ferry. Sam traveled by rail. Therefore Sam did not also travel by ferry.",
+      "Any person with a reservation may enter. Sam has a reservation. Therefore Sam may enter."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Exclusivity is explicitly given.",
+      "This correctly rejects both alternative prerequisites.",
+      "One disjunct is explicitly excluded.",
+      "Each argument assumes the permitted alternatives are mutually exclusive.",
+      "This is valid conditional application."
+    ]
+  },
+  {
+    "id": "lr-051",
+    "family": "Principle application",
+    "chapter": "ch27",
+    "difficulty": "Advanced",
+    "skills": [
+      "priority",
+      "nested exception"
+    ],
+    "stimulus": "An appeals office will hear a late filing if a system outage prevented timely filing and either a receipt documents the attempt or, if receipts were disabled by the outage, a contemporaneous staff log records the attempt.",
+    "stem": "Which case meets the rule?",
+    "choices": [
+      "A staff log made after the deadline describes an outage, but the applicant made no attempt.",
+      "An outage blocked timely filing and disabled receipts; a staff log made during the outage records the attempt.",
+      "A receipt documents an attempt after the deadline; the delay was unrelated to an outage.",
+      "An outage prevented filing but did not disable receipts; a staff log alone records the attempt.",
+      "An applicant forgot the deadline while staff were testing an outage plan."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The required logged attempt is absent.",
+      "Both the cause condition and the specific substitute for a receipt are established.",
+      "The rule independently requires an outage to prevent timely filing.",
+      "The rule permits substitution only if receipts were disabled.",
+      "The test is not a cause of the missed filing under the rule."
+    ]
+  },
+  {
+    "id": "lr-052",
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Advanced",
+    "skills": [
+      "proportionality",
+      "burden allocation"
+    ],
+    "stimulus": "A research cooperative asks each participant to verify the portion of a dataset they generated. Requiring one participant to verify the entire dataset would cost that person far more time, even though the combined review would be equally reliable. The cooperative should preserve the distributed verification rule.",
+    "stem": "Which principle most supports the argument?",
+    "choices": [
+      "A verification process should always maximize the number of distinct reviewers.",
+      "Any centralized process is less reliable by definition.",
+      "When two feasible arrangements achieve equivalent verification, organizations should avoid concentrating substantial uncompensated work on a single participant absent a reason to do so.",
+      "Data creators should never review their own data.",
+      "The most experienced participant should verify all data even at much greater personal cost."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The proposal concerns how work is allocated, and the stated reasons require no absolute maximization rule.",
+      "The argument grants equal reliability and appeals to burden.",
+      "This explains why equal reliability favors distributing the burden in the described circumstances.",
+      "This would undermine the distributed rule described.",
+      "This directly favors the alternative the conclusion rejects."
+    ]
+  },
+  {
+    "id": "lr-053",
+    "family": "Resolve or explain",
+    "chapter": "ch28",
+    "difficulty": "Advanced",
+    "skills": [
+      "aggregation",
+      "comparison groups"
+    ],
+    "stimulus": "At each clinic in a network, the average waiting time fell this month. Yet the network-wide average waiting time per patient rose.",
+    "stem": "Which fact best explains how both statements hold?",
+    "choices": [
+      "Every clinic served the same fraction of the network's patients in both months.",
+      "A much larger share of patients this month used the clinic that still had the longest average waits.",
+      "One clinic sent its report to management earlier than usual.",
+      "Each clinic reported both averages with the same clock.",
+      "The lowest-wait clinic improved the most."
+    ],
+    "answer": 1,
+    "explanations": [
+      "With unchanged weights, every component's decline would lower the combined mean.",
+      "The overall mean is weighted by patient volume, which can shift toward the slowest clinic.",
+      "Reporting time does not affect the patient-weighted statistic.",
+      "Measurement consistency does not explain a shift in weighting.",
+      "This would not by itself explain a higher overall average."
+    ]
+  },
+  {
+    "id": "lr-054",
+    "family": "Evaluate the argument",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "skills": [
+      "external validity",
+      "mechanism"
+    ],
+    "stimulus": "A town wants to use a rainwater collection rule adopted by a neighboring town, citing that town's decline in peak stormwater discharge. An engineer argues that the rule should yield the same reduction locally.",
+    "stem": "Which question is most useful for evaluating the analogy?",
+    "choices": [
+      "Were the towns founded in the same decade?",
+      "Do the towns have comparable shares of runoff coming from the roof surfaces reached by the rule?",
+      "Do the towns use identical colors for inspection notices?",
+      "Are nearby cities aware of the neighboring rule?",
+      "Did the same consultant design both towns' websites?"
+    ],
+    "answer": 1,
+    "explanations": [
+      "Founding dates do not establish hydrologic comparability.",
+      "A major difference in the targeted share could limit transfer even if the mechanism works in both towns.",
+      "Notice colors have no stated role in the mechanism.",
+      "Awareness supplies no evidence of comparable effect size.",
+      "Website design is unrelated to the runoff share."
+    ]
+  },
+  {
+    "id": "lr-055",
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "skills": [
+      "shared proposition",
+      "policy distinction"
+    ],
+    "stimulus": "Nia: Interpretive labels ought to distinguish what an excavated object was used for from what it meant to the people who used it. If evidence of meaning is thin, the label should openly state that uncertainty. Omar: Labels should never guess what an object meant. Where there is good evidence about both use and meaning, however, those two subjects deserve separate treatment.",
+    "stem": "Which statement would both most likely endorse?",
+    "choices": [
+      "When good evidence supports claims about both use and meaning, a label should distinguish the two.",
+      "Whenever evidence is thin, labels should state a definite account of meaning.",
+      "Labels should remain silent about any uncertainty in the evidence.",
+      "Every known use determines the object's meaning.",
+      "A label should avoid discussing uses if meanings are established."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Nia endorses the distinction generally and Omar expressly endorses it in this case.",
+      "Neither speaker endorses a definite unsupported conclusion.",
+      "Nia explicitly favors stating the uncertainty.",
+      "Both distinguish the two subjects; neither asserts unique determination.",
+      "Both support discussing distinct uses and meanings."
+    ]
+  },
+  {
+    "id": "lr-056",
+    "family": "Main conclusion",
+    "chapter": "ch21",
+    "difficulty": "Advanced",
+    "skills": [
+      "argument endpoint",
+      "cost-benefit"
+    ],
+    "stimulus": "A smaller freight vehicle can navigate the narrowest streets, but replacing the whole fleet would be expensive. The operator could instead transfer loads to a small vehicle just before the inaccessible streets. That plan preserves access without the largest expense of replacing the fleet. It should use the transfer plan for the narrow-street routes.",
+    "stem": "Which claim is the principal conclusion?",
+    "choices": [
+      "Small freight vehicles can navigate narrow streets.",
+      "Fleet-wide replacement would be expensive.",
+      "The operator should use the transfer plan for narrow-street routes.",
+      "The transfer plan avoids the largest expense of replacement.",
+      "The operator should avoid all investments in freight capacity."
+    ],
+    "answer": 2,
+    "explanations": [
+      "This is an enabling fact.",
+      "This is an objection to another approach.",
+      "The other claims identify the problem and support the preferred remedy.",
+      "This supports the recommendation.",
+      "The recommendation is limited and does not forbid investments."
+    ]
+  },
+  {
+    "id": "lr-057",
+    "family": "Strengthen",
+    "chapter": "ch24",
+    "difficulty": "Advanced",
+    "skills": [
+      "independent corroboration",
+      "causal evidence"
+    ],
+    "stimulus": "The archivist suspects a particular press damaged a set of pamphlets because the same diagonal crease appears on each. A competing theory attributes the crease to the box in which all were later stored.",
+    "stem": "Which discovery most strengthens the press hypothesis over the box hypothesis?",
+    "choices": [
+      "Each pamphlet has a different title.",
+      "Unboxed pamphlets documented as coming off that press show identical creases before any storage.",
+      "Documents from several presses were eventually stored in this type of box.",
+      "The box labels show that the pamphlets were held for twenty years.",
+      "The archivist found no evidence of a tear on any pamphlet."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Different titles do not identify the source of physical damage.",
+      "The crease occurs under the press condition without the proposed storage cause.",
+      "This does not say what caused the creases.",
+      "Storage duration is compatible with the competing explanation.",
+      "Absence of tears does not discriminate between the causes of a crease."
+    ]
+  },
+  {
+    "id": "lr-058",
+    "family": "Weaken",
+    "chapter": "ch16",
+    "difficulty": "Advanced",
+    "skills": [
+      "proxy outcome",
+      "test conditions"
+    ],
+    "stimulus": "A developer claims that a new protective coating will substantially extend the life of bridges. It points to a laboratory result in which coated samples resisted rain corrosion much better than ordinary samples.",
+    "stem": "Which finding most weakens the inference?",
+    "choices": [
+      "The coating is available in fewer colors.",
+      "The bridges in the intended program generally need replacement because of stress fractures inside their joints, a process the coating has no effect on.",
+      "The uncoated samples all began with the same initial thickness.",
+      "Some coated samples corroded eventually.",
+      "The laboratory repeated the rain test to check for error."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Color availability does not undermine expected service life.",
+      "It disconnects the improved laboratory measure from the mechanism that normally limits the targeted bridges' useful life.",
+      "This control does not expose a source of failure.",
+      "Improved resistance is compatible with eventual corrosion.",
+      "Replication can strengthen the laboratory finding without bearing against the inference."
+    ]
+  },
+  {
+    "id": "lr-059",
+    "family": "Must be true",
+    "chapter": "ch21",
+    "difficulty": "Advanced",
+    "skills": [
+      "ordered comparison",
+      "transitivity"
+    ],
+    "stimulus": "The vault opens later than the map room and earlier than the photography studio. The conservation lab opens earlier than the map room. The lobby opens after the vault.",
+    "stem": "Which statement must be true?",
+    "choices": [
+      "The lobby and studio open at the same time.",
+      "The photography studio opens before the map room.",
+      "The lobby opens before the studio.",
+      "The conservation lab opens before the photography studio.",
+      "The map room opens earlier than the conservation lab."
+    ],
+    "answer": 3,
+    "explanations": [
+      "No equality is implied.",
+      "The vault falls between them in the reverse order.",
+      "Both are later than the vault, but their relative times are unknown.",
+      "The stated order puts the lab before the map room, the vault, and the studio.",
+      "This reverses a direct premise."
+    ]
+  },
+  {
+    "id": "lr-060",
+    "family": "Most strongly supported",
+    "chapter": "ch21",
+    "difficulty": "Advanced",
+    "skills": [
+      "sampling resolution",
+      "uncertainty"
+    ],
+    "stimulus": "An air sensor records a five-minute average rather than individual concentration readings. Its recorded averages all fell below an emergency threshold during a demonstration. No instrument measured shorter intervals.",
+    "stem": "Which statement is best supported?",
+    "choices": [
+      "Every five-minute average must have been identical.",
+      "The threshold was exceeded during every interval.",
+      "The sensor has been proven to underestimate every actual reading.",
+      "Individual concentrations never exceeded the threshold.",
+      "The records leave open whether concentration briefly exceeded the threshold within a five-minute interval."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Many different averages may all be below the threshold.",
+      "No record establishes any peak above the threshold.",
+      "Missing instantaneous observations is not systematic underestimation of averages.",
+      "The resolution is too coarse for that universal claim.",
+      "An interval average can be below the threshold despite a transient peak."
+    ]
+  },
+  {
+    "id": "lr-061",
+    "family": "Flaw",
+    "chapter": "ch25",
+    "difficulty": "Advanced",
+    "skills": [
+      "equivocation",
+      "scope"
+    ],
+    "stimulus": "All operations the manual calls reversible can be undone without losing the original contents of the record. The new cabinet has a reversible door. Therefore installing that cabinet cannot cause any record content to be lost.",
+    "stem": "Which criticism best applies?",
+    "choices": [
+      "The argument shifts from reversibility of an operation on a record to reversibility of a physical component of a cabinet.",
+      "It gives two incompatible reported loss rates.",
+      "It treats the absence of measured losses as proof that losses are impossible.",
+      "It assumes a method is unsuitable because it is new.",
+      "It assumes every cabinet should have only one door."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The word applies to different objects and does not transfer the manual's guarantee.",
+      "No rates are reported.",
+      "No measurement evidence is cited.",
+      "The conclusion favors the new cabinet.",
+      "No such design inference is made."
+    ]
+  },
+  {
+    "id": "lr-062",
+    "family": "Necessary assumption",
+    "chapter": "ch22",
+    "difficulty": "Advanced",
+    "skills": [
+      "policy premise",
+      "availability"
+    ],
+    "stimulus": "A committee gives one grant per year. Its sole goal is to fund the highest-ranked eligible proposal. Orion's proposal ranked highest among all those judged eligible yesterday. The committee chair concludes that giving the single grant to Orion today meets the stated goal.",
+    "stem": "Which assumption is required?",
+    "choices": [
+      "The committee will also offer an honorable mention.",
+      "Orion had the highest ranking before any eligibility checks.",
+      "Every committee member likes Orion's topic best.",
+      "No proposal was rejected yesterday.",
+      "Orion remains eligible when the committee gives the grant today."
+    ],
+    "answer": 4,
+    "explanations": [
+      "A mention is irrelevant to the stipulated single grant and its goal.",
+      "It need only outrank eligible proposals.",
+      "A collective ranking does not require unanimous preference.",
+      "Rejections are consistent with the winner remaining highest eligible.",
+      "If Orion lost eligibility, funding Orion would not meet the sole goal regardless of yesterday's ranking."
+    ]
+  },
+  {
+    "id": "lr-063",
+    "family": "Sufficient assumption",
+    "chapter": "ch23",
+    "difficulty": "Advanced",
+    "skills": [
+      "conditional composition",
+      "conjunction"
+    ],
+    "stimulus": "Every case returned to intake lost its current hearing slot. Case T was returned to intake and has a verified duplicate filing. The administrator concludes that T receives priority rescheduling.",
+    "stem": "Which assumption suffices?",
+    "choices": [
+      "A case has a verified duplicate only after a hearing is scheduled.",
+      "Every case receiving priority rescheduling lost its current slot.",
+      "Any case that lost its current slot and has a verified duplicate receives priority rescheduling.",
+      "No case returned to intake is permanently closed.",
+      "Priority rescheduling sometimes follows delays not involving duplicate filings."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A historical hearing does not establish priority.",
+      "This is the wrong direction.",
+      "The first premise establishes loss of slot, and the second supplies a verified duplicate.",
+      "Avoiding closure does not imply prioritized rescheduling.",
+      "This gives no sufficient conditions for T."
+    ]
+  },
+  {
+    "id": "lr-064",
+    "family": "Argument role",
+    "chapter": "ch1",
+    "difficulty": "Advanced",
+    "skills": [
+      "analogy",
+      "causal mechanism"
+    ],
+    "stimulus": "Small spills on the tiled floor rarely seep through because inspectors reseal the joints monthly. The training room's demonstration counter uses the same tiles, but the joints are deliberately left open for demonstrations. The tiled floor's good record therefore gives little reason to assume the counter will contain a spill.",
+    "stem": "What role does the claim about the open joints play?",
+    "choices": [
+      "It concedes that the counter has stronger protection than the floor.",
+      "It explains why inspectors reseal the floor on a monthly schedule rather than a yearly one.",
+      "It identifies a difference bearing on the mechanism that could make the floor's record relevant to the counter.",
+      "It provides a direct record of every actual spill on the counter.",
+      "It concludes that all tile floors eventually leak."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The stated difference removes the floor's protective feature.",
+      "The schedule is not compared.",
+      "Sealing is the specified reason for containment, so open joints undermine that analogy.",
+      "It describes construction, not outcomes.",
+      "The conclusion is a limited assessment of the inference."
+    ]
+  },
+  {
+    "id": "lr-065",
+    "family": "Method of reasoning",
+    "chapter": "ch20",
+    "difficulty": "Advanced",
+    "skills": [
+      "thought experiment",
+      "rule test"
+    ],
+    "stimulus": "A museum claims it must discard every duplicate object to make room in storage. Consider two apparently duplicate molds, only one of which preserves a mark that shows how a particular tool was used. If the museum discards that one on the basis of external shape alone, it loses unique evidence. An inventory rule based solely on matching outer shapes is therefore insufficient.",
+    "stem": "What argumentative method does the passage use?",
+    "choices": [
+      "It concludes that storage space is unlimited.",
+      "It derives an inventory rule statistically from all recorded decisions.",
+      "It argues that two statements of the same policy contradict each other.",
+      "It tests a proposed criterion by describing a possible application that frustrates an objective relevant to the criterion.",
+      "It redefines mold to require a unique marking."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The resource constraint remains, while the simple rule is challenged.",
+      "No statistical inference is described.",
+      "It challenges the criterion's consequences, not consistency of wording.",
+      "The thought experiment shows an outer-shape match can mask evidentiary uniqueness.",
+      "The example accepts outward duplication without requiring a new definition."
+    ]
+  },
+  {
+    "id": "lr-066",
+    "family": "Resolve or explain",
+    "chapter": "ch28",
+    "difficulty": "Advanced",
+    "skills": [
+      "measurement design",
+      "apparent reversal"
+    ],
+    "stimulus": "A lab installed a detector that misses fewer actual contaminants than its predecessor. In side-by-side validation it triggered far more alerts about clean samples. Since the new detector went into service, alerts have increased even though independent cultures show that actual contamination declined.",
+    "stem": "What best explains the pattern?",
+    "choices": [
+      "Both detectors gave exactly the same false alert rate.",
+      "Clean samples became easier to recognize without instruments.",
+      "Independent cultures always label a sample contaminated when the detector sounds.",
+      "The additional alerts from uncontaminated samples more than offset the alerts lost when actual contamination declined.",
+      "The number of alerts is necessarily equal to the number of contaminated samples."
+    ],
+    "answer": 3,
+    "explanations": [
+      "That contradicts the validation result.",
+      "Unaided recognition does not establish how detector alerts changed.",
+      "It erases the independence and conflicts with the validation evidence.",
+      "The measured alert count includes false positives as well as detected contaminants.",
+      "That excludes the observed false positives."
+    ]
+  },
+  {
+    "id": "lr-067",
+    "family": "Evaluate the argument",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "skills": [
+      "measurement validity",
+      "sensor limits"
+    ],
+    "stimulus": "A forester argues that adding roadside shade reduced afternoon temperatures throughout the woodland, using lower temperatures recorded by a sensor mounted above the newly shaded road.",
+    "stem": "Which question would be most useful to evaluate the conclusion?",
+    "choices": [
+      "Did sensors in comparable locations away from the newly shaded road also record lower temperatures over the same period?",
+      "Did the new roadside shade look attractive to visitors?",
+      "Were there more visitors that afternoon?",
+      "Was the road repainted before the sensors were first installed?",
+      "Did the forester use metric or imperial units consistently?"
+    ],
+    "answer": 0,
+    "explanations": [
+      "This probes whether the local roadside measurement supports the broad woodland claim.",
+      "Appearance does not test spatial scope.",
+      "Visitation does not directly measure woodland temperature.",
+      "This does not address whether woodland temperatures moved beyond the shaded site.",
+      "Either can represent valid temperatures; consistent units do not extend the measurement spatially."
+    ]
+  },
+  {
+    "id": "lr-068",
+    "family": "Principle application",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "skills": [
+      "mandatory conditions",
+      "evidentiary hierarchy"
+    ],
+    "stimulus": "An independent reviewer may use anonymous testimony as the sole basis for a finding only if the testimony is independently corroborated and revealing the witness would expose that person to a substantial risk of retaliation.",
+    "stem": "Which option describes a finding that the stated rule clearly forbids?",
+    "choices": [
+      "The reviewer uses only independently corroborated anonymous testimony and documents a substantial retaliation risk.",
+      "The reviewer uses anonymous testimony alongside authenticated documents as bases of the finding.",
+      "The reviewer reaches a finding solely from signed public statements.",
+      "The reviewer considers unsolicited anonymous testimony but dismisses it as unreliable.",
+      "The reviewer relies solely on anonymous testimony from a witness facing a substantial risk, but no independent source corroborates it."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Both stated necessary conditions are present, so the rule gives no basis for forbidding it.",
+      "The rule concerns sole reliance.",
+      "The rule concerns anonymous testimony.",
+      "No finding rests on the testimony.",
+      "The risk condition is met while the independent corroboration requirement fails."
+    ]
+  },
+  {
+    "id": "lr-069",
+    "family": "Parallel flaw",
+    "chapter": "ch25",
+    "difficulty": "Advanced",
+    "skills": [
+      "average comparison",
+      "subset cases"
+    ],
+    "stimulus": "On average, courier delivery costs more than mail delivery. This package is available through courier or mail. Therefore courier delivery will cost more for this package.",
+    "stem": "Which has the same flaw?",
+    "choices": [
+      "Every workshop costs more than any lecture. Lee can choose a workshop or lecture. Therefore Lee will pay more for the workshop.",
+      "A workshop costs more than a lecture for Lee. Therefore it will cost more for all participants.",
+      "A workshop costs more per participant on average than a lecture. A particular participant can attend either a workshop or a lecture. Therefore that participant must pay more to attend the workshop.",
+      "The average cost of workshops includes room rental. This workshop uses no rented room. Therefore it contributes no rental expense.",
+      "Lectures are cheaper on average. Therefore the average lecture price is lower than the average workshop price."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The universal range comparison does determine the case.",
+      "This generalizes upward from a single case, reversing the original error.",
+      "This treats a difference in group averages as determining each particular comparison.",
+      "The individual absence of rent supports the limited conclusion directly.",
+      "This simply restates the comparison of averages."
+    ]
+  },
+  {
+    "id": "lr-070",
+    "family": "Evaluate the argument",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "skills": [
+      "screening effect",
+      "counterfactual evidence"
+    ],
+    "stimulus": "A grant board posts its review criteria publicly. Afterward the proportion of submitted applications that qualified for review increased. A board member concludes the publication enabled more prospective applicants to prepare qualifying submissions.",
+    "stem": "Which question would contribute most to evaluating that conclusion?",
+    "choices": [
+      "Were some returning applicants familiar with old grant programs?",
+      "Did evaluators print the criteria on white or colored paper?",
+      "Did people who otherwise would have sent nonqualifying applications instead decide not to submit after reading the criteria?",
+      "Did public comments about the board use the word transparent?",
+      "Did exactly the same proportion of qualified applications win awards?"
+    ],
+    "answer": 2,
+    "explanations": [
+      "Experience could matter, but this question leaves the relevant selection mechanism almost entirely unspecified.",
+      "Printing tells us nothing about prospective applicants' behavior.",
+      "A change in who submits can increase the qualification proportion without increasing the number prepared to qualify.",
+      "The label does not establish effects on preparation or participation.",
+      "Winning occurs after qualification and does not resolve how the qualified proportion increased."
+    ]
+  },
+  {
+    "id": "lr-071",
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Advanced",
+    "skills": [
+      "least restrictive means",
+      "equivalent benefit"
+    ],
+    "stimulus": "During refurbishments a museum may close a whole gallery or screen off the two tables being worked on. Both methods keep visitors away from tools and wet finishes, but the screening leaves the remaining pieces accessible. Unless a new risk emerges, the director should use screens.",
+    "stem": "Which principle most directly supports the director's conclusion?",
+    "choices": [
+      "If a gallery lacks screens, its directors should close it immediately.",
+      "When two feasible safety measures address the same hazards equally well, prefer the one that preserves more access to unaffected services.",
+      "A museum should keep every previously exhibited object permanently in public view.",
+      "Public access should never count in a safety decision.",
+      "Any renovation should be designed to finish as quickly as possible."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The argument assumes screening is feasible and compares options rather than dealing with its absence.",
+      "The premise about equal safety lets preservation of access decide between the measures.",
+      "This is broader than the argument and would disallow closing even the work tables.",
+      "It rules out the reason used to prefer screens after equal safety is established.",
+      "No evidence distinguishes the methods by speed."
+    ]
+  },
+  {
+    "id": "lr-072",
+    "family": "Resolve or explain",
+    "chapter": "ch28",
+    "difficulty": "Advanced",
+    "skills": [
+      "baseline change",
+      "simultaneous interventions"
+    ],
+    "stimulus": "A community kitchen served exactly as many meals this winter as last winter. It cut food waste per meal in its own facility. Nevertheless total food discarded in preparing its meals rose once waste at the kitchen and its contracted vendors was combined.",
+    "stem": "Which circumstance most helps explain these observations?",
+    "choices": [
+      "The kitchen also reduced energy use per meal.",
+      "The kitchen shifted much of its cutting and trimming to vendors whose discarded material more than offset the savings recorded at the kitchen.",
+      "There were no changes in how much food the vendors discarded preparing the kitchen’s meals.",
+      "The kitchen discarded fewer vegetable trimmings than it had last winter.",
+      "Vendors prepared meals for unrelated organizations as well."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Energy efficiency does not explain the discrepancy in food waste.",
+      "Waste shifted outside the measured facility while the total across both sites could rise.",
+      "With the same meal count and lower waste at the kitchen, unchanged vendor waste would leave combined waste lower.",
+      "This repeats part of the local decrease without explaining the combined increase.",
+      "That does not explain combined waste attributed specifically to the kitchen’s meals."
+    ]
+  },
+  {
+    "id": "lr-073",
+    "family": "Weaken",
+    "chapter": "ch16",
+    "difficulty": "Advanced",
+    "skills": [
+      "measurement reactivity",
+      "detection variation"
+    ],
+    "stimulus": "Park officials introduced a soundproofing barrier to reduce complaints about an outdoor venue. Complaints fell sharply in the first month. The officials claim that nearby homes were exposed to substantially less sound.",
+    "stem": "Which finding most weakens the inference?",
+    "choices": [
+      "Several concerts after the renovation received high audience ratings.",
+      "The new barrier required a larger maintenance budget.",
+      "The barrier was installed at the boundary shown in the plans.",
+      "Some residents continued to use the original schedule to plan around concerts.",
+      "At the same time the complaint phone number stopped forwarding calls after 6 p.m., when the concerts producing nearly all prior complaints took place."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Audience satisfaction does not establish nearby sound exposure.",
+      "Expense does not address the complaint measure.",
+      "Correct installation is consistent with the claimed machinery working.",
+      "Planning behavior alone does not show the level of sound.",
+      "The data collection change can reduce recorded complaints without any reduction in exposure."
+    ]
+  },
+  {
+    "id": "lr-074",
+    "family": "Necessary assumption",
+    "chapter": "ch22",
+    "difficulty": "Advanced",
+    "skills": [
+      "noncompensating change",
+      "defined outcome"
+    ],
+    "stimulus": "A planner proposes swapping a commuter ferry for a direct electric bus route. She argues the swap will shorten the typical passenger’s total door-to-door journey. Her only evidence is that the bus spends ten fewer minutes in motion between the two designated terminals.",
+    "stem": "What must the argument assume?",
+    "choices": [
+      "Every passenger will prefer riding a bus.",
+      "The bus has lower operating costs.",
+      "The bus stops at every place the ferry previously served.",
+      "For typical passengers, any net increase in time outside the vehicle is less than the ten-minute reduction in time in motion.",
+      "The ferry and bus journeys are exactly ten kilometers long."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Preference is independent of the clocked journey.",
+      "The inference is about trip duration.",
+      "A different set of stops could still result in faster total journeys.",
+      "If walking, transfers, or waits increase by ten or more minutes net, the cited saving cannot shorten the total trip.",
+      "Distance equality is unnecessary to the comparison in time."
+    ]
+  },
+  {
+    "id": "lr-075",
+    "family": "Sufficient assumption",
+    "chapter": "ch23",
+    "difficulty": "Advanced",
+    "skills": [
+      "applying threshold",
+      "transitive comparison"
+    ],
+    "stimulus": "A hearing for Request G lasted longer than a hearing for Request F. The hearing for Request F lasted 45 minutes. An administrator concludes that Request G must receive a supplemental review.",
+    "stem": "Which assumption is sufficient to justify the conclusion?",
+    "choices": [
+      "Every request with a hearing lasting more than 45 minutes must receive supplemental review.",
+      "All hearings longer than G’s confer supplemental review.",
+      "A request receives supplemental review only if its hearing exceeds 45 minutes.",
+      "At least one hearing lasting exactly 45 minutes led to supplemental review.",
+      "Every request with a supplemental review also gets a second hearing."
+    ],
+    "answer": 0,
+    "explanations": [
+      "G exceeded the explicit duration and satisfies the new sufficient condition.",
+      "G does not last longer than itself.",
+      "This gives a necessary threshold and leaves G’s eligibility undecided.",
+      "F or a different request might have led to review; G is not covered.",
+      "This concerns a consequence of supplemental review, not what requires it."
+    ]
+  },
+  {
+    "id": "lr-076",
+    "family": "Parallel reasoning",
+    "chapter": "ch26",
+    "difficulty": "Advanced",
+    "skills": [
+      "universal restriction",
+      "conditional inference"
+    ],
+    "stimulus": "Any authenticated label carries a serial number. A label displayed at the counter does not carry a serial number. Therefore at least one label displayed at the counter is not authenticated.",
+    "stem": "Which argument is structurally closest?",
+    "choices": [
+      "Some compliant helmets have straps; therefore strapless helmets cannot comply.",
+      "All compliant helmets have a strap and a lining. This helmet has both, so it complies.",
+      "Any compliant helmet includes a retention strap. One helmet in the shipment has no retention strap. Therefore at least one helmet in the shipment does not comply.",
+      "Every authenticated label is displayed, and at least one displayed label has a serial number. Therefore every authenticated label has a serial number.",
+      "The shipment contains three helmets with straps; therefore all three comply."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Existence of strapped compliant helmets does not show that straps are necessary.",
+      "The conclusion reverses the direction of the premise.",
+      "Each uses a witness missing a necessary feature to establish nonmembership in the required class.",
+      "The existential feature of the larger group does not establish the universal.",
+      "The argument treats having a strap as sufficient."
+    ]
+  },
+  {
+    "id": "lr-077",
+    "family": "Parallel flaw",
+    "chapter": "ch26",
+    "difficulty": "Advanced",
+    "skills": [
+      "causal oversimplification",
+      "necessary versus sufficient"
+    ],
+    "stimulus": "Every successful emergency evacuation needs a usable exit. This building recently gained an extra usable exit. Therefore in its next emergency it will certainly be evacuated successfully.",
+    "stem": "Which reasoning makes the same error?",
+    "choices": [
+      "The building has two exits. One is clearly marked, so at least one exit is clearly marked.",
+      "A useful emergency checklist includes an exit plan. This plan lacks exit instructions. Therefore this checklist fails that requirement.",
+      "Evacuation requires a usable exit. There is no usable exit, so successful evacuation is impossible under the rule.",
+      "A viable seed requires water for germination. This seed has been watered, so it is certain to germinate.",
+      "Every successfully germinated seed received water. Some did germinate. Therefore some received water."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Existence follows directly.",
+      "This correctly applies a required feature.",
+      "This validly denies the consequent of the success-to-exit conditional.",
+      "Each elevates satisfaction of a requirement into a guarantee of success.",
+      "A witness belongs to the broader water class by the universal."
+    ]
+  },
+  {
+    "id": "lr-078",
+    "family": "Flaw",
+    "chapter": "ch25",
+    "difficulty": "Advanced",
+    "skills": [
+      "wrong comparison",
+      "correlated proxy"
+    ],
+    "stimulus": "A library claims its new online book club improved participants' reading stamina because the average session participants logged was longer than the average session nonparticipants logged. Participants recorded only scheduled club sessions, while nonparticipants recorded all reading, including brief sessions in transit.",
+    "stem": "The argument is most vulnerable to which criticism?",
+    "choices": [
+      "It reasons from club interest to the conclusion that some people own a book.",
+      "It assumes that a session lasting longer than average cannot happen.",
+      "It fails to show that everyone who joined the club became capable of longer sessions.",
+      "It compares measurements that include different kinds of reading sessions and treats that difference as evidence of improved stamina.",
+      "It assumes that participants never read while traveling."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The argument is about reported durations.",
+      "The claim relies on group averages and does not deny outliers.",
+      "The conclusion need not concern every participant; the key problem exists even for an average effect.",
+      "The logging definitions can create a difference independently of stamina or any effect of the club.",
+      "The issue is which sessions participants recorded, not what reading they did."
+    ]
+  },
+  {
+    "id": "lr-079",
+    "family": "Method of reasoning",
+    "chapter": "ch20",
+    "difficulty": "Advanced",
+    "skills": [
+      "consistency argument",
+      "category error"
+    ],
+    "stimulus": "A counselor says a client failed to meet the attendance condition because one meeting was rescheduled by the organizer and the client did not attend at the original time. A colleague points out that the condition is to attend meetings as scheduled, that authorized changes create the operative schedule, and that the client attended the meeting at its rescheduled time.",
+    "stem": "How does the colleague respond?",
+    "choices": [
+      "By showing that the original time is not the relevant condition under the schedule actually in effect.",
+      "By denying that the client had any obligation to attend meetings.",
+      "By treating a nearby meeting as a substitute despite the unchanged schedule.",
+      "By deducing that the organizer always reschedules at least one meeting.",
+      "By arguing that rescheduling is desirable because all clients prefer it."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The response preserves the attendance condition while contesting how it applies to this event.",
+      "The response invokes the condition rather than rejecting it.",
+      "An authorized change altered the operative schedule itself.",
+      "The response concerns only one change.",
+      "Preference is not stated or relevant to the application."
+    ]
+  },
+  {
+    "id": "lr-080",
+    "family": "Most strongly supported",
+    "chapter": "ch21",
+    "difficulty": "Advanced",
+    "skills": [
+      "distinguishing quantity from value",
+      "aggregation"
+    ],
+    "stimulus": "For two consecutive years a fund paid out the same total amount in travel reimbursements. It reimbursed more individual trips in the second year. Every included trip received a positive reimbursement.",
+    "stem": "What is most strongly supported?",
+    "choices": [
+      "The total distance reimbursed rose with the trip count.",
+      "The fund spent less overall in the second year.",
+      "The average reimbursement per included trip was lower in the second year.",
+      "Each traveler took more trips.",
+      "Every trip in the second year received less than every trip in the first year."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Trip lengths and the reimbursement schedule are not given.",
+      "The premise fixes the total.",
+      "The same positive total is divided among more trips.",
+      "Trip frequency per particular traveler is not given.",
+      "A change in mean does not order all the individual payments."
+    ]
+  },
+  {
+    "id": "lr-081",
+    "family": "Argument role",
+    "chapter": "ch1",
+    "difficulty": "Advanced",
+    "skills": [
+      "rebuttal",
+      "counterevidence"
+    ],
+    "stimulus": "A guide says the village’s oral history cannot be reliable because its storytellers use different names for the same storm. A historian responds that the village archives record both names as conventional titles for the same date, and that the accounts independently agree about the unusual sequence of flooding and evacuation. Name variation alone, the historian concludes, is no reason to dismiss these accounts.",
+    "stem": "What role does the archive claim play?",
+    "choices": [
+      "It implies the storytellers copied their accounts from those archives.",
+      "It establishes that every detail in the narratives is accurate.",
+      "It is the final conclusion rather than a consideration supporting it.",
+      "It undercuts the inference from a change in name to a clash in testimony.",
+      "It supports the guide’s inference that the accounts describe unrelated storms."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The argument does not establish that path of transmission.",
+      "Common reference is narrower than complete reliability.",
+      "The final conclusion concerns whether name variation is a reason to dismiss the accounts.",
+      "Evidence that both titles refer to the same event explains the supposed inconsistency.",
+      "It connects both titles to one date and event."
+    ]
   }
 ]

@@ -1,6 +1,12 @@
 # Changelog
 
-## 4.0 development edition
+## 4.0 development edition · practice expansion
+
+- Added 60 original Logical Reasoning questions and seven Reading Comprehension sets containing 47 original questions, including two new comparative sets.
+- Added the first full-length four-section examination. It contains 102 items and reports raw results on 77 counted questions. The simulator reveals the variable section in answer review.
+- Added 30 mastery checks for the original chapters. All 60 checks are available in the course and the portable textbook editions.
+
+## 4.0 development edition · platform foundation
 
 - Preserved the original 30 logic chapters, links, practice and laboratory. Extracted shared styles and propositional reasoning functions.
 - Added 30 chapters on interpretation, Argumentative Writing and practical examination preparation.

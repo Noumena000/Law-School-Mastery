@@ -18,6 +18,8 @@ const forms = data('exam-forms');
 test('chapter identifiers, references, prerequisites and assessments resolve',()=>{
   assert.equal(chapterIds.length,60);
   assert.equal(new Set(chapterIds).size,60);
+  assert.equal(assessments.length,chapterIds.length);
+  for(const id of chapterIds)assert.equal(assessments.filter(a=>a.chapter===id).length,1);
   const app=read('scripts/app.mjs');
   for(const chapter of index){
     const [header,...sections]=read('content/chapters/'+chapter.id.slice(2)+'.txt').trim().split('\n## ');
@@ -75,23 +77,48 @@ test('format specifications and fixed forms have coherent and non-reused items',
     const format=[current,future].find(f=>f.id===form.format);
     assert(format);
     assert.equal(form.sections.length,format.sections.length);
+    const sectionTypes=form.sections.map((section,i)=>section.type||format.sections[i].type);
+    if(form.format==='current'){
+      assert.deepEqual(sectionTypes.filter((_,i)=>form.sections[i].scored.length).sort(),['LR','LR','RC']);
+      assert.equal(form.sections.filter(section=>!section.scored.length).length,1);
+    }else{
+      assert.deepEqual(sectionTypes,format.sections.map(s=>s.type));
+    }
     form.sections.forEach((section,i)=>{
-      const preset=format.sections[i];
-      const items=preset.type==='LR'?lr:rc.flatMap(p=>p.questions);
+      const type=sectionTypes[i];
+      const preset=form.format==='current'?format.sections.find(x=>x.type===type):format.sections[i];
+      assert(preset);
+      const items=type==='LR'?lr:rc.flatMap(p=>p.questions);
       assert(section.ids.every(id=>items.some(q=>q.id===id)));
-      if(!form.short)assert.equal(section.ids.length,preset.count);
+      assert.equal(new Set(section.scored).size,section.scored.length);
       assert(section.scored.every(id=>section.ids.includes(id)));
-      assert.equal(section.scored.length===0,preset.scored===0);
+      if(!form.short){
+        assert.equal(section.ids.length,preset.count);
+        if(form.format==='current')assert(section.scored.length===0||section.scored.length===preset.count);
+        else assert.equal(section.scored.length,preset.scored);
+      }
       for(const id of section.ids){
         assert(!allIds.has(id));
         allIds.add(id);
       }
-      if(preset.type==='RC') for(const passage of rc){
-        const ids=passage.questions.map(q=>q.id);
-        assert(ids.every(id=>section.ids.includes(id))||ids.every(id=>!section.ids.includes(id)));
-        assert(ids.every(id=>section.scored.includes(id))||ids.every(id=>!section.scored.includes(id)));
+      if(type==='RC'){
+        const selected=rc.filter(p=>p.questions.some(q=>section.ids.includes(q.id)));
+        const counted=selected.filter(p=>p.questions.some(q=>section.scored.includes(q.id)));
+        for(const passage of selected){
+          const ids=passage.questions.map(q=>q.id);
+          assert(ids.every(id=>section.ids.includes(id)));
+          assert(ids.every(id=>section.scored.includes(id))||ids.every(id=>!section.scored.includes(id)));
+          const start=section.ids.indexOf(ids[0]);
+          assert.deepEqual(section.ids.slice(start,start+ids.length),ids);
+        }
+        if(!form.short){
+          assert.equal(selected.length,preset.passages);
+          assert.equal(counted.length,form.format==='current'?(section.scored.length?4:0):preset.scoredPassages);
+          assert(selected.some(p=>p.groups.length===2));
+        }
       }
     });
+    if(!form.short)assert.equal(form.sections.reduce((sum,s)=>sum+s.scored.length,0),77);
   }
 });
 

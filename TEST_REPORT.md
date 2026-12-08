@@ -16,3 +16,15 @@ This report describes the v4.0 development branch. Its tests ran against a local
 ## Open verification
 
 Native Safari and Apple Books behavior, manual assistive-technology review, a full WCAG audit, full-length form realism and scaled-score calibration are outside these measured results. The offline test reopened cached content in Chromium and did not test all device installation behaviors. Academic checks and coverage are recorded in [CONTENT_VALIDATION.md](CONTENT_VALIDATION.md).
+
+
+## Practice expansion verification
+
+| Check | Result |
+| --- | --- |
+| Fixed full form and short rehearsals | Verified disjoint question IDs across the three forms, 25/27/25/25 item counts for the full form, four whole contiguous RC sets, and 77 counted questions. Tests accept a different position for the current-format variable section. |
+| Full-length Chromium run | Completed all four sections under standard practice settings, opened the section-two intermission, jumped to the final comparative RC item, and verified that one correct scored answer and one correct unscored answer yielded 1/77 counted correct. Explanations and unscored labels stayed out of the active interface. |
+| Mastery checks | Verified one stable assessment per chapter and recorded correct submissions through both original and newer chapter routes. |
+| Rebuilt exports | Verified 60 checks and no dangling internal links in the HTML and EPUB, successful EPUB ZIP integrity, and 60 printed checks in a 263-page tagged PDF. |
+
+The earlier 93/100 performance and 100/100 accessibility measurements describe the platform checkpoint. They were not remeasured for the practice expansion.

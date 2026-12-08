@@ -1,11 +1,11 @@
-import { $, $$, esc, link, load, download, paragraph } from './ui.mjs';
+import { $, $$, esc, link, load, download, paragraph, disclosure, list, letter } from './ui.mjs';
 
 const title='LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation';
 const strip=element=>{
   const clone=element.cloneNode(true);
   $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/courses/lsat-logic/#journal'});
   clone.removeAttribute('hidden');
-  $$('button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump',clone).forEach(node=>node.remove());
+  $$('[data-assessment],button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump',clone).forEach(node=>node.remove());
   $$('.practice-feedback[hidden]',clone).forEach(node=>node.removeAttribute('hidden'));
   $$('.practice-item',clone).forEach((item,i)=>{
     const original=$$('.practice-item',element)[i];
@@ -16,8 +16,20 @@ const strip=element=>{
 };
 
 export async function exportTextbook(references) {
-  const [index,css]=await Promise.all([load('content/index.json'),load('styles/textbook.css','text')]);
+  const [index,css,checks]=await Promise.all([load('content/index.json'),load('styles/textbook.css','text'),load('data/assessments.json')]);
   const original=$$('.chapter, #glossary, #bibliography, #official').map(strip);
+  const checkMarkup=id=>{
+    const check=checks.find(item=>item.chapter===id);
+    if(!check)return '';
+    return '<section class="export-assessment"><h2>Mastery check</h2>'+paragraph(check.stem)+
+      list(check.choices.map((label,i)=>esc(letter(i)+'. '+label)))+
+      disclosure('Show answer and reasoning',paragraph('Best answer '+letter(check.answer))+list(check.explanations.map((text,i)=>esc(letter(i)+'. '+text))))+'</section>';
+  };
+  for(const chapter of original.filter(el=>el.classList.contains('chapter'))){
+    const navigation=$('.nextprev',chapter);
+    if(navigation)navigation.insertAdjacentHTML('beforebegin',checkMarkup(chapter.id));
+    else chapter.insertAdjacentHTML('beforeend',checkMarkup(chapter.id));
+  }
   const next=await Promise.all(index.map(async ch=>{
     const raw=await load('content/chapters/'+ch.id.slice(2)+'.txt','text');
     return {ch,raw};
@@ -32,7 +44,7 @@ export async function exportTextbook(references) {
       sections.map(part=>{
         const [heading,...rows]=part.split('\n');
         return '<section><h2>'+esc(heading)+'</h2>'+rows.filter(Boolean).map(row=>paragraph(row.replace(/^:: /,'Answer. '))).join('')+'</section>';
-      }).join('')+'<p>References · '+refs.split(',').map(id=>link('export-ref-'+id,id)).join(' · ')+'</p></article>';
+      }).join('')+checkMarkup(ch.id)+'<p>References · '+refs.split(',').map(id=>link('export-ref-'+id,id)).join(' · ')+'</p></article>';
   });
   const commonSources='<article><h1>References for Parts VI–VIII</h1><ul>'+Object.entries(references).map(([id,[name,url]])=>'<li id="export-ref-'+id+'"><a href="'+esc(url)+'">'+esc(name)+'</a></li>').join('')+'</ul></article>';
   const offline='<style>'+css+'body main{margin:0 auto;padding:1.2rem;max-width:880px}article{margin:2rem auto}article a{overflow-wrap:anywhere}.printonly{display:block}@media print{details{break-inside:avoid}}</style>';

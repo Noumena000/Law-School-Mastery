@@ -1,4 +1,4 @@
-const cacheName='lsat-mastery-course-v4-20261207-2';
+const cacheName='lsat-mastery-course-v4-20261207-3';
 const shell=['./','./index.html','./styles/textbook.css','./styles/course.css','./scripts/app.mjs',
   './scripts/textbook.mjs','./scripts/ui.mjs','./scripts/logic.mjs','./scripts/state.mjs','./scripts/practice.mjs',
   './scripts/workshops.mjs','./scripts/export.mjs','./content/index.json','./manifest.webmanifest','./assets/lsat-mastery-192.png','./assets/lsat-mastery-512.png'];

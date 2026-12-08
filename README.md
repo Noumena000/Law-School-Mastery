@@ -24,7 +24,7 @@ Run `node --test courses/lsat-logic/tests/course.test.mjs` for content, storage 
 | `data/writing.json` | Original scenario ID, title, context, perspectives and task. Optional model paragraphs each include text and the move illustrated. |
 | `data/flashcards.json` | Stable ID, prompt, answer, worked example and chapter ID. |
 | `data/exam-formats.json` | LSAC-aligned formats, verification date, writing settings, section order and lengths, question counts, counted questions, passage allocation and intermissions. |
-| `data/exam-forms.json` | Fixed form ID/title, referenced format, short-form status and ordered sections with question IDs and counted subsets. Use whole RC passages and keep the pretesting designation out of the active UI. |
+| `data/exam-forms.json` | Fixed form ID/title, referenced format, short-form status and ordered sections with question IDs and counted subsets. Use whole RC passages and keep the pretesting designation out of the active UI. Current-format form sections may set a local type and counted subset so the variable section can move. |
 
 ## Progress and privacy
 
@@ -36,6 +36,6 @@ The service worker caches the minimum shell and previously requested material un
 
 ## Textbook editions
 
-Use **Textbook** to download standalone HTML and the glossary. Use a chapter’s **Print chapter** control for individual printing. To build the PDF and EPUB too, install Python Playwright, Chromium and Pandoc, then run `python3 courses/lsat-logic/scripts/build_editions.py /path/to/output`. The build opens the same course export, prints a tagged PDF and builds a chapter-split EPUB 3. Build outputs are separate from the source tree. Review the EPUB in the actual target reader when changing its structure.
+Use **Textbook** to download standalone HTML and the glossary. The standalone textbook includes the mastery checks and answers as non-interactive practice. Use a chapter’s **Print chapter** control for individual printing. To build the PDF and EPUB too, install Python Playwright, Chromium and Pandoc, then run `python3 courses/lsat-logic/scripts/build_editions.py /path/to/output`. The build opens the same course export, prints a tagged PDF and builds a chapter-split EPUB 3. Build outputs are separate from the source tree. Review the EPUB in the actual target reader when changing its structure.
 
 The repository had no explicit license file at the baseline. The project’s licensing state was preserved. Open access does not itself grant a redistribution license. The references are linked and original teaching material is authored for this course.
