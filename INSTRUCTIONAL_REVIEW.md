@@ -4,7 +4,7 @@ This first pass screens each published chapter individually. It records a concre
 
 ## Foundational increment review trail
 
-The published-chapter rows retain the original screening finding and revision priority. This table records what was actually revised and what was checked. Publication is tracked by the repository release and subsequent production verification. Independent expert and target-learner reviews have not been carried out.
+The published-chapter rows retain the original screening finding and revision priority. This table records what was actually revised and what was checked. All eight lessons in this table were published in [pull request #3](https://github.com/Noumena000/Law-School-Mastery/pull/3), merge `1e6749d`. Production verification matched the published HTML, JD-Next curriculum data, and app module to the merge. Chapter 1 was published separately in [pull request #2](https://github.com/Noumena000/Law-School-Mastery/pull/2). Independent expert and target-learner reviews have not been carried out.
 
 | Lesson | Substantive revision | Internal academic review | Assessment review | Technical check |
 | --- | --- | --- | --- | --- |

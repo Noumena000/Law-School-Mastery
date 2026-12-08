@@ -65,3 +65,4 @@ The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena0
 - Rebuilt LSAT HTML, EPUB and PDF. Verified all three contain the revised foundational material. The EPUB passed archive integrity.
 - Compared with the previous release. HTML outside LSAT Chapters 2–4 was unchanged. Chapter fragments and original interaction data matched. The affected JD-Next data and recorded assessments retained chapter, question, case and card IDs, answer choices, answer keys, and source references.
 - This suite does not establish educational effectiveness, provide new independent legal review, or replace native assistive-technology testing.
+- Production verification for merge `1e6749d`: the exact case-sensitive GitHub Pages URL served HTML, JD-Next curriculum data and the JD-Next renderer matching the released Git objects. Interaction and layout checks above used the local browser suite.
