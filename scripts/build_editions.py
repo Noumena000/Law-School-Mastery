@@ -6,6 +6,7 @@ import socket
 import subprocess
 import sys
 import time
+import tempfile
 from playwright.sync_api import sync_playwright
 
 parser=argparse.ArgumentParser(description=__doc__)
@@ -44,10 +45,23 @@ try:
         page.locator("details").evaluate_all("(nodes) => nodes.forEach(node => node.open = true)")
         page.pdf(path=output/"LSAT-Mastery-Textbook.pdf",format="Letter",print_background=False,tagged=True,
                  margin={"top":".55in","right":".62in","bottom":".55in","left":".62in"})
+        epub_source=page.evaluate("""() => {
+            for (const article of document.querySelectorAll('article')) {
+                const heading=article.querySelector('h1');
+                if (article.id) heading.id=article.id;
+                article.replaceWith(...article.childNodes);
+            }
+            const main=document.querySelector('main');
+            main.replaceWith(...main.childNodes);
+            return document.documentElement.outerHTML;
+        }""")
         browser.close()
-    subprocess.run(["pandoc",str(html),"--from=html","--to=epub3","--toc","--split-level=1","-M","lang=en-US",
-                    "-M","title=LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation",
-                    "--output",str(output/"LSAT-Mastery-Textbook.epub")],check=True)
+    with tempfile.TemporaryDirectory() as scratch:
+        source=pathlib.Path(scratch)/"textbook.html"
+        source.write_text(epub_source,encoding="utf-8")
+        subprocess.run(["pandoc",str(source),"--from=html","--to=epub3","--toc","--split-level=1","-M","lang=en-US",
+                        "-M","title=LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation",
+                        "--output",str(output/"LSAT-Mastery-Textbook.epub")],check=True)
 finally:
     server.terminate()
     server.wait()

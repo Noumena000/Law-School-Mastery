@@ -25,7 +25,6 @@ function addPage(id,title) {
 }
 for(const [id,title] of Object.entries(routes))addPage(id,title);
 $('#course-menu').innerHTML=Object.entries(routes).map(([id,title])=>link(id,title)).join('');
-$('#course-menu a[href="#resources"]').insertAdjacentHTML('beforebegin',link('glossary','Glossary'));
 const initialOld=$$('.chapter').map(a=>({id:a.id,title:$('h1',a).lastChild.textContent.trim(),part:Number(a.id.slice(2))<=4?1:Number(a.id.slice(2))<=12?2:Number(a.id.slice(2))<=19?3:Number(a.id.slice(2))<=29?4:5}));
 let chapters=[...initialOld];
 let state;

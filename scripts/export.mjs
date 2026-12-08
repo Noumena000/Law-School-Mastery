@@ -3,6 +3,7 @@ import { $, $$, esc, link, load, download, paragraph } from './ui.mjs';
 const title='LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation';
 const strip=element=>{
   const clone=element.cloneNode(true);
+  $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/courses/lsat-logic/#journal'});
   clone.removeAttribute('hidden');
   $$('button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump',clone).forEach(node=>node.remove());
   $$('.practice-feedback[hidden]',clone).forEach(node=>node.removeAttribute('hidden'));
@@ -16,12 +17,12 @@ const strip=element=>{
 
 export async function exportTextbook(references) {
   const [index,css]=await Promise.all([load('content/index.json'),load('styles/textbook.css','text')]);
-  const original=$$('.chapter, #glossary, #bibliography').map(strip);
+  const original=$$('.chapter, #glossary, #bibliography, #official').map(strip);
   const next=await Promise.all(index.map(async ch=>{
     const raw=await load('content/chapters/'+ch.id.slice(2)+'.txt','text');
     return {ch,raw};
   }));
-  const navigation=original.filter(el=>el.classList.contains('chapter')).map(el=>link(el.id,$('h1',el).textContent))
+  const navigation=original.filter(el=>el.classList.contains('chapter')).map(el=>link(el.id,$('h1',el).textContent.trim().replace(/\s+/g,' ')))
     .concat(index.map(ch=>link(ch.id,ch.id.slice(2)+'. '+ch.title)),[link('glossary','Glossary'),link('bibliography','Bibliography')])
     .map(a=>'<li>'+a+'</li>').join('');
   const articles=next.map(({ch,raw})=>{
@@ -35,7 +36,7 @@ export async function exportTextbook(references) {
   });
   const commonSources='<article><h1>References for Parts VI–VIII</h1><ul>'+Object.entries(references).map(([id,[name,url]])=>'<li id="export-ref-'+id+'"><a href="'+esc(url)+'">'+esc(name)+'</a></li>').join('')+'</ul></article>';
   const offline='<style>'+css+'body main{margin:0 auto;padding:1.2rem;max-width:880px}article{margin:2rem auto}article a{overflow-wrap:anywhere}.printonly{display:block}@media print{details{break-inside:avoid}}</style>';
-  const home='<article class="home"><h1>'+esc(title)+'</h1><p>Independent educational textbook. Course practice is original and unofficial.</p><h2>Contents</h2><ol>'+navigation+'</ol></article>';
+  const home='<article id="home" class="home"><h1>'+esc(title)+'</h1><p>Independent educational textbook. Course practice is original and unofficial.</p><h2>Contents</h2><ul>'+navigation+'</ul></article>';
   download('LSAT-Mastery-Textbook.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+
     esc(title)+'</title>'+offline+'</head><body><main>'+home+original.filter(el=>el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+
     articles.join('')+original.filter(el=>!el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+commonSources+

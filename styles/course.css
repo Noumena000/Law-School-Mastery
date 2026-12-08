@@ -29,3 +29,7 @@
   body.print-one main > article[hidden], .course-page[hidden], .course-actions, .course-filters, .print-exclude {display:none!important}
   .course-panel {break-inside:avoid}
 }
+.course-metadata:empty {display:none}
+.chapter-print {margin-inline-start:.5rem}
+.lab-tablewrap:focus-visible {outline:3px solid var(--accent); outline-offset:2px}
+@media(max-width:900px) {body:not(.navigation-ready) #sidebar {display:none}}

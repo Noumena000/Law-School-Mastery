@@ -5,5 +5,19 @@
   "scope": "./",
   "display": "standalone",
   "background_color": "#f9faf7",
-  "theme_color": "#205e52"
+  "theme_color": "#205e52",
+  "icons": [
+    {
+      "src": "assets/lsat-mastery-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/lsat-mastery-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }

@@ -7,7 +7,7 @@ The course at `4db8beb2a8d928dca6fbfeb1c625dcd7e69f2c4e` consists of one 359,342
 | Area | Inventory and implications |
 | --- | --- |
 | Curriculum | 30 articles with stable `#ch1`–`#ch30` IDs and ten section links per article. Existing Parts I–V reflect a different sequence from the proposed outline. Retain titles, numbering, exercises and links. Add reading, writing and examination chapters as Parts VI–VIII. |
-| Practice | 180 chapter practice widgets, including 30 five-option questions and 150 shorter items. The lab contains four passages with 12 questions along with a set of mixed questions. The original interaction reveals explanations. It does not score or persist attempts. |
+| Practice | 30 five-option chapter questions and 30 guided exercises. The lab contains four passages with 12 questions, plus five proof and five countermodel cases. The original interaction reveals explanations. It does not score or persist attempts. |
 | Formal reasoning | 30 embedded demonstrations, a propositional formula/truth-table tool, five direct proof exercises, five countermodel cases, passage drills and mixed drills. The parser accepts uppercase propositional atoms, with a maximum of five distinct atoms per tool operation. Proof checking supports the listed direct inference rules. |
 | Navigation | Hash-based article and section routing, global contents, previous/next links, glossary, textbook search, bookmarks, bibliography and official links. Initial load eagerly builds the full-text search index and initializes all demos. |
 | Accessibility | Skip link, focus transfer, mobile contents panel, theme, font family and size controls, form labels and some live status. The current print CSS reveals all articles. Verify route, focus, overflow and print behavior before changing it. |
@@ -32,3 +32,21 @@ The course at `4db8beb2a8d928dca6fbfeb1c625dcd7e69f2c4e` consists of one 359,342
 6. Add resumable examinations driven by format and form data. Gate full forms on sufficient suitable content.
 7. Verify content integrity, algorithms, storage, timed transitions and representative mobile routes. Report editorial and accessibility limitations.
 8. Commit scoped changes and verify the deployment status. Keep the incomplete curriculum and remaining targets visible in the release report.
+
+## Preservation crosswalk
+
+Parts I–V retain their original numbering so earlier links remain meaningful. The topic arrangement differs from the requested conceptual outline.
+
+| Topic group | Preserved location |
+| --- | --- |
+| Arguments, validity, entailment and relationships | Chapters 1–4 |
+| Translation, connectives, conditionals, inference and equivalence | Chapters 5–9 |
+| Quantifiers, syllogisms, validity and countermodels | Chapters 10–12 |
+| Fallacies, induction, causation, probability, analogy and abduction | Chapters 13–19 |
+| Argument structure, LR families and competing judgments | Chapters 20–29 |
+| Integration and transfer | Chapter 30 |
+| Reading including contextual interpretation and comparative reading | Chapters 31–44 |
+| Argumentative Writing | Chapters 45–51 |
+| Exam preparation, review and readiness | Chapters 52–60 |
+
+The post-audit DOM inventory distinguishes the 30 original LR items and 12 original philosophical passage questions from their nested explanation and reflection controls. [Progress](PROGRESS.md) carries the current verified inventory and continuation point.

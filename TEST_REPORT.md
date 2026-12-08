@@ -1,0 +1,18 @@
+# Test report
+
+This report describes the v4.0 development branch. Its tests ran against a local GitHub Pages path simulation at `/courses/lsat-logic/`.
+
+| Verification | Result |
+| --- | --- |
+| Node test suite | 8 of 8 passed. Covers content identifiers, answer keys, every explanation slot, references, form integrity and whole-passage allocations, parser semantics, supported inference rules, countermodels, storage, backups, flashcards, counted results and timing. |
+| Chromium browser integration | Passed. Covered baseline fragment navigation, original journal and bookmarks, theme, chapter search, recorded assessment and bookmark, LR answer feedback and journal, RC highlighting and notes, writing autosave and export, flashcard scheduling, exam flags and resumption, countdown expiry, raw scoring, backup import/export, reset, keyboard controls and offline reopening. |
+| Mobile and desktop layout | At 375, 390, 430, 768 and 1366 CSS pixels, ten representative routes at each width loaded without document-level horizontal overflow. Viewports emulate size in Chromium. |
+| Accessibility | Axe WCAG 2.0–2.2 A/AA rule tags reported zero violations across nine sampled routes at 390 CSS pixels after corrections. Checks included older chapter demonstrations, chapter 32, LR, comparative reading, writing, exam setup, settings and laboratories. Keyboard interaction was spot-checked. |
+| Lighthouse 13.7 mobile | One local throttled run on the course landing page measured 93/100 performance and 100/100 accessibility, with 2.6 s LCP, 0 ms total blocking time and zero cumulative layout shift. These are local lab results. |
+| Original material | Verified the original 30 chapter bodies match the main-branch baseline with original IDs. Visibility attributes and appended runtime controls are presentation changes. |
+| Portable editions | Standalone HTML contained all 60 chapters with zero dangling fragment targets. Generated 236-page tagged PDF, with sample logic symbols present in text extraction. EPUB 3 ZIP integrity and XHTML internal links passed. |
+| Production | The existing URL was reachable and returned the baseline title `LSAT Logic & Critical Reasoning`. The v4.0 branch did not replace the public site. |
+
+## Open verification
+
+Native Safari and Apple Books behavior, manual assistive-technology review, a full WCAG audit, full-length form realism and scaled-score calibration are outside these measured results. The offline test reopened cached content in Chromium and did not test all device installation behaviors. Academic checks and coverage are recorded in [CONTENT_VALIDATION.md](CONTENT_VALIDATION.md).
