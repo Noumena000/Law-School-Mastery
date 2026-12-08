@@ -1,0 +1,34 @@
+# LSAT Mastery 4.0 implementation plan
+
+## Baseline audit
+
+The course at `4db8beb2a8d928dca6fbfeb1c625dcd7e69f2c4e` consists of one 359,342-byte UTF-8 HTML file. It embeds its styles, scripts and teaching material, uses no runtime libraries and uses the parent site's favicon. The development branch is `codex/lsat-mastery-v4`. The four course commits document the initial textbook, the mobile and official-practice upgrade, the laboratory, and the routing fix.
+
+| Area | Inventory and implications |
+| --- | --- |
+| Curriculum | 30 articles with stable `#ch1`–`#ch30` IDs and ten section links per article. Existing Parts I–V reflect a different sequence from the proposed outline. Retain titles, numbering, exercises and links. Add reading, writing and examination chapters as Parts VI–VIII. |
+| Practice | 180 chapter practice widgets, including 30 five-option questions and 150 shorter items. The lab contains four passages with 12 questions along with a set of mixed questions. The original interaction reveals explanations. It does not score or persist attempts. |
+| Formal reasoning | 30 embedded demonstrations, a propositional formula/truth-table tool, five direct proof exercises, five countermodel cases, passage drills and mixed drills. The parser accepts uppercase propositional atoms, with a maximum of five distinct atoms per tool operation. Proof checking supports the listed direct inference rules. |
+| Navigation | Hash-based article and section routing, global contents, previous/next links, glossary, textbook search, bookmarks, bibliography and official links. Initial load eagerly builds the full-text search index and initializes all demos. |
+| Accessibility | Skip link, focus transfer, mobile contents panel, theme, font family and size controls, form labels and some live status. The current print CSS reveals all articles. Verify route, focus, overflow and print behavior before changing it. |
+| Persistence | JSON local storage under `lsatlogic:` for `marks`, `journal`, `last`, `theme`, `size`, and `readingfont`. Preserve legacy keys and include them in the portable export. |
+| Gaps | No writing workshop, integrated assessment scores, timers, import, configurable examination formats or administrative reference for 2027. Legacy conclusions and distractors require editorial review before any fixed exam uses them. No repository license file was found. |
+| Production | The existing course URL returned HTTP 200. Baseline main remains the recoverable original. |
+
+## Official sources verified December 7, 2026
+
+- [LSAC specifications](https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing) and [question types](https://www.lsac.org/lsat/prepare/types-lsat-questions) establish four 35-minute sections, with two scored LR, one scored RC, one variable unscored section and a break after section two.
+- [August 2027 announcement](https://www.lsac.org/lsat-will-look-little-different-starting-august-2027) establishes RC first (52 minutes, 40 questions, 27 scored), followed by two LR sections (45 minutes, 32 questions and 25 scored each). The two breaks are 10 minutes each. RC pretesting is grouped by passage.
+- [LSAT Argumentative Writing](https://www.lsac.org/lsat/about/lsat-argumentative-writing) is separate and unscored. Standard practice settings are 15 minutes of analysis and 35 minutes of writing, with optional early transition after five minutes.
+- [LSAC](https://www.lsac.org/lsat) and [LawHub](https://lawhub.lsac.org/) are the official preparation and administration authorities.
+
+## Roadmap
+
+1. Preserve baseline and write this inventory before editing the application.
+2. Extract reusable logic and styles. Extend the hash router and navigation, retain the original textbook and augment it with on-demand curriculum and practice data.
+3. Build reading, writing and advanced preparation chapters, using original examples, verified references and explicit mastery checks.
+4. Create scored original practice, passage tools and writing prompts. Inventory inherited exercises separately and track academic review independently of software validation.
+5. Add local progress, flashcards, error journal, planner and accessible study controls.
+6. Add resumable examinations driven by format and form data. Gate full forms on sufficient suitable content.
+7. Verify content integrity, algorithms, storage, timed transitions and representative mobile routes. Report editorial and accessibility limitations.
+8. Commit scoped changes and verify the deployment status. Keep the incomplete curriculum and remaining targets visible in the release report.
