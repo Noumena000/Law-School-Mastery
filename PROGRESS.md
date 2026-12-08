@@ -1,5 +1,21 @@
-# v5.0 migration progress
+# Law School Mastery progress
 
+## v5.1 · JD-Next Preparation
+
+| Workstream | Status | Checkpoint |
+| --- | --- | --- |
+| Textbook and optional eight-week sequence | Implemented, internally reviewed | 20 chapters with original 20 mastery checks and 20 short legal analysis exercises. |
+| Casebook and briefing | Implemented, internally reviewed | 11 verified judicial opinions with original case analyses, comprehension questions and variations. Briefs save locally and can be compared to the model or exported. |
+| Contract practice and Socratic reasoning | Implemented, expansion pending | 43 original MC items including 20 mastery checks and 11 case questions. 12 branching exercises plus 11 case variations yield 23 hypotheticals. |
+| Writing and flashcards | Implemented, expansion pending | 20 writing prompts with short models and a self-assessment rubric. 43 flashcards. |
+| Assessment simulator | Implemented for short drills | Up to 23 mixed items, optional time and time multiplier, raw skill-specific reporting and deferred feedback. Zero fixed full-length JD-Next forms. |
+| Shared platform | Implemented | Track navigation, search, progress, planner, notes via brief and journal records, backups, offline and standalone HTML textbook export. |
+| Independent legal review and native device accessibility | Pending | The internal source-based review and software tests are documented separately. |
+| Public release | Track separately | The GitHub Pages deployment and production checks are recorded with the pull request. |
+
+Next checkpoint: improve model annotations and extend the original contract bank by issue family. Seek independent editorial review and resolve the published timing discrepancy before producing realistic full-length forms.
+
+# v5.0 migration progress
 The migrated LSAT application is live at [Law School Mastery](https://noumena000.github.io/Law-School-Mastery/) and passed local regression tests. See [migration](MIGRATION.md) for publication status. The LSAT inventory below is the verified count inherited from the merged source.
 
 | Workstream | Status | Current result |

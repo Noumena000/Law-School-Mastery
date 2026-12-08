@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.1 · JD-Next curriculum checkpoint
+
+- Added an optional eight-week track with 20 chapters, 11 linked court opinions and independently written case studies.
+- Added a FIRAC briefing laboratory, branching contract hypotheticals, 20 legal writing exercises, 43 original multiple-choice items and 43 flashcards.
+- Integrated shared search, progress, bookmarks, planner, error journal, writing drafts, backups and course-scoped offline access. Preserved all LSAT IDs and forms.
+- Added an untimed or optionally timed JD-Next drill with separate session state, flagging and raw skill results. The bank currently supports up to 23 drill items. Full-length forms are pending.
+
 ## 5.0 migration checkpoint
 
 - Extracted the complete LSAT course and its eight course-specific commits from the merged source.

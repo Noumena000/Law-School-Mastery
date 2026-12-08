@@ -41,3 +41,11 @@ The earlier 93/100 performance and 100/100 accessibility measurements describe t
 ## Public GitHub Pages verification
 
 The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena000.github.io/Law-School-Mastery/). It returned HTTP 200. A live browser opened chapter 32 directly by fragment, displayed the chapter’s assessment, then navigated to Practice Examinations and loaded the full-length form control. The application module delivered by Pages matched the Git blob for the deployed migration. The earlier storage and offline tests were run locally on the uppercase project path. The original LSAT course returned HTTP 200 at its original URL.
+
+## v5.1 JD-Next checkpoint
+
+- Node suite passed all 13 tests. The JD-Next tests check unique IDs, curriculum and authority references, a mastery item for every chapter, complete explanations, an explicit record of the official timing discrepancy, and compatible backups with separate JD-Next and LSAT exam records.
+- Chromium browser regression passed on the local case-preserved `/Law-School-Mastery/` prefix. It exercised JD-Next search, chapter and case links, FIRAC autosave and export, material-fact annotations, model comparison, progress, Socratic branching, writing revisions, flashcard scheduling, the practice drill and its resumption, and the standalone textbook and casebook export.
+- The regression resolved all 60 LSAT chapter fragments and ran existing study, exam, timing, storage migration, backup, theme and keyboard checks. All 14 sample routes fit at 375, 390, 430, 768 and 1366 CSS pixels without document-level horizontal overflow.
+- Chromium reopened a cached JD-Next lesson offline. The test kept the old course and unrelated caches and retained the existing browser-storage keys.
+- Responsive results are viewport simulations. Prior axe and Lighthouse scores cover an earlier LSAT checkpoint. Native iPhone Safari, a new WCAG audit and screen-reader usability are pending.
