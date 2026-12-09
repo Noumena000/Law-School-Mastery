@@ -3587,5 +3587,353 @@
     ],
     "hint": "Separate a change in detection from a change in the underlying phenomenon.",
     "trap": "Assuming an observed count tracks actual prevalence without regard to sensitivity."
+  },
+  {
+    "id": "lr-int26-01",
+    "chapter": "ch25",
+    "family": "Flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "denominator",
+      "conditional probability"
+    ],
+    "stimulus": "A study of rejected grant applications found that 65 percent were submitted by small organizations and 35 percent by large organizations. The author concludes that small organizations were more likely to have their applications rejected than large organizations.",
+    "stem": "The reasoning is most vulnerable to criticism on the ground that it",
+    "choices": [
+      "assumes the size of an organization never changes during grant review",
+      "confuses the proportion of rejected applications belonging to each group with the rejection rate within each group",
+      "assumes that rejection results exclusively from the size of an organization",
+      "fails to determine whether the review panel rejected a majority of all applications",
+      "infers that every application submitted by a small organization was rejected"
+    ],
+    "answer": 1,
+    "explanations": [
+      "Size changes are not the central defect in the stipulated comparison.",
+      "The denominator for the reported proportions is rejected applications, while the conclusion requires all applications within each size category.",
+      "No exclusive causal claim is stated.",
+      "The overall rejection rate cannot by itself resolve the group-specific comparison.",
+      "The conclusion compares probabilities, not universal rejection."
+    ],
+    "hint": "What population supplies the denominator of the reported figures?",
+    "trap": "Reversing the conditioning event."
+  },
+  {
+    "id": "lr-int26-02",
+    "chapter": "ch26",
+    "family": "Parallel reasoning",
+    "difficulty": "Advanced",
+    "skills": [
+      "quantifiers",
+      "conditional inference"
+    ],
+    "stimulus": "Every edition selected for critical review has either a documented provenance or an independently authenticated signature. No edition in collection Z has a documented provenance. Some editions in collection Z were selected for critical review. Therefore some editions in collection Z have an independently authenticated signature.",
+    "stem": "Which argument is most similar in its reasoning?",
+    "choices": [
+      "Every bird recorded in the survey is migratory or nocturnal. Some nocturnal birds are recorded, so some recorded birds are migratory.",
+      "All exhibits require insurance and supervision. Some insured exhibits are supervised, so some supervised exhibits require insurance.",
+      "Every licensed vessel has a radio or an emergency beacon. No vessel in harbor H has a radio. Some vessels in H are licensed, so some vessels in H have an emergency beacon.",
+      "Every verified record is indexed or archived. The record is indexed, so it is verified.",
+      "No mammal in the reserve is domesticated. Some animals in the reserve are mammals, so no animal in the reserve is domesticated."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The nocturnal disjunct can satisfy the condition without migration.",
+      "The structure lacks elimination of one alternative for a known witness.",
+      "The existential licensed witness must satisfy one disjunct; the exclusion rules out the first, so the second follows.",
+      "This reverses a sufficient conditional.",
+      "The existential witness does not justify a universal claim about every animal."
+    ],
+    "hint": "Track a single existential witness and rule out one disjunct.",
+    "trap": "Matching topical similarity rather than quantifier and disjunction structure."
+  },
+  {
+    "id": "lr-int26-03",
+    "chapter": "ch27",
+    "family": "Principle justification",
+    "difficulty": "Advanced",
+    "skills": [
+      "principle scope",
+      "normative bridge"
+    ],
+    "stimulus": "Two feasible designs for a digital archive provide researchers with equally comprehensive access to its historical documents. Design X requires visitors to create an account disclosing their legal name; Design Y does not. The archive's stated objectives do not require identifying visitors, and the designs have no other relevant differences. The director recommends Design Y.",
+    "stem": "Which principle most directly justifies the recommendation?",
+    "choices": [
+      "An institution should not make its records available to people it cannot identify.",
+      "Access to research resources is always more important than every privacy concern.",
+      "An institution should choose the least expensive design even when it fails to satisfy its objectives.",
+      "When alternative designs meet all relevant objectives equally well, prefer the one that requires less unnecessary disclosure of personal information.",
+      "A privacy-preserving design should be adopted only if no researcher objects to it."
+    ],
+    "answer": 3,
+    "explanations": [
+      "This would favor identification, not explain the choice of Y.",
+      "No conflict between access and privacy is established; both designs give equal access.",
+      "Costs are not the stated difference.",
+      "The principle connects equivalent performance and unnecessary disclosure to the preference for Y.",
+      "This imposes a necessary condition not established in the passage."
+    ],
+    "hint": "Identify the single stated difference between otherwise equivalent options.",
+    "trap": "Choosing a broad value claim that fails to distinguish the alternatives."
+  },
+  {
+    "id": "lr-int26-04",
+    "chapter": "ch28",
+    "family": "Resolve or explain",
+    "difficulty": "Advanced",
+    "skills": [
+      "weighted averages",
+      "measurement"
+    ],
+    "stimulus": "A journal reduced the average time from submission to its first editorial decision for both accepted and rejected manuscripts. Yet the average time to a first decision across all submitted manuscripts increased. Historically and after the change, accepted manuscripts took much longer to receive a first decision than rejected ones.",
+    "stem": "Which fact most helps explain the apparent discrepancy?",
+    "choices": [
+      "The proportion of submissions accepted increased substantially enough to outweigh the decreases in each category's average decision time.",
+      "The number of submissions increased, but the proportions accepted and rejected remained fixed.",
+      "The average decision time declined more for accepted manuscripts than for rejected manuscripts, with unchanged acceptance proportions.",
+      "The journal measured the dates of first decisions in the same way throughout the period.",
+      "The journal received fewer submissions in each category, with their relative proportions unchanged."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The changing weights favor the slower category enough to reverse the aggregate trend.",
+      "With fixed weights both component decreases force an aggregate decrease.",
+      "Unequal decreases do not reverse the direction when weights are fixed.",
+      "Stable measurement is compatible with the findings but does not explain the reversal.",
+      "Lower counts with unchanged weights do not reverse the average."
+    ],
+    "hint": "Which category has the higher mean, and what change in its weight could offset both decreases?",
+    "trap": "Confusing a changing sample size with a changing mixture."
+  },
+  {
+    "id": "lr-int26-05",
+    "chapter": "ch29",
+    "family": "Point of agreement or disagreement",
+    "difficulty": "Advanced",
+    "skills": [
+      "attribution",
+      "evidential standards"
+    ],
+    "stimulus": "Hale: A shared textual error makes common authorship of the two anonymous essays possible, but it does not establish common authorship because both writers might have copied an earlier source. Suri: I agree that copying from a common source is possible. Nonetheless, given the other evidence, the shared error provides some additional support for common authorship.",
+    "stem": "Which statement about their positions is best supported?",
+    "choices": [
+      "They disagree about whether copying from a common source is possible.",
+      "They disagree about whether the shared error deductively establishes common authorship.",
+      "Hale rejects common authorship, whereas Suri regards it as certain.",
+      "They agree that the shared error is conclusive only if the two essays have different authors.",
+      "They agree that common-source copying is possible; Hale's position on whether the error provides some nonconclusive support is not settled."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Both expressly acknowledge the alternative.",
+      "Suri claims some support, not deductive establishment.",
+      "Hale allows common authorship, and Suri does not assert certainty.",
+      "Neither asserts such a condition.",
+      "Hale denies conclusive force, which is compatible with Suri's weaker support claim."
+    ],
+    "hint": "Distinguish no conclusive evidence from no evidence at all.",
+    "trap": "Converting rejection of a strong inference into rejection of a weaker one."
+  },
+  {
+    "id": "lr-int26-06",
+    "chapter": "ch29",
+    "family": "Evaluate the argument",
+    "difficulty": "Advanced",
+    "skills": [
+      "discriminating evidence",
+      "generalization"
+    ],
+    "stimulus": "A curator predicts that moving a painting to a less humid exhibition room will slow its deterioration. The prediction is based on a study of paper drawings in which deterioration was associated with higher humidity. The painting uses a different material and protective coating from the drawings.",
+    "stem": "Which question would be most useful in evaluating the curator's inference?",
+    "choices": [
+      "Were the drawings and painting produced in the same century?",
+      "Do the materials and coating of the painting respond to humidity changes in the relevant range in a way comparable to the materials studied?",
+      "Were the drawings exhibited in the same institution as the painting?",
+      "Does the curator favor exhibiting paintings rather than drawings?",
+      "How many visitors saw the drawings before the study began?"
+    ],
+    "answer": 1,
+    "explanations": [
+      "The date is not itself a mechanism linking humidity to deterioration.",
+      "The inference depends on whether the effect generalizes across materials and protective coatings.",
+      "Institutional location alone does not establish comparable susceptibility.",
+      "Preference does not establish the material response.",
+      "Attendance is unrelated to the stated basis for the prediction."
+    ],
+    "hint": "Which similarity is necessary for transferring this particular empirical result?",
+    "trap": "Counting surface similarities rather than testing the relevant mechanism."
+  },
+  {
+    "id": "lr-int26-07",
+    "chapter": "ch30",
+    "family": "Flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "causal inference",
+      "necessary condition"
+    ],
+    "stimulus": "An organization concludes its new anonymous evaluation procedure both improves employee morale and is fair. Its reasons are that reported satisfaction increased after introduction and that fair evaluation procedures must protect reviewers from retaliation, which the new procedure does.",
+    "stem": "Which evaluation is most accurate?",
+    "choices": [
+      "Both conclusions follow because anonymity is a necessary condition of fairness.",
+      "The fairness conclusion is established, but the causal claim requires additional evidence.",
+      "The causal claim overlooks alternative explanations for increased reported satisfaction, and the fairness claim treats one necessary condition as sufficient.",
+      "The fairness conclusion is necessarily false because anonymous procedures cannot be fair.",
+      "The argument establishes the causal claim but mistakes the direction of the fairness condition."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Protection is stated as necessary, not sufficient, and does not establish the causal claim.",
+      "The necessary fairness condition alone does not establish fairness.",
+      "Each conclusion has a distinct inferential gap: causal attribution and reversal of a requirement.",
+      "The argument's weakness does not establish falsity or an incompatibility with anonymity.",
+      "Temporal sequence alone does not establish attribution."
+    ],
+    "hint": "Evaluate each conclusion using the appropriate standard.",
+    "trap": "Treating one flaw as if it resolves every part of a mixed argument."
+  },
+  {
+    "id": "lr-int26-08",
+    "chapter": "ch30",
+    "family": "Sufficient assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "normative bridge",
+      "conditional chain"
+    ],
+    "stimulus": "Under a hypothetical research code, every experiment collecting identifiable medical data requires independent review. Experiment T collects identifiable medical data and involves participants unable to provide consent themselves. The committee concludes that T must be evaluated by a specialist panel.",
+    "stem": "Which premise, if assumed, guarantees the committee's conclusion?",
+    "choices": [
+      "Every experiment evaluated by a specialist panel requires independent review.",
+      "Some experiments requiring independent review involve participants unable to provide consent themselves.",
+      "Every experiment involving such participants is conducted at a medical institution.",
+      "Every experiment requiring independent review and involving participants unable to provide consent themselves must be evaluated by a specialist panel.",
+      "Only experiments collecting identifiable medical data are evaluated by specialist panels."
+    ],
+    "answer": 3,
+    "explanations": [
+      "This establishes review as a consequence of specialist evaluation, not its sufficient condition.",
+      "The witness is not connected to the conclusion by a rule.",
+      "Location does not establish specialist review.",
+      "The original rule establishes independent review, and the additional participant fact satisfies the other condition.",
+      "The only-if rule runs from specialist review to data collection."
+    ],
+    "hint": "Establish the first rule's consequence, then combine it with the participant condition.",
+    "trap": "Choosing a converse or an existential statement that does not apply to the particular experiment."
+  },
+  {
+    "id": "lr-int26-09",
+    "chapter": "ch30",
+    "family": "Weaken",
+    "difficulty": "Advanced",
+    "skills": [
+      "construct validity",
+      "reporting bias"
+    ],
+    "stimulus": "A college reports that a course in critical reasoning increased its students' ability to assess unfamiliar arguments, because students answered more of the course's end-of-term questions correctly than they answered at the start of term. The college attributes the increase to general improvement rather than familiarity with particular questions.",
+    "stem": "Which finding most weakens the interpretation of the results as improvement in transferable reasoning?",
+    "choices": [
+      "Students were assigned to the course randomly.",
+      "Both assessments had the same number of questions.",
+      "Students reported that the course was demanding.",
+      "The course covered both deductive and inductive reasoning.",
+      "Nearly all end-of-term questions were identical to questions explicitly practiced in class, and performance on previously unseen questions did not improve."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Random assignment helps isolate treatment but does not establish the measured construct.",
+      "Equal length does not establish familiarity or transfer.",
+      "Difficulty perceptions do not resolve transfer.",
+      "The curriculum's scope does not demonstrate acquired skills.",
+      "Rehearsed items may reflect familiarity; no improvement on novel items directly undermines the transfer interpretation."
+    ],
+    "hint": "Which outcome would distinguish memorized performance from skill on unfamiliar tasks?",
+    "trap": "Equating higher scores on repeated material with generalized competence."
+  },
+  {
+    "id": "lr-int26-10",
+    "chapter": "ch30",
+    "family": "Most strongly supported",
+    "difficulty": "Advanced",
+    "skills": [
+      "scope",
+      "evidential force"
+    ],
+    "stimulus": "A randomized study assigned volunteers to a training program or a control activity. Participants in the training program improved more on one test of deductive reasoning than control participants. The study did not evaluate other reasoning skills, later retention, or people who would not volunteer. Assume the study was well conducted.",
+    "stem": "Which claim is most strongly supported?",
+    "choices": [
+      "For the volunteers under the study conditions, assignment to the training program improved performance on the measured deductive reasoning task relative to the control activity.",
+      "The program improves every form of reasoning for all people who receive it.",
+      "The improvement persists for at least one year.",
+      "The program ought to be required for every student.",
+      "The control activity caused a reduction in participants' general intelligence."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This is the bounded causal comparison supported by random assignment and the measured outcome.",
+      "The study concerns one task and a volunteer sample.",
+      "No retention outcome was measured.",
+      "A mandatory policy needs separate normative and practical justification.",
+      "No such change in general intelligence was measured."
+    ],
+    "hint": "Preserve the intervention, measured outcome, population and time period.",
+    "trap": "Generalizing beyond the measured construct or treating a benefit as sufficient for a mandate."
+  },
+  {
+    "id": "lr-int26-11",
+    "chapter": "ch30",
+    "family": "Strengthen",
+    "difficulty": "Advanced",
+    "skills": [
+      "alternative explanations",
+      "transfer"
+    ],
+    "stimulus": "A researcher hypothesizes that a new approach to teaching arguments improves reasoning across subject areas rather than merely improving familiarity with the subject matter used in instruction.",
+    "stem": "Which finding most strengthens this hypothesis?",
+    "choices": [
+      "Participants prefer the subject matter of the training examples to that used in the control course.",
+      "Participants assigned the new approach perform better on novel arguments from several disciplines not used during instruction than comparable participants assigned a control approach.",
+      "Participants improve on repeated examples used during instruction.",
+      "The new approach requires more time per lesson.",
+      "Participants can recall the terminology used by the instructor."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Preference does not demonstrate cross-domain reasoning.",
+      "Novel arguments in untrained domains and a comparison group directly support transfer.",
+      "Repeated examples cannot distinguish transfer from familiarity.",
+      "Time alone is not evidence of transferable improvement.",
+      "Recall does not establish independent application."
+    ],
+    "hint": "Look for performance in new domains under a comparative design.",
+    "trap": "Confusing familiarity or preference with transfer."
+  },
+  {
+    "id": "lr-int26-12",
+    "chapter": "ch30",
+    "family": "Method of reasoning",
+    "difficulty": "Advanced",
+    "skills": [
+      "undercutting",
+      "qualifying conclusions"
+    ],
+    "stimulus": "A theorist maintains that a proposed procedure is obligatory because it is an effective means of meeting an important requirement. A critic accepts both the requirement and the procedure's effectiveness but identifies a less burdensome procedure that meets the same requirement equally well. The critic concludes that the original reasons do not establish an obligation to use the proposed procedure specifically.",
+    "stem": "The critic's reasoning is best described as",
+    "choices": [
+      "denying that the original requirement is important",
+      "showing that the proposed procedure fails to achieve its intended outcome",
+      "arguing that a reason to achieve an outcome does not establish a duty to use one particular means when an equally effective alternative exists",
+      "inferring from a less burdensome alternative that the original procedure is necessarily forbidden",
+      "showing that every obligation entails choosing the least costly option in all circumstances"
+    ],
+    "answer": 2,
+    "explanations": [
+      "The critic grants the requirement.",
+      "The effectiveness is explicitly accepted.",
+      "The alternative undermines the necessity of the particular means without challenging the goal.",
+      "The conclusion is about insufficient justification of an obligation, not prohibition.",
+      "No universal principle about all obligations is established."
+    ],
+    "hint": "Distinguish a duty to achieve an end from a duty to use a specified means.",
+    "trap": "Confusing the failure of a justification with proof of the opposite normative verdict."
   }
 ]
