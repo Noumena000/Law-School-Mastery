@@ -329,8 +329,31 @@ try:
         original_practice.get_by_role("button", name="Reveal reasoning").click()
         expect(original_practice.locator(".practice-feedback")).to_contain_text("Best answer: C")
 
-        routes = ["home", "ch1", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
-        for width in (375, 390, 430, 768, 1366):
+        # Embedded assessment state, written response, and export regression.
+        chapter_two = goto("ch2")
+        embedded = chapter_two.locator('[data-practice="section-check-2"]')
+        embedded.get_by_role("radio").first.check()
+        embedded.get_by_role("button", name="Check answer").click()
+        expect(embedded.locator(".practice-feedback")).to_contain_text("Best answer: A")
+        assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).attempts.some(a=>a.id==='section-check-2' && a.correct)""")
+        response = chapter_two.get_by_role("textbox", name="Your response (saved on this device)")
+        response.fill("A valid inference can have a false premise.")
+        chapter_two.get_by_label("Self-assessment after comparing your reasoning:").select_option("satisfactory")
+        page.reload()
+        expect(page.locator('[data-practice="section-check-2"] input').first).to_be_checked()
+        expect(page.locator("#ch2").get_by_role("textbox", name="Your response (saved on this device)")).to_have_value("A valid inference can have a false premise.")
+        assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).notes['section-response-ch2-review']==='satisfactory'""")
+        textbook = goto("textbook")
+        with page.expect_download() as receipt:
+            textbook.get_by_role("button", name="Download standalone textbook").click()
+        exported_textbook = pathlib.Path(receipt.value.path()).read_text()
+        assert "Can a valid argument have a false conclusion?" in exported_textbook
+        assert ".learning-figure" in exported_textbook
+        assert "Show answer and reasoning" in exported_textbook
+        assert "A valid inference can have a false premise." not in exported_textbook
+
+        routes = ["home", "ch1", "ch2", "ch6", "ch17", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:
                 goto(route)
@@ -366,6 +389,12 @@ try:
         }""")
         assert page.evaluate("localStorage.getItem('lsatmastery:v1')") == original
         assert page.evaluate("localStorage.getItem('lsatlogic:journal')") == '"original note"'
+        offline_settings = goto('settings')
+        offline_settings.get_by_role('button', name='Check offline coverage').click()
+        expect(offline_settings.locator('[data-offline-status]')).to_contain_text('course assets cached')
+        counts = offline_settings.locator('[data-offline-status]').inner_text().split()
+        assert counts[0] == counts[2], counts
+        goto('ch32')
         context.set_offline(True)
         page.reload()
         expect(page.locator("#ch32")).to_contain_text("The interpretive problem")
