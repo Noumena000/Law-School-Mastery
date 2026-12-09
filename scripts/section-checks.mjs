@@ -13,11 +13,12 @@ export function initSectionChecks({getState,save,log}) {
     reveal.before(status);
     const journal=document.createElement('button');journal.type='button';journal.textContent='Review in error journal';journal.hidden=true;
     feedback.after(journal);
+    const retry=document.createElement('button');retry.type='button';retry.textContent='Try again';retry.hidden=true;journal.after(retry);
     function restore(){
       const last=getState().attempts.filter(a=>a.id===id).at(-1);
       radios.forEach((r,i)=>r.checked=last?.selected===i);
       status.textContent=last?'Previous attempt saved. Choose an answer to practise again.':'Choose an answer, then check it.';
-      feedback.hidden=true;journal.hidden=true;reveal.setAttribute('aria-expanded','false');
+      feedback.hidden=true;journal.hidden=true;retry.hidden=!last;reveal.setAttribute('aria-expanded','false');
     }
     restore();
     reveal.textContent='Check answer';
@@ -27,15 +28,16 @@ export function initSectionChecks({getState,save,log}) {
       if(!feedback.hidden){feedback.hidden=true;reveal.setAttribute('aria-expanded','false');reveal.textContent='Review reasoning';return;}
       if(reveal.textContent==='Review reasoning'){feedback.hidden=false;reveal.setAttribute('aria-expanded','true');reveal.textContent='Hide reasoning';const last=getState().attempts.filter(a=>a.id===id).at(-1);journal.hidden=last?.correct!==false;return;}
       const state=getState(),correct=selected===answer;
+      if(state.attempts.length>=20000){status.textContent='Attempt history is full. Export your progress before starting a new record.';return;}
       state.attempts.push({id,area:'lesson',selected,correct,at:Date.now()});
-      if(state.attempts.length>20000)state.attempts.shift();
       const saved=save();
       status.textContent=(state.settings.deferFeedback?'Answer recorded.':correct?'Correct.':'Review the reasoning.')+(saved?' Saved on this device.':' Could not save.');
       feedback.hidden=state.settings.deferFeedback;reveal.setAttribute('aria-expanded',String(!feedback.hidden));
       reveal.textContent=feedback.hidden?'Review reasoning':'Hide reasoning';
-      journal.hidden=correct||state.settings.deferFeedback;
+      journal.hidden=correct||state.settings.deferFeedback;retry.hidden=false;
       journal.onclick=()=>log(q,selected);
     };
+    retry.onclick=()=>{radios.forEach(r=>r.checked=false);feedback.hidden=true;journal.hidden=true;reveal.textContent='Check answer';reveal.setAttribute('aria-expanded','false');status.textContent='Choose an answer for a fresh attempt.'};
     radios.forEach(r=>r.addEventListener('change',()=>{feedback.hidden=true;journal.hidden=true;reveal.textContent='Check answer';reveal.setAttribute('aria-expanded','false');status.textContent='Ready to check your answer.'}));
   }
   for(const box of document.querySelectorAll('.section-check')){
