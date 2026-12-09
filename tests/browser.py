@@ -452,6 +452,8 @@ try:
         assert "Flagging results for 1,000 hypothetical records" in exported_textbook
         assert "What proportion of flagged applications miss a document?" in exported_textbook
         assert "B. 20/50" in exported_textbook
+        assert 'href="https://noumena000.github.io/Law-School-Mastery/#logical/lr-applied-01"' in exported_textbook
+        assert 'href="https://noumena000.github.io/Law-School-Mastery/#reading/measured-praise"' in exported_textbook
         assert "Confidence (optional)" not in exported_textbook
         assert ".learning-figure" in exported_textbook
         assert "Show answer and reasoning" in exported_textbook

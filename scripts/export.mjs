@@ -1,9 +1,12 @@
 import { $, $$, esc, link, load, download, paragraph, disclosure, list, letter } from './ui.mjs';
 
+const liveCourse='https://noumena000.github.io/Law-School-Mastery/';
 const title='Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation';
 const strip=element=>{
   const clone=element.cloneNode(true);
-  $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/Law-School-Mastery/#journal'});
+  $$('a[href="#journal"],a[href^="#logical/"]',clone).forEach(anchor=>{
+    anchor.href=liveCourse+anchor.getAttribute('href');
+  });
   clone.removeAttribute('hidden');
   $$('[data-assessment],button,input,textarea,select,fieldset,.practice-confidence,.demo .result,.lab-output,.chapter-jump,.symbol-toolbar',clone).forEach(node=>node.remove());
   $$('.section-check label, .section-check [role=status]',clone).forEach(node=>node.remove());
@@ -47,7 +50,8 @@ export async function exportTextbook(references) {
       sections.map(part=>{
         const [heading,...rows]=part.split('\n');
         return '<section><h2>'+esc(heading)+'</h2>'+rows.filter(Boolean).map(row=>row.startsWith(':: ')?disclosure('Show model response',paragraph(row.slice(3))):paragraph(row)).join('')+'</section>';
-      }).join('')+checkMarkup(ch.id)+'<p>References · '+refs.split(',').map(id=>link('export-ref-'+id,id)).join(' · ')+'</p></article>';
+      }).join('')+(ch.readingPractice?'<p><a href="'+liveCourse+'#reading/'+esc(ch.readingPractice)+'">Open the original reading practice online</a></p>':'')+
+      checkMarkup(ch.id)+'<p>References · '+refs.split(',').map(id=>link('export-ref-'+id,id)).join(' · ')+'</p></article>';
   });
   const commonSources='<article><h1>References for Parts VI–VIII</h1><ul>'+Object.entries(references).map(([id,[name,url]])=>'<li id="export-ref-'+id+'"><a href="'+esc(url)+'">'+esc(name)+'</a></li>').join('')+'</ul></article>';
   const offline='<style>'+css+'\n'+courseCss+'\nbody main{margin:0 auto;padding:1.2rem;max-width:880px}article{margin:2rem auto}article a{overflow-wrap:anywhere}.printonly{display:block}@media print{details{break-inside:avoid}}</style>';
