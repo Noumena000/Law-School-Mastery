@@ -429,6 +429,17 @@ try:
         expect(form.get_by_role("heading", name="Answer review")).to_be_visible()
         expect(form.get_by_role("heading", name="Raw results")).to_have_count(0)
         expect(form.get_by_role("heading", name="Section time")).to_have_count(0)
+        parallel = goto("ch26-s7")
+        parallel.get_by_role("link", name="Practice item 1").click()
+        logical = page.locator("#logical")
+        expect(logical.get_by_label("Search text or question ID")).to_have_value("lr-applied-01")
+        expect(logical.get_by_label("Choose a question")).to_have_value("lr-applied-01")
+        logical.get_by_role("radio").nth(3).check()
+        logical.get_by_label("Confidence (optional)").select_option("confident")
+        logical.get_by_role("button", name="Check answer").click()
+        expect(logical).to_contain_text("Best answer D")
+        progress = goto("progress")
+        expect(progress).to_contain_text("Confident · 1 rated")
         resources = goto("resources")
         expect(resources.get_by_role("link", name="Official Reading Comprehension sample questions")).to_be_visible()
         textbook = goto("textbook")
@@ -441,12 +452,14 @@ try:
         assert "Flagging results for 1,000 hypothetical records" in exported_textbook
         assert "What proportion of flagged applications miss a document?" in exported_textbook
         assert "B. 20/50" in exported_textbook
+        assert 'href="https://noumena000.github.io/Law-School-Mastery/#logical/lr-applied-01"' in exported_textbook
+        assert 'href="https://noumena000.github.io/Law-School-Mastery/#reading/measured-praise"' in exported_textbook
         assert "Confidence (optional)" not in exported_textbook
         assert ".learning-figure" in exported_textbook
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
 
-        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch32", "ch36", "ch40", "reading/labels-and-ownership", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-lesson/jd-08", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch26-s7", "ch28", "ch32", "ch36", "ch40", "reading/labels-and-ownership", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-lesson/jd-08", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:

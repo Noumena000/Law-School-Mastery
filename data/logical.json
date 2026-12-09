@@ -2229,5 +2229,257 @@
       "Evidence that both titles refer to the same event explains the supposed inconsistency.",
       "It connects both titles to one date and event."
     ]
+  },
+  {
+    "family": "Parallel reasoning",
+    "chapter": "ch26",
+    "difficulty": "Intermediate",
+    "stimulus": "If all requested corrections were made, the catalogue is ready. If the catalogue is ready, the files can be sent today. The files cannot be sent today. So at least one requested correction was not made.",
+    "stem": "Which argument has a pattern of reasoning most similar to the one above?",
+    "choices": [
+      "If the generator works, the alarm sounds. The alarm sounds whenever the auxiliary battery is active. The auxiliary battery is active, so the generator works.",
+      "If the shop opens early, the first delivery can enter. If the first delivery can enter, work begins ahead of schedule. The shop opens early, so work begins ahead of schedule.",
+      "If the shipment arrives, repairs can begin. Repairs cannot begin unless the site is open. The shipment did not arrive, so the site is closed.",
+      "A filed request is logged, and a logged request gets a number. This request has no number, so it was not filed.",
+      "An application can be printed if it is saved or emailed. It was not emailed, so it can be printed only if it was saved."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The premises allow the auxiliary battery to explain the alarm without the generator.",
+      "This chains positive links forward from the first antecedent.",
+      "This infers absence of the final condition from absence of the first.",
+      "The two conditionals form a chain whose last consequent is denied. Denying it rules out the original antecedent.",
+      "The first rule gives two sufficient routes without excluding additional routes."
+    ],
+    "skills": [
+      "conditional reasoning",
+      "modus tollens"
+    ],
+    "trap": "Match the direction of support and the denial of the last link.",
+    "id": "lr-applied-01"
+  },
+  {
+    "family": "Parallel reasoning",
+    "chapter": "ch26",
+    "difficulty": "Advanced",
+    "stimulus": "All petitions submitted by the coalition received both a tracking number and a deadline. One of the petitions submitted on Friday had no deadline. Therefore at least one petition submitted on Friday was not submitted by the coalition.",
+    "stem": "Which argument has a pattern of reasoning most similar to the one above?",
+    "choices": [
+      "All exhibits acquired before July are catalogued. Some catalogued exhibits needed repairs. Therefore some exhibits acquired before July needed repairs.",
+      "All recordings from the afternoon session have a session log and two independent transcripts. A recording in the teaching set lacks a second transcript. So at least one recording in the teaching set did not come from the afternoon session.",
+      "All annual reports include an index. This activity report contains an index. It is therefore an annual report.",
+      "Every proposal received this week was registered. Some proposals arrived this morning. So all proposals that arrived this morning were registered.",
+      "Some parcels on the shelf are fragile. Fragile parcels require a padded box. So some parcels on the shelf require a padded box."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A catalogued item that needs repairs need not come from the pre-July group.",
+      "The missing required feature rules out the named origin for a witness drawn from the specified group.",
+      "The reasoning treats a required feature as sufficient and does not infer a negative classification.",
+      "This relies on the inclusion of today in the week and reaches a positive conclusion.",
+      "This moves a witness forward through the rule. The original reasons backward from a missing requirement."
+    ],
+    "skills": [
+      "quantified logic",
+      "witness preservation"
+    ],
+    "trap": "A witness from the observed group must fail a required feature of the comparison group.",
+    "id": "lr-applied-02"
+  },
+  {
+    "family": "Parallel reasoning",
+    "chapter": "ch26",
+    "difficulty": "Intermediate",
+    "stimulus": "The venue will either close the gallery for repairs or keep it open. If it closes the gallery, it will move its lectures outdoors. If it keeps the gallery open, it will move its lectures outdoors to keep the entrance clear. Thus it will move its lectures outdoors.",
+    "stem": "Which argument has a pattern of reasoning most similar to the one above?",
+    "choices": [
+      "If the central office closes, the hearing will move online or to another building. It will move online. So the office will close.",
+      "The board will publish either the full report or a summary. If it publishes the full report, it will delay release. It will not delay release, so it will publish a summary.",
+      "If the weather is clear, the team can train outdoors. If it rains, the team can train indoors. So whatever the weather, it will train indoors.",
+      "If the contract is accepted, deliveries begin in April. If deliveries begin in April, training begins in March. So if the contract is accepted, training begins in March.",
+      "The commission will approve or reject the proposals this week. Approval requires publishing the record; rejection also requires publishing it. So the record will be published."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The move is inferred to establish the antecedent, rather than derived in each of two cases.",
+      "One alternative is eliminated. The reasoning does not derive a common consequence of both.",
+      "The two consequences differ, and the premises do not secure indoor training in both cases.",
+      "This chains successive conditionals rather than joining two paths to a shared result.",
+      "Each stated alternative independently entails the same result."
+    ],
+    "skills": [
+      "proof by cases",
+      "disjunction"
+    ],
+    "trap": "Check whether the same conclusion follows under each of the stated alternatives.",
+    "id": "lr-applied-03"
+  },
+  {
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "stimulus": "A conference gives its speaking slots to the first people who complete an online form. The form opens during office hours. Applicants whose jobs prohibit personal web use during those hours cannot apply until late. The conference should use a lottery among eligible applicants who respond within a full day.",
+    "stem": "Which principle, if accepted, most helps justify the conclusion?",
+    "choices": [
+      "A conference should invite as many qualified people as its venue can hold.",
+      "Qualified applicants should always receive identical speaking times.",
+      "Where qualified applicants face avoidable unequal access, an allocation rule should give them a reasonable opportunity to enter before slots are allocated.",
+      "An application procedure should reward those who monitor official notices most closely.",
+      "A lottery should be used only when every applicant accepts a lottery."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The recommendation concerns the allocation rule, without a premise about unused capacity.",
+      "Speaking duration does not address unequal access to slots.",
+      "A full-day window and lottery answer the timing disadvantage the principle identifies.",
+      "This supports rewarding speed or vigilance and may favor the current system.",
+      "This gives a necessary condition with no evidence that the condition is satisfied."
+    ],
+    "skills": [
+      "fairness reasoning",
+      "normative bridge"
+    ],
+    "trap": "Choose a rule that supports the recommended improvement under the stated obstacle.",
+    "id": "lr-applied-04"
+  },
+  {
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Advanced",
+    "stimulus": "A housing association distributes a fixed number of noise-reduction grants based on each building’s average street-noise reading. Buildings with similar averages can differ substantially in night noise, and the program’s only aim is to reduce disturbances that repeatedly wake residents. It should prioritize applicants using measures of repeated night disturbances.",
+    "stem": "Which principle, if accepted, most helps justify the conclusion?",
+    "choices": [
+      "When allocating scarce aid for a single specified problem, prefer a practicable measure that more directly tracks that problem among recipients.",
+      "A grant program should keep using a measure so long as the same measurement protocol applies to every building.",
+      "Residents should receive compensation whenever an association cannot prevent daytime noise.",
+      "A useful indicator should always identify every person who experiences the problem.",
+      "Priority should be determined only by the total number of applications from each building."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Repeated night disturbance tracks the specified target more closely than a building’s overall average.",
+      "Procedural uniformity does not favor changing to a more relevant measure.",
+      "The proposal concerns allocation for nighttime disturbances.",
+      "The argument establishes neither that the new measure is perfect nor that perfection is needed.",
+      "Application volume does not directly measure the harm the program is designed to reduce."
+    ],
+    "skills": [
+      "relevance",
+      "principle selection"
+    ],
+    "trap": "Match the measure to the program’s stated aim.",
+    "id": "lr-applied-05"
+  },
+  {
+    "family": "Principle justification",
+    "chapter": "ch27",
+    "difficulty": "Intermediate",
+    "stimulus": "A small town agreed to keep a pedestrian bridge open until a second crossing was complete. People arranged their bus connections around that assurance. Engineers now propose closing the bridge for convenience a month early. They report no safety or maintenance reason for doing so. The town should keep it open for the remaining month.",
+    "stem": "Which principle, if accepted, most helps justify the conclusion?",
+    "choices": [
+      "When safety requires breaking an assurance, a public body should announce the closure promptly.",
+      "Commuters should always favor routes with redundant crossings.",
+      "Engineers should be allowed to revise the design of any project they supervise.",
+      "A crossing should be kept open only when more people use it than all alternatives.",
+      "A public body should honor an assurance people have reasonably relied on when doing so presents no substantial competing concern."
+    ],
+    "answer": 4,
+    "explanations": [
+      "This governs a safety exception. The case supplies no safety conflict and asks whether the assurance should be honored.",
+      "This places a precaution on commuters without supplying a reason for the town to keep its schedule.",
+      "Design discretion does not justify honoring the separate assurance about access.",
+      "The comparison is unstated and the necessary condition does not justify the policy.",
+      "In the case described people relied on the town’s assurance and the proposed change is for convenience."
+    ],
+    "skills": [
+      "reliance",
+      "normative bridge"
+    ],
+    "trap": "Find a principle that joins the assurance and people’s reliance to the recommendation.",
+    "id": "lr-applied-06"
+  },
+  {
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "difficulty": "Intermediate",
+    "stimulus": "Marin: The city should publish anonymized inspection records as soon as each inspection is complete. Keeping names private addresses the main concern, and immediate release helps identify emerging patterns. Sol: I favor publishing anonymized inspection records, but the city should do so only after appeals are resolved. A premature record can describe a conclusion that is later reversed.",
+    "stem": "The speakers disagree about whether the city should",
+    "choices": [
+      "give the public any anonymized inspection records",
+      "hide the names of people identified by inspections",
+      "treat findings as immune from appeal once published",
+      "release anonymized records before the appeals process is complete",
+      "design a better inspection process"
+    ],
+    "answer": 3,
+    "explanations": [
+      "Both speakers support anonymized release under their preferred policy.",
+      "Both speakers accept anonymized records.",
+      "Marin supports early release without claiming that publication fixes the finding.",
+      "Marin supports release immediately after inspection. Sol requires waiting until appeals end.",
+      "Neither speaker commits to a position about conducting the inspections."
+    ],
+    "skills": [
+      "scope",
+      "point at issue"
+    ],
+    "trap": "Find a proposition explicitly affirmed by one speaker and denied by the other.",
+    "id": "lr-applied-07"
+  },
+  {
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "stimulus": "Inez: A restored recording should remain in the public index under the date of the original performance. The restoration can have a separate date in its public technical notes. Pavel: The original performance date should be visible in the public technical notes, but the index should organize restored items by the date they were restored.",
+    "stem": "Both speakers are committed to which claim?",
+    "choices": [
+      "The date of restoration should determine the position of a record in the index.",
+      "The original performance date should remain available in a public record of the item.",
+      "The date of restoration should be omitted from the technical notes.",
+      "Both dates should be used as equal sorting keys in the index.",
+      "Technical notes should record only material unknown before the restoration."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Pavel accepts that indexing rule. Inez wants the original date to determine position.",
+      "Inez places it in the index and Pavel keeps it in the item’s notes.",
+      "Inez explicitly allows including it. Pavel does not specify exclusion.",
+      "Each speaker gives one date priority as the organization of the index.",
+      "Neither imposes this general restriction."
+    ],
+    "skills": [
+      "shared commitment",
+      "attribution"
+    ],
+    "trap": "Compare the same action or policy, distinguishing content from its location.",
+    "id": "lr-applied-08"
+  },
+  {
+    "family": "Point of agreement or disagreement",
+    "chapter": "ch29",
+    "difficulty": "Advanced",
+    "stimulus": "Reed: If the volunteer service continues to rely on personal vehicles, it should match volunteers with passengers by neighborhood to limit travel. Nola: It should keep using personal vehicles. If the service adopts a neighborhood rule, the rule should allow exceptions for passengers in less populated areas.",
+    "stem": "Which statement about the speakers’ commitments is most strongly supported?",
+    "choices": [
+      "Both explicitly support continued reliance on personal vehicles.",
+      "They disagree about whether less populated areas should have exceptions.",
+      "Reed endorses neighborhood matching under a condition; Nola recommends exceptions if that policy is adopted.",
+      "They agree that neighborhood pairing would limit all trips.",
+      "Nola says a neighborhood rule would require the service to stop using personal vehicles."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Nola supports that policy, but Reed states a recommendation conditional on its continuation.",
+      "Nola supports exceptions. Reed expresses no view on them.",
+      "This preserves both stated conditions and avoids inferring additional commitments.",
+      "Reed cites reduced travel as a reason, while Nola does not endorse a travel prediction.",
+      "Nola favors keeping personal vehicles and discusses exceptions separately."
+    ],
+    "skills": [
+      "scope",
+      "insufficient information"
+    ],
+    "trap": "A recommendation conditioned on a rule is not endorsement of the rule itself.",
+    "id": "lr-applied-09"
   }
 ]

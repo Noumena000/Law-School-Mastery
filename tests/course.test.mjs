@@ -220,7 +220,8 @@ test('first encounters, later practice, confidence and older backups remain dist
     attempt('a',false,86_400_002),
     attempt('b',true,10,'unsure'),
     attempt('c',true,86_400_005),
-    {...attempt('b',false,86_400_006),area:'LR'},
+    {...attempt('b',false,86_400_006,'somewhat'),area:'LR'},
+    {...attempt('b',true,86_400_007,'somewhat'),area:'LR'},
   ];
   const {concepts,ratings}=sectionEvidence(items,attempts);
   assert.deepEqual(concepts.get('conditional-probability'),{
@@ -228,6 +229,7 @@ test('first encounters, later practice, confidence and older backups remain dist
   });
   assert.deepEqual(ratings.get('confident'),{rated:1,correct:0});
   assert.deepEqual(ratings.get('unsure'),{rated:1,correct:1});
+  assert.deepEqual(ratings.get('somewhat'),{rated:1,correct:0});
 
   const previous=freshState();
   delete previous.settings.hideTimers;

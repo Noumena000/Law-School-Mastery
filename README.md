@@ -2,7 +2,7 @@
 
 *A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation*
 
-Version 5.1 adds independent JD-Next Preparation alongside LSAT Mastery. [Open the live course](https://noumena000.github.io/Law-School-Mastery/) or [start the JD-Next track](https://noumena000.github.io/Law-School-Mastery/#jd-next). The JD-Next track supplements the official program with 20 original lessons, a casebook, briefing and writing editors, and unofficial practice. Law School Foundations and GRE Mastery are planned. See [migration](MIGRATION.md) and [progress](PROGRESS.md) for tested and pending work.
+Logic & Reasoning Mastery is the academic textbook and LSAT preparation track. JD-Next Preparation supplements the official program with 20 original lessons, a casebook, briefing and writing editors, and unofficial practice. Law School Foundations and GRE Mastery remain planned. [Open the course](https://noumena000.github.io/Law-School-Mastery/) · [Open JD-Next](https://noumena000.github.io/Law-School-Mastery/#jd-next) · [Development progress](PROGRESS.md)
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.lsac.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 
@@ -14,16 +14,16 @@ The [permanent pedagogical standards](PEDAGOGICAL_STANDARDS.md) govern all track
 
 From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/`. Runtime assets use relative URLs and native ES modules. No server-side code, third-party scripts or API keys are required.
 
-Run `node --test tests/*.test.mjs` for content, storage and engine checks. Run `python3 tests/browser.py` with Python Playwright and Chromium for browser tests. Set `LSAT_CHROMIUM` to a locally installed Chromium executable if needed. The browser test starts a local server with the project prefix and a separate legacy-course fixture.
+Run `node --test tests/*.test.mjs` for content, storage and engine checks. Run `python3 tests/browser.py` with Python Playwright and Chromium for browser tests. Set `LSAT_CHROMIUM` to a locally installed Chromium executable if needed. The browser test starts a local server with the project prefix and a separate legacy-course fixture. Run `python3 tests/mobile_webkit.py` with Playwright WebKit for iPhone-sized layout and touch checks.
 
 ## Course data
 
 | Source | Contract |
 | --- | --- |
 | `index.html` | Legacy chapter articles and original fragment IDs. Keep the article IDs, their numbered subsection IDs and original source anchors stable. |
-| `content/index.json` | New chapter manifest with stable `id`, `title` and numeric `part`. |
+| `content/index.json` | New chapter manifest with stable `id`, `title` and numeric `part`. Optional `readingPractice` identifies an original practice set. |
 | `content/chapters/NN.txt` | First row contains number, title, prerequisite numbers and reference IDs separated by ` | `. Sections start with `## `. Each prose line is a paragraph. A line starting with `:: ` is an explanation shown after the learner opens it. Reference descriptors live in `scripts/app.mjs`. |
-| `data/*lr.json`, `data/logical.json` | An LR record has `id`, `chapter`, `family`, `difficulty`, `stimulus`, `stem`, ordered `choices`, a zero-indexed `answer` and same-order `explanations`. New items also record `skills`, `hint`, `trap` and optional `formal`. Difficulty is an editorial estimate. |
+| `data/*lr.json`, `data/logical.json` | An LR record has `id`, `chapter`, `family`, `difficulty`, `stimulus`, `stem`, ordered `choices`, a zero-indexed `answer` and same-order `explanations`. Items can also record `skills`, `hint`, `trap` and `formal`. Difficulty is an editorial estimate. |
 | `data/*rc.json`, `data/reading.json` | Each set has an `id`, `title`, `groups` of titled passages with paragraph strings, thesis and viewpoints, one `analysis` entry per paragraph, and question records with paragraph `evidence`. IDs are unique across both banks and assessments. |
 | `data/writing.json` | Original scenario ID, title, context, perspectives and task. Optional model paragraphs each include text and the move illustrated. |
 | `data/jd-next/*.json` | Stable `jd-` IDs for chapters, cases, questions, branching hypotheticals, flashcards and verified sources. Open `#jd-next` for the eight-week sequence, casebook links and standalone HTML export. |
@@ -37,7 +37,7 @@ The platform uses `lawschoolmastery:state:v1` for progress and `lawschoolmastery
 
 The exam engine stores a section deadline, section index, cursor, selected answers and flags. A running timer counts wall time while a tab is closed. If it expires while the browser is closed, the engine transitions when reopened. Answer keys and explanations are withheld until the final section is locked. Practice timings and reports are educational settings and raw item-level results.
 
-Under `/law-school-mastery/` the service worker caches the minimum shell and previously requested material under the course path. To open new material offline, visit it online once after the service worker starts controlling the page. Closing all course tabs allows a waiting update to activate. HTTP on the public hosting origin needs HTTPS for service workers. The browser test serves that path on localhost. Serving the repository at localhost’s root still supports online study and edition generation.
+Under the GitHub Pages course path the service worker precaches the site shell, lesson files, practice banks and JD-Next resources. Open **Settings** and choose **Check offline coverage** after the worker starts controlling the page. External official resources require a network connection. Close all course tabs to let a waiting update activate. Standalone textbook HTML is available as a portable copy.
 
 ## Textbook editions
 

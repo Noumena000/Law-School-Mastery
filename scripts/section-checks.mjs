@@ -4,20 +4,22 @@ export function sectionEvidence(items, attempts) {
   const first = new Map();
   const latest = new Map();
   for (const attempt of attempts) {
-    if (attempt.area !== 'lesson' || !items.has(attempt.id)) continue;
-    if (!first.has(attempt.id) || attempt.at < first.get(attempt.id).at) first.set(attempt.id, attempt);
-    if (!latest.has(attempt.id) || attempt.at >= latest.get(attempt.id).at) latest.set(attempt.id, attempt);
+    const key=attempt.area+':'+attempt.id;
+    if (!first.has(key) || attempt.at < first.get(key).at) first.set(key, attempt);
+    if (attempt.area==='lesson' && items.has(attempt.id) &&
+        (!latest.has(attempt.id) || attempt.at >= latest.get(attempt.id).at)) latest.set(attempt.id, attempt);
   }
 
   const concepts = new Map();
   const ratings = new Map(confidenceOptions.map(([rating]) => [rating, {rated:0, correct:0}]));
-  for (const [id, attempt] of first) {
+  for (const attempt of first.values()) {
     if (attempt.confidence) {
       const rating = ratings.get(attempt.confidence);
       rating.rated++;
       if (attempt.correct) rating.correct++;
     }
-    const {concept, section} = items.get(id);
+    if (attempt.area!=='lesson' || !items.has(attempt.id)) continue;
+    const {concept, section} = items.get(attempt.id);
     if (!concept) continue;
     if (!concepts.has(concept)) {
       concepts.set(concept, {section, tried:0, correct:0, dates:new Set(), review:null});
@@ -28,7 +30,7 @@ export function sectionEvidence(items, attempts) {
       result.correct++;
       result.dates.add(Math.floor(attempt.at/86_400_000));
     }
-    const last = latest.get(id);
+    const last = latest.get(attempt.id);
     if (!last.correct && (result.review === null || last.at > result.review.at)) {
       result.review = {section, at:last.at};
     }
