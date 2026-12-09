@@ -5,6 +5,9 @@ Accuracy alone does not distinguish secure understanding, lucky guesses and frag
 Classify a miss, articulate a corrected procedure and choose a follow-up item that isolates the same skill. Review distractor analysis.
 ## Worked example
 A learner chose “all” after reading “several” because both options mentioned the right population. “Careless” names the result vaguely. “Expanded the quantifier and never tested a remaining counterexample” identifies a repair. On the next item compare the quantity words before comparing content.
+## Turn an error log into a testable study intervention
+A learner marks a wrong answer “careless.” Reconstruct what happened. The stimulus said every certified applicant filed a form and the learner concluded that form filing guaranteed certification. The error is now specific: reversing the necessary condition. Rewrite the proposition, state the contrapositive, and create a case of someone who filed without being certified.
+Set a follow-up on an unfamiliar problem with different surface language. If accuracy improves only on the original item, memory for the key may explain the change. Success on multiple new items on later days gives better evidence that the reasoning procedure transferred, although the sample is still limited.
 ## Guided practice
 An incorrect answer took 12 seconds, and the correct one would use 30. What should you diagnose before calling it a pacing problem?
 :: Determine whether additional time would have changed the method. If you would still reverse the conditional, the primary gap is conceptual.

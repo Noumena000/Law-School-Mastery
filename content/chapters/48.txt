@@ -5,6 +5,9 @@ Rival perspectives may dispute facts, predictions, value priorities, or implemen
 Paraphrase a rival fairly, identify the proposition in dispute and name the evidence or principle that would matter. Review point-at-issue questions.
 ## Worked example
 Two advocates agree that public maps help cyclists. One favors releasing all close-call reports to reveal hazards, the other favors delays to avoid identifying vulnerable reporters. The disagreement centers on the release policy, with a factual dependency about reidentification and a value dependency about the cost of delay. Masking locations at residential addresses might preserve both priorities in some cases.
+## Compare the strongest competing policies under the same conditions
+Two views agree that ethics training should reach part-time staff. One proposes short self-paced modules to fit changing shifts. The other proposes live groups because discussion can expose weak reasoning. State the real tension as flexibility versus opportunities for guided exchange. Calling the second view indifferent to access ignores its shared objective.
+An argument may favor flexible modules with a recurring optional discussion and explain what this design gives up. It will allow more scheduling freedom while producing less universal interaction. Evaluate both initial proposals using a common comparison, such as who can participate and what kind of reasoning each can exercise.
 ## Guided practice
 What would a fair account of the privacy advocate avoid?
 :: It would avoid attributing opposition to safe routes. The position as described concerns publication risks and timing.

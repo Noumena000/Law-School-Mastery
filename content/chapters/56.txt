@@ -5,6 +5,9 @@ A legal comparison may turn on the rationale of a rule. A scientific comparison 
 Track structural roles across domains and explain how passage evidence ranks competing interpretations. Review comparative reading.
 ## Worked example
 Passage A uses repeated instrument readings to argue that measurement error is small. Passage B argues the instrument uses a fixed calibration that drifts after temperature changes. The claims can coexist: repeated readings can be consistent while all are biased. “B denies that the readings agree” mistakes criticism of accuracy for criticism of agreement.
+## Carry the same reading procedure across disciplines
+A scientific passage says a cheaper sensor is promising but its accuracy is uncertain at high temperatures. A humanities passage says a restoration clarifies a painting’s composition but leaves questions about original colors. In each, identify the resource or method, the accepted benefit, and the domain where confidence stops.
+The disciplines call for different evidence. The scientific passage needs measurements at the relevant temperatures. The humanities passage needs evidence about pigment, provenance, or historical documentation. The transferable method is to locate the scope of the qualification and then ask what evidence is appropriate to the inquiry.
 ## Guided practice
 Find a legal analogue to the distinction between consistency and accuracy.
 :: An agency can apply an incorrect standard consistently. Consistency tells us how decisions resemble one another, while accuracy concerns how they relate to the governing standard.

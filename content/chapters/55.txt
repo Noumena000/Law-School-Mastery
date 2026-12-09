@@ -5,6 +5,9 @@ Mixed practice tests whether you can recover the task without being told the rea
 Switch between inference, evaluation and sufficient assumption. Record the precise operation behind a missed choice. Review the LR chapters.
 ## Worked example
 A theater introduces weekend rehearsal and ticket sales rise. Asked to evaluate the causal claim, investigate concurrent changes in marketing or production. In a different item, suppose a charter states that every weekend rehearsal requires unanimous board approval and none was unanimous. Here modus tollens excludes qualifying weekend rehearsals under the charter. Plausible causal storytelling cannot substitute for the stipulated conditional.
+## Switch tasks without inheriting the previous answer standard
+Consider this argument: all sites with an emergency phone have a power backup. A site has a power backup, so it has an emergency phone. For a flaw task, exhibit a site with backup for an alarm but no emergency phone. For a sufficient-assumption task, ask which new rule forbids that countermodel.
+The same candidate rule can play different roles across tasks. Adding “every site with a backup also has an emergency phone” repairs the stipulated inference. Calling that rule an established fact misreads the starting evidence. Say what the chosen answer does before deciding whether it is suitable.
 ## Guided practice
 Write one hypothetical sufficient assumption to connect “a document lacks a signature” to “it should be returned.”
 :: “Every document lacking a signature should be returned.” Combined with the stated fact it yields the conclusion. A narrower rule applying to the document's category could also suffice if category membership is established.

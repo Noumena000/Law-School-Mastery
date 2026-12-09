@@ -5,6 +5,9 @@ A structural outline records the contribution each paragraph makes. Many argumen
 Assign a verb to each paragraph's role, identify turning points, and distinguish narrative sequence from inferential dependence. Review main and intermediate conclusions.
 ## Worked example
 Paragraph 1 reports that a museum treated every duplicate print as surplus. Paragraph 2 explains how prints from one plate can evidence different revisions. Paragraph 3 proposes cataloging them by plate state before disposal. An accurate outline is “introduces a policy, identifies its false equivalence, proposes an operational correction.” “Describes printing, catalogs prints, assesses a museum” uses topics with too little relation among them.
+## Map each paragraph’s contribution
+A first paragraph proposes allowing buses on a reserved lane throughout the day. A second grants that the change would speed midday buses but argues it would block delivery access. A third recommends opening the lane to buses only during the busiest hour. Label the paragraphs proposal, qualified challenge, and revised recommendation.
+To check the map, remove the second paragraph mentally. A reader can still state the recommendation but loses the reason it is narrower than the proposal. This separates the function of a paragraph from its subject matter. Two paragraphs can discuss deliveries while playing different roles, such as raising a concern and answering it.
 ## Guided practice
 If paragraph 3 instead examined a museum where the policy preserved every known plate state, what changes?
 :: The paragraph would test or qualify the criticism by introducing an apparent counterexample. It would no longer present a remedy, even if the topic stayed museum cataloging.

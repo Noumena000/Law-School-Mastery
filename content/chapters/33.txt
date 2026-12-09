@@ -5,6 +5,9 @@ A topic names what a passage is about. A thesis states its controlling claim abo
 Write a one-sentence thesis that preserves qualification, distinguish it from a representative example, and reject alternatives with the wrong scope. Review intermediate and main conclusions in chapter 1.
 ## Worked example
 A passage describes three failures to reconstruct flood histories from tree rings, then shows how combining tree rings with sediment records can correct each failure. “Tree rings vary with moisture” is topical detail. “Combining complementary proxies can make flood reconstruction more reliable” describes the controlling claim. “Sediment always corrects error” strengthens a qualified claim into a guarantee. The examples illustrate the thesis without establishing it universally.
+## Move from the topic to the qualified thesis
+A passage surveys remote hearings and concludes that they expand access when participants have reliable internet and private locations. “Remote hearings” identifies the topic. “Remote hearings expand access” proposes a thesis but erases the conditions. The qualified claim preserves what the author says about when the benefit is available.
+Try a countercase with poor connectivity. The broad thesis now predicts a benefit that the passage leaves open. The qualified thesis remains consistent with that case. An accurate main-point answer captures the author’s central claim at the strength supported by the whole passage.
 ## Guided practice
 An essay introduces objections to public oral histories, then defends retaining contested recordings with contextual annotations. Is its main point that oral histories are often disputed?
 :: Dispute motivates the inquiry, while the defended policy is to preserve recordings and annotate disagreement. A topic-level answer omits the resolution.

@@ -4,7 +4,7 @@ import { initMobileSymbols } from './mobile-symbols.mjs';
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
 import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat, confidenceOptions } from './state.mjs';
 import { initTextbook } from './textbook.mjs';
-import { choices, logical, reading, exams, readingSets } from './practice.mjs';
+import { choices, entry, logical, reading, exams, readingSets } from './practice.mjs';
 import { writing, flashcards, journal, planner } from './workshops.mjs';
 import { exportGlossary, exportTextbook } from './export.mjs';
 import { compareFormulas } from './logic.mjs';
@@ -155,8 +155,12 @@ async function addLegacyAssessment(id,token) {
   if(navigation)navigation.before(panel);
   else article.append(panel);
 }
-async function lesson(c,id) {
-  const [raw,assessments]=await Promise.all([load('content/chapters/'+id.slice(2)+'.txt','text'),load('data/assessments.json')]);
+async function lesson(c,id,focusQuestion) {
+  const [raw,assessments,examples]=await Promise.all([
+    load('content/chapters/'+id.slice(2)+'.txt','text'),
+    load('data/assessments.json'),
+    load('data/lesson-practice.json'),
+  ]);
   if(!c.current())return;
   const [metadata,...parts]=raw.trim().split(/\n## /);
   const [, , prerequisites, sources]=metadata.split(' | ');
@@ -172,7 +176,7 @@ async function lesson(c,id) {
       return '<section><h2>'+esc(head)+'</h2>'+content.split('\n').filter(Boolean).map(paragraph).join('')+
         (answer?disclosure('Review reasoning',paragraph(answer)):'')+'</section>';
     }).join('')+(readingPractice?'<p>'+link('reading/'+readingPractice,'Open the original reading practice')+'</p>':'')+
-    '<div data-assessment-slot></div>'+
+    '<section data-lesson-practice><h2>Apply the method</h2></section><div data-assessment-slot></div>'+
     '<h2>References</h2>'+list(sources.trim().split(',').map(reference))+
     '<div class="nextprev">'+link('ch'+previous,'← '+titles(previous))+(next<=60&&chapters.some(ch=>ch.id==='ch'+next)?link('ch'+next,titles(next)+' →'):'')+'</div>';
   const marker=$('[data-mark]',c.body);
@@ -180,11 +184,26 @@ async function lesson(c,id) {
   markState();
   marker.onclick=()=>{state.marks=state.marks.includes(id)?state.marks.filter(ch=>ch!==id):[...state.marks,id];save();markState()};
   $('[data-print]',c.body).onclick=()=>{document.body.classList.add('print-one');window.print();document.body.classList.remove('print-one')};
+  const practice=$('[data-lesson-practice]',c.body);
+  for(const question of examples.filter(item=>item.chapter===id)){
+    const item=entry(c,question,'lesson');
+    item.id=question.id;
+    practice.append(item);
+    if(focusQuestion===question.id){
+      const legend=$('legend',item);
+      legend.tabIndex=-1;
+      legend.focus({preventScroll:true});
+      item.scrollIntoView({block:'start'});
+    }
+  }
   if(check)$('[data-assessment-slot]',c.body).replaceWith(assessmentPanel(check));
 }
 async function progress(c, resume=false) {
-  const [,jd]=await Promise.all([indexReady,jdChapters().catch(()=>[])]);
+  const [,jd,examples]=await Promise.all([
+    indexReady,jdChapters().catch(()=>[]),load('data/lesson-practice.json'),
+  ]);
   if(!c.current())return;
+  for(const item of examples) sectionItems.set(item.id,{concept:item.concept,section:item.chapter+'/'+item.id});
   const recent=Object.entries(state.viewed).sort((a,b)=>b[1]-a[1]).slice(0,5);
   const legacy=readLegacy(localStorage);
   const marks=[...new Set([...state.marks,...(legacy.marks||[]).map(n=>'ch'+n)])];
@@ -199,7 +218,7 @@ async function progress(c, resume=false) {
   const {concepts, ratings} = sectionEvidence(sectionItems,state.attempts);
   const conceptName = concept => concept.replaceAll('-',' ');
   const due= retrievalSuggestions(sectionItems,state.attempts).slice(0,5)
-    .map(plan=>link(plan.id,conceptName(plan.concept))+' · '+(plan.unfamiliar?'new example':'retrieve a previously answered example'));
+    .map(plan=>link(plan.id.startsWith('lesson-transfer-')?sectionItems.get(plan.id).section:plan.id,conceptName(plan.concept))+' · '+(plan.unfamiliar?'new example':'retrieve a previously answered example'));
 
   const conceptRows = [...concepts].map(([concept,result]) => link(result.section,conceptName(concept))+
     ' · '+result.tried+' distinct '+(result.tried===1?'item':'items')+' tried'+
@@ -228,7 +247,7 @@ async function progress(c, resume=false) {
     '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
     list(summaries)+paragraph('JD-Next chapters viewed · '+jd.filter(ch=>state.viewed[ch.id]).length+' · Case briefs saved · '+Object.keys(state.jdBriefs).length)+'<p>'+link('jd-next','Return to JD-Next')+(state.jdSession&&state.jdSession.phase!=='done'?' · '+link('jd-exam','Resume JD-Next practice'):'')+'</p>'+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
     '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
-    '<h2>Practice by concept</h2><p>Concept coverage currently spans Chapters 5–24. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
+    '<h2>Practice by concept</h2><p>Concept coverage includes Chapters 5–24 and 31–60. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
     (conceptRows.length?list(conceptRows):'<p>Try an application question in '+link('ch5','Chapter 5')+' to begin.</p>')+
     (reviews.length?'<h3>Review topics</h3>'+list(reviews):'')+
     '<h3>Spaced retrieval</h3><p>Suggestions are based on your recent practice. A concept returns after one day following an answer to revisit, or seven days following a correct answer. New examples take priority when available.</p>'+
@@ -367,7 +386,7 @@ function route() {
   const body=$('.course-body',page);
   body.innerHTML='<p role="status">Loading course material…</p>';
   const context={body,state,save,log,current:()=>token===active,tick:fn=>timers.push(setInterval(fn,250))};
-  const render=id==='platform'?platform:tracks.some(track=>track.id===id&&!track.available)?c=>plannedTrack(c,id):jdRoutes[id]?.[1]||renderers[id]||((c)=>lesson(c,id));
+  const render=id==='platform'?platform:tracks.some(track=>track.id===id&&!track.available)?c=>plannedTrack(c,id):jdRoutes[id]?.[1]||renderers[id]||((c)=>lesson(c,id,arg));
   Promise.resolve().then(()=>render(context,arg)).catch(error=>{
     if(context.current())body.innerHTML='<p role="alert">'+esc(error.message)+'</p><button data-retry>Retry</button>';
     const retry=$('[data-retry]',body);if(retry)retry.onclick=route;

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "lesson-transfer-31",
+    "chapter": "ch31",
+    "concept": "textual-evidence",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "A report states that a tank leaked after freezing weather. Which response distinguishes the report’s claim from a reader’s inference?",
+    "choices": [
+      "The report explicitly identifies freezing as the cause.",
+      "The report places the leak after freezing. The causal claim requires further support.",
+      "The report denies that a defective seal could have contributed."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Sequence by itself does not assign a cause.",
+      "This preserves the reported sequence while separating it from an explanation.",
+      "The description leaves that alternative open."
+    ]
+  },
+  {
+    "id": "lesson-transfer-32",
+    "chapter": "ch32",
+    "concept": "contextual-interpretation",
+    "family": "Contextual interpretation",
+    "difficulty": "Applied",
+    "stem": "The bulletin identifies the greenhouse and says instruments are due at 6:30 p.m. It gives no rule for holidays. What remains open?",
+    "choices": [
+      "The word greenhouse has two equally supported meanings.",
+      "The cutoff is vague because it specifies a time of day.",
+      "The policy does not determine what happens on a holiday."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The bulletin identifies the intended location.",
+      "The numerical cutoff removes the relevant borderline time cases.",
+      "The unresolved case reflects incomplete guidance rather than ambiguity about the terms."
+    ]
+  },
+  {
+    "id": "lesson-transfer-33",
+    "chapter": "ch33",
+    "concept": "main-thesis",
+    "family": "Main thesis",
+    "difficulty": "Applied",
+    "stem": "An author says district translation programs improve access where residents learn about the service. Which formulation best preserves the claim?",
+    "choices": [
+      "Translation services can improve access in places where residents learn they are available.",
+      "Translation programs are uniformly beneficial.",
+      "Residents must all know about the program before any benefit occurs."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This preserves both the benefit and the stated qualification.",
+      "This erases the publicity condition and generalizes beyond access.",
+      "The claim names awareness as the relevant condition without requiring universal awareness."
+    ]
+  },
+  {
+    "id": "lesson-transfer-34",
+    "chapter": "ch34",
+    "concept": "passage-structure",
+    "family": "Passage structure",
+    "difficulty": "Applied",
+    "stem": "Why does the second paragraph concede that midday buses would be faster?",
+    "choices": [
+      "To identify the revised policy adopted in the third paragraph.",
+      "To grant a real benefit before giving the consideration that limits the proposal.",
+      "To show that deliveries did not matter to the author."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The concession concerns a benefit, not the eventual policy.",
+      "The paragraph recognizes a benefit and introduces the reason for narrowing the policy.",
+      "Delivery access is raised precisely because it matters."
+    ]
+  },
+  {
+    "id": "lesson-transfer-35",
+    "chapter": "ch35",
+    "concept": "rhetorical-purpose",
+    "family": "Rhetorical purpose",
+    "difficulty": "Applied",
+    "stem": "Why does an author compare two inconsistent permit outcomes before proposing publication of reasons?",
+    "choices": [
+      "To demonstrate the private motive behind every permitting decision.",
+      "To show that reasons already explain the different results.",
+      "To illustrate the problem of inconsistent outcomes before introducing a remedy."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Outcomes by themselves do not disclose private motives.",
+      "The proposed policy is to make those reasons publicly available.",
+      "This links the examples to a definite function in the argument."
+    ]
+  },
+  {
+    "id": "lesson-transfer-36",
+    "chapter": "ch36",
+    "concept": "author-attitude",
+    "family": "Author attitude",
+    "difficulty": "Applied",
+    "stem": "Which interpretation has the best support?",
+    "choices": [
+      "The critic credits a practical feature while questioning the claim of novelty.",
+      "The critic adopts the organizers’ enthusiasm about novelty.",
+      "The critic regards the schedule as useless."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This preserves the two evaluations and their different targets.",
+      "The enthusiasm belongs to the organizers, and the critic questions it.",
+      "The critic explicitly praises this feature."
+    ]
+  },
+  {
+    "id": "lesson-transfer-37",
+    "chapter": "ch37",
+    "concept": "implicature",
+    "family": "Implicature",
+    "difficulty": "Applied",
+    "stem": "Which continuation shows that an implication of “Some applications are complete” is cancellable?",
+    "choices": [
+      "None are complete.",
+      "In fact, every application is complete.",
+      "Some applications are still missing documents."
+    ],
+    "answer": 1,
+    "explanations": [
+      "This contradicts the asserted existence of a completed application.",
+      "The addition withdraws the usual suggestion while preserving the existential claim.",
+      "This confirms the usual inference instead of canceling it."
+    ]
+  },
+  {
+    "id": "lesson-transfer-38",
+    "chapter": "ch38",
+    "concept": "textual-entailment",
+    "family": "Textual entailment",
+    "difficulty": "Applied",
+    "stem": "Which statement follows from a report that every trial trip on Monday was on time?",
+    "choices": [
+      "Tuesday’s trips are guaranteed to be on time.",
+      "Monday’s trips were on time because traffic was light.",
+      "No Monday trial trip was late."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A Tuesday disruption can coexist with Monday’s result.",
+      "The schedule result does not settle its cause.",
+      "A late trip in the specified trial is excluded by the report."
+    ]
+  },
+  {
+    "id": "lesson-transfer-39",
+    "chapter": "ch39",
+    "concept": "argument-roles",
+    "family": "Argument roles",
+    "difficulty": "Applied",
+    "stem": "A writer uses one clearly described case to show how identical policies can affect people differently. What is the safest description of the example’s role?",
+    "choices": [
+      "It demonstrates the possibility and illustrates how it can arise.",
+      "It establishes that the effect is common in every setting.",
+      "It establishes the precise size of the average effect."
+    ],
+    "answer": 0,
+    "explanations": [
+      "One well-specified case can illustrate a mechanism without showing its frequency.",
+      "An example of possibility does not estimate prevalence.",
+      "There are no population data in the description."
+    ]
+  },
+  {
+    "id": "lesson-transfer-40",
+    "chapter": "ch40",
+    "concept": "speaker-commitment",
+    "family": "Speaker commitment",
+    "difficulty": "Applied",
+    "stem": "Which common commitment is directly supported by these two positions?",
+    "choices": [
+      "A public loan fund is preferable to rentals.",
+      "Small workshops should have better access to the equipment.",
+      "A rental system cannot serve smaller workshops."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The writers favor different mechanisms.",
+      "Both writers endorse the access goal despite their differing proposals.",
+      "The second writer favors the rental option."
+    ]
+  },
+  {
+    "id": "lesson-transfer-41",
+    "chapter": "ch41",
+    "concept": "material-facts",
+    "family": "Material facts",
+    "difficulty": "Applied",
+    "stem": "What fact would most directly support treating a new late submission like the fictional precedent?",
+    "choices": [
+      "The application concerns the same subject as the earlier one.",
+      "The form uses a newer template.",
+      "The applicant made a timely attempt that the portal failure prevented from completing."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Subject matter does not bear on the stated portal-failure rationale.",
+      "A layout change is irrelevant unless it affects timely submission.",
+      "This matches the circumstance that supported accepting the earlier filing."
+    ]
+  },
+  {
+    "id": "lesson-transfer-42",
+    "chapter": "ch42",
+    "concept": "causal-design",
+    "family": "Causal design",
+    "difficulty": "Applied",
+    "stem": "Which evidence most directly addresses the pre-existing campaign as an explanation for the refill increase?",
+    "choices": [
+      "Among buildings with and without established campaigns, installation dates were assigned by lottery before outcomes were measured.",
+      "Posters at both schools have a similar color.",
+      "The refill station is visibly closer to classrooms."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Random assignment reduces systematic association between prior campaigns and installation.",
+      "Color matching does not balance campaign exposure across the buildings.",
+      "That makes the mechanism plausible but does not isolate the observed effect."
+    ]
+  },
+  {
+    "id": "lesson-transfer-43",
+    "chapter": "ch43",
+    "concept": "scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "Which example distinguishes a prohibition on sending both files from a prohibition on sending either file?",
+    "choices": [
+      "An employee sends both files together.",
+      "An employee sends just the draft.",
+      "An employee sends neither file."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Both readings prohibit this action.",
+      "The joint prohibition permits the single transmission, while the separate prohibitions forbid it.",
+      "Both readings permit this action."
+    ]
+  },
+  {
+    "id": "lesson-transfer-44",
+    "chapter": "ch44",
+    "concept": "passage-structure",
+    "family": "Passage structure",
+    "difficulty": "Applied",
+    "stem": "Which policy best matches the author’s final position?",
+    "choices": [
+      "Replace local titles with a single vocabulary keyed to every record.",
+      "Keep local titles and forbid shared indexing entirely.",
+      "Use shared search tags while retaining locally informative titles."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The proposal preserves local titles.",
+      "The proposal retains the search benefits of indexing.",
+      "This preserves both the cooperative aim and the constraint that responds to the objection."
+    ]
+  },
+  {
+    "id": "lesson-transfer-45",
+    "chapter": "ch45",
+    "concept": "writing-plan",
+    "family": "Planning",
+    "difficulty": "Applied",
+    "stem": "Which opening gives the reader a defensible argumentative direction?",
+    "choices": [
+      "I favor neighborhood rooms if a shared catalog and delivery network can make specialized materials available across locations.",
+      "There are benefits and drawbacks to both options.",
+      "Large reading rooms are always a waste of money."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The claim chooses a policy and specifies a condition that matters to the competing case.",
+      "The sentence lists a general feature of deliberation but makes no decision.",
+      "The generalization is unsupported and ignores the prompt’s competing considerations."
+    ]
+  },
+  {
+    "id": "lesson-transfer-46",
+    "chapter": "ch46",
+    "concept": "thesis-scope",
+    "family": "Thesis scope",
+    "difficulty": "Applied",
+    "stem": "Which thesis best matches evidence about missed classes and privacy in seminars?",
+    "choices": [
+      "All classes should be recorded without exception.",
+      "Offer recordings for ordinary lectures and use an accessible nonrecorded alternative where privacy prevents recording.",
+      "Recordings involve important issues."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The evidence includes a reason to treat privacy-sensitive settings differently.",
+      "The claim preserves the access objective and responds to the grounded exception.",
+      "The answer does not propose a policy."
+    ]
+  },
+  {
+    "id": "lesson-transfer-47",
+    "chapter": "ch47",
+    "concept": "argument-warrant",
+    "family": "Warrants",
+    "difficulty": "Applied",
+    "stem": "Which addition most directly strengthens the case for extending clinic hours?",
+    "choices": [
+      "Clinics elsewhere own similar equipment.",
+      "The clinic’s waiting room is popular.",
+      "Most people turned away cannot arrive earlier because of work schedules, and existing later staff could serve them."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Equipment similarity does not connect hours to the unmet demand.",
+      "Popularity does not show why later service is needed.",
+      "This connects the timing of need and the feasibility of the proposed response."
+    ]
+  },
+  {
+    "id": "lesson-transfer-48",
+    "chapter": "ch48",
+    "concept": "evaluating-perspectives",
+    "family": "Evaluating perspectives",
+    "difficulty": "Applied",
+    "stem": "Which comparison accurately represents the two proposals?",
+    "choices": [
+      "Both seek broader participation but assign different weights to scheduling flexibility and live discussion.",
+      "One supports training and the other seeks to abolish it.",
+      "Both assume self-paced training produces the most dialogue."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This preserves the shared aim and locates the actual policy disagreement.",
+      "Both seek to train part-time staff.",
+      "Only one chooses self-paced study and neither makes that claim."
+    ]
+  },
+  {
+    "id": "lesson-transfer-49",
+    "chapter": "ch49",
+    "concept": "rebuttal",
+    "family": "Rebuttal",
+    "difficulty": "Applied",
+    "stem": "Which response addresses the claim that a survey measured favorable opinions but not willingness to attend?",
+    "choices": [
+      "The institution should spend on safety equipment.",
+      "Run a small pilot with session bookings and verified attendance.",
+      "Many respondents said the service was a good idea."
+    ],
+    "answer": 1,
+    "explanations": [
+      "That response addresses a distinct cost objection.",
+      "Observed use addresses whether the favorable responses predict attendance.",
+      "Repeating the survey result leaves the same evidential gap."
+    ]
+  },
+  {
+    "id": "lesson-transfer-50",
+    "chapter": "ch50",
+    "concept": "writing-revision",
+    "family": "Writing revision",
+    "difficulty": "Applied",
+    "stem": "How should the author repair the delay between evidence of an access barrier and the reason audio addresses it?",
+    "choices": [
+      "Move all limitations to footnotes and leave the order unchanged.",
+      "Add a synonym for access in each paragraph.",
+      "Move the warrant after the access evidence and give genuine counterconsiderations their own paragraph."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Hiding scope does not make the warrant easier to identify.",
+      "Repetition changes terminology without repairing the argument’s organization.",
+      "The change places supporting steps together and makes each paragraph’s function clearer."
+    ]
+  },
+  {
+    "id": "lesson-transfer-51",
+    "chapter": "ch51",
+    "concept": "writing-model",
+    "family": "Writing model",
+    "difficulty": "Applied",
+    "stem": "What fact would most directly undermine the model’s reason for prioritizing the existing route?",
+    "choices": [
+      "The new plan includes an equally accessible continuous path with materially better transit access.",
+      "The existing route needs repainting.",
+      "A minority of residents dislike all paths."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This weakens the distinctive accessibility reason for preferring the existing route.",
+      "That detail has little bearing on the defended access comparison.",
+      "Preference alone does not change continuous accessible use."
+    ]
+  },
+  {
+    "id": "lesson-transfer-52",
+    "chapter": "ch52",
+    "concept": "task-requirements",
+    "family": "Task requirements",
+    "difficulty": "Applied",
+    "stem": "What rule would be sufficient to infer that the registered room user is a regular renter?",
+    "choices": [
+      "Every regular renter is registered.",
+      "Every registered user is a regular renter.",
+      "Some registered users are regular renters."
+    ],
+    "answer": 1,
+    "explanations": [
+      "That direction is already given and does not exclude registered occasional users.",
+      "The rule takes registration as sufficient and applies to the specified user.",
+      "The user in question need not belong to that subset."
+    ]
+  },
+  {
+    "id": "lesson-transfer-53",
+    "chapter": "ch53",
+    "concept": "distractor-analysis",
+    "family": "Distractor analysis",
+    "difficulty": "Applied",
+    "stem": "Which change alone would overstate the original report’s degree of change?",
+    "choices": [
+      "The text keeps imported products as the population.",
+      "The text says the result concerns one region.",
+      "The text says inspections eliminated mislabeling."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Keeping the population maintains its scope.",
+      "Keeping the region preserves an explicit restriction.",
+      "Elimination is a stronger claim than reduction."
+    ]
+  },
+  {
+    "id": "lesson-transfer-54",
+    "chapter": "ch54",
+    "concept": "evidence-relevance",
+    "family": "Evidence relevance",
+    "difficulty": "Applied",
+    "stem": "Which fact most helps distinguish the catalog change from a systemwide trend?",
+    "choices": [
+      "Comparable sites switched at different times, and usage rose after the respective switches.",
+      "Usage in the whole system rose during the year.",
+      "Visitors liked the library as a community space."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This pattern links separate changes in usage to the intervention while weakening a single common trend explanation.",
+      "The fact is compatible with a general trend unrelated to the rollout.",
+      "This describes a preference unrelated to which sites changed their catalog."
+    ]
+  },
+  {
+    "id": "lesson-transfer-55",
+    "chapter": "ch55",
+    "concept": "task-switching",
+    "family": "Task switching",
+    "difficulty": "Applied",
+    "stem": "Which task is answered by describing a site with a backup for its alarm and no emergency phone?",
+    "choices": [
+      "Provide an extra rule that makes the conclusion follow.",
+      "Show why the presented inference fails.",
+      "Establish that the actual site has an emergency phone."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The case preserves a way for the conclusion to fail.",
+      "The case preserves the stated premises and falsifies the conclusion.",
+      "The counterexample establishes no fact about the actual site."
+    ]
+  },
+  {
+    "id": "lesson-transfer-56",
+    "chapter": "ch56",
+    "concept": "cross-disciplinary-reading",
+    "family": "Cross disciplinary reading",
+    "difficulty": "Applied",
+    "stem": "What reading move transfers from the sensor passage to the restoration passage?",
+    "choices": [
+      "Assume both claims can be resolved with the same measurement instrument.",
+      "Describe each author as rejecting the method entirely.",
+      "Identify the benefit each author accepts and the claims that remain uncertain."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The domains call for different kinds of relevant evidence.",
+      "Both accept a specific benefit.",
+      "This preserves the role of the qualification in both passages."
+    ]
+  },
+  {
+    "id": "lesson-transfer-57",
+    "chapter": "ch57",
+    "concept": "error-diagnosis",
+    "family": "Error diagnosis",
+    "difficulty": "Applied",
+    "stem": "Which follow-up most directly tests whether the learner repaired the identified error?",
+    "choices": [
+      "On a later day, explain the direction of a different condition in an unseen question.",
+      "Reread the original answer key immediately after the review.",
+      "Only do questions about the same certification process."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The delayed unfamiliar example tests the reasoning procedure rather than recall of a key.",
+      "Recognition of the same answer gives weak evidence of transfer.",
+      "Topic continuity may hide whether the learner can identify the abstract pattern."
+    ]
+  },
+  {
+    "id": "lesson-transfer-58",
+    "chapter": "ch58",
+    "concept": "pacing",
+    "family": "Pacing",
+    "difficulty": "Applied",
+    "stem": "Two similar sets repeatedly show accurate early work and blank final questions under a time limit. What is the most useful initial adjustment?",
+    "choices": [
+      "Abandon review of questions you answered correctly.",
+      "Experiment with moving past unusually time-consuming items, then compare with untimed performance.",
+      "Conclude that every unanswered question is conceptually beyond reach."
+    ],
+    "answer": 1,
+    "explanations": [
+      "That removes an opportunity to understand what made the early process effective.",
+      "This targets the pacing pattern and checks whether reasoning is affected separately.",
+      "A blank gives no direct evidence of how the learner would reason with sufficient time."
+    ]
+  },
+  {
+    "id": "lesson-transfer-59",
+    "chapter": "ch59",
+    "concept": "simulation-review",
+    "family": "Simulation review",
+    "difficulty": "Applied",
+    "stem": "Which conclusion follows from the hypothetical section results?",
+    "choices": [
+      "The learner has a precise LSAT score implied by 15 correct answers.",
+      "The five unanswered questions represent five identified conceptual errors.",
+      "There are five attempted errors and five unanswered items to investigate separately."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A local raw set provides no official score conversion.",
+      "A blank provides no reasoning trace.",
+      "The distinction follows directly from the response counts."
+    ]
+  },
+  {
+    "id": "lesson-transfer-60",
+    "chapter": "ch60",
+    "concept": "readiness-evidence",
+    "family": "Readiness evidence",
+    "difficulty": "Applied",
+    "stem": "Which result gives the strongest basis for a limited claim of retained conceptual skill?",
+    "choices": [
+      "Sound explanations on unfamiliar examples on multiple later dates.",
+      "A confidence rating alone after viewing the solution.",
+      "A perfect immediate retake on the identical questions."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Different examples and delays test transfer and retention more directly.",
+      "It reports a judgment and supplies no independent performance evidence.",
+      "Memory for the answers may explain the result."
+    ]
+  }
+]

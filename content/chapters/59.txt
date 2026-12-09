@@ -5,6 +5,9 @@ Through June 2027, LSAC uses four 35-minute sections with three scored sections 
 Select the configuration for the intended administration, distinguish raw accuracy from official scaled scores, and plan post-test review.
 ## Worked example
 Consider a practice form that includes 32 LR questions, seven marked unscored in answer review. If a learner gets 19 of the 25 counted correct, the raw section result is 19/25. Scoring all questions would answer a different question. An educational form lacks the evidence needed to map its raw accuracy onto the LSAC scale.
+## Review a simulated section in three passes
+Suppose a practice section contains 25 original items. You answer 20 and get 15 correct. First separate outcome counts: 15 correct, five attempted errors, and five unanswered. Second classify the attempted errors by reasoning task and inspect the unanswered items untimed. Third try two or three unfamiliar items on the main recurring problem.
+Neither 15/25 nor 15/20 is a scaled score. The first reflects raw success on the assigned set. The second reflects accuracy among attempted items. An exam-format rehearsal lets you test workflows such as navigation and pacing. Use official provider material for official score information.
 ## Guided practice
 What should you do if the course does not yet have sufficient original passages for your format?
 :: Use the corresponding official practice in LawHub when available. Use the course engine for section drills and review skill-level feedback separately.

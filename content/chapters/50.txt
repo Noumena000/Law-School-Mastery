@@ -5,6 +5,9 @@ Make a reverse outline by writing each paragraph's function after drafting. Loca
 Reverse-outline a draft and repair a scope shift without discarding legitimate qualifications. Review structure and coherence.
 ## Worked example
 An essay begins by defending remote access to public meetings and concludes that all deliberation should occur online. Access to streamed meetings can coexist with physical deliberation. The conclusion expanded from public observation to the committee's decision-making environment. Repair the conclusion or supply new reasons for online-only deliberation.
+## Reverse-outline a draft and repair its order
+A draft recommends adding accessible audio guides, cites visitors’ access needs, changes the topic to exhibition design, and finally explains how audio addresses the stated barrier. Write one clause beside each paragraph: proposal, evidence, other issue, warrant. The outline shows that the explanation connecting evidence to the policy arrives after a topic diversion.
+Move the warrant next to the evidence and decide whether the design paragraph offers a distinct reason or belongs elsewhere. Preserve the qualification that audio improves access for some visitors and may need to supplement other formats. Revision strengthens reasoning when it clarifies connections and keeps the limits of the claim visible.
 ## Guided practice
 Replace “The policy will obviously help participation” with an evaluable claim.
 :: “An evening comment window would let shift workers respond outside office hours. Its effect depends on whether written comments are read before decisions.” This makes both mechanism and condition available for evaluation.

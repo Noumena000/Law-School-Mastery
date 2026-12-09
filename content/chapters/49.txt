@@ -5,6 +5,9 @@ A counterargument supports an incompatible position. An objection can challenge 
 Distinguish rebuttal from undercutting, formulate a strong objection, and show how a reply changes the burden. Review chapter 31.
 ## Worked example
 A writer recommends waiving library fines to improve access. A critic predicts fewer returns, reducing access for other patrons. A responsive reply recognizes the cost and gives a reason longer loan blocks for repeated nonreturn would address it. A survey showing patrons dislike fines answers neither the return prediction nor the proposed comparison.
+## Reply to the objection at its point of contact
+Consider a proposal for a supervised reading room after hours, supported by evidence of unmet demand. A direct objection says the safety cost makes the program undesirable even if demand is high. An undercutting objection says the survey measured favorable opinions rather than willingness to attend. The first offers a countervailing reason. The second attacks the connection from evidence to expected attendance.
+A reply to the direct objection can revise staffing and compare costs. That reply does not answer the survey objection. To address the survey, seek behavior-based evidence or propose a pilot with attendance measured independently. Identify which part of the argument the objection threatens before formulating the response.
 ## Guided practice
 Name an objection that targets the policy inference without rejecting the value of access.
 :: If an alternative achieves the same access improvement with fewer unreturned books, the case for this policy weakens even if access matters.

@@ -5,6 +5,9 @@ A coherent essay links premises to a conclusion through reasons, principles and 
 Reconstruct a paragraph as an argument and distinguish independent support from premises working together. Review assumptions.
 ## Worked example
 “Users differ in access to devices. Therefore the city should retain a staffed counter.” The missing normative connection is that essential services should be reachable through a workable channel for people without devices. The argument still needs a practical premise that the staffed counter actually serves those residents. A phone line could compete with the proposal, so acknowledge why the proposed channel serves the unmet need.
+## Explain the warrant between evidence and recommendation
+A draft says “The campus walk-in clinic often turns people away by 4 p.m. It should therefore extend its hours.” A warrant is the connection that licenses that conclusion. Here one needed warrant is that later staffing would address unmet demand more effectively than adding staff during open hours or improving scheduling. The observation alone leaves those alternatives open.
+Revise after identifying the gap. If the evidence says people are turned away because demand begins after their jobs end, the hours proposal gains a specific reason. Staffing cost can then be a competing consideration. Combining the demand pattern and staffing feasibility may supply joint support even though either alone is too weak.
 ## Guided practice
 Add an independent consideration in favor of keeping the counter.
 :: The counter may allow staff to identify patterns of failed applications that automated forms hide. It offers a distinct diagnostic reason alongside access.

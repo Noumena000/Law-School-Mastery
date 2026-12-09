@@ -5,6 +5,9 @@ A conclusion is entailed if no admissible interpretation makes the relevant prem
 Build a counterexample to proposed necessity and compare the relative support for defeasible inferences. Review validity and countermodels.
 ## Worked example
 “Every decision overturned on appeal included an unpublished dissent. Several published dissents concerned claims denied at trial.” The first claim does entail that any decision lacking an unpublished dissent was not overturned, given the stated domain. It does not entail that every decision with an unpublished dissent was overturned. Nor does the second sentence establish whether any of those decisions were appealed. A world in which a dissent accompanies an affirmed decision is enough to refute the converse.
+## Use a countercase to distinguish support from entailment
+A transit report notes that every trip during the morning trial ended on schedule. A reader takes that as evidence that afternoon trips will be on schedule too. Imagine that a road closure starts at noon and delays all afternoon trips. The morning report remains true, so the prediction is not entailed.
+The countercase is compatible with the evidence without showing that the original prediction was irrational. If route, traffic, and staffing normally remain stable through the day, the morning data may supply defeasible support. The question is whether the later evidence defeats what the earlier evidence made reasonable.
 ## Guided practice
 “Most researchers in the sample endorsed restricted access.” Does that entail at least one endorsement? Does it entail that someone opposed restriction?
 :: A nonempty majority entails at least one endorsement. Unanimity is compatible with “most” in its lower-bound logical reading.

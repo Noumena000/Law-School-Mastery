@@ -5,6 +5,9 @@ A stem defines the task. Inference asks what follows or receives support. Streng
 Classify the required operation before reading options. Separate a question about the passage from a hypothetical addition to it. Review chapters 20–29.
 ## Worked example
 “Membership rose after fees fell, so the reduction caused the rise.” For a flaw question, a plausible answer identifies failure to consider concurrent causes. For a strengthen question, independent variation of fee levels under comparable conditions could matter. For an evaluate question, ask whether a new program began simultaneously. A good answer in one case can be the wrong kind of answer for another.
+## Use the same passage under two different stems
+Every regular renter is registered. A common room user is registered. A must-be-true question does not permit you to identify the user as a regular renter, because there can be registered occasional users. A sufficient-assumption question, by contrast, may ask which additional rule would make that conclusion follow.
+To answer the second stem, a rule saying all registered users are regular renters would close the gap. It cannot be imported into the must-be-true task. Before judging options, classify the work as extracting a consequence, adding a premise, or evaluating a move the author already made.
 ## Guided practice
 Which operation is called for by “Which fact, if true, most helps explain the result?”
 :: Add a fact provisionally and assess whether it makes the two observations jointly intelligible. Do not choose merely because a fact is already stated.
