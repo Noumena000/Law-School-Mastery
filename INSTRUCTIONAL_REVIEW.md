@@ -1,5 +1,9 @@
 # Instructional review register
 
+## Scope consolidation checkpoint
+
+The current candidate narrows the core to LSAT and law-school preparation. Existing advanced formal chapters remain reference material; general philosophy expansion is deferred to Philosophy Mastery. Chapters 31, 32, 35, 43, 53 and 54 received targeted overlap and relevance edits, not full-reading review certification. The full editorial pass resumes at Chapter 31. See the [curriculum mission](LOGIC-CURRICULUM.md) and [progress register](PROGRESS.md).
+
 ## Integration continuation (candidate)
 
 The [Chapter 25–30 register](docs/INTEGRATION_REVIEW_2026-12.md) documents full readings of six chapters, substantive instructional changes, 40 new embedded checks and twelve new LR questions. Chapters 1–30 have received the latest substantive review increments; 56 lessons and independent review remain open. Resume at Chapter 31. The new candidate must pass regression before merging.
