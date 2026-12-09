@@ -1,8 +1,12 @@
 # Instructional review register
 
-## Applied reasoning continuation (candidate)
+## Integration continuation (candidate)
 
-See the [Chapter 20–24 continuation register](docs/APPLIED_REASONING_REVIEW_2026-12.md). This branch adds extended instruction and 20 new embedded transfer checks, 38 original LR items, two longer reading sets with fourteen questions, and a full-length August 2027-format practice examination. It is an internal editorial increment, not independent review or a verified publication. Chapter 25 is the next full chapter review.
+The [Chapter 25–30 register](docs/INTEGRATION_REVIEW_2026-12.md) documents full readings of six chapters, substantive instructional changes, 40 new embedded checks and twelve new LR questions. Chapters 1–30 have received the latest substantive review increments; 56 lessons and independent review remain open. Resume at Chapter 31. The new candidate must pass regression before merging.
+
+## Applied reasoning release (PR #19)
+
+See the [Chapter 20–24 continuation register](docs/APPLIED_REASONING_REVIEW_2026-12.md). This branch adds extended instruction and 20 new embedded transfer checks, 38 original LR items, two longer reading sets with fourteen questions, and a full-length August 2027-format practice examination. This internal editorial increment passed regression and merged as PR #19. Independent review and live verification remain separate.
 
 ## December 9 comprehensive editorial pass
 
