@@ -371,7 +371,7 @@ try:
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:
                 goto(route)
-                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, route)
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, route, page.evaluate("""() => [...document.querySelectorAll('body *')].filter(e => {const r=e.getBoundingClientRect();return r.width && r.right > innerWidth+1 && !e.closest('.learning-table,.lab-tablewrap,pre')}).slice(0,12).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right)}))"""))
             print(f"{width}px · {len(routes)} routes rendered without document overflow", flush=True)
         page.set_viewport_size({"width":390,"height":844})
         goto("home")
