@@ -201,7 +201,7 @@ async function lesson(c,id,focusQuestion) {
   if(check)$('[data-assessment-slot]',c.body).replaceWith(assessmentPanel(check));
 }
 async function progress(c, resume=false) {
-  const [,jd,examples,foundations,reviews]=await Promise.all([
+  const [,jd,examples,foundations,reviewGroups]=await Promise.all([
     indexReady,jdChapters().catch(()=>[]),load('data/lesson-practice.json'),
     foundationsLibrary().catch(()=>({chapters:[]})),reviewLibrary().catch(()=>[]),
   ]);
@@ -210,7 +210,7 @@ async function progress(c, resume=false) {
   for(const chapter of foundations.chapters) for(const item of chapter.questions) {
     sectionItems.set(item.id,{concept:item.concept,section:'law-foundations/'+chapter.id});
   }
-  for(const review of reviews) for(const item of review.questions) {
+  for(const review of reviewGroups) for(const item of review.questions) {
     sectionItems.set(item.id,{concept:item.concept,section:'cumulative/'+review.id});
   }
   const recent=Object.entries(state.viewed).sort((a,b)=>b[1]-a[1]).slice(0,5);
