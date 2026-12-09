@@ -83,3 +83,60 @@ test('reviewed probability and selection examples use their stated populations',
  assert.equal(posterior,8/26);assert(posterior>0.1&&posterior<0.5);
  assert.equal((h1Evidence/h2Evidence),(10/90)*(0.8/0.2));
 });
+
+
+test('applied-reasoning continuation has stable, fully explained embedded checks',()=>{
+ const ids=[...html.matchAll(/data-practice="([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(new Set(ids).size,ids.length);
+ for(let n=20;n<=24;n++){
+  const sectionId='ch'+n+'-editorial-transfer';
+  const start=html.indexOf('id="'+sectionId+'"');
+  assert(start>=0,sectionId);
+  const section=html.slice(start,html.indexOf('</section>',start));
+  const items=[...section.matchAll(/data-practice="(section-check-editorial-\d+-[a-z]+)"[\s\S]*?<\/fieldset>[\s\S]*?Best answer:\s*([A-D])[\s\S]*?<\/ul>/g)];
+  assert.equal(items.length,4,sectionId);
+  for(const item of items){
+   assert(item[1].startsWith('section-check-editorial-'+n+'-'));
+   assert.equal([...item[0].matchAll(/type="radio"/g)].length,4);
+   assert.equal([...item[0].matchAll(/<li><strong>[A-D]\.<\/strong>/g)].length,4);
+   assert(item[0].includes('Optional hint'));
+  }
+  assert.equal([...section.matchAll(/Review the supporting explanation/g)].length,4);
+ }
+});
+
+test('applied examples establish the stated entailments and countervaluations',()=>{
+ const rows=logicRows(['A','B','C','P','Q','R']);
+ const v=(s,r)=>logicEval(logicParse(s),r);
+ const entails=(premises,conclusion)=>rows.every(r=>!premises.every(p=>v(p,r))||v(conclusion,r));
+ assert(entails(['A','B','(A ∧ B) → C'],'C'));
+ assert(!entails(['A','(A ∧ B) → C','C → B'],'C'));
+ assert(entails(['P → Q','Q → R','P'],'R'));
+ assert(!entails(['P → Q','Q → R','Q → P'],'R'));
+ assert(!entails(['P → Q','¬P'],'¬Q'));
+ assert(entails(['(A ∨ B) → C','C → ¬P','P'],'¬A'));
+ assert.equal(100*2,200);assert.equal(300*1,300);
+ const posterior=(0.3*0.8)/(0.3*0.8+0.7*0.4);
+ assert(Math.abs(posterior-6/13)<1e-12);
+ assert(posterior>0.3&&posterior<0.5);
+});
+
+test('new original banks and the full 2027 form match the announced structure',()=>{
+ const lr=JSON.parse(read('data/logical.json'));
+ const rc=JSON.parse(read('data/reading.json'));
+ assert.equal(lr.filter(q=>q.id.startsWith('lr-ed26-')||q.id.startsWith('lr-f27-')).length,38);
+ const newSets=rc.filter(s=>s.id.startsWith('ed26-'));
+ assert.equal(newSets.length,2);
+ for(const set of newSets){
+  assert.equal(set.questions.length,7);
+  assert(set.groups.flatMap(g=>g.paragraphs).join(' ').split(/\s+/).length>=350);
+  assert(set.questions.every(q=>q.hint&&q.evidence.includes('¶')));
+ }
+ const forms=JSON.parse(read('data/exam-forms.json'));
+ const full=forms.find(f=>f.id==='full-2027-01');
+ assert(full&&!full.short);
+ assert.equal(full.format,'aug-2027');
+ assert.deepEqual(full.sections.map(s=>[s.ids.length,s.scored.length,s.minutes,s.breakAfter]),[[40,27,52,10],[32,25,45,10],[32,25,45,0]]);
+ const allIds=forms.flatMap(f=>f.sections.flatMap(s=>s.ids));
+ assert.equal(new Set(allIds).size,allIds.length);
+});

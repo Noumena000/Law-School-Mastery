@@ -539,6 +539,8 @@ try:
         assert "Can a valid argument have a false conclusion?" in exported_textbook
         assert "section-check-editorial-4-12" in exported_textbook
         assert "section-check-editorial-19-03" in exported_textbook
+        assert "section-check-editorial-24-bayes" in exported_textbook
+        assert "Extended reasoning and independent transfer" in exported_textbook
         assert "Pairwise compatibility does not settle a whole theory" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
         assert "Cumulative review: informal and inductive reasoning" in exported_textbook

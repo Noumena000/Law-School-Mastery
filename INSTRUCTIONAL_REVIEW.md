@@ -1,5 +1,9 @@
 # Instructional review register
 
+## Applied reasoning continuation (candidate)
+
+See the [Chapter 20–24 continuation register](docs/APPLIED_REASONING_REVIEW_2026-12.md). This branch adds extended instruction and 20 new embedded transfer checks, 38 original LR items, two longer reading sets with fourteen questions, and a full-length August 2027-format practice examination. It is an internal editorial increment, not independent review or a verified publication. Chapter 25 is the next full chapter review.
+
 ## December 9 comprehensive editorial pass
 
 The [chapter-level December review](docs/EDITORIAL_REVIEW_2026-12.md) records full readings and substantive corrections for Chapters 1–19, with 89 new objective applications. It separates this pass from the prior screens below. The other 67 published lessons await this new pass; no independent expert review is claimed.
