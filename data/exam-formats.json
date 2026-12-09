@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-07",
+  "verified": "2026-12-09",
   "writing": {"analysisMinutes": 15, "earliestTransitionMinutes": 5, "essayMinutes": 35, "source": "https://www.lsac.org/lsat/about/lsat-argumentative-writing"},
   "formats": [
     {"id":"current","title":"Current four-section LSAT","through":"June 2027","source":"https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing","notes":"The variable section in the official format can be Logical Reasoning or Reading Comprehension and can appear in any position. These unofficial forms use Logical Reasoning for that section.","sections":[
