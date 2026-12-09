@@ -25,7 +25,7 @@ export function initSectionChecks({getState,save,log}) {
       const selected=radios.findIndex(r=>r.checked);
       if(selected<0){status.textContent='Select an answer first.';return;}
       if(!feedback.hidden){feedback.hidden=true;reveal.setAttribute('aria-expanded','false');reveal.textContent='Review reasoning';return;}
-      if(reveal.textContent==='Review reasoning'){feedback.hidden=false;reveal.setAttribute('aria-expanded','true');reveal.textContent='Hide reasoning';return;}
+      if(reveal.textContent==='Review reasoning'){feedback.hidden=false;reveal.setAttribute('aria-expanded','true');reveal.textContent='Hide reasoning';const last=getState().attempts.filter(a=>a.id===id).at(-1);journal.hidden=last?.correct!==false;return;}
       const state=getState(),correct=selected===answer;
       state.attempts.push({id,area:'lesson',selected,correct,at:Date.now()});
       if(state.attempts.length>20000)state.attempts.shift();
