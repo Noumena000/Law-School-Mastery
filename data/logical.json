@@ -2481,5 +2481,299 @@
     ],
     "trap": "A recommendation conditioned on a rule is not endorsement of the rule itself.",
     "id": "lr-applied-09"
+  },
+  {
+    "id": "lr-ed26-replica",
+    "chapter": "ch20",
+    "family": "Method of reasoning",
+    "difficulty": "Advanced",
+    "skills": [
+      "undercutting",
+      "argument method"
+    ],
+    "stimulus": "Art historian: Two signed drawings have been attributed to the same workshop because they contain an identical, uncommon error in perspective. A newly discovered teaching manual, distributed to several workshops, contains precisely that error. The similarity between the drawings is therefore less persuasive evidence of common workshop origin than previously supposed.",
+    "stem": "The art historian proceeds primarily by",
+    "choices": [
+      "arguing that the drawings must come from different workshops because their apparent agreement has been explained",
+      "showing that the proposed attribution conflicts with a fact the proponents explicitly acknowledge",
+      "offering an alternative source of a shared feature that reduces the feature's evidential force",
+      "establishing that neither drawing is authentic by questioning the reliability of its signature",
+      "replacing an attribution based on similarities with one based exclusively on documentary evidence"
+    ],
+    "answer": 2,
+    "explanations": [
+      "Different origins do not follow from the alternative source.",
+      "The evidence undercuts a rationale rather than deriving a contradiction.",
+      "A shared manual could explain the resemblance without common origin, weakening the discriminating evidence.",
+      "The drawings' authenticity is not disputed.",
+      "No replacement attribution is offered."
+    ],
+    "hint": "What does the manual change about the inference from resemblance?",
+    "trap": "Confusing a reduction in evidential support with proof of the opposite conclusion."
+  },
+  {
+    "id": "lr-ed26-translation",
+    "chapter": "ch20",
+    "family": "Argument role",
+    "difficulty": "Intermediate",
+    "skills": [
+      "intermediate conclusion",
+      "scope"
+    ],
+    "stimulus": "Critic: The second translation uses several unusual expressions found in an earlier translation but absent from the source text. It probably depends on that earlier translation. Thus counting the two translations as independent evidence of the original author's intention would exaggerate the evidence.",
+    "stem": "The claim that the second translation probably depends on the earlier one serves which role?",
+    "choices": [
+      "A qualification of the evidence for the original author's intention that is itself the argument's final conclusion",
+      "An intermediate conclusion supported by a comparison and used to support a further conclusion",
+      "An assumption introduced solely to derive a contradiction",
+      "A concession to a view that the critic subsequently rejects",
+      "A claim that supports the comparison of the unusual expressions rather than being supported by it"
+    ],
+    "answer": 1,
+    "explanations": [
+      "The final conclusion concerns exaggerated evidential weight.",
+      "Textual similarities support dependence, which supports the criticism of independent-evidence counting.",
+      "No reductio is attempted.",
+      "The critic relies on the dependence claim.",
+      "This reverses the direction of support."
+    ],
+    "hint": "Identify what supports the claim and what it is used to support.",
+    "trap": "Mistaking an intermediate conclusion for either a bare premise or the ultimate conclusion."
+  },
+  {
+    "id": "lr-ed26-kiln",
+    "chapter": "ch21",
+    "family": "Must be true",
+    "difficulty": "Advanced",
+    "skills": [
+      "existential witness",
+      "disjunction",
+      "exclusion"
+    ],
+    "stimulus": "Every ceramic piece admitted to the exhibition was fired in a high-temperature kiln or coated with glaze Z, or both. No piece coated with glaze Z was recovered from the northern excavation. Some pieces admitted to the exhibition were recovered from that excavation.",
+    "stem": "Which of the following must be true?",
+    "choices": [
+      "All pieces fired in a high-temperature kiln were admitted to the exhibition.",
+      "Every piece recovered from the northern excavation was fired in a high-temperature kiln.",
+      "Some pieces coated with glaze Z were not admitted to the exhibition.",
+      "Some pieces fired in a high-temperature kiln were recovered from the northern excavation.",
+      "No exhibited piece was coated with glaze Z."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The rule applies from admission, not from firing.",
+      "Only the exhibited northern pieces are constrained by the first premise.",
+      "There is no stated existence or admission status of Z-coated pieces.",
+      "A northern exhibited witness cannot have Z, so the disjunction forces high-temperature firing.",
+      "The exclusion applies to northern finds, not every exhibited piece."
+    ],
+    "hint": "Carry one northern exhibited witness through both restrictions.",
+    "trap": "Generalizing from one witness to a whole category.",
+    "formal": "E → (K ∨ Z); Z → ¬N; ∃(E ∧ N); hence ∃(K ∧ N)."
+  },
+  {
+    "id": "lr-ed26-sample",
+    "chapter": "ch21",
+    "family": "Most strongly supported",
+    "difficulty": "Intermediate",
+    "skills": [
+      "sampling",
+      "scope"
+    ],
+    "stimulus": "A study compared two methods of reconstructing fragments of damaged manuscripts. Both methods were tested on the same set of manuscripts. The newer method reconstructed more missing words correctly, but it also produced more incorrect reconstructions. The study did not measure the total number of attempted reconstructions per method.",
+    "stem": "Which statement is most strongly supported by the study?",
+    "choices": [
+      "The new method has a lower proportion of incorrect reconstructions among its attempts.",
+      "The old method recovered more correct words per manuscript.",
+      "The new method achieved more correct reconstructions but also more errors on the tested material.",
+      "The new method is preferable whenever reconstruction accuracy is important.",
+      "The old method abstained from reconstruction more frequently."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Without the denominators the error proportions are unknown.",
+      "The total correct count was greater for the newer method on the same manuscripts.",
+      "Both reported findings are preserved without adding a rate or recommendation.",
+      "Preference depends on the costs of errors and omissions, among other factors.",
+      "The number of attempts was not given."
+    ],
+    "hint": "Which option preserves both reported outcomes without adding an unknown denominator?",
+    "trap": "Inferring proportions or recommendations from raw counts."
+  },
+  {
+    "id": "lr-ed26-rain",
+    "chapter": "ch22",
+    "family": "Necessary assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "dependency",
+      "causal design"
+    ],
+    "stimulus": "Ecologist: The decline in a wetland's insect population was caused by the new lighting system. The only evidence offered for this causal claim is that the population declined after the lights were installed but did not decline over the same period at a nearby unlit wetland. The ecologist treats the nearby wetland as a control for other environmental changes.",
+    "stem": "Which assumption is required by the ecologist's stated comparison?",
+    "choices": [
+      "No insect at the lit wetland was affected by anything other than lighting.",
+      "Every wetland in the region experienced exactly the same rainfall.",
+      "The nearby wetland is at least as large as the lit wetland.",
+      "Installing lights always causes insects to leave wetlands.",
+      "Differences between the wetlands do not make the comparison wholly uninformative about whether lighting contributed to the decline."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Other influences may operate without eliminating the causal contribution.",
+      "Exact rainfall equality is stronger than required; differences can be controlled or irrelevant.",
+      "Size equality is not established as necessary.",
+      "The claim concerns this case, not a universal law.",
+      "If the comparison is wholly uninformative about contribution, the only evidence offered loses its intended force."
+    ],
+    "hint": "What must be true of a comparison for it to provide any support for the proposed attribution?",
+    "trap": "Choosing an unrealistically strong control condition rather than a required dependency."
+  },
+  {
+    "id": "lr-ed26-attribution",
+    "chapter": "ch22",
+    "family": "Necessary assumption",
+    "difficulty": "Intermediate",
+    "skills": [
+      "necessary assumption",
+      "negation"
+    ],
+    "stimulus": "A historian concludes that a letter was written before an expedition departed solely because the letter describes the intended route as a plan for the future. The historian treats this description as evidence that the departure had not occurred when the letter was written.",
+    "stem": "Which assumption is required for the stated reasoning?",
+    "choices": [
+      "The letter is the only surviving record of the intended route.",
+      "Describing the route as a future plan in this letter has some evidential bearing on whether the expedition had departed when the letter was written.",
+      "The expedition ultimately followed its intended route.",
+      "The writer personally participated in the expedition.",
+      "No writer has ever described a completed expedition as a future plan."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Other records do not undermine this particular inference.",
+      "If the description has no bearing on whether departure occurred, the only stated evidence loses its force.",
+      "A plan may never be implemented and still date a letter.",
+      "Knowledge of the plan need not come from participation.",
+      "A universal prohibition on misleading or retrospective wording is unnecessarily strong."
+    ],
+    "hint": "Deny each candidate and ask whether the stated dating rationale can still operate.",
+    "trap": "Requiring a universal reliability guarantee."
+  },
+  {
+    "id": "lr-ed26-classification",
+    "chapter": "ch23",
+    "family": "Sufficient assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "joint sufficiency",
+      "scope"
+    ],
+    "stimulus": "Every specimen that was collected in a protected site must be logged. Some specimens in Drawer Q were collected in protected sites and lack a location label. The curator concludes that at least one specimen in Drawer Q must be withheld from transfer.",
+    "stem": "Which statement, if assumed, enables the conclusion to be properly drawn?",
+    "choices": [
+      "Every logged specimen that lacks a location label must be withheld from transfer.",
+      "Every specimen withheld from transfer lacks a location label.",
+      "Some specimens that lack location labels must be withheld from transfer.",
+      "All specimens in Drawer Q are either logged or withheld from transfer.",
+      "Every specimen collected in a protected site that has a location label is eligible for transfer."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The known witness is logged and lacks a label; this rule applies to it.",
+      "That makes the missing label necessary for withholding, not sufficient.",
+      "The withheld witness may be a different specimen.",
+      "The known specimen could be logged without being withheld.",
+      "The witness lacks the label required by this rule."
+    ],
+    "hint": "Find a rule whose entire antecedent the existing witness satisfies.",
+    "trap": "Mistaking an existential statement about a different witness or a reversed conditional for a guarantee.",
+    "formal": "∃x(Qx ∧ Px ∧ ¬Lx); Px → Gx; (Gx ∧ ¬Lx) → Wx; hence ∃x(Qx ∧ Wx)."
+  },
+  {
+    "id": "lr-ed26-eligibility",
+    "chapter": "ch23",
+    "family": "Sufficient assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "alternative conditions",
+      "contraposition"
+    ],
+    "stimulus": "Under a hypothetical grant rule, every applicant who is either accredited or has an approved sponsor qualifies for preliminary review. No applicant who qualifies for preliminary review is barred from submitting a budget. Applicant M is barred from submitting a budget. A reviewer concludes that M has not completed the accreditation course.",
+    "stem": "Which addition makes that conclusion follow logically?",
+    "choices": [
+      "Every accredited applicant has completed the accreditation course.",
+      "No applicant with an approved sponsor has completed the accreditation course.",
+      "Some applicants who completed the course are accredited.",
+      "Every applicant barred from submitting a budget has applied for accreditation.",
+      "Every applicant who has completed the accreditation course is accredited."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Completion is necessary for accreditation under this rule, but nonaccreditation does not establish noncompletion.",
+      "The premises already exclude an approved sponsor; this rule does not address unsponsored applicants.",
+      "The existential statement need not concern M.",
+      "Applying for accreditation is not completion.",
+      "The premises imply M is not eligible for preliminary review and hence not accredited. The added conditional permits contraposition to noncompletion."
+    ],
+    "hint": "Work backward from being barred; then identify the direction that licenses the last step.",
+    "trap": "Using nonaccreditation to deny a merely necessary condition.",
+    "formal": "(A ∨ S) → R; R → ¬B; B(M) ⊨ ¬A(M); C → A; hence ¬C(M)."
+  },
+  {
+    "id": "lr-ed26-diagnostic",
+    "chapter": "ch24",
+    "family": "Weaken",
+    "difficulty": "Advanced",
+    "skills": [
+      "selection bias",
+      "denominator"
+    ],
+    "stimulus": "A hospital researcher reports that the percentage of completed patient questionnaires rating a new appointment system favorably was higher than the percentage rating the old system favorably. The researcher concludes that the new system improved satisfaction among all patients who used it.",
+    "stem": "Which finding most weakens the inference from the questionnaires to the conclusion?",
+    "choices": [
+      "The new system allowed patients to schedule several types of appointments.",
+      "More questionnaires were completed under the new system than under the old one.",
+      "Under the new system, dissatisfied patients disproportionately abandoned the questionnaire before their responses were recorded, whereas the old system recorded partial responses.",
+      "The appointment system was developed by a team that hoped to improve satisfaction.",
+      "Some patients rated both systems favorably."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A functionality change does not by itself undermine the survey comparison.",
+      "A larger number of responses need not harm representativeness.",
+      "Differential exclusion of dissatisfied responses can inflate the favorable percentage without greater satisfaction.",
+      "An expectation alone does not demonstrate distortion.",
+      "Some favorable responses under both systems are compatible with improvement."
+    ],
+    "hint": "Look for a difference in who appears in the measured denominator.",
+    "trap": "Treating more observations as automatically more representative."
+  },
+  {
+    "id": "lr-ed26-pigment",
+    "chapter": "ch24",
+    "family": "Strengthen",
+    "difficulty": "Advanced",
+    "skills": [
+      "alternative explanation",
+      "comparative evidence"
+    ],
+    "stimulus": "A conservation scientist attributes the darkening of a mural to a particular varnish rather than to airborne particles. The darkened sections of the mural all bear that varnish, but they are also near a ventilation opening.",
+    "stem": "Which finding most strengthens the varnish explanation relative to the airborne-particle explanation?",
+    "choices": [
+      "Recently varnished sections have a glossy surface.",
+      "Comparable varnished sections away from ventilation openings also darkened, whereas unvarnished sections next to the openings did not.",
+      "The airborne particles found in the building can darken some materials.",
+      "All darkened mural sections belong to the same historical period.",
+      "The ventilation system was installed before the mural was varnished."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Gloss does not distinguish the proposed causes of darkening.",
+      "The contrasting exposure pattern tracks varnish rather than proximity to ventilation.",
+      "This supports the rival's plausibility.",
+      "Common historical period does not separate varnish from particle exposure.",
+      "Timing of installation alone does not isolate either cause."
+    ],
+    "hint": "Find the observation in which the rival and preferred hypotheses predict different outcomes.",
+    "trap": "Picking evidence relevant to the subject but nondiscriminating between hypotheses."
   }
 ]
