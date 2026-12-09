@@ -33,3 +33,13 @@ Official sources: https://www.lsac.org/lsat/taking-lsat/test-format/logical-reas
 
 ## Exit criteria
 No unresolved release-blocking functional issues; documented fresh test results; verified phone use and offline coverage for required academic content; complete chapter-outcome/assessment mapping; independently reviewed reasoning, answers and citations; verified source links and explicit licensing; no claims of validated mastery or exam score prediction without evidence.
+
+## First corrective implementation
+- P0.1: Added GitHub Actions Node/Chromium workflow and new browser regression cases for embedded attempts, responses, export, proof scope and offline coverage; includes 320px layout checks. Fresh full-suite result and native iOS review still pending.
+- P0.2: New section checks persist in canonical attempts and written responses/self-assessments in existing notes keys; explicit retries, local storage notices, deferred feedback and error journal integration. No automatic open-response grading or concept-level remediation claimed.
+- P0.3: Export now retains legend stems and choices, adds course styles and collapsible feedback; excludes response input controls. Browser verification pending.
+- P0.4: Matched mobile symbol toolbar to supported propositional syntax, hid duplicate controls; added scoped conditional proof and tests for discharged assumptions. A direct runtime exercise of the new proof engine passed, including rejection of an inaccessible line. Predicate proof checking remains open.
+- P0.5: Versioned offline cache and expanded precache inventory to include all 30 separately loaded LSAT lessons and known question-bank assets; Settings now checks cache coverage. Offline installation and device-level persistence still need testing.
+- P1.9: Corrected sample assignments in chapters 23, 25 and 28 to LSAC Q7, Q5 and Q9 respectively. Other mapping and official RC/writing assignments remain open.
+- Syntax checks of the changed JavaScript modules passed in a source-level execution environment before the final retry-control adjustment. No complete browser regression or physical-device result is claimed.
+- Remaining priorities: complete P1 academic, assessment, visual, sequencing, and spaced retrieval work; P2 consistency and durability; review every lesson and question, verify all official mappings, and test before release. This is a technical stabilization increment, not resolution of the full audit.
