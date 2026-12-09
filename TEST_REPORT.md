@@ -1,5 +1,17 @@
 # Test report
 
+## December 9, 2026 editorial verification
+
+Candidate `05137b233382951f0276205b8e303b20cc4b2cb1` passed [Course regression run 48306945475](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48306945475): 30 Node tests, Chromium workflows, sampled two-theme axe checks, iPhone-profile WebKit, and regenerated HTML/tagged PDF/EPUB 3/glossary validation. These are actual executed results. The initial candidate's confidence fixture failure was corrected to count the new incorrect first attempt, and new links were tested against the existing predicate routes.
+
+Subsequent finalization adds explanatory count tables, more precise headings, a fuller Bayes derivation, and consistent EPUB title metadata. The final head must pass the same workflow before merge; its per-commit results are attached to [PR #18](https://github.com/Noumena000/Law-School-Mastery/pull/18). Built editions are retained as the `verified-textbook-editions` Actions artifact for 30 days. The live HTML download uses the same source; PDF and EPUB builds are downloadable from that workflow artifact, not advertised as permanent Pages binary downloads.
+
+Preservation comparison against `0e22271` confirms all 416 existing static IDs, all 166 static practice IDs and their answer keys remain. The 89 new items have separate IDs. Browser additions exercise hints, first versus retry results, optional confidence, persisted selection, predicate navigation and inclusion in textbook exports. Semantic tests cover joint consistency, equivalence, compound inference, directed relations, opposition with empty/singleton/mixed classes, probability denominators and selection effects.
+
+WebKit checks all 86 lesson routes within the 102-route passes at 320 and 390 CSS pixels, plus 30 representative routes at 375 and 430. This is emulation, not physical iPhone Safari. Automated accessibility results are sampled and do not replace VoiceOver or a complete manual WCAG audit. The remaining academic review is explicitly recorded in [the chapter register](docs/EDITORIAL_REVIEW_2026-12.md).
+
+## Earlier release results
+
 This report describes the v4.0 development branch. Its tests ran against a local GitHub Pages path simulation at `/courses/lsat-logic/`.
 
 | Verification | Result |

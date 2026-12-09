@@ -60,7 +60,7 @@ try:
         source=pathlib.Path(scratch)/"textbook.html"
         source.write_text(epub_source,encoding="utf-8")
         subprocess.run(["pandoc",str(source),"--from=html","--to=epub3","--toc","--split-level=1","-M","lang=en-US",
-                        "-M","title=LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation",
+                        "-M","title=Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation",
                         "--output",str(output/"LSAT-Mastery-Textbook.epub")],check=True)
 finally:
     server.terminate()

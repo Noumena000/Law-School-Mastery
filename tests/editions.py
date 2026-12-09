@@ -46,6 +46,7 @@ with ZipFile(stem.with_suffix(".epub")) as ebook:
     package_name = container.find(".//{*}rootfile").attrib["full-path"]
     package = ElementTree.fromstring(ebook.read(package_name))
     assert package.attrib["version"].startswith("3")
+    assert package.find(".//{http://purl.org/dc/elements/1.1/}title").text == "Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation"
     pages = [name for name in ebook.namelist() if name.endswith(".xhtml")]
     for name in pages:
         ElementTree.fromstring(ebook.read(name))

@@ -1,4 +1,6 @@
 # Platform audit — 2026-12-08
+
+Historical baseline audit. Its issue descriptions refer to the identified draft, not the current production release. Consult [the current audit](COMPLETION_AUDIT.md), [December editorial register](docs/EDITORIAL_REVIEW_2026-12.md), and [test report](TEST_REPORT.md) for subsequent corrections and remaining work.
 Scope: source-level audit of draft PR #5 at 5b05d0e52803d98c89a4c220378894b2f0ea9020, data inventories, selected content, existing review registers, runtime modules and official LSAC sample page. Not a complete line-by-line academic audit, rendered accessibility evaluation, or executed test suite. No release authorization implied.
 
 ## Verified inventory

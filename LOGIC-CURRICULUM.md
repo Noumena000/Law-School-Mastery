@@ -23,7 +23,11 @@ Teach logic as an independent academic discipline and apply it to LSAT preparati
 ## Release gates
 Audit existing content before rewriting. Preserve deep links and local progress compatibility; run existing automated tests and browser regressions. Independently review content before claiming academic validation. No new accreditation or LSAC endorsement claims.
 
-## Implementation status
+## Current editorial checkpoint
+
+The published platform contains 86 lessons. The December 9 review read and substantively revised Chapters 1–19 and added 89 original objective applications; 67 lessons await that new full-reading pass. Current counts and verified functionality are in [COMPLETION_AUDIT.md](COMPLETION_AUDIT.md); chapter-specific limitations and the continuation point are in [the December editorial register](docs/EDITORIAL_REVIEW_2026-12.md). The implementation notes below describe earlier stages and are retained as development history.
+
+## Initial implementation status (historical)
 Initial branch adds pathway guidance and academic-first naming to the core textbook. Full chapter revision, assessment expansion, platform navigation integration, regression tests and independent review remain outstanding.
 
 ## Mandatory phone-only completion standard
