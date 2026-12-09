@@ -392,6 +392,8 @@ try:
         assert "Can a valid argument have a false conclusion?" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
         assert "Flagging results for 1,000 hypothetical records" in exported_textbook
+        assert "What proportion of flagged applications miss a document?" in exported_textbook
+        assert "B. 20/50" in exported_textbook
         assert ".learning-figure" in exported_textbook
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
