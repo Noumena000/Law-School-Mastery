@@ -1,5 +1,7 @@
 """iPhone-sized layouts and core interactions in Playwright WebKit."""
 from functools import partial
+import json
+import re
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -26,25 +28,48 @@ with TemporaryDirectory() as web_root:
                 page = browser.new_page(**p.devices["iPhone 13"])
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
+                sample = (
+                    "home", "ch1", "ch8", "ch10", "ch12", "ch13", "ch16", "ch17",
+                    "ch19-s11", "ch20", "ch22", "ch24", "ch26-s7", "logical/lr-applied-01",
+                    "ch32", "ch36", "reading/labels-and-ownership", "textbook", "lab-proof",
+                    "predicate/order", "predicate/proofs", "cumulative/formal", "reading/shared-gate",
+                    "exams", "progress", "settings", "law-foundations/lf-01", "jd-next",
+                    "jd-lesson/jd-08", "jd-brief/jd-case-hawkins",
+                )
+                jd = json.loads((project / "data/jd-next/chapters.json").read_text())
+                foundations = json.loads((project / "data/law-foundations/lessons.json").read_text())["chapters"]
+                legal_titles = {f"jd-lesson/{lesson['id']}": lesson["title"] for lesson in jd}
+                legal_titles.update({f"law-foundations/{lesson['id']}": lesson["title"] for lesson in foundations})
+                full = (*sample, *(f"ch{i}" for i in range(1, 61)), *legal_titles)
+                overflow = []
                 for width in (320, 375, 390, 430):
                     page.set_viewport_size({"width": width, "height": 844})
-                    for route in (
-                        "home", "ch1", "ch8", "ch10", "ch12", "ch13", "ch16", "ch17",
-                        "ch19-s11", "ch20", "ch22", "ch24", "ch26-s7", "logical/lr-applied-01", "ch32", "ch36", "reading/labels-and-ownership", "textbook", "lab-proof", "predicate/order", "cumulative/formal", "reading/shared-gate",
-                        "exams", "progress", "settings", "law-foundations/lf-01", "jd-next", "jd-lesson/jd-08", "jd-brief/jd-case-hawkins",
-                    ):
+                    routes = tuple(dict.fromkeys(full if width in (320, 390) else sample))
+                    for route in routes:
                         page.goto(base + "#" + route)
                         page.evaluate("document.fonts.ready")
                         article = page.locator("main > article:visible")
                         expect(article).to_have_count(1)
+                        expected = route.split("/", 1)[0]
+                        if route.startswith("lab-"):
+                            expected = "reasoning-lab"
+                        elif re.fullmatch(r"ch[0-9]+-s[0-9]+", route):
+                            expected = route.split("-", 1)[0]
+                        expect(article).to_have_attribute("id", expected)
                         course_body = article.locator(".course-body")
                         if course_body.count():
                             expect(course_body).not_to_contain_text("Loading course material")
                         expect(article.locator("[role=alert]")).to_have_count(0)
-                        assert page.evaluate(
-                            "width => document.documentElement.scrollWidth <= width", width
-                        ), (width, route)
-                    print(f"WebKit {width}px · 29 representative routes without document overflow", flush=True)
+                        if route in legal_titles:
+                            expect(article.get_by_role("heading", name=legal_titles[route], exact=True)).to_be_visible()
+                        if not page.evaluate("width => document.documentElement.scrollWidth <= width", width):
+                            offending = article.evaluate("""(article,width) => [...article.querySelectorAll('*')]
+                                .filter(e=>e.getBoundingClientRect().right>width+1&&!e.closest('.learning-table,.lab-tablewrap,pre'))
+                                .slice(0,8).map(e=>e.id||e.tagName)
+                            """,width)
+                            overflow.append((width,route,offending))
+                    print(f"WebKit {width}px · {len(routes)} routes checked", flush=True)
+                assert not overflow, overflow
 
                 item = page.locator('[data-practice="section-check-17-application-1"]')
                 page.goto(base + "#ch17-s3")
