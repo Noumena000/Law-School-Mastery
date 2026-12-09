@@ -357,16 +357,28 @@ try:
         expect(page.locator('[data-practice="section-check-2"] input').first).to_be_checked()
         expect(page.locator("#ch2").get_by_role("textbox", name="Your response (saved on this device)")).to_have_value("A valid inference can have a false premise.")
         assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).notes['section-response-ch2-review']==='satisfactory'""")
+        # Cumulative formal logic items use distinct persistent assessment IDs.
+        formal_review = goto("ch12")
+        unit_checks = formal_review.locator('[data-practice^="section-check-12-unit-"]')
+        expect(unit_checks).to_have_count(12)
+        first_unit_check = unit_checks.first
+        first_unit_check.get_by_role("radio").nth(1).check()
+        first_unit_check.get_by_role("button", name="Check answer").click()
+        expect(first_unit_check.locator(".practice-feedback")).to_contain_text("Best answer: B")
+        assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).attempts.some(a=>a.id==='section-check-12-unit-01' && a.correct)""")
+        page.reload()
+        expect(page.locator('[data-practice="section-check-12-unit-01"] input').nth(1)).to_be_checked()
         textbook = goto("textbook")
         with page.expect_download() as receipt:
             textbook.get_by_role("button", name="Download standalone textbook").click()
         exported_textbook = pathlib.Path(receipt.value.path()).read_text()
         assert "Can a valid argument have a false conclusion?" in exported_textbook
+        assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
         assert ".learning-figure" in exported_textbook
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
 
-        routes = ["home", "ch1", "ch2", "ch6", "ch17", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch17", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:
