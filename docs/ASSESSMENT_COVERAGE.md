@@ -18,13 +18,13 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 | 10 | Quantifiers | 9 | 9 | 18 |
 | 11 | Categorical Syllogisms | 9 | 2 | 11 |
 | 12 | Demonstrating Validity and Invalidity | 21 | 2 | 23 |
-| 13 | Formal Fallacies | 5 | 1 | 6 |
-| 14 | Informal Fallacies | 5 | 3 | 8 |
-| 15 | Inductive Reasoning | 5 | 2 | 7 |
-| 16 | Causal Reasoning | 5 | 7 | 12 |
-| 17 | Probability and Statistical Reasoning | 5 | 4 | 9 |
-| 18 | Analogical Reasoning | 5 | 3 | 8 |
-| 19 | Abductive Reasoning | 19 | 3 | 22 |
+| 13 | Formal Fallacies | 8 | 1 | 9 |
+| 14 | Informal Fallacies | 8 | 3 | 11 |
+| 15 | Inductive Reasoning | 8 | 2 | 10 |
+| 16 | Causal Reasoning | 8 | 7 | 15 |
+| 17 | Probability and Statistical Reasoning | 8 | 4 | 12 |
+| 18 | Analogical Reasoning | 8 | 3 | 11 |
+| 19 | Abductive Reasoning | 22 | 3 | 25 |
 | 20 | Argument Structure and Method | 5 | 8 | 13 |
 | 21 | Drawing Inferences | 5 | 13 | 18 |
 | 22 | Necessary Assumptions | 5 | 6 | 11 |

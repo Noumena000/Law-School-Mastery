@@ -2,7 +2,7 @@
 
 ## December 9 editorial checkpoint
 
-Chapters 1–12 have received a new full-reading academic/editorial pass, substantive corrections and 68 original untimed applications. The source inventory is 86 lessons and 614 objective items. See [the detailed continuation register](docs/EDITORIAL_REVIEW_2026-12.md). Resume the new pass at Chapter 13; 74 lessons remain, together with separate inherited bank/resource review. Earlier checkpoints below describe historical work, not completion of this directive.
+Chapters 1–19 have received a new full-reading academic/editorial pass, substantive corrections and 89 original untimed applications. The source inventory is 86 lessons and 635 objective items. See [the detailed continuation register](docs/EDITORIAL_REVIEW_2026-12.md). Resume the new pass at Chapter 20; 67 lessons remain, together with separate inherited bank/resource review. Earlier checkpoints below describe historical work, not completion of this directive.
 
 ## Current curriculum checkpoint
 

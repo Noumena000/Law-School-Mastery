@@ -1494,5 +1494,467 @@
       "This is a legitimate classical result, not a failure of enumeration.",
       "There is no true-premise row that could falsify the conclusion, and no jointly true premise set either."
     ]
+  },
+  {
+    "id": "section-check-editorial-13-01",
+    "chapter": "ch13",
+    "section": "ch13-s3",
+    "concept": "conditional-fallacies",
+    "difficulty": "Intermediate",
+    "stem": "A varnish can cause yellowing. A painting has yellowed, so a conservator proposes testing for that varnish. Does the proposed investigation commit a deductive fallacy?",
+    "hint": "Identify the strength of the conclusion actually drawn.",
+    "answer": 1,
+    "choices": [
+      "Yes; observing an effect can never justify investigating a cause.",
+      "Not merely from these facts: proposing a candidate to test does not assert that the varnish must have been used.",
+      "No, because yellowing proves that the varnish was used.",
+      "Yes, because every investigation must begin with a proven hypothesis."
+    ],
+    "explanations": [
+      "An observation can suggest a candidate explanation without proving it.",
+      "A deductive certainty claim would need more support. Hypothesis generation is a weaker move.",
+      "Other causes may produce yellowing; the evidence does not entail the proposed cause.",
+      "Testing a hypothesis does not require knowing it is true."
+    ]
+  },
+  {
+    "id": "section-check-editorial-13-02",
+    "chapter": "ch13",
+    "section": "ch13-s5",
+    "concept": "formalization",
+    "difficulty": "Intermediate",
+    "stem": "A rule says only ticket holders are permitted to enter. Someone is observed entering. What additional premise would justify inferring that this person holds a ticket?",
+    "hint": "Keep permission and actual behavior distinct.",
+    "answer": 3,
+    "choices": [
+      "Tickets were expensive.",
+      "Some ticket holders did not attend.",
+      "Entry sometimes occurs without permission.",
+      "This person’s entry was permitted under that rule."
+    ],
+    "explanations": [
+      "Price does not show that entry complied with the rule.",
+      "This says nothing about the observed entrant’s permission.",
+      "That preserves the gap rather than closing it.",
+      "Permission entails ticket holding by the stated rule; physical entry alone did not establish permission."
+    ]
+  },
+  {
+    "id": "section-check-editorial-13-03",
+    "chapter": "ch13",
+    "section": "ch13-s3",
+    "concept": "evidential-strength",
+    "difficulty": "Intermediate",
+    "stem": "A countermodel refutes “H → E; E; therefore H.” What further issue remains if H is proposed only as a probable explanation?",
+    "hint": "Validity and probabilistic support are different assessments.",
+    "answer": 0,
+    "choices": [
+      "How expected E is under H and its alternatives, together with their background plausibility.",
+      "Whether the same countermodel makes every probability zero.",
+      "Whether the conclusion has already been proved false.",
+      "Whether every effect has only one possible cause."
+    ],
+    "explanations": [
+      "These considerations can bear on defeasible support even though deductive entailment fails.",
+      "A countermodel demonstrates possibility, not zero probability for all hypotheses.",
+      "Invalidity does not establish that H is false.",
+      "That universal assumption is neither supplied nor required for comparing particular explanations."
+    ]
+  },
+  {
+    "id": "section-check-editorial-14-01",
+    "chapter": "ch14",
+    "section": "ch14-s2",
+    "concept": "burden-of-proof",
+    "difficulty": "Intermediate",
+    "stem": "A critic shows that the evidence for an author attribution is inconclusive but offers no alternative author. What follows?",
+    "hint": "Distinguish withholding acceptance from asserting a rival conclusion.",
+    "answer": 2,
+    "choices": [
+      "The attribution must be accepted until a rival is proved.",
+      "The critic has proved that the named author did not write it.",
+      "The critic can reasonably withhold acceptance without proving another attribution.",
+      "No one can investigate the attribution further."
+    ],
+    "explanations": [
+      "The proponent’s evidential gap is not repaired by the absence of a proven alternative.",
+      "Inconclusive support does not establish the negation.",
+      "The criticism targets whether the offered evidence suffices; it does not assert a different author.",
+      "An unresolved question can guide additional inquiry."
+    ]
+  },
+  {
+    "id": "section-check-editorial-14-02",
+    "chapter": "ch14",
+    "section": "ch14-s3",
+    "concept": "testimony",
+    "difficulty": "Intermediate",
+    "stem": "Three catalogues give the same date for an artefact, but all cite one specialist’s preliminary estimate. What matters for their corroborative force?",
+    "hint": "Trace the reports to their evidential origin.",
+    "answer": 0,
+    "choices": [
+      "They may repeat one evidential source rather than supply three independent confirmations.",
+      "The specialist must have made a false estimate.",
+      "The date becomes certain because three publications agree.",
+      "The catalogues are irrelevant because all expert testimony is fallacious."
+    ],
+    "explanations": [
+      "Agreement generated by copying must be distinguished from agreement based on separate examinations.",
+      "Dependence does not establish falsity.",
+      "Publication count does not eliminate shared uncertainty.",
+      "Relevant expertise can supply evidence, although its strength needs assessment."
+    ]
+  },
+  {
+    "id": "section-check-editorial-14-03",
+    "chapter": "ch14",
+    "section": "ch14-s2",
+    "concept": "deductive-validity",
+    "difficulty": "Intermediate",
+    "stem": "A ∨ B entails ¬A → B. A reader refuses to accept A ∨ B. Which statement is correct?",
+    "hint": "Keep the consequence relation separate from acceptance of a starting claim.",
+    "answer": 1,
+    "choices": [
+      "The inference becomes invalid for that reader.",
+      "The inference remains valid; the reader disputes its premise or warrant.",
+      "The reader has shown B false.",
+      "The argument must be sound because the inference is valid."
+    ],
+    "explanations": [
+      "Validity is not determined by a reader’s beliefs.",
+      "The semantic relation holds while use of the premise as a reason remains contested.",
+      "Rejecting the disjunction does not by itself establish the truth value of B.",
+      "Soundness still requires premise truth."
+    ]
+  },
+  {
+    "id": "section-check-editorial-15-01",
+    "chapter": "ch15",
+    "section": "ch15-s3",
+    "concept": "sampling",
+    "difficulty": "Intermediate",
+    "stem": "A researcher accurately codes every surviving letter in an archive. Which uncertainty has this removed?",
+    "hint": "Keep the measured collection distinct from lost material and future cases.",
+    "answer": 3,
+    "choices": [
+      "Whether the surviving letters represent all letters ever written.",
+      "Whether future letters would follow the same pattern.",
+      "Whether every historical inference from the collection is correct.",
+      "Sampling variability about the coded proportion within that surviving collection."
+    ],
+    "explanations": [
+      "Survival itself can be selective.",
+      "The census concerns the bounded existing collection.",
+      "Interpretation and generalization still need support.",
+      "Every member was measured accurately, so no unobserved sample selection remains for that bounded proportion."
+    ]
+  },
+  {
+    "id": "section-check-editorial-15-02",
+    "chapter": "ch15",
+    "section": "ch15-s5",
+    "concept": "reference-classes",
+    "difficulty": "Intermediate",
+    "stem": "A tiny group of books of one cover color is used to predict survival instead of a larger group matched on paper and storage. Why is “the color group is narrower” insufficient?",
+    "hint": "Ask why membership bears on the projected outcome.",
+    "answer": 1,
+    "choices": [
+      "No subgroup evidence can ever improve a forecast.",
+      "Narrowness alone establishes neither relevance nor adequate evidence.",
+      "Every larger sample is more representative regardless of its selection.",
+      "All books must have the same chance of surviving."
+    ],
+    "explanations": [
+      "Relevant and adequately measured subgroups can be informative.",
+      "Paper and storage may matter to survival while color does not; a very small group also carries uncertainty.",
+      "Size alone does not settle representativeness.",
+      "Nothing in the question establishes identical survival conditions."
+    ]
+  },
+  {
+    "id": "section-check-editorial-15-03",
+    "chapter": "ch15",
+    "section": "ch15-s3",
+    "concept": "measurement",
+    "difficulty": "Intermediate",
+    "stem": "Every figurative use of “journey” is coded as a report of travel in a letter study. Increasing the sample leaves that coding unchanged. What concern remains?",
+    "hint": "Distinguish observing more texts from measuring the intended property accurately.",
+    "answer": 0,
+    "choices": [
+      "A systematic mismatch between the coding rule and the intended property.",
+      "All random sampling variability must increase.",
+      "The letters cannot contain any actual travel descriptions.",
+      "The inference has become a deductive contradiction."
+    ],
+    "explanations": [
+      "More observations do not repair a rule that counts metaphorical language as actual travel.",
+      "Increasing size does not itself establish increased random variability.",
+      "A faulty coding rule may mix actual and figurative references.",
+      "The problem is measurement, not an explicit inconsistent premise set."
+    ]
+  },
+  {
+    "id": "section-check-editorial-16-01",
+    "chapter": "ch16",
+    "section": "ch16-s3",
+    "concept": "causal-selection",
+    "difficulty": "Intermediate",
+    "stem": "A fictional pool has 25 people in each skill/sponsorship combination. Only people with skill or sponsorship are admitted. Among admitted people without skill, what proportion have sponsorship?",
+    "hint": "Apply the admission rule before counting the selected group.",
+    "answer": 2,
+    "choices": [
+      "25%",
+      "50%",
+      "100%",
+      "0%"
+    ],
+    "explanations": [
+      "Twenty-five is the number in this subgroup, not its sponsorship percentage.",
+      "That describes sponsorship among all unskilled people before selection, including those excluded.",
+      "The unskilled people without sponsorship were excluded. Every admitted unskilled person therefore has sponsorship.",
+      "Unskilled people with sponsorship are explicitly admitted."
+    ]
+  },
+  {
+    "id": "section-check-editorial-16-02",
+    "chapter": "ch16",
+    "section": "ch16-s3",
+    "concept": "causal-selection",
+    "difficulty": "Intermediate",
+    "stem": "In that stipulated pool, sponsorship and skill are independent before selection but associated among those admitted. What is the best explanation?",
+    "hint": "Compare the full pool with the group remaining after the admission condition.",
+    "answer": 0,
+    "choices": [
+      "Selection on a common effect of skill and sponsorship changed the comparison.",
+      "Sponsorship must reduce skill.",
+      "Skill must eliminate sponsorship.",
+      "Independence must hold in every subgroup whenever it holds in a population."
+    ],
+    "explanations": [
+      "The excluded neither-skilled-nor-sponsored group alters the conditional distribution without requiring one trait to cause the other.",
+      "A selected association does not establish that causal direction.",
+      "The model includes 25 people with both.",
+      "Conditioning can change a relationship even when it was absent in the full population."
+    ]
+  },
+  {
+    "id": "section-check-editorial-16-03",
+    "chapter": "ch16",
+    "section": "ch16-s2",
+    "concept": "causal-confounding",
+    "difficulty": "Intermediate",
+    "stem": "An intervention improves outcomes partly by changing behavior. An analyst holds that behavior fixed when comparing groups. What must be considered?",
+    "hint": "Identify whether the controlled variable precedes or transmits the proposed effect.",
+    "answer": 3,
+    "choices": [
+      "That controlling more variables always estimates the total effect better.",
+      "That behavior must be a pre-treatment common cause.",
+      "That the intervention cannot have any effect.",
+      "That the comparison may remove part of the total effect transmitted through behavior."
+    ],
+    "explanations": [
+      "A controlled variable may lie on the causal path being studied.",
+      "The statement instead identifies behavior as part of the effect pathway.",
+      "Holding a pathway fixed does not show that no effect exists.",
+      "The appropriate adjustment depends on whether the question concerns the total effect or an effect excluding that pathway."
+    ]
+  },
+  {
+    "id": "section-check-editorial-17-01",
+    "chapter": "ch17",
+    "section": "ch17-s3",
+    "concept": "probability-overlap",
+    "difficulty": "Intermediate",
+    "stem": "Of 100 objects, 40 are illustrated, 30 annotated, and 10 both. How many have at least one of the two features?",
+    "hint": "Count the overlap only once.",
+    "answer": 1,
+    "choices": [
+      "70",
+      "60",
+      "10",
+      "50"
+    ],
+    "explanations": [
+      "This adds the groups without subtracting the ten objects counted twice.",
+      "40 + 30 − 10 = 60. The overlap belongs in the union once.",
+      "This counts only the intersection, not all objects with either feature.",
+      "Subtracting the overlap twice removes it entirely, but “at least one” includes it."
+    ]
+  },
+  {
+    "id": "section-check-editorial-17-02",
+    "chapter": "ch17",
+    "section": "ch17-s3",
+    "concept": "probability-independence",
+    "difficulty": "Intermediate",
+    "stem": "In the same 100-object collection, are illustration and annotation independent?",
+    "hint": "Compare the observed overlap with the product of marginal probabilities.",
+    "answer": 2,
+    "choices": [
+      "Yes, because the two descriptions name different properties.",
+      "Yes, because some objects have both.",
+      "No: independence would require 12 objects in both groups, while there are 10.",
+      "No, because mutually exclusive events are always independent."
+    ],
+    "explanations": [
+      "Different properties can be statistically dependent.",
+      "Overlap alone does not establish independence.",
+      "0.4 × 0.3 = 0.12, differing from the observed 0.10 intersection.",
+      "These events are not mutually exclusive; moreover positive-probability exclusivity implies dependence."
+    ]
+  },
+  {
+    "id": "section-check-editorial-17-03",
+    "chapter": "ch17",
+    "section": "ch17-s5",
+    "concept": "evidential-strength",
+    "difficulty": "Intermediate",
+    "stem": "An observation raises a hypothesis’s probability from 1% to 10% under a specified model. Which description is justified?",
+    "hint": "Compare a change in support with the resulting probability level.",
+    "answer": 0,
+    "choices": [
+      "It supports the hypothesis in the probability-raising sense, while the hypothesis remains below 50%.",
+      "It makes the hypothesis more likely than not.",
+      "It supplies no support because the posterior is below 50%.",
+      "It proves the hypothesis true."
+    ],
+    "explanations": [
+      "The posterior is greater than the prior but does not make the hypothesis more likely than its complement.",
+      "Ten percent remains below one-half.",
+      "Probability-raising support does not require crossing that threshold.",
+      "A non-unit posterior is not a guarantee, and the model itself also needs justification."
+    ]
+  },
+  {
+    "id": "section-check-editorial-18-01",
+    "chapter": "ch18",
+    "section": "ch18-s3",
+    "concept": "analogy-relevance",
+    "difficulty": "Intermediate",
+    "stem": "Two populations share a feeding mechanism but differ in cold tolerance. Which proposed analogy most directly needs further justification?",
+    "hint": "Specify the property being projected before evaluating the difference.",
+    "answer": 3,
+    "choices": [
+      "An analogy about the shared feeding mechanism under the same temperature.",
+      "A comparison noting that both populations feed.",
+      "A proposal to investigate the target population empirically.",
+      "A prediction that both populations survive a cold period equally well."
+    ],
+    "explanations": [
+      "The stated difference may be less relevant under fixed identical conditions.",
+      "This modest observation is not the disputed projection.",
+      "Investigation does not assume the analogy has already established its conclusion.",
+      "The known difference bears directly on the projected survival outcome."
+    ]
+  },
+  {
+    "id": "section-check-editorial-18-02",
+    "chapter": "ch18",
+    "section": "ch18-s3",
+    "concept": "analogy-relevance",
+    "difficulty": "Intermediate",
+    "stem": "An ethical judgment in a source case is justified by deception. A target has similar physical consequences but no deception. What should the argument address?",
+    "hint": "Identify the reason for the source judgment rather than merely its outcome.",
+    "answer": 1,
+    "choices": [
+      "The total number of features the cases share, regardless of relevance.",
+      "Whether the judgment depends on deception or instead on a defensible principle about consequences.",
+      "Why every analogy must compare identical cases.",
+      "Why the target must be morally permissible."
+    ],
+    "explanations": [
+      "Counting similarities does not identify which supports the judgment.",
+      "The relevant bridge is contested; the resemblance alone cannot settle that normative issue.",
+      "Analogies concern relevant similarities across differences.",
+      "Failure of this analogy does not establish an opposite moral conclusion."
+    ]
+  },
+  {
+    "id": "section-check-editorial-18-03",
+    "chapter": "ch18",
+    "section": "ch18-s2",
+    "concept": "analogy-scope",
+    "difficulty": "Intermediate",
+    "stem": "A promising analogy suggests a hypothesis about an unfamiliar case. What would improperly strengthen the resulting claim?",
+    "hint": "A proposal worth testing is weaker than an established universal rule.",
+    "answer": 0,
+    "choices": [
+      "Treating the shared feature as an exceptionless guarantee without defending that bridge.",
+      "Looking for relevant differences in the target.",
+      "Collecting independent observations of the target.",
+      "Stating that the inference remains revisable."
+    ],
+    "explanations": [
+      "That silently turns a defeasible comparison into a deduction with an unsupported universal premise.",
+      "This is an appropriate way to test the analogy.",
+      "This can supply new evidence beyond the comparison.",
+      "That accurately reflects the force of a defeasible analogy."
+    ]
+  },
+  {
+    "id": "section-check-editorial-19-01",
+    "chapter": "ch19",
+    "section": "ch19-s3",
+    "concept": "likelihood-posterior",
+    "difficulty": "Intermediate",
+    "stem": "A model has 10 H₁ cases and 90 H₂ cases. E occurs in 8 H₁ cases and 18 H₂ cases. Among E cases, what is the proportion of H₁?",
+    "hint": "Restrict the denominator to all cases with the observed evidence.",
+    "answer": 2,
+    "choices": [
+      "8/10",
+      "10/100",
+      "8/26",
+      "8/18"
+    ],
+    "explanations": [
+      "This is the likelihood of E given H₁, not H₁ given E.",
+      "This is the prior proportion before conditioning on E.",
+      "The E group contains 8 + 18 cases; eight belong to H₁.",
+      "This compares the two counts as odds, not H₁’s share of all E cases."
+    ]
+  },
+  {
+    "id": "section-check-editorial-19-02",
+    "chapter": "ch19",
+    "section": "ch19-s3",
+    "concept": "likelihood-posterior",
+    "difficulty": "Intermediate",
+    "stem": "For that model, E is four times as likely under H₁ as under H₂. Why can H₂ still have the greater posterior probability?",
+    "hint": "Consider both the starting proportions and the evidence likelihoods.",
+    "answer": 3,
+    "choices": [
+      "Because likelihoods never affect posterior comparisons.",
+      "Because E is impossible under H₂.",
+      "Because a prior probability cannot change.",
+      "Because H₂ began nine times as common, so the likelihood advantage does not reverse the ranking."
+    ],
+    "explanations": [
+      "They do: H₁ rises from 10% to about 30.8%.",
+      "The model explicitly has 18 H₂ cases with E.",
+      "Conditioning updates the prior according to the model.",
+      "Multiplying prior odds of 1:9 by the likelihood ratio 4 gives posterior odds 4:9."
+    ]
+  },
+  {
+    "id": "section-check-editorial-19-03",
+    "chapter": "ch19",
+    "section": "ch19-s5",
+    "concept": "explanatory-limits",
+    "difficulty": "Intermediate",
+    "stem": "A hypothesis is repeatedly modified only after contrary observations, without independent reasons or new testable consequences. What is the appropriate concern?",
+    "hint": "Accommodation of known evidence differs from a discriminating prediction.",
+    "answer": 1,
+    "choices": [
+      "The hypothesis has thereby been deductively proved false.",
+      "The modifications may protect it from tests without adding independent support.",
+      "All revisions to hypotheses are irrational.",
+      "The hypothesis must be the best explanation because it now fits everything."
+    ],
+    "explanations": [
+      "An ad hoc modification is not automatically false.",
+      "Their lack of independent motivation or new consequences limits what successful accommodation shows.",
+      "New evidence can justify a well-motivated refinement.",
+      "Fit achieved through unrestricted adjustments does not establish comparative superiority."
+    ]
   }
 ]

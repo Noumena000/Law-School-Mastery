@@ -18,7 +18,7 @@ def render(item):
 def updated(source):
     source = re.sub(r'\n<!-- editorial-checks-start:ch[0-9]+ -->.*?<!-- editorial-checks-end -->', '', source, flags=re.S)
     items = json.loads(SOURCE.read_text())
-    for number in range(1,13):
+    for number in range(1,20):
         chapter=f'ch{number}'
         body=''.join(render(q) for q in items if q['chapter']==chapter)
         block=f'\n<!-- editorial-checks-start:{chapter} --><h3>Independent applications and transfer</h3><p>Choose an answer before opening the reasoning. The hints are optional; written work and timing are not required.</p>{body}<!-- editorial-checks-end -->'

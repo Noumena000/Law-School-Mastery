@@ -446,6 +446,11 @@ try:
         expect(page.locator('[data-practice="section-check-2"] input').first).to_be_checked()
         expect(page.locator("#ch2").get_by_role("textbox", name="Your response (saved on this device)")).to_have_value("A valid inference can have a false premise.")
         assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).notes['section-response-ch2-review']==='satisfactory'""")
+        # The revised chapters link to the actual existing predicate routes.
+        goto("ch10").get_by_role("link", name="finite-model laboratory", exact=True).click()
+        expect(page.locator("#predicate")).to_be_visible()
+        goto("ch10").get_by_role("link", name="selectable derivation exercises", exact=True).click()
+        expect(page.locator("#predicate")).to_contain_text("derivation")
         # Editorial applications retain hint, rating, first answer and retry separately.
         review = goto("ch2").locator('[data-practice="section-check-editorial-2-02"]')
         review.get_by_text("Optional hint", exact=True).click()
@@ -496,13 +501,13 @@ try:
         expect(flag_question.get_by_role("radio").nth(1)).to_be_checked()
         progress = goto("progress")
         expect(progress).to_contain_text("conditional probability · 1 distinct item tried · 1 correct on first attempt")
-        expect(progress).to_contain_text("Unsure · 1 correct of 1 rated")
+        expect(progress).to_contain_text("Unsure · 1 correct of 2 rated")
         prefs = goto("settings")
         prefs.get_by_label("Hide score summaries").check()
         prefs.get_by_label("Hide exam clocks").check()
         prefs.get_by_role("button", name="Save preferences").click()
         progress = goto("progress")
-        expect(progress).to_contain_text("Unsure · 1 rated")
+        expect(progress).to_contain_text("Unsure · 2 rated")
         expect(progress).not_to_contain_text("correct on first attempt")
         form = goto("exams")
         if form.get_by_role("button", name="Choose new practice").count():
@@ -533,6 +538,7 @@ try:
         exported_textbook = pathlib.Path(receipt.value.path()).read_text()
         assert "Can a valid argument have a false conclusion?" in exported_textbook
         assert "section-check-editorial-4-12" in exported_textbook
+        assert "section-check-editorial-19-03" in exported_textbook
         assert "Pairwise compatibility does not settle a whole theory" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
         assert "Cumulative review: informal and inductive reasoning" in exported_textbook

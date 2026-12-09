@@ -8,7 +8,7 @@ const html=read('index.html');
 test('editorial applications preserve unique identifiers, complete feedback, hints and supporting sections',()=>{
  const ids=[...html.matchAll(/data-practice="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(new Set(ids).size,ids.length);
- assert.equal(questions.length,68);
+ assert.equal(questions.length,89);
  for(const q of questions){
   assert.equal(ids.filter(id=>id===q.id).length,1,q.id);
   assert(html.includes('id="'+q.section+'"'),q.section);
@@ -61,4 +61,25 @@ test('reviewed compound transformations and rule applications hold on every valu
  assert(domain.every(x=>domain.some(y=>relation(x,y))));
  assert(domain.some(y=>domain.every(x=>relation(x,y))));
  assert(!domain.some(x=>domain.every(y=>relation(x,y))));
+});
+
+test('reviewed probability and selection examples use their stated populations',()=>{
+ const population=[
+  {skill:true,sponsored:true,n:25},{skill:true,sponsored:false,n:25},
+  {skill:false,sponsored:true,n:25},{skill:false,sponsored:false,n:25},
+ ];
+ const count=(rows,p)=>rows.filter(p).reduce((sum,row)=>sum+row.n,0);
+ const proportion=(rows,event,condition)=>count(rows,r=>event(r)&&condition(r))/count(rows,condition);
+ assert.equal(proportion(population,r=>r.sponsored,r=>r.skill),0.5);
+ assert.equal(proportion(population,r=>r.sponsored,r=>!r.skill),0.5);
+ const selected=population.filter(r=>r.skill||r.sponsored);
+ assert.equal(count(selected,()=>true),75);
+ assert.equal(proportion(selected,r=>r.sponsored,r=>!r.skill),1);
+ assert.equal(proportion(selected,r=>r.sponsored,r=>r.skill),0.5);
+ assert.equal(40+30-10,60);
+ assert.notEqual(10/100,(40/100)*(30/100));
+ const h1Evidence=10*0.8,h2Evidence=90*0.2;
+ const posterior=h1Evidence/(h1Evidence+h2Evidence);
+ assert.equal(posterior,8/26);assert(posterior>0.1&&posterior<0.5);
+ assert.equal((h1Evidence/h2Evidence),(10/90)*(0.8/0.2));
 });

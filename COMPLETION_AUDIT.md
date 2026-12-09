@@ -21,7 +21,7 @@ The current inventory is 86 lessons, including the 60-chapter textbook, 20 JD-Ne
 
 | Collection | Count |
 | --- | ---: |
-| Embedded objective textbook checks, including local unit reviews | 192 |
+| Embedded objective textbook checks, including local unit reviews | 213 |
 | Existing recorded textbook chapter checks | 60 |
 | Worked-lesson applications in Chapters 31–60 | 30 |
 | Cross-subject cumulative practice | 24 |
@@ -31,7 +31,7 @@ The current inventory is 86 lessons, including the 60-chapter textbook, 20 JD-Ne
 | JD-Next bank | 62 |
 | Law School Foundations | 12 |
 
-These collections total 614 objective items, excluding legacy demonstrations and unrecorded formative checks. Items in fixed exam forms come from the banks and are counted once. The 39 new JD-Next formative checks are in addition to the 62 bank items. Assessment targets apply to coverage and transfer as well as totals. The [chapter-by-chapter counts](docs/ASSESSMENT_COVERAGE.md) identify every lesson’s bank allocation and show that 56 of 86 lessons have fewer than ten distinct linked objective items.
+These collections total 635 objective items, excluding legacy demonstrations and unrecorded formative checks. Items in fixed exam forms come from the banks and are counted once. The 39 new JD-Next formative checks are in addition to the 62 bank items. Assessment targets apply to coverage and transfer as well as totals. The [chapter-by-chapter counts](docs/ASSESSMENT_COVERAGE.md) identify every lesson’s bank allocation and show that 52 of 86 lessons have fewer than ten distinct linked objective items.
 
 ## Audit and continuation
 
@@ -64,4 +64,4 @@ The platform links official LSAC and JD-Next documentation. The LSAC current and
 
 ## December 9 editorial continuation
 
-The new [full-reading editorial register](docs/EDITORIAL_REVIEW_2026-12.md) covers substantive corrections to Chapters 1–12 and 68 additional original objective items. It does not classify the remaining 74 lessons as reviewed under the new directive. The platform-wide completion claim remains open.
+The new [full-reading editorial register](docs/EDITORIAL_REVIEW_2026-12.md) covers substantive corrections to Chapters 1–19 and 89 additional original objective items. It does not classify the remaining 67 lessons as reviewed under the new directive. The platform-wide completion claim remains open.
