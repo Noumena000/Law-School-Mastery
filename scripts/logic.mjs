@@ -42,3 +42,26 @@ export function countermodel(premises, conclusion) {
   const goal = logicParse(conclusion);
   return logicRows(logicAtoms([...trees, goal])).find(row => trees.every(tree => logicEval(tree, row)) && !logicEval(goal, row));
 }
+
+// Scope paths contain the 1-based line numbers of currently open assumptions.
+// A line may only cite earlier lines in its own scope or an enclosing scope.
+export function proofStep(lines, formula, rule, refs=[]) {
+  const a=logicParse(formula), scope=[...(lines.at(-1)?.scope||[])];
+  if(!Array.isArray(refs)||refs.some(n=>!Number.isInteger(n)||n<1||n>lines.length))throw Error('Cite only earlier lines.');
+  if(rule==='AS'){
+    if(refs.length)throw Error('A temporary assumption does not cite earlier lines.');
+    return {a,scope:[...scope,lines.length+1],why:'Temporary assumption'};
+  }
+  if(rule==='CP'){
+    if(!scope.length)throw Error('Open a temporary assumption before using conditional proof.');
+    const start=scope.at(-1),end=lines.length;
+    if(refs.length!==2||refs[0]!==start||refs[1]!==end)throw Error('Cite the current assumption and the final line of its subproof.');
+    if(!logicSame(a,['→',lines[start-1].a,lines[end-1].a]))throw Error('The conditional must have the assumption as antecedent and the final line as consequent.');
+    return {a,scope:scope.slice(0,-1),why:'Conditional proof · '+start+', '+end};
+  }
+  if(!refs.length)throw Error('Cite earlier line numbers separated by commas.');
+  const accessible=line=>{const p=line.scope||[];return p.length<=scope.length&&p.every((id,i)=>scope[i]===id)};
+  if(refs.some(n=>!accessible(lines[n-1])))throw Error('A line inside a closed subproof is not available here.');
+  if(!logicRule(rule,a,refs.map(n=>lines[n-1].a)))throw Error('That conclusion does not follow from the cited lines by the selected rule.');
+  return {a,scope,why:rule+' · '+refs.join(', ')};
+}

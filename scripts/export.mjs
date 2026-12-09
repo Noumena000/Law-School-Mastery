@@ -1,22 +1,25 @@
 import { $, $$, esc, link, load, download, paragraph, disclosure, list, letter } from './ui.mjs';
 
-const title='LSAT Mastery: A Philosophy-Informed Approach to Logic, Reading, and Argumentation';
+const title='Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation';
 const strip=element=>{
   const clone=element.cloneNode(true);
   $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/Law-School-Mastery/#journal'});
   clone.removeAttribute('hidden');
-  $$('[data-assessment],button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump',clone).forEach(node=>node.remove());
-  $$('.practice-feedback[hidden]',clone).forEach(node=>node.removeAttribute('hidden'));
+  $$('[data-assessment],button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump,.symbol-toolbar',clone).forEach(node=>node.remove());
+  $$('.section-check label, .section-check [role=status]',clone).forEach(node=>node.remove());
   $$('.practice-item',clone).forEach((item,i)=>{
     const original=$$('.practice-item',element)[i];
     const options=$$('fieldset label',original).map(label=>'<li>'+esc(label.textContent.trim())+'</li>');
-    item.insertAdjacentHTML('afterbegin','<ol class="export-choices">'+options.join('')+'</ol>');
+    const legend=$('fieldset legend',original)?.textContent.trim();
+    item.insertAdjacentHTML('afterbegin',(legend&&legend!=='Choose an answer (optional)'?paragraph(legend):'')+'<ol class="export-choices">'+options.join('')+'</ol>');
+    const feedback=$('.practice-feedback',item);
+    if(feedback){feedback.removeAttribute('hidden');const details=document.createElement('details');details.innerHTML='<summary>Show answer and reasoning</summary>';feedback.before(details);details.append(feedback);}
   });
   return clone;
 };
 
 export async function exportTextbook(references) {
-  const [index,css,checks]=await Promise.all([load('content/index.json'),load('styles/textbook.css','text'),load('data/assessments.json')]);
+  const [index,css,courseCss,checks]=await Promise.all([load('content/index.json'),load('styles/textbook.css','text'),load('styles/course.css','text'),load('data/assessments.json')]);
   const original=$$('.chapter, #glossary, #bibliography, #official').map(strip);
   const checkMarkup=id=>{
     const check=checks.find(item=>item.chapter===id);
@@ -43,11 +46,11 @@ export async function exportTextbook(references) {
     return '<article id="'+ch.id+'"><h1>'+esc(ch.title)+'</h1><p>Related chapters · '+prerequisites.split(',').map(n=>link('ch'+n,n)).join(' · ')+'</p>'+
       sections.map(part=>{
         const [heading,...rows]=part.split('\n');
-        return '<section><h2>'+esc(heading)+'</h2>'+rows.filter(Boolean).map(row=>paragraph(row.replace(/^:: /,'Answer. '))).join('')+'</section>';
+        return '<section><h2>'+esc(heading)+'</h2>'+rows.filter(Boolean).map(row=>row.startsWith(':: ')?disclosure('Show model response',paragraph(row.slice(3))):paragraph(row)).join('')+'</section>';
       }).join('')+checkMarkup(ch.id)+'<p>References · '+refs.split(',').map(id=>link('export-ref-'+id,id)).join(' · ')+'</p></article>';
   });
   const commonSources='<article><h1>References for Parts VI–VIII</h1><ul>'+Object.entries(references).map(([id,[name,url]])=>'<li id="export-ref-'+id+'"><a href="'+esc(url)+'">'+esc(name)+'</a></li>').join('')+'</ul></article>';
-  const offline='<style>'+css+'body main{margin:0 auto;padding:1.2rem;max-width:880px}article{margin:2rem auto}article a{overflow-wrap:anywhere}.printonly{display:block}@media print{details{break-inside:avoid}}</style>';
+  const offline='<style>'+css+'\n'+courseCss+'\nbody main{margin:0 auto;padding:1.2rem;max-width:880px}article{margin:2rem auto}article a{overflow-wrap:anywhere}.printonly{display:block}@media print{details{break-inside:avoid}}</style>';
   const home='<article id="home" class="home"><h1>'+esc(title)+'</h1><p>Independent educational textbook. Course practice is original and unofficial.</p><h2>Contents</h2><ul>'+navigation+'</ul></article>';
   download('LSAT-Mastery-Textbook.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+
     esc(title)+'</title>'+offline+'</head><body><main>'+home+original.filter(el=>el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+
