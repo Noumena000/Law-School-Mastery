@@ -107,6 +107,7 @@ try:
         predicate.get_by_role("button", name="Reset model").click()
         expect(predicate.get_by_label("R(b,a)", exact=True)).not_to_be_checked()
 
+        goto("laboratory")
         page.get_by_role("button", name="Compare formulas").click()
         expect(page.get_by_role("status").last).to_contain_text("Equivalent")
 
