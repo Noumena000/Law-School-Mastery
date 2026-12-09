@@ -1,5 +1,9 @@
 # Test report
 
+## Scope consolidation candidate
+
+The initial PR #20 run [48322965103](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48322965103) passed mobile WebKit and 35 of 36 Node tests. The failing integration test counted five rather than six Chapter 27 checks because its identifier matcher excluded hyphenated suffixes (e.g. only-if). Corrected the matcher without renaming questions or relaxing the count. Subsequent source checks and a fresh workflow are required; do not treat the earlier partial pass as a release. Scope changes preserve all published routes, metadata headers, question banks and saved record schemas.
+
 ## December 9 applied reasoning release and integration candidate
 
 PR #19 head `046df6ca2342569f8cc73ab8268ffd6c750db1b8` passed [Course regression run 48321199845](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48321199845), including Node tests, Chromium, iPhone-profile WebKit, sampled axe accessibility, and rebuilt edition validation. It merged at `d516989eb43700bc8515cb5a530865076c48ccd1`. Download the verified textbook editions from that workflow artifact while retained. Live deployment was not independently checked in this session.
