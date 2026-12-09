@@ -232,7 +232,15 @@ function settings(c) {
     field('days','Flashcard interval multiplier in days',state.settings.reviewDays,'number')+'<button>Save preferences</button><p role="status"></p></form>'+
     '<h2>Local data</h2>'+paragraph(migrationMessage[migration]||migrationMessage.none)+'<div class="course-actions"><button data-export>Export progress</button><button data-reset>Reset platform progress</button></div>'+
     '<label>Import backup <input type="file" accept="application/json,.json"></label><p data-import role="status"></p>'+
-    '<h2>Offline content</h2><p>Previously opened materials can be available offline in a supported browser. Use the standalone textbook for an independent copy.</p>';
+    '<h2>Offline content</h2><p>The installed course attempts to cache its lessons and practice banks. Official external resources still require internet access. Use the standalone textbook for an independent copy.</p><button type="button" data-offline>Check offline coverage</button><p data-offline-status role="status"></p>';
+  $('[data-offline]',c.body).onclick=()=>{
+    const output=$('[data-offline-status]',c.body);const worker=navigator.serviceWorker?.controller;
+    if(!worker){output.textContent='Offline worker is not controlling this page. Reopen the course after installation.';return;}
+    output.textContent='Checking cached materials…';const channel=new MessageChannel();
+    const timeout=setTimeout(()=>{channel.port1.close();output.textContent='Coverage check unavailable. Reopen the course to activate the latest update.'},5000);
+    channel.port1.onmessage=e=>{clearTimeout(timeout);channel.port1.close();const {available,total}=e.data;output.textContent=available+' of '+total+' course assets cached. External links are not included.';};
+    worker.postMessage({type:'offline-status'},[channel.port2]);
+  };
   const form=$('form',c.body);
   form.elements.days.min=1;form.elements.days.max=30;
   form.onsubmit=e=>{
