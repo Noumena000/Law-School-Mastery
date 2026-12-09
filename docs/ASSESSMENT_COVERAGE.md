@@ -30,12 +30,12 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 | 22 | Necessary Assumptions | 9 | 11 | 20 |
 | 23 | Sufficient Assumptions | 9 | 10 | 19 |
 | 24 | Strengthening and Weakening | 9 | 13 | 22 |
-| 25 | Identifying Flawed Reasoning | 2 | 12 | 14 |
-| 26 | Parallel Reasoning | 2 | 10 | 12 |
-| 27 | Principles and Their Application | 2 | 14 | 16 |
-| 28 | Resolving Apparent Paradoxes | 2 | 8 | 10 |
-| 29 | Disagreement and Argument Evaluation | 2 | 12 | 14 |
-| 30 | Advanced Critical Reasoning | 2 | 1 | 3 |
+| 25 | Identifying Flawed Reasoning | 8 | 13 | 21 |
+| 26 | Parallel Reasoning | 8 | 11 | 19 |
+| 27 | Principles and Their Application | 8 | 15 | 23 |
+| 28 | Resolving Apparent Paradoxes | 8 | 9 | 17 |
+| 29 | Disagreement and Argument Evaluation | 8 | 14 | 22 |
+| 30 | Advanced Critical Reasoning | 12 | 7 | 19 |
 | 31 | The Epistemology of Reading | 2 | 0 | 2 |
 | 32 | Contextual Interpretation and Textual Evidence | 2 | 2 | 4 |
 | 33 | Main Ideas and Central Theses | 2 | 16 | 18 |
