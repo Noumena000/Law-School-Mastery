@@ -5,8 +5,8 @@ const strip=element=>{
   const clone=element.cloneNode(true);
   $$('a[href="#journal"]',clone).forEach(anchor=>{anchor.href='https://noumena000.github.io/Law-School-Mastery/#journal'});
   clone.removeAttribute('hidden');
-  $('[data-assessment],button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump,.symbol-toolbar',clone).forEach(node=>node.remove());
-  $('.section-check label, .section-check [role=status]',clone).forEach(node=>node.remove());
+  $$('[data-assessment],button,input,textarea,select,fieldset,.demo .result,.lab-output,.chapter-jump,.symbol-toolbar',clone).forEach(node=>node.remove());
+  $$('.section-check label, .section-check [role=status]',clone).forEach(node=>node.remove());
   $$('.practice-item',clone).forEach((item,i)=>{
     const original=$$('.practice-item',element)[i];
     const options=$$('fieldset label',original).map(label=>'<li>'+esc(label.textContent.trim())+'</li>');
