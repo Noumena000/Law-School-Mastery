@@ -25,11 +25,11 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 | 17 | Probability and Statistical Reasoning | 8 | 4 | 12 |
 | 18 | Analogical Reasoning | 8 | 3 | 11 |
 | 19 | Abductive Reasoning | 22 | 3 | 25 |
-| 20 | Argument Structure and Method | 5 | 8 | 13 |
-| 21 | Drawing Inferences | 5 | 13 | 18 |
-| 22 | Necessary Assumptions | 5 | 6 | 11 |
-| 23 | Sufficient Assumptions | 5 | 6 | 11 |
-| 24 | Strengthening and Weakening | 5 | 5 | 10 |
+| 20 | Argument Structure and Method | 9 | 10 | 19 |
+| 21 | Drawing Inferences | 9 | 15 | 24 |
+| 22 | Necessary Assumptions | 9 | 8 | 17 |
+| 23 | Sufficient Assumptions | 9 | 8 | 17 |
+| 24 | Strengthening and Weakening | 9 | 7 | 16 |
 | 25 | Identifying Flawed Reasoning | 2 | 9 | 11 |
 | 26 | Parallel Reasoning | 2 | 8 | 10 |
 | 27 | Principles and Their Application | 2 | 12 | 14 |
@@ -38,16 +38,16 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 | 30 | Advanced Critical Reasoning | 2 | 1 | 3 |
 | 31 | The Epistemology of Reading | 2 | 0 | 2 |
 | 32 | Contextual Interpretation and Textual Evidence | 2 | 2 | 4 |
-| 33 | Main Ideas and Central Theses | 2 | 15 | 17 |
-| 34 | Passage Structure and Organization | 2 | 12 | 14 |
+| 33 | Main Ideas and Central Theses | 2 | 16 | 18 |
+| 34 | Passage Structure and Organization | 2 | 13 | 15 |
 | 35 | Authorial Intention and Rhetorical Purpose | 2 | 3 | 5 |
-| 36 | Tone, Attitude, and Perspective | 2 | 8 | 10 |
+| 36 | Tone, Attitude, and Perspective | 2 | 10 | 12 |
 | 37 | Explicit and Implicit Claims | 2 | 2 | 4 |
-| 38 | Textual Inference and Entailment | 2 | 12 | 14 |
-| 39 | Evidence, Examples, and Argumentative Roles | 2 | 15 | 17 |
-| 40 | Comparative Reading and Multiple Perspectives | 2 | 22 | 24 |
-| 41 | Legal and Humanities Passages | 2 | 4 | 6 |
-| 42 | Scientific and Social Science Passages | 2 | 4 | 6 |
+| 38 | Textual Inference and Entailment | 2 | 14 | 16 |
+| 39 | Evidence, Examples, and Argumentative Roles | 2 | 17 | 19 |
+| 40 | Comparative Reading and Multiple Perspectives | 2 | 24 | 26 |
+| 41 | Legal and Humanities Passages | 2 | 5 | 7 |
+| 42 | Scientific and Social Science Passages | 2 | 5 | 7 |
 | 43 | Ambiguity, Scope, and Interpretive Constraints | 2 | 0 | 2 |
 | 44 | Advanced Reading Comprehension Workshop | 2 | 12 | 14 |
 | 45 | Understanding LSAT Argumentative Writing | 2 | 0 | 2 |
