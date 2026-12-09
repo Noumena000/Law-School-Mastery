@@ -44,3 +44,12 @@ Use the [reusable pedagogical standard](docs/REUSABLE_PEDAGOGICAL_STANDARD.md) i
 Use untimed, objective practice as the main route through the core textbook. Provide optional written synthesis and laboratories when they teach a skill that benefits from construction. Keep examination rehearsal separate and voluntary. Allow learners to hide score summaries and exam clocks, and describe the effect of either setting in the interface.
 
 Invite an optional confidence rating before feedback. In progress reporting, separate reading, attempts, results on previously unseen items, retries, and any observations across dates. A rating describes a learner’s expectation on one attempt. Counts of correct answers and ratings are study records, without a validated mastery threshold, inference about intellectual ability, or predicted exam score.
+
+
+## Comprehensive editorial review standard
+
+Read a chapter in full, including inherited examples and appended applications, before marking its substantive review. Record initial deficiencies, concepts, formal checks, actual corrections, examples, questions, verified sources, limitations and technical results in the chapter register. Internal academic review and independent expert review are separate statuses.
+
+New multiple-choice questions require one best answer under stated assumptions, plausible distractors with individual explanations, concept and editorial difficulty labels, a non-revealing optional hint, and a supporting lesson link where possible. Approximately 15–30 meaningful questions is a planning target for substantial chapters, not a mastery threshold. Check transfer and conceptual breadth as well as counts. Preserve old identifiers and answer history when correcting existing material.
+
+Prefer subject-specific headings and connected exposition to repetitive instructional templates. Explain why a strategy works; distinguish causal contributions, evidential support, logical consequence and examination conventions. Revise duplicated explanations when they do not serve a distinct teaching purpose.

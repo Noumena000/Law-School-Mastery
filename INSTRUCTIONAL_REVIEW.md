@@ -1,5 +1,9 @@
 # Instructional review register
 
+## December 9 comprehensive editorial pass
+
+The [chapter-level December review](docs/EDITORIAL_REVIEW_2026-12.md) records full readings and substantive corrections for Chapters 1–19, with 89 new objective applications. It separates this pass from the prior screens below. The other 67 published lessons await this new pass; no independent expert review is claimed.
+
 This first pass screens each published chapter individually. It records a concrete revision priority from the chapter’s opening exposition, objectives, example or exercise structure. Screening does not certify academic accuracy or independent-learning readiness. The first increment revised Chapter 1. The foundational increment revises eight further lessons. The status table records each completed increment separately from initial screening and independent review.
 
 ## Foundational increment review trail

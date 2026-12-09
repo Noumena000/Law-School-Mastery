@@ -1,5 +1,9 @@
 # Law School Mastery progress
 
+## December 9 editorial checkpoint
+
+Chapters 1–19 have received a new full-reading academic/editorial pass, substantive corrections and 89 original untimed applications. The source inventory is 86 lessons and 635 objective items. See [the detailed continuation register](docs/EDITORIAL_REVIEW_2026-12.md). Resume the new pass at Chapter 20; 67 lessons remain, together with separate inherited bank/resource review. Earlier checkpoints below describe historical work, not completion of this directive.
+
 ## Current curriculum checkpoint
 
 The textbook now includes new worked instruction and graded practice across Chapters 31–60. JD-Next lessons 01 and 09–20 received worked analysis and new applications. Law School Foundations now offers six introductory lessons. The predicate laboratory, spaced concept retrieval, and cumulative practice are available from the course menu. See the [full curriculum inventory and continuation record](COMPLETION_AUDIT.md).

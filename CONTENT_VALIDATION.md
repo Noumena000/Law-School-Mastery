@@ -99,3 +99,8 @@ The sixty existing chapter checks now use the same feedback, confidence, answer 
 ## Extended reading and annotated writing
 
 The two new six-question reading sets test scientific study design and comparative claims about public reasons. Every question names textual evidence from the supplied passage. The new writing models analyze publication of oral histories and investment in scientific replication through qualified theses, competing perspectives, implementation, and a criterion for review. The JD-Next writing workshop now refers to the conflicting provider descriptions and labels the 45-minute timer as practice.
+
+
+## December 9, 2026: full reading of Chapters 1–19
+
+See the [per-chapter editorial record](docs/EDITORIAL_REVIEW_2026-12.md) for reviewed reasoning, source checks, corrections and limitations. Corrected ability versus actual-action translation, singleton-class opposition, formula validity terminology and outdated practice guidance. Added 89 original selectable applications with complete distractor feedback and optional hints. New examples distinguish joint consistency, evidential defeaters, compound rule positions, directed relation arguments, distinct existential witnesses and indirect proof. This is internal academic review, not independent validation.

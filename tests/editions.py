@@ -11,6 +11,9 @@ stem = directory / "LSAT-Mastery-Textbook"
 html = stem.with_suffix(".html").read_text(encoding="utf-8")
 assert 'id="ch10"' in html and 'id="ch60"' in html
 assert "Try quantifier order in a finite model" in html
+assert "section-check-editorial-4-12" in html
+assert "section-check-editorial-19-03" in html
+assert "Pairwise compatibility does not settle a whole theory" in html
 
 class BookAnchors(HTMLParser):
     def __init__(self):
@@ -43,6 +46,7 @@ with ZipFile(stem.with_suffix(".epub")) as ebook:
     package_name = container.find(".//{*}rootfile").attrib["full-path"]
     package = ElementTree.fromstring(ebook.read(package_name))
     assert package.attrib["version"].startswith("3")
+    assert package.find(".//{http://purl.org/dc/elements/1.1/}title").text == "Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation"
     pages = [name for name in ebook.namelist() if name.endswith(".xhtml")]
     for name in pages:
         ElementTree.fromstring(ebook.read(name))
