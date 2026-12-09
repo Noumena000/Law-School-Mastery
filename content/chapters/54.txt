@@ -1,6 +1,6 @@
 54 | Eliminating Incorrect Answers | 3,53 | lsat,logic
-## Make eliminations accountable
-Elimination works when each rejection identifies a reason visible in the text or argument form. A first pass can remove wrong-task options. A second pass compares finalists on directness, required assumptions and scope. For a strict inference, search for a countermodel; for a strengthen problem, look for an actual change in support.
+## Compare the remaining answer choices
+Use the failure mechanisms in Chapter 53 to identify wrong-task options and scope shifts. The distinctive skill here is comparing two plausible finalists: for strict inference, try to construct a countermodel to each; for strengthening, grant each choice separately and ask which more directly improves the evidential link. Do not select an answer merely because every other option sounds worse. It must perform the operation requested in the stem.
 ## Objectives and prerequisites
 Justify eliminations with specific text, and compare remaining choices using the operation in the stem. Review countermodels and distractors.
 ## Worked example
