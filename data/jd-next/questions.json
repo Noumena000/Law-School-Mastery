@@ -929,5 +929,252 @@
       "The comparison targets the relationship between the promised payment and the conduct requested in exchange."
     ],
     "answer": 2
+  },
+  {
+    "id": "jd-q-development-01",
+    "chapter": "jd-01",
+    "family": "Introduction to JD-Next",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which action best tests whether you can use a holding independently?",
+    "choices": [
+      "Copy the whole opinion into study notes.",
+      "Read the summary without looking at the court’s final order.",
+      "Apply the reason for the outcome to a changed fictional fact and explain what changes."
+    ],
+    "explanations": [
+      "Copying provides no evidence that you can reconstruct and use the reason.",
+      "The holding must be kept distinct from the procedural disposition.",
+      "Transfer tests the relationship between a legal reason and the facts it addresses."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-development-09",
+    "chapter": "jd-09",
+    "family": "Foundations of Contract Law",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which fact primarily bears on whether the contracting party broke the agreed delivery duty?",
+    "choices": [
+      "The agreement was accepted by email.",
+      "The delivery date passed without delivery or an applicable excuse.",
+      "The client found a replacement for an additional charge."
+    ],
+    "explanations": [
+      "That primarily bears on formation.",
+      "The date and unexcused nonperformance concern breach of the delivery duty.",
+      "That primarily bears on a possible loss."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-development-10",
+    "chapter": "jd-10",
+    "family": "Contractual Promises and Expectation Damages",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Promised performance is worth 900 and delivered performance is worth 650. A repair costing 250 would fully restore the missing value. What is the inference to avoid?",
+    "choices": [
+      "Compare the promised and actual values.",
+      "Ask what the 250 repair would remedy.",
+      "Add 250 and 250 because each has a different label."
+    ],
+    "explanations": [
+      "That comparison identifies the 250 shortfall.",
+      "This determines whether the figures represent the same loss.",
+      "The facts say both figures measure the same shortfall."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-development-11",
+    "chapter": "jd-11",
+    "family": "Gratuitous Promises",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which fact best supports reading the bookshelf promise as an exchange?",
+    "choices": [
+      "The giver asks for delivery of business boxes in return for the bookshelf.",
+      "Collection requires substantial travel.",
+      "The giver and recipient are related."
+    ],
+    "explanations": [
+      "The promised item is explicitly offered in return for separate conduct.",
+      "The cost does not by itself make travel the requested price.",
+      "Family relationships are compatible with either reading."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-development-12",
+    "chapter": "jd-12",
+    "family": "Consideration and Bargained-for Exchange",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Why can relinquishing an otherwise lawful opportunity support consideration in the fictional exchange?",
+    "choices": [
+      "The club must have received a measurable gain equal to the payment.",
+      "The member gave up a lawful option as the requested return for the club’s promise.",
+      "Any action benefiting the member cannot count."
+    ],
+    "explanations": [
+      "The bargain inquiry does not require equal market gains.",
+      "This identifies conduct sought and given as part of the exchange.",
+      "The member’s separate benefit does not erase a requested forbearance."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-development-13",
+    "chapter": "jd-13",
+    "family": "Past Consideration and Illusory Promises",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which evidence best answers an objection that an agent could do nothing under an exclusive agreement?",
+    "choices": [
+      "The client liked the agent before signing.",
+      "A third party expected the agent to be busy.",
+      "The agreement and payment structure support construing it as requiring reasonable sales efforts."
+    ],
+    "explanations": [
+      "Personal preference does not create a performance obligation.",
+      "An outsider’s expectation does not specify what the agreement requires.",
+      "An implied commitment can answer the claim that the agent retained absolute discretion."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-development-14",
+    "chapter": "jd-14",
+    "family": "Promissory Estoppel",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "What fact most directly undermines the claim that a promise induced the employee’s resignation?",
+    "choices": [
+      "The employee resigned before learning of the promise.",
+      "The employee earned less elsewhere.",
+      "The parties disagree about the remedy."
+    ],
+    "explanations": [
+      "The action could not have been taken in response to that promise.",
+      "The financial comparison does not establish why the employee resigned.",
+      "That dispute is analytically separate from causation."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-development-15",
+    "chapter": "jd-15",
+    "family": "Objective Theory of Mutual Assent",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which changed fact most weakens a claim that a signed writing reasonably manifested assent?",
+    "choices": [
+      "The signer had a private reservation never expressed to the other party.",
+      "Both parties explicitly agreed the writing was a classroom prop.",
+      "The parties later disagreed about the market price."
+    ],
+    "explanations": [
+      "An undisclosed reservation generally contributes little to the meaning reasonably conveyed.",
+      "A jointly understood staging context supports a nonbinding interpretation.",
+      "A later price dispute alone does not change the prior manifestations."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-development-16",
+    "chapter": "jd-16",
+    "family": "Mutual Mistake and Misunderstanding",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which example involves a shared factual mistake about the chosen object?",
+    "choices": [
+      "Each party refers to a different statue bearing the same label.",
+      "One party privately hopes that the agreed statue will increase in value.",
+      "Both select the same numbered statue and both falsely believe it is bronze."
+    ],
+    "explanations": [
+      "That is a problem of reference and mutual understanding.",
+      "A private prediction is not a shared false present belief.",
+      "Their reference agrees while their belief about its material is false."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-development-17",
+    "chapter": "jd-17",
+    "family": "Offers and Advertisements",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which fictional notice most clearly gives a complying reader the ability to accept without further negotiation?",
+    "choices": [
+      "One identified lamp for a fixed amount to the first eligible shopper who arrives at opening, with no reserved approval.",
+      "Several items may be sold, subject to manager approval.",
+      "Call for prices and availability."
+    ],
+    "explanations": [
+      "The limited item, price, recipient rule, and absence of discretion support an offer reading.",
+      "The notice reserves a substantive selection step.",
+      "Material terms are left open."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-development-18",
+    "chapter": "jd-18",
+    "family": "Acceptance and Acceptance by Performance",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Why is the order of attempted withdrawal and beginning performance important?",
+    "choices": [
+      "The later event always controls every dispute.",
+      "The applicable rule may restrict withdrawal after the invited performance begins.",
+      "The performance date is irrelevant when one party incurred costs."
+    ],
+    "explanations": [
+      "The effect depends on the governing rule and the specified manner of acceptance.",
+      "The timing matters because an act can change the other party’s power to withdraw.",
+      "Costs and acceptance raise distinct questions."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-development-19",
+    "chapter": "jd-19",
+    "family": "Reliance on Contract Offers",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which fact most directly strengthens a retailer’s claim that a precontract equipment purchase was induced by the other party?",
+    "choices": [
+      "An equipment supplier later raised its price.",
+      "The retailer had bought the equipment before negotiations.",
+      "The negotiating party specifically told the retailer to order the identified equipment before signing, and the retailer did so because of that assurance."
+    ],
+    "explanations": [
+      "The later market shift does not show who induced the purchase.",
+      "The timing undermines causation.",
+      "The facts connect the assurance to a reasonable claimed change of position."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-development-20",
+    "chapter": "jd-20",
+    "family": "Comprehensive Legal Analysis Workshop",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which changed fact most directly closes the assent gap about the Monday delivery?",
+    "choices": [
+      "The institution expressly agrees to Monday at the stated price.",
+      "The writer documents the research costs more clearly.",
+      "The writer files the report under the institution’s preferred title."
+    ],
+    "explanations": [
+      "This directly addresses the disputed term and acceptance.",
+      "That primarily helps quantify possible reliance loss.",
+      "Formatting does not show acceptance of the proposed date."
+    ],
+    "answer": 0
   }
 ]

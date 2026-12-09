@@ -1,3 +1,4 @@
+import { foundationsLibrary, lawFoundations } from './law-foundations.mjs';
 import { predicateLab } from './predicate.mjs';
 import { initSectionChecks, sectionEvidence, retrievalSuggestions } from './section-checks.mjs';
 import { initMobileSymbols } from './mobile-symbols.mjs';
@@ -16,7 +17,7 @@ const routes={
   continue:'Continue Learning',textbook:'Textbook',logical:'Logical Reasoning',reading:'Reading Comprehension',
   writing:'Argumentative Writing',laboratory:'Logic Laboratory',predicate:'Predicate Logic Laboratory',practice:'Practice Questions',exams:'Practice Examinations',
   flashcards:'Flashcards',errors:'Error Journal',planner:'Study Planner',progress:'Progress',
-  resources:'Resources',settings:'Settings'
+  resources:'Resources',settings:'Settings','law-foundations':'Law School Foundations'
 };
 const template=$('#course-page-template');
 const pages=new Map();
@@ -199,11 +200,15 @@ async function lesson(c,id,focusQuestion) {
   if(check)$('[data-assessment-slot]',c.body).replaceWith(assessmentPanel(check));
 }
 async function progress(c, resume=false) {
-  const [,jd,examples]=await Promise.all([
+  const [,jd,examples,foundations]=await Promise.all([
     indexReady,jdChapters().catch(()=>[]),load('data/lesson-practice.json'),
+    foundationsLibrary().catch(()=>({chapters:[]})),
   ]);
   if(!c.current())return;
   for(const item of examples) sectionItems.set(item.id,{concept:item.concept,section:item.chapter+'/'+item.id});
+  for(const chapter of foundations.chapters) for(const item of chapter.questions) {
+    sectionItems.set(item.id,{concept:item.concept,section:'law-foundations/'+chapter.id});
+  }
   const recent=Object.entries(state.viewed).sort((a,b)=>b[1]-a[1]).slice(0,5);
   const legacy=readLegacy(localStorage);
   const marks=[...new Set([...state.marks,...(legacy.marks||[]).map(n=>'ch'+n)])];
@@ -218,7 +223,7 @@ async function progress(c, resume=false) {
   const {concepts, ratings} = sectionEvidence(sectionItems,state.attempts);
   const conceptName = concept => concept.replaceAll('-',' ');
   const due= retrievalSuggestions(sectionItems,state.attempts).slice(0,5)
-    .map(plan=>link(plan.id.startsWith('lesson-transfer-')?sectionItems.get(plan.id).section:plan.id,conceptName(plan.concept))+' · '+(plan.unfamiliar?'new example':'retrieve a previously answered example'));
+    .map(plan=>link(plan.id.startsWith('section-check-')?plan.id:sectionItems.get(plan.id).section,conceptName(plan.concept))+' · '+(plan.unfamiliar?'new example':'retrieve a previously answered example'));
 
   const conceptRows = [...concepts].map(([concept,result]) => link(result.section,conceptName(concept))+
     ' · '+result.tried+' distinct '+(result.tried===1?'item':'items')+' tried'+
@@ -236,8 +241,12 @@ async function progress(c, resume=false) {
   const counts={};
   for(const error of state.errors)counts[error.type]=(counts[error.type]||0)+1;
   const firstUnread=chapters.find(ch=>!state.viewed[ch.id]);
-  const titles=id=>[...chapters,...jd].find(ch=>ch.id===id)?.title;
-  const target=id=>titles(id)?link(id.startsWith('jd-')?'jd-lesson/'+id:id,titles(id)):link('reading/'+id,id);
+  const titles=id=>[...chapters,...jd,...foundations.chapters].find(ch=>ch.id===id)?.title;
+  const target=id=>{
+    const title=titles(id);
+    const route=id.startsWith('jd-')?'jd-lesson/'+id:id.startsWith('lf-')?'law-foundations/'+id:id;
+    return title?link(route,title):link('reading/'+id,id);
+  };
   const passageNames=new Map();
   if(marks.some(id=>!titles(id))){
     try {for(const p of await readingSets())passageNames.set(p.id,p.title)} catch {}
@@ -247,7 +256,7 @@ async function progress(c, resume=false) {
     '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
     list(summaries)+paragraph('JD-Next chapters viewed · '+jd.filter(ch=>state.viewed[ch.id]).length+' · Case briefs saved · '+Object.keys(state.jdBriefs).length)+'<p>'+link('jd-next','Return to JD-Next')+(state.jdSession&&state.jdSession.phase!=='done'?' · '+link('jd-exam','Resume JD-Next practice'):'')+'</p>'+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
     '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
-    '<h2>Practice by concept</h2><p>Concept coverage includes Chapters 5–24 and 31–60. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
+    '<h2>Practice by concept</h2><p>Concept coverage includes Chapters 5–24, Chapters 31–60, and Law School Foundations. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
     (conceptRows.length?list(conceptRows):'<p>Try an application question in '+link('ch5','Chapter 5')+' to begin.</p>')+
     (reviews.length?'<h3>Review topics</h3>'+list(reviews):'')+
     '<h3>Spaced retrieval</h3><p>Suggestions are based on your recent practice. A concept returns after one day following an answer to revisit, or seven days following a correct answer. New examples take priority when available.</p>'+
@@ -349,7 +358,7 @@ function laboratory(c) {
   };
 }
 
-const renderers={continue:c=>progress(c,true),textbook,logical,practice:logical,reading,writing,laboratory,predicate:predicateLab,exams,flashcards,errors:journal,planner,progress,resources,settings};
+const renderers={continue:c=>progress(c,true),textbook,logical,practice:logical,reading,writing,laboratory,predicate:predicateLab,exams,flashcards,errors:journal,planner,progress,resources,settings,'law-foundations':lawFoundations};
 let active=0, timers=[];
 let glossaryAdded=false;
 function route() {

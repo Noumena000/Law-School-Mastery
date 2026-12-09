@@ -2,7 +2,7 @@
 
 *A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation*
 
-Logic & Reasoning Mastery is the academic textbook and LSAT preparation track. JD-Next Preparation supplements the official program with 20 original lessons, a casebook, briefing and writing editors, and unofficial practice. Law School Foundations and GRE Mastery remain planned. [Open the course](https://noumena000.github.io/Law-School-Mastery/) · [Open JD-Next](https://noumena000.github.io/Law-School-Mastery/#jd-next) · [Development progress](PROGRESS.md)
+Logic & Reasoning Mastery is the academic textbook and LSAT preparation track. JD-Next Preparation supplements the official program with 20 original lessons, a casebook, briefing and writing editors, and unofficial practice. Law School Foundations offers six introductory lessons with objective practice. GRE Mastery remains planned. [Open the course](https://noumena000.github.io/Law-School-Mastery/) · [Open JD-Next](https://noumena000.github.io/Law-School-Mastery/#jd-next) · [Development progress](PROGRESS.md)
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.lsac.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 

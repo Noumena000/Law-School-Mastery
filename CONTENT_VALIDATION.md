@@ -73,6 +73,12 @@ The new reading sets were checked against their numbered paragraphs for attribut
 
 Nine original items were added across parallel reasoning, principle justification, and points of agreement or disagreement. Internal review compared route and direction in the parallel items, tested whether the intended principle actually supported the recommendation, and checked each speaker's commitment without filling in silence. The weighted-wait example in Chapter 28 was checked using both group proportions. No new item is described as an official question.
 
+## JD-Next instructional pass and introductory Law School Foundations
+
+The 13 new JD-Next applications were checked against the worked legal distinction in their respective lessons. The 39 new formative checks separate evidence, governing rules, and limits of analogy. The source check distinguishes acceptance in Ever-Tite from a general rule about preparations, the remedy question in Hoffman from recognition of a completed bargain, and the conditions of UCC § 2-205 from a generic statement about deadlines.
+
+Law School Foundations uses fictional disputes. Internal review checked federal and state court roles, procedural stages, statutory version and scope, classification of contract and negligence claims, the difference between ownership and a limited use interest, and the distinction between evidence of entry and proof of knowledge. The track includes 12 objective applications with explanations for every option. Its linked sources supply context and applicable-rule research. Jurisdiction-specific guidance and independent legal review are separate tasks.
+
 ## Chapters 31–60 applications
 
 The new worked cases and keys were reviewed against each lesson’s main objective. Special checks covered existential implicature and cancellation, temporal evidence versus causation, qualified theses, competing speaker commitments, and raw exam counts. Writing examples use fictional policy prompts. The 30 new questions are chapter-based formative practice, with purpose-built transfer banks and comprehensive cumulative coverage still open.

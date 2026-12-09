@@ -226,6 +226,23 @@ try:
             expect(page.locator("#settings").get_by_role("button", name="Export progress")).to_be_visible()
             assert json.loads(page.evaluate("localStorage.getItem('lawschoolmastery:state:v1')"))["drafts"]["transit-data"]["essay"]
 
+        foundation = goto("law-foundations")
+        foundation.get_by_role("link", name="Courts, jurisdiction, and authority").click()
+        law_lesson = page.locator("#law-foundations")
+        expect(law_lesson).to_contain_text("Distinguish the power to hear a dispute")
+        law_item = law_lesson.locator("[data-foundations-practice] form").first
+        law_item.get_by_role("radio").first.check()
+        law_item.get_by_role("button", name="Check answer").click()
+        expect(law_item).to_contain_text("Best answer A")
+        expect(law_item.get_by_role("link", name="Review related chapter")).to_have_attribute("href", "#law-foundations/lf-01")
+        progress = goto("progress")
+        expect(progress.get_by_role("link", name="Courts, jurisdiction, and authority").first).to_be_visible()
+        foundation = goto("law-foundations")
+        with page.expect_download() as receipt:
+            foundation.get_by_role("button", name="Download Law School Foundations").click()
+        foundation_export = pathlib.Path(receipt.value.path()).read_text()
+        assert 'id="lf-06"' in foundation_export and 'Show answer and reasoning' in foundation_export
+
         jd = goto("jd-next")
         expect(jd.get_by_role("heading", name="Week 8 · Precontractual reliance and synthesis")).to_be_visible()
         expect(jd).to_contain_text("100 questions, 70 scored")
@@ -234,7 +251,7 @@ try:
         expect(jd.get_by_role("link",name="Wood v. Lucy, Lady Duff-Gordon")).to_be_visible()
         jd.get_by_label("Search JD-Next lessons and cases").fill("headnote")
         expect(jd.get_by_role("link",name="Reading Judicial Opinions")).to_be_visible()
-        for number in range(2, 9):
+        for number in range(1, 21):
             lesson = goto(f"jd-lesson/jd-{number:02}")
             expect(lesson.get_by_role("heading",name="What to take into the next case")).to_be_visible()
             model = lesson.get_by_text("Read feedback",exact=True).first

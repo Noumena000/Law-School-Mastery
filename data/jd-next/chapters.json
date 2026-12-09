@@ -17,7 +17,49 @@
     ],
     "exercise": {
       "prompt": "Draft two sentences that distinguish a court giving someone a new trial from a court holding that person entitled to judgment.",
-      "model": "A new trial leaves merits and amount for further proceedings. An order directing judgment resolves entitlement at the level and scope specified by the reviewing court."
+      "model": "A new trial leaves merits and amount for further proceedings. An order directing judgment resolves entitlement at the level and scope specified by the reviewing court.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Work from the deciding court outward",
+          "paragraphs": [
+            "In a study case, begin with the last paragraph. Note what the reviewing court ordered and identify whether it affirmed, reversed, or returned the matter. This gives the reasoning a task. If the court ordered a new trial, a statement you read in the opinion may establish a legal rule without establishing every contested fact."
+          ],
+          "check": {
+            "prompt": "What did the court do when it remanded the case?",
+            "feedback": "It returned the matter for further proceedings. The next decision may still depend on facts or issues left open."
+          }
+        },
+        {
+          "title": "Build a short evidence map",
+          "paragraphs": [
+            "In a fictional damaged-book dispute, the owner claims a repairer promised restoration and the repairer recalls only an estimate. Record the words each side attributes to the conversation, then identify the legal question the distinction could affect. A useful brief records the decisive uncertainty instead of treating the owner’s description as the ultimate finding."
+          ],
+          "check": {
+            "prompt": "Where should you record a disputed assurance?",
+            "feedback": "Record it as a contested fact with the parties’ versions. Do not convert it into a finding."
+          }
+        },
+        {
+          "title": "Transfer the rule to changed facts",
+          "paragraphs": [
+            "Change the facts so both parties agree the repairer used unequivocal language but disagree about the extent of the promise. The original distinction between estimate and undertaking now recedes. Scope becomes the stronger issue. A second case tests whether you can identify which disagreement matters when the previous one is removed."
+          ],
+          "check": {
+            "prompt": "What changes when both parties agree a guarantee was made?",
+            "feedback": "The question may move from whether a promise was made to what it covered or whether it was breached."
+          }
+        },
+        {
+          "title": "Plan a repeatable study cycle",
+          "paragraphs": [
+            "Read the result, reconstruct the issue, draft a brief from memory, check the decision, and apply its reasoning to a new hypothetical. Official preparation and assessment follow the provider’s syllabus and instructions. This course supplies independent exercises and original case analyses."
+          ]
+        }
+      ],
+      "takeaway": "Keep the holding, facts, and disposition distinct as you transfer the rule."
     }
   },
   {
@@ -483,7 +525,49 @@
     ],
     "exercise": {
       "prompt": "For a paid restoration agreement that was partly performed, list distinct formation, breach and remedy questions.",
-      "model": "Was there an enforceable agreement and what were the agreed specifications? Did partial completion violate a matured duty and were any obligations excused? Which proved losses put the claimant in the proper position without duplication?"
+      "model": "Was there an enforceable agreement and what were the agreed specifications? Did partial completion violate a matured duty and were any obligations excused? Which proved losses put the claimant in the proper position without duplication?",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Start with a familiar dispute",
+          "paragraphs": [
+            "A fictional carpenter agrees to construct a shelf by Friday for a fixed price. The client points to an email accepting the proposal. Separate formation, enforceability, duty, breach, and remedy. Whether an agreement exists does not settle whether a defense applies or what loss followed from the delay."
+          ],
+          "check": {
+            "prompt": "Does a delivery delay establish a valid contract?",
+            "feedback": "No. Identify evidence of assent and an enforceable basis separately from performance."
+          }
+        },
+        {
+          "title": "Identify the governing regime",
+          "paragraphs": [
+            "The facts may describe a service, a sale of goods, or a transaction combining both. In real analysis the applicable legal regime can affect formation and remedies. In this exercise stipulate a services contract and common-law rules so that classification is visible without resolving a mixed transaction."
+          ],
+          "check": {
+            "prompt": "Why distinguish a shelf installation from a sale of standardized shelves?",
+            "feedback": "The transaction type may determine which body of law governs. Some transactions combine goods and services and require further classification."
+          }
+        },
+        {
+          "title": "Ask what each fact changes",
+          "paragraphs": [
+            "An email sent before the carpenter withdrew the offer bears on formation. A safety requirement in the contract can affect duty. Alternative storage expenses can matter to remedies. Label the question a fact addresses before concluding that it controls the entire dispute."
+          ],
+          "check": {
+            "prompt": "The client rents temporary shelving after delay. Which part of the analysis uses that fact?",
+            "feedback": "It may matter to causation and remedy. It does not establish whether the carpenter agreed to the delivery date."
+          }
+        },
+        {
+          "title": "Compare reasons for enforcement",
+          "paragraphs": [
+            "Bargain focuses on promised exchange. Reliance focuses on a change of position induced by a promise and the circumstances that make relief appropriate. Identify each route and its limits. A reason to enforce one kind of obligation does not supply evidence about when a duty was due."
+          ]
+        }
+      ],
+      "takeaway": "Label the issue a fact addresses before applying it to the dispute."
     }
   },
   {
@@ -503,7 +587,49 @@
     ],
     "exercise": {
       "prompt": "What changes if the promise was merely an opinion and the tribunal finds no guarantee?",
-      "model": "The asserted contract duty to deliver the outcome may be absent, so the expectation calculation does not independently establish liability. Other theories, if pleaded and supported, require a separate analysis."
+      "model": "The asserted contract duty to deliver the outcome may be absent, so the expectation calculation does not independently establish liability. Other theories, if pleaded and supported, require a separate analysis.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Distinguish prediction from promise",
+          "paragraphs": [
+            "A technician says a machine usually achieves a certain speed after servicing. A second technician expressly guarantees that the repaired machine will meet that speed. The words, circumstances, and understood allocation of risk differ. The same disappointment can therefore present different formation and duty questions."
+          ],
+          "check": {
+            "prompt": "What does normal performance language contribute?",
+            "feedback": "It gives a reason to read the statement as a prediction, especially where surrounding conduct leaves the performance risk with the recipient."
+          }
+        },
+        {
+          "title": "Use a numerical baseline",
+          "paragraphs": [
+            "Assume promised performance is worth 900, actual performance is worth 650, and both values use comparable terms. The difference is 250. Start with the position performance would have provided, then compare it with the actual position. If a separate expense results from the shortfall, determine whether the governing rules permit it."
+          ],
+          "check": {
+            "prompt": "What is the initial value shortfall if promised performance is worth 520 and delivered performance is worth 400?",
+            "feedback": "The difference is 120 on the stated valuation. Consider additional claims and limitations separately."
+          }
+        },
+        {
+          "title": "Avoid counting one loss twice",
+          "paragraphs": [
+            "If an offered 250 repair would restore all the missing value, the repair cost and value differential may measure the same harm. Adding them would count the shortfall twice. A distinct recoverable expense is a different question."
+          ],
+          "check": {
+            "prompt": "If a cost is already included in the valuation difference, what further showing would justify adding it?",
+            "feedback": "Identify a genuinely separate loss. Changing the label of the same harm does not create a second loss."
+          }
+        },
+        {
+          "title": "Read the limits of Hawkins",
+          "paragraphs": [
+            "Hawkins frames damages around the difference between the promised condition and the actual condition, with attention to consequences within the parties’ contemplation. The opinion treats pain ordinarily incident to the operation differently from a loss of the promised benefit. Translating its rationale requires comparing like positions."
+          ]
+        }
+      ],
+      "takeaway": "Start with comparable promised and delivered values, then check overlapping remedies."
     }
   },
   {
@@ -524,7 +650,49 @@
     ],
     "exercise": {
       "prompt": "What evidence would support an exchange if a neighbor promised housing on condition of relocation?",
-      "model": "A request that the recipient relocate to provide identified services or assume a specified restraint as the price of housing supports exchange. Evidence of expense alone is not conclusive."
+      "model": "A request that the recipient relocate to provide identified services or assume a specified restraint as the price of housing supports exchange. Evidence of expense alone is not conclusive.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Distinguish a gift condition from an exchange",
+          "paragraphs": [
+            "A relative says, “You can have my bookshelf if you pick it up Saturday.” The collection can simply allow receipt. Compare an offer of the same bookshelf in return for delivering boxes to the relative’s office. The latter identifies conduct the giver seeks in exchange."
+          ],
+          "check": {
+            "prompt": "Why can picking up an item be consistent with a gift?",
+            "feedback": "The act can be a practical condition for receiving the item without being requested as the return in a bargain."
+          }
+        },
+        {
+          "title": "Describe the role of the burden",
+          "paragraphs": [
+            "A recipient can travel far in both cases. Ask whether the travel or a service was sought as the return for the promise. A substantial burden can matter to a reliance inquiry without itself proving the arrangement was a bargain."
+          ],
+          "check": {
+            "prompt": "If collecting a gift costs money, what separate problem can arise?",
+            "feedback": "An induced expenditure can matter to reliance even where it supplies little evidence of the giver seeking an exchange."
+          }
+        },
+        {
+          "title": "Separate disposition from a judge’s reaction",
+          "paragraphs": [
+            "In Kirksey the controlling view treated the family promise as a gratuity and the court reversed. Ormond expressed a different inclination about the expense of moving. Keep the view expressed by the authoring judge separate from the result adopted by the court."
+          ],
+          "check": {
+            "prompt": "Whose view controls the result in Kirksey?",
+            "feedback": "The controlling view characterized the promise as gratuitous. Ormond’s own inclination did not determine the disposition."
+          }
+        },
+        {
+          "title": "Identify evidence that would change the analysis",
+          "paragraphs": [
+            "A statement asking the recipient to supervise a store in exchange for lodging would supply evidence of requested return conduct. A letter offering help and merely stating where lodging is available would support a different reading. Context matters alongside the literal conditional form."
+          ]
+        }
+      ],
+      "takeaway": "Ask what the promisor sought in exchange and analyze reliance on a separate path."
     }
   },
   {
@@ -545,7 +713,49 @@
     ],
     "exercise": {
       "prompt": "What two distinct arguments should a borrower separate when the repayment far exceeds the value advanced?",
-      "model": "One is whether something was exchanged, which disparity alone ordinarily does not negate. The other is whether a separately recognized defense applies to how the agreement was secured or its terms."
+      "model": "One is whether something was exchanged, which disparity alone ordinarily does not negate. The other is whether a separately recognized defense applies to how the agreement was secured or its terms.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Trace mutual inducement",
+          "paragraphs": [
+            "A research club promises to reimburse a member who agrees to postpone a lawful outside engagement and staff its public event. The promise explains why the member agrees to give up the opportunity. The requested commitment explains why the club makes its promise. That reciprocal relationship matters to bargain analysis."
+          ],
+          "check": {
+            "prompt": "What should you compare when testing whether forbearance was requested?",
+            "feedback": "Compare what the promisor said they wanted and the particular action the promisee gave up."
+          }
+        },
+        {
+          "title": "Identify the legal choice being surrendered",
+          "paragraphs": [
+            "If the member had a legal right to take the engagement, refraining can be a requested return even if this choice benefits the member in some other way. Hamer illustrates why measurable material gain to the promisor is not essential to the consideration analysis."
+          ],
+          "check": {
+            "prompt": "Does the promisee’s enjoyment of the alternative activity defeat the bargain?",
+            "feedback": "A sought legal concession can count even if the alternative is also beneficial."
+          }
+        },
+        {
+          "title": "Separate legal sufficiency from equal value",
+          "paragraphs": [
+            "A bargain can involve items of quite different market value. That disparity can be relevant to other legal inquiries or to moral evaluation. It is a separate question from whether there was a genuine exchange."
+          ],
+          "check": {
+            "prompt": "Where would an objection about unequal bargaining power belong?",
+            "feedback": "Identify the distinct defense or fairness argument it could support. It does not by itself show an absence of exchange."
+          }
+        },
+        {
+          "title": "Compare a change in sequence",
+          "paragraphs": [
+            "If the member first declined the outside opportunity without knowing about the club and the club then offered a reward, the earlier decision could not have been induced by the later promise. Ask whether the agreement also requested a new commitment."
+          ]
+        }
+      ],
+      "takeaway": "Find mutual inducement and identify the requested act or forbearance."
     }
   },
   {
@@ -566,7 +776,49 @@
     ],
     "exercise": {
       "prompt": "Contrast “I will order if I feel like it” with an exclusive agency paid solely by a share of receipts.",
-      "model": "The first may leave performance wholly optional. The second may imply efforts because an exclusive grant and the pay mechanism otherwise leave the counterparty without the benefit reasonably contemplated."
+      "model": "The first may leave performance wholly optional. The second may imply efforts because an exclusive grant and the pay mechanism otherwise leave the counterparty without the benefit reasonably contemplated.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Compare earlier service with requested future service",
+          "paragraphs": [
+            "A neighbor repairs a bike as a favor. A week later the owner promises a payment solely because of the completed repair. The promise could not have induced the completed act. Compare asking the neighbor to repair a second bike in return for a payment. That new performance can be the exchange."
+          ],
+          "check": {
+            "prompt": "Can a later thank-you payment have induced work already completed?",
+            "feedback": "The sequence excludes that explanation without a new requested act or some other legal basis."
+          }
+        },
+        {
+          "title": "Identify an apparent promise without commitment",
+          "paragraphs": [
+            "A supplier says it will make deliveries if, whenever, and only in any quantity that pleases it, while giving no commitment or limits in return. Before calling this a promise in the legal sense, identify what conduct the language actually requires."
+          ],
+          "check": {
+            "prompt": "What must you locate before calling a statement of future plans a commitment?",
+            "feedback": "Identify the action it actually requires and the circumstances in which the speaker may decline."
+          }
+        },
+        {
+          "title": "Consider the scope of implied terms",
+          "paragraphs": [
+            "A fictional agreement grants an exclusive sales agent a share of future receipts, leaving effort unexpressed. The surrounding arrangement can support an implied duty to make reasonable efforts. Wood illustrates the need to read the agreement as a whole. It does not create a duty in every arrangement labeled exclusive."
+          ],
+          "check": {
+            "prompt": "Does Wood mean the word exclusive always creates a duty?",
+            "feedback": "Read the entire arrangement and identify a concrete basis for inferring a duty. The single word is insufficient."
+          }
+        },
+        {
+          "title": "Keep reliance distinct",
+          "paragraphs": [
+            "If a recipient changes position after the promise, reliance may require separate analysis even when an earlier act does not qualify as consideration. Identify which act happened when and which promise it followed."
+          ]
+        }
+      ],
+      "takeaway": "Use sequence and genuine commitment to distinguish earlier acts from bargained-for conduct."
     }
   },
   {
@@ -587,7 +839,49 @@
     ],
     "exercise": {
       "prompt": "Identify the evidence needed to distinguish actual induced retirement from coincidental timing.",
-      "model": "Compare dates, stated reasons, alternative employment, and testimony about what the employee would have done without the promise. Temporal sequence is evidence but does not by itself show inducement."
+      "model": "Compare dates, stated reasons, alternative employment, and testimony about what the employee would have done without the promise. Temporal sequence is evidence but does not by itself show inducement.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Locate a promise rather than a hope",
+          "paragraphs": [
+            "A fictional organization promises an employee a paid training position if the employee resigns another job. Compare a statement that a position may open if funding arrives. What difference does the language make to the expectation a reasonable listener can form?"
+          ],
+          "check": {
+            "prompt": "What differs between “you have the position” and “we may have a place”?",
+            "feedback": "The first can communicate a commitment in suitable context. The second leaves a material contingency open."
+          }
+        },
+        {
+          "title": "Trace the change of position",
+          "paragraphs": [
+            "The employee resigns after the promise and would otherwise have remained. A useful account identifies the baseline, the induced action, and why the promisor could expect such an action. If the employee had resigned before the conversation, the sequence would undermine causation."
+          ],
+          "check": {
+            "prompt": "What baseline helps you assess a resignation in reliance?",
+            "feedback": "Ask whether the recipient would have retained the earlier job in the absence of the assurance."
+          }
+        },
+        {
+          "title": "Analyze injustice and the remedy separately",
+          "paragraphs": [
+            "Reasonable induced reliance may support a claim, depending on the governing doctrine and facts. It does not dictate a full expectation award. Ask what relief addresses the loss and whether the governing rules limit recovery."
+          ],
+          "check": {
+            "prompt": "Does proof of reliance set the amount of relief?",
+            "feedback": "The court must still identify the applicable measure and whether the claimed loss was caused and recoverable."
+          }
+        },
+        {
+          "title": "Compare Feinberg and Hoffman cautiously",
+          "paragraphs": [
+            "The cases use reliance reasoning in different contexts. A pension promise presented a change of position involving retirement in Feinberg. Hoffman involved reliance during negotiations. Neither supports converting all tentative plans into binding final agreements."
+          ]
+        }
+      ],
+      "takeaway": "Trace promise, induced change, and permissible relief in separate steps."
     }
   },
   {
@@ -607,7 +901,49 @@
     ],
     "exercise": {
       "prompt": "Are signatures sufficient to establish formation on their own?",
-      "model": "No. Signatures are strong evidence of manifestation, but context, knowledge, definiteness, defenses and governing formalities can matter. Explain what the signatures communicated to the particular reasonable recipient."
+      "model": "No. Signatures are strong evidence of manifestation, but context, knowledge, definiteness, defenses and governing formalities can matter. Explain what the signatures communicated to the particular reasonable recipient.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Read conduct from the other side’s position",
+          "paragraphs": [
+            "In a fictional transaction a seller signs a detailed agreement after discussing price and terms. The seller later says they privately regarded it as a joke. The question is what the words and conduct reasonably conveyed in context to the other side."
+          ],
+          "check": {
+            "prompt": "Why does negotiation of detailed terms matter?",
+            "feedback": "It can make a later signing appear serious to the other party in context."
+          }
+        },
+        {
+          "title": "Contrast a mutually understood joke",
+          "paragraphs": [
+            "Suppose both parties laugh, clearly describe the document as a prank, and agree to destroy it after taking a picture. That context changes the meaning reasonably attributable to the signature. The analysis is about manifested assent, including what both parties understood about the setting."
+          ],
+          "check": {
+            "prompt": "How does shared awareness of a joke differ from a private joke?",
+            "feedback": "Shared awareness affects the reasonable interpretation of the words. A private reservation is unavailable to the other party."
+          }
+        },
+        {
+          "title": "Use Lucy within its rationale",
+          "paragraphs": [
+            "Lucy treats outward expressions and the surrounding circumstances as central despite asserted private intent. Case analysis should identify which actions made the exchange appear serious and which changed facts would make an apparent agreement unreasonable to interpret that way."
+          ],
+          "check": {
+            "prompt": "What is one separate question after identifying assent?",
+            "feedback": "Check a defense or form requirement that could affect enforceability even where assent is present."
+          }
+        },
+        {
+          "title": "Leave separate defenses separate",
+          "paragraphs": [
+            "An objective agreement can still raise questions about capacity, coercion, or a required form. Evidence of assent does not resolve every issue about enforcement."
+          ]
+        }
+      ],
+      "takeaway": "Interpret the outward expression in its shared context."
     }
   },
   {
@@ -628,7 +964,49 @@
     ],
     "exercise": {
       "prompt": "What fact would weaken the buyer’s misunderstanding defense?",
-      "model": "An advance message unmistakably identifying the intended train, understood by the buyer, would weaken the claim of matching reasonable but different references. Address the evidence and authority required in the forum."
+      "model": "An advance message unmistakably identifying the intended train, understood by the buyer, would weaken the claim of matching reasonable but different references. Address the evidence and authority required in the forum.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Separate shared mistake from different meanings",
+          "paragraphs": [
+            "Two buyers agree to purchase the metal statue in the lobby. Both think the same statue is bronze, but it is resin. This is a shared false belief about an agreed object. Compare two parties using “Lobby Statue” for different pieces because there are two display lobbies. This raises a problem about what object their words referred to."
+          ],
+          "check": {
+            "prompt": "Do both parties identify the same object in the resin example?",
+            "feedback": "Yes. Their agreement as to reference is compatible with a shared false belief about an attribute."
+          }
+        },
+        {
+          "title": "Ask how the uncertainty was assigned",
+          "paragraphs": [
+            "A contract may specify that the buyer accepts uncertainty about material after a chance to inspect. That provision bears on risk. A clause assigning an uncertain attribute does not by itself settle what object the parties selected."
+          ],
+          "check": {
+            "prompt": "What changes if the agreement expressly allocates the risk that the material is unknown?",
+            "feedback": "The uncertainty allocation can determine who bears that risk. It need not settle a different ambiguity about selection."
+          }
+        },
+        {
+          "title": "Use Raffles as an interpretive model",
+          "paragraphs": [
+            "The teaching significance of the two ships lies in the parties referring to different voyages under the same name. Work from the latent ambiguity and evidence in the case. Avoid treating the short reported decision as supplying a complete modern rule for every dispute about mistake."
+          ],
+          "check": {
+            "prompt": "Why is a common name insufficient in the ships example?",
+            "feedback": "A common expression may denote different objects if both senses fit the words and context."
+          }
+        },
+        {
+          "title": "Make the factual comparison explicit",
+          "paragraphs": [
+            "Try adding a shared inventory number. This can remove ambiguity about the object while leaving the false belief about its material in place. The changed fact illustrates why the two problems require separate reasoning."
+          ]
+        }
+      ],
+      "takeaway": "Establish what the parties referred to before analyzing beliefs and risk."
     }
   },
   {
@@ -648,7 +1026,49 @@
     ],
     "exercise": {
       "prompt": "What changes if a clearly printed eligibility requirement appears in the original ad?",
-      "model": "It becomes part of what the proposed acceptance must satisfy, subject to applicable law. An otherwise prompt claimant who fails that condition may not accept by simply presenting payment."
+      "model": "It becomes part of what the proposed acceptance must satisfy, subject to applicable law. An otherwise prompt claimant who fails that condition may not accept by simply presenting payment.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Ask whether acceptance can complete agreement",
+          "paragraphs": [
+            "A store announcement says it hopes to sell some refurbished lamps at attractive prices. A different notice specifies one item, a fixed price, and that it will sell to the first buyer meeting an explicit condition. The second gives stronger evidence that the advertiser intended compliance to complete the deal."
+          ],
+          "check": {
+            "prompt": "Why does a reservation of final approval matter?",
+            "feedback": "The advertiser keeps a further decision. Compliance alone may therefore be insufficient to complete agreement."
+          }
+        },
+        {
+          "title": "Identify terms left open",
+          "paragraphs": [
+            "Quantity, price, eligibility, or selection methods can matter. An advertisement with definite details may still reserve a meaningful approval step. A price on its own does not necessarily confer the power of acceptance."
+          ],
+          "check": {
+            "prompt": "What does setting a quantity of one accomplish?",
+            "feedback": "It addresses supply and identifies how a definite response can exhaust the stated offer."
+          }
+        },
+        {
+          "title": "Test a later restriction",
+          "paragraphs": [
+            "In Lefkowitz the court focused on definiteness and the lack of further negotiation in the offer it enforced. A private additional condition invoked after a person meets stated terms has a different status from a restriction included in the original offer."
+          ],
+          "check": {
+            "prompt": "How would a restriction printed before acceptance differ from an undisclosed one?",
+            "feedback": "A disclosed term can be part of the offer the recipient evaluates. A subsequently asserted limitation requires separate justification."
+          }
+        },
+        {
+          "title": "Compare ways to state the rationale",
+          "paragraphs": [
+            "A broad claim that every advertisement is an offer misses the importance of reservation and uncertainty. A categorical rule in the opposite direction misses a definite notice capable of acceptance."
+          ]
+        }
+      ],
+      "takeaway": "Identify exactly what acceptance leaves the offeror to decide."
     }
   },
   {
@@ -668,7 +1088,49 @@
     ],
     "exercise": {
       "prompt": "Which additional fact would most help decide whether buying supplies accepted an offer?",
-      "model": "What the offer authorized and whether the purchase was an actual start of requested performance rather than ordinary internal preparation. Then ask whether local law requires notice and whether withdrawal arrived first."
+      "model": "What the offer authorized and whether the purchase was an actual start of requested performance rather than ordinary internal preparation. Then ask whether local law requires notice and whether withdrawal arrived first.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Identify the invited manner of acceptance",
+          "paragraphs": [
+            "A fictional homeowner tells a gardener that acceptance requires starting work before Friday. The gardener buys gloves, drives to the house, and begins to clear the area. Separate actions preparing to perform from actions that may count as beginning the invited performance."
+          ],
+          "check": {
+            "prompt": "Can travel be part of performance rather than preparation?",
+            "feedback": "Yes, if the agreement and undertaking make it integral, as in the court’s reasoning in Ever-Tite. Examine scope and facts."
+          }
+        },
+        {
+          "title": "Record a timeline",
+          "paragraphs": [
+            "Put the offer, any notification, the disputed start, any attempt to withdraw, and completion in order. Then ask which event could matter under the terms and governing law. A late withdrawal can have a different consequence from an earlier one."
+          ],
+          "check": {
+            "prompt": "What should the timeline record besides dates?",
+            "feedback": "Record which acts the offer invited, whether notice was given, and what evidence establishes each step."
+          }
+        },
+        {
+          "title": "Read the source case carefully",
+          "paragraphs": [
+            "Ever-Tite interpreted its agreement in context and treated loading trucks and beginning the trip as commencement of performance on those facts. Do not assume that every expense or trip has this legal effect. Ask whether the action is integral to the specified undertaking."
+          ],
+          "check": {
+            "prompt": "Does beginning performance always establish the right to final payment?",
+            "feedback": "No. A rule restricting withdrawal can still make payment conditional on completing performance."
+          }
+        },
+        {
+          "title": "Distinguish protection from complete performance",
+          "paragraphs": [
+            "Some rules give starting performance a protective effect while keeping the offeror’s ultimate duty conditional on completion. Identify exactly what the applicable rule requires before treating preparation, commencement, and completion as interchangeable."
+          ]
+        }
+      ],
+      "takeaway": "Put the invited response, commencement, and withdrawal on one timeline."
     }
   },
   {
@@ -678,7 +1140,8 @@
     "references": [
       "hoffman",
       "ever-tite",
-      "promises"
+      "promises",
+      "firm-offer"
     ],
     "objective": "Separate an option based on a commitment from reliance relief. Test whether negotiation acts were induced and reasonable.",
     "paragraphs": [
@@ -689,7 +1152,49 @@
     ],
     "exercise": {
       "prompt": "Explain why providing an offer deadline alone does not ensure irrevocability.",
-      "model": "Identify separate evidence of a binding commitment to hold open or another protective doctrine. Without it, the deadline can indicate when acceptance expires while leaving earlier revocation possible."
+      "model": "Identify separate evidence of a binding commitment to hold open or another protective doctrine. Without it, the deadline can indicate when acceptance expires while leaving earlier revocation possible.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Separate an offer from a commitment to keep it open",
+          "paragraphs": [
+            "A builder quotes a price and says the recipient can decide by Friday. Ask whether a separate option or applicable firm-offer rule restricts withdrawal before then. A deadline alone and an enforceable commitment to hold an offer open are different propositions."
+          ],
+          "check": {
+            "prompt": "Why can a stated Friday expiration differ from irrevocability until Friday?",
+            "feedback": "The deadline sets the period for an available offer, while irrevocability requires a separate doctrinal basis."
+          }
+        },
+        {
+          "title": "Trace an induced expenditure",
+          "paragraphs": [
+            "A supplier explicitly tells a retailer to order equipment while a deal is negotiated. That can support an inquiry into induced reliance even if other terms remained open. Identify what the supplier said, how specific it was, and what choice the retailer made because of it."
+          ],
+          "check": {
+            "prompt": "What change of position would you look for in encouraged negotiations?",
+            "feedback": "Identify a specific act or expense induced by the assurance rather than ordinary costs the recipient would incur anyway."
+          }
+        },
+        {
+          "title": "Check the applicable rule and its conditions",
+          "paragraphs": [
+            "UCC § 2-205 gives a special rule for certain signed merchant offers for goods that assure they will be held open, subject to stated conditions and limits. A services negotiation or an unsigned conversation requires a different analysis. A section of the model code is a starting point for checking the jurisdiction’s enactment."
+          ],
+          "check": {
+            "prompt": "What is the first scope question before using the firm-offer provision?",
+            "feedback": "Check that the governing enacted rule applies to the transaction and that the required merchant, goods, and signed assurance conditions are met."
+          }
+        },
+        {
+          "title": "Bound the consequence",
+          "paragraphs": [
+            "Hoffman is useful for examining reliance during negotiations without assuming a final bargain. Explain what expense the conduct induced and what remedy would answer that loss under the assumed rule."
+          ]
+        }
+      ],
+      "takeaway": "Separate duration, irrevocability, and induced expense."
     }
   },
   {
@@ -710,7 +1215,49 @@
     ],
     "exercise": {
       "prompt": "Write a short neutral analysis for the vendor, then add one sentence for the strongest opposing account and a qualified remedy.",
-      "model": "A binding bargain is doubtful if price and other material terms remained open. A concrete instruction to spend may support reasonable reliance, especially if foreseeable and actually induced. The other party can point to unresolved approval. If relief is justified, prove induced loss net of retained value before claiming profits."
+      "model": "A binding bargain is doubtful if price and other material terms remained open. A concrete instruction to spend may support reasonable reliance, especially if foreseeable and actually induced. The other party can point to unresolved approval. If relief is justified, prove induced loss net of retained value before claiming profits.",
+      "note": "A graded application below offers an untimed way to assess the distinction."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Read one integrated hypothetical",
+          "paragraphs": [
+            "An institution requests a report by Friday for 400. A writer answers, “I accept if Monday will work.” The institution responds that Friday matters. The writer incurs 80 in research expenses, submits the report Monday, and seeks 400. Identify what terms were proposed, what the reply changed, and when the expense occurred."
+          ],
+          "check": {
+            "prompt": "Which words make the Monday response look conditional?",
+            "feedback": "The acceptance formula contains “if,” making Monday part of what the writer says must be agreed to."
+          }
+        },
+        {
+          "title": "Model an analysis with both sides",
+          "paragraphs": [
+            "Formation: the Monday reply may be a counterproposal because it conditions agreement on a new delivery date. The strongest contrary argument is that the writer’s statement merely asked about flexibility. Its wording makes that reading less plausible. The institution’s insistence on Friday also supplies evidence against assent to a Monday deal."
+          ],
+          "check": {
+            "prompt": "What fact would strengthen reliance while leaving formation unsettled?",
+            "feedback": "Evidence the institution requested that the writer begin costly research while the due date was still open."
+          }
+        },
+        {
+          "title": "Analyze reliance and remedies independently",
+          "paragraphs": [
+            "If the institution specifically encouraged the writer to incur costs before resolving the date, reliance would need separate analysis. The facts as given identify no such encouragement. Even with evidence of inducement, the 80 outlay and the 400 promised price are different remedial measures and require separate justification."
+          ],
+          "check": {
+            "prompt": "If the parties agree to Monday, what should the brief examine next?",
+            "feedback": "Ask whether the agreed work was delivered on Monday, whether any defense or excuse applies, and what loss can be established."
+          }
+        },
+        {
+          "title": "Change one fact and rebuild the conclusion",
+          "paragraphs": [
+            "Suppose the institution responded, “Monday is accepted at 400.” The response supplies evidence of agreement on the altered date. The analysis now moves toward performance, defenses, and remedy. Keep the conditional nature of both conclusions visible in the brief."
+          ]
+        }
+      ],
+      "takeaway": "Assess assent, performance, reliance and remedy as distinct questions."
     }
   }
 ]

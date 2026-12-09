@@ -1,0 +1,444 @@
+{
+  "sources": {
+    "courts": [
+      "U.S. Courts, Court Role and Structure",
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+    ],
+    "constitution": [
+      "Congress, Constitution Annotated",
+      "https://constitution.congress.gov/"
+    ],
+    "frcp": [
+      "U.S. Courts, Federal Rules of Civil Procedure",
+      "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure"
+    ],
+    "statutes": [
+      "GovInfo, United States Code",
+      "https://www.govinfo.gov/help/uscode"
+    ],
+    "interpretation": [
+      "Cornell Legal Information Institute, Statutory interpretation",
+      "https://www.law.cornell.edu/wex/statutory_interpretation"
+    ],
+    "precedent": [
+      "Stanford Encyclopedia of Philosophy, Precedent and Analogy in Legal Reasoning",
+      "https://plato.stanford.edu/entries/legal-reas-prec/"
+    ],
+    "contracts": [
+      "Stanford Encyclopedia of Philosophy, Philosophy of Contract Law",
+      "https://plato.stanford.edu/entries/contract-law/"
+    ],
+    "negligence": [
+      "Cornell Legal Information Institute, Negligence",
+      "https://www.law.cornell.edu/wex/negligence"
+    ],
+    "easement": [
+      "Cornell Legal Information Institute, Easement",
+      "https://www.law.cornell.edu/wex/easement"
+    ],
+    "burden": [
+      "Cornell Legal Information Institute, Beyond a reasonable doubt",
+      "https://www.law.cornell.edu/wex/beyond_a_reasonable_doubt"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "lf-01",
+      "title": "Courts, jurisdiction, and authority",
+      "objective": "Distinguish the power to hear a dispute from the precedential weight of a decision.",
+      "sections": [
+        {
+          "title": "Begin with the forum",
+          "paragraphs": [
+            "A city resident challenges an agency fee. A fictional trial court first asks whether it may decide that category of dispute. That is a jurisdiction question. It next identifies the law governing the fee and the decisions it must follow. The questions are related, but the existence of relevant authority does not confer jurisdiction.",
+            "The United States has federal and state court systems. A federal district court is usually a trial-level federal court, while a federal court of appeals reviews decisions within its statutory jurisdiction. State systems have their own structures. A state court can decide many issues of federal law. Federal courts can apply state law in cases within their jurisdiction, so the court’s identity alone does not identify the source of governing law."
+          ]
+        },
+        {
+          "title": "Work the authority comparison",
+          "paragraphs": [
+            "Assume a state trial court can hear the fee dispute and state law controls its substantive issue. Its reviewing state appellate court has decided the same issue in materially similar circumstances. A newer opinion from a neighboring state is directly on point. The first may control because of the forum’s hierarchy. The second may persuade because of its reasoning, even though the facts fit equally well.",
+            "Change the facts so the earlier in-state decision addresses a fee under a different statute. The court’s position in the hierarchy is unchanged, but the scope of what it actually decided now matters. Analyze the governing text and why the earlier decision does or does not bear on the question."
+          ]
+        }
+      ],
+      "references": [
+        "courts",
+        "constitution",
+        "precedent"
+      ],
+      "questions": [
+        {
+          "id": "lf-01-application-1",
+          "chapter": "lf-01",
+          "concept": "jurisdiction",
+          "family": "Jurisdiction",
+          "difficulty": "Applied",
+          "stem": "What should a trial court ask before resolving a dispute’s merits?",
+          "choices": [
+            "Whether it has authority to hear that class of dispute.",
+            "Whether a neighboring state resolved a similar dispute.",
+            "Whether the losing party is likely to appeal."
+          ],
+          "answer": 0,
+          "explanations": [
+            "Merits and adjudicative authority are separate questions.",
+            "A persuasive decision does not establish jurisdiction.",
+            "The likelihood of later review does not confer authority now."
+          ]
+        },
+        {
+          "id": "lf-01-application-2",
+          "chapter": "lf-01",
+          "concept": "precedent",
+          "family": "Precedent",
+          "difficulty": "Applied",
+          "stem": "Two opinions concern the same facts, but only one is from the forum’s controlling court on the governing question. What does similarity alone establish about the other opinion?",
+          "choices": [
+            "The opinion binds the forum too.",
+            "The other opinion cannot matter.",
+            "It may be persuasive, subject to governing local authority."
+          ],
+          "answer": 2,
+          "explanations": [
+            "Analogy and authority are different.",
+            "Its reasoning may be persuasive.",
+            "Factual resemblance affects argumentative weight without changing the court hierarchy."
+          ]
+        }
+      ],
+      "related": "jd-07"
+    },
+    {
+      "id": "lf-02",
+      "title": "Civil litigation and procedural posture",
+      "objective": "Read a ruling at the correct procedural stage and distinguish factual sufficiency from a final determination.",
+      "sections": [
+        {
+          "title": "Follow one fictional dispute through three stages",
+          "paragraphs": [
+            "A tenant alleges that a manager agreed to repair a leaking ceiling and then did nothing. A complaint begins with allegations. At a pleading-stage challenge, the court asks whether the claim as pleaded is legally sufficient under the applicable rules. At summary judgment the parties can rely on materials in the record, and a genuine dispute over a material fact can require further proceedings.",
+            "At trial, judge or jury may find facts after the presentation of evidence. The factfinder’s job differs from asking whether the pleadings state a claim or whether the record contains a genuine factual dispute. Identify who is deciding what and against what evidentiary baseline."
+          ]
+        },
+        {
+          "title": "Read a disposition as an instruction",
+          "paragraphs": [
+            "Suppose an appellate court reverses a dismissal and remands. The tenant has obtained further proceedings. The court may have held the pleadings sufficient without deciding whether the promise was made. Record the legal reason for reversal separately from the next procedural step.",
+            "The Federal Rules cited below concern federal civil procedure. When studying a state dispute, locate the applicable rules rather than importing the federal language."
+          ]
+        }
+      ],
+      "references": [
+        "courts",
+        "frcp"
+      ],
+      "questions": [
+        {
+          "id": "lf-02-application-1",
+          "chapter": "lf-02",
+          "concept": "procedural-posture",
+          "family": "Procedural posture",
+          "difficulty": "Applied",
+          "stem": "A court denies a motion to dismiss because the complaint states a legally sufficient claim. Which conclusion follows?",
+          "choices": [
+            "The plaintiff proved all allegations.",
+            "The claim may proceed based on the pleadings.",
+            "The defendant must pay damages immediately."
+          ],
+          "answer": 1,
+          "explanations": [
+            "Pleading sufficiency does not establish factual truth.",
+            "The ruling concerns legal sufficiency at that stage.",
+            "No remedy has been determined."
+          ]
+        },
+        {
+          "id": "lf-02-application-2",
+          "chapter": "lf-02",
+          "concept": "procedural-posture",
+          "family": "Procedural posture",
+          "difficulty": "Applied",
+          "stem": "What would make a dispute about the promise material at summary judgment?",
+          "choices": [
+            "Both sides care deeply about whether it was made.",
+            "Resolving it would change only the spelling of a name.",
+            "Its existence could change the result under the governing rule."
+          ],
+          "answer": 2,
+          "explanations": [
+            "Importance to the parties alone is not the legal test.",
+            "A fact must bear on the governing outcome.",
+            "Materiality depends on what the applicable law requires."
+          ]
+        }
+      ],
+      "related": "jd-04"
+    },
+    {
+      "id": "lf-03",
+      "title": "Statutes, regulations, and legal research",
+      "objective": "Trace a claim to primary law, interpret its terms in context, and account for effective dates.",
+      "sections": [
+        {
+          "title": "Locate the operative rule",
+          "paragraphs": [
+            "A city employee tells a resident that a noise rule bans every event after dark. A secondary explanation can help locate the rule. Find the actual text, which in this hypothetical bans amplified outdoor events after 10 p.m. and exempts licensed emergency activity. Parse the covered conduct, time, and exception before drawing a conclusion.",
+            "A primary text is authoritative in the appropriate jurisdiction and context. A treatise or glossary helps explain and find a rule. Regulations issued under delegated authority may also matter. Establish the relationship among the source of authority, regulation, and event date."
+          ]
+        },
+        {
+          "title": "Compare possible readings",
+          "paragraphs": [
+            "Suppose the rule refers to amplification in public parks and a dispute concerns sound produced from a privately owned patio adjacent to a park. The phrase may concern the location of the event, rather than where the sound is audible. Read the definitions and related provisions, then test your proposed reading on both facts.",
+            "Accurately cite the version in force at the relevant date. The text available today may incorporate an amendment. Research the effective date and governing cases. A published version without a date check cannot settle a time-sensitive question by itself."
+          ]
+        }
+      ],
+      "references": [
+        "statutes",
+        "interpretation",
+        "precedent"
+      ],
+      "questions": [
+        {
+          "id": "lf-03-application-1",
+          "chapter": "lf-03",
+          "concept": "statutory-scope",
+          "family": "Statutory scope",
+          "difficulty": "Applied",
+          "stem": "A staff guide paraphrases the rule as banning events after sunset. The applicable text restricts amplified outdoor events after 10 p.m. What should anchor the analysis?",
+          "choices": [
+            "The operative text, its definitions, exceptions, and governing interpretation.",
+            "The guide’s shorter wording alone.",
+            "The broadest plausible public-safety explanation."
+          ],
+          "answer": 0,
+          "explanations": [
+            "These determine the actual scope of the restriction.",
+            "A summary can omit time and conduct limitations.",
+            "Purpose can inform interpretation but cannot substitute for identifying the text."
+          ]
+        },
+        {
+          "id": "lf-03-application-2",
+          "chapter": "lf-03",
+          "concept": "effective-date",
+          "family": "Effective date",
+          "difficulty": "Applied",
+          "stem": "The incident occurred before an amendment expanded the rule. What must be checked?",
+          "choices": [
+            "The site’s display order of sources.",
+            "The applicable version, effective date, and any transition provision.",
+            "Only whether the amendment is easier to read."
+          ],
+          "answer": 1,
+          "explanations": [
+            "Display order cannot determine legal effect.",
+            "These decide whether the amendment applies to the incident.",
+            "Clarity does not determine application to earlier events."
+          ]
+        }
+      ],
+      "related": null
+    },
+    {
+      "id": "lf-04",
+      "title": "Contracts and civil wrongs",
+      "objective": "Separate obligations arising from alleged agreements from duties alleged to apply independently of agreement.",
+      "sections": [
+        {
+          "title": "Classify the interests before selecting the rule",
+          "paragraphs": [
+            "A fictional movers’ agreement specifies delivery by Saturday. The movers arrive Sunday and break a neighbor’s fence while unloading. The client’s delay claim initially asks what was promised and what loss delay caused. The neighbor may have a different claim based on a duty of care that does not depend on being a party to the agreement.",
+            "Contract analysis typically examines formation, enforceability, performance, and remedies. Negligence analysis is often organized around duty, breach, causation, and harm. The governing jurisdiction can qualify each element. Labels tell you which questions to investigate, and facts determine whether each can be supported."
+          ]
+        },
+        {
+          "title": "Work a competing cause",
+          "paragraphs": [
+            "Suppose unloading was careless but earlier damage had already destroyed the fence segment now claimed. Carelessness alone leaves a causation gap. Ask which specific harm the conduct caused, whether that kind of harm falls within the governing rule, and what evidence distinguishes the loading damage from pre-existing damage.",
+            "Change the hypothetical so a new gate remained intact before unloading and broke when struck by the truck. This strengthens the causal link for the gate. It does not retroactively establish that every claimed repair was the mover’s responsibility."
+          ]
+        }
+      ],
+      "references": [
+        "contracts",
+        "negligence"
+      ],
+      "questions": [
+        {
+          "id": "lf-04-application-1",
+          "chapter": "lf-04",
+          "concept": "claim-classification",
+          "family": "Claim classification",
+          "difficulty": "Applied",
+          "stem": "Which fact primarily bears on the client’s claim that the delivery was late under the contract?",
+          "choices": [
+            "The movers carried liability insurance.",
+            "The gate was brand new.",
+            "The parties agreed to Saturday and the movers delivered Sunday."
+          ],
+          "answer": 2,
+          "explanations": [
+            "Insurance alone does not determine the agreed deadline.",
+            "That primarily bears on the separate damage claim.",
+            "These facts concern the agreed obligation and alleged nonperformance."
+          ]
+        },
+        {
+          "id": "lf-04-application-2",
+          "chapter": "lf-04",
+          "concept": "causation",
+          "family": "Causation",
+          "difficulty": "Applied",
+          "stem": "What matters most to evaluating whether the new gate damage was attributable to unloading?",
+          "choices": [
+            "Evidence that the gate was intact just before the truck struck it.",
+            "The time at which the written moving agreement was signed.",
+            "A record that the neighbor disliked the moving company."
+          ],
+          "answer": 0,
+          "explanations": [
+            "This helps separate the alleged harm from pre-existing damage.",
+            "That date does not establish what caused the gate damage.",
+            "The preference does not explain the physical damage."
+          ]
+        }
+      ],
+      "related": "jd-09"
+    },
+    {
+      "id": "lf-05",
+      "title": "Property interests, permissions, and remedies",
+      "objective": "Distinguish ownership, a claimed right of use, and an available remedy.",
+      "sections": [
+        {
+          "title": "Ask which interest is claimed",
+          "paragraphs": [
+            "A path crosses a neighbor’s parcel. In a fictional dispute, the path user asserts a recorded right to cross but does not claim title to the parcel. Separate the ownership interest from the particular right of use. An easement can authorize a specific use of land someone else owns. Its creation and scope depend on applicable law and facts.",
+            "Compare a landowner giving temporary permission to cross for a Saturday event. An act allowed by permission does not, by that fact alone, prove a lasting property interest. Trace the alleged basis of the claimed use before describing the remedy."
+          ]
+        },
+        {
+          "title": "Change use while preserving the route",
+          "paragraphs": [
+            "Suppose a recorded instrument grants pedestrian passage. A dispute over vehicle access concerns scope, even if the same physical path is involved. Identify the language, context, and applicable interpretation rules. A conclusion that pedestrian use is protected leaves the broader use open.",
+            "If access is wrongfully blocked, the claimant might request an order restoring access rather than, or in addition to, compensation for proven loss. A remedy requires a legal basis and supporting evidence. The existence of a violation does not settle what the court will order."
+          ]
+        }
+      ],
+      "references": [
+        "easement",
+        "precedent"
+      ],
+      "questions": [
+        {
+          "id": "lf-05-application-1",
+          "chapter": "lf-05",
+          "concept": "property-scope",
+          "family": "Property scope",
+          "difficulty": "Applied",
+          "stem": "Which fact most directly supports the existence of a defined right to cross without owning the parcel?",
+          "choices": [
+            "The claimant enjoys walking there.",
+            "An applicable recorded instrument grants pedestrian passage over the parcel.",
+            "The owner has not complained about every recent crossing."
+          ],
+          "answer": 1,
+          "explanations": [
+            "Preference is not evidence of a legal interest.",
+            "The instrument directly supplies evidence of a limited use right.",
+            "Silence alone does not establish the recorded right assumed here."
+          ]
+        },
+        {
+          "id": "lf-05-application-2",
+          "chapter": "lf-05",
+          "concept": "property-scope",
+          "family": "Property scope",
+          "difficulty": "Applied",
+          "stem": "The instrument grants pedestrian passage. Which question remains open when a user wants to drive across?",
+          "choices": [
+            "Whether a path can physically exist.",
+            "Whether a deed to the whole parcel was transferred automatically.",
+            "Whether the grant permits vehicle access under its terms and governing law."
+          ],
+          "answer": 2,
+          "explanations": [
+            "The example stipulates the path.",
+            "A limited use right does not itself transfer title.",
+            "The new mode of use requires a scope inquiry."
+          ]
+        }
+      ],
+      "related": null
+    },
+    {
+      "id": "lf-06",
+      "title": "Criminal elements, burdens, and close legal writing",
+      "objective": "Analyze a stipulated offense element by element and write a conclusion bounded by the evidence.",
+      "sections": [
+        {
+          "title": "Do not confuse suspicion with proof of each element",
+          "paragraphs": [
+            "A fictional ordinance penalizes knowingly entering a restricted archive after notice. The state must prove the elements under the applicable criminal standard. A surveillance image may show entry. It does not itself show knowledge or notice. A sign, admission, or circumstances surrounding entry can bear on those distinct elements.",
+            "Proof beyond a reasonable doubt is the criminal conviction standard for the required elements. This is separate from the standard for initiating some proceedings or obtaining a search authorization. Avoid substituting a numerical threshold or importing a rule from another procedural setting."
+          ]
+        },
+        {
+          "title": "Model a short conclusion with a contrary fact",
+          "paragraphs": [
+            "Proposed analysis: the image supports entry, and footage of the person pausing at a conspicuous sign supports knowledge of restriction. The strongest answer is that the sign had been turned away from the entrant. If that fact is substantiated and there is no other notice evidence, the knowledge inference is significantly weaker.",
+            "The paragraph names the rule, attaches facts to specific elements, acknowledges a rival reading, and qualifies its conclusion. This structure extends to a memo about a statute or appellate precedent. Use legal authority for the rule and the record for the factual premise."
+          ]
+        }
+      ],
+      "references": [
+        "burden",
+        "constitution"
+      ],
+      "questions": [
+        {
+          "id": "lf-06-application-1",
+          "chapter": "lf-06",
+          "concept": "element-analysis",
+          "family": "Element analysis",
+          "difficulty": "Applied",
+          "stem": "What does a clear image of entry into the archive establish most directly?",
+          "choices": [
+            "Evidence of the physical entry.",
+            "Proof of the person’s knowledge of notice.",
+            "Proof of every element beyond a reasonable doubt."
+          ],
+          "answer": 0,
+          "explanations": [
+            "The image concerns the act, separate from other elements.",
+            "Knowledge needs distinct evidence or a defensible inference.",
+            "A strong piece of evidence on one element does not settle all the others."
+          ]
+        },
+        {
+          "id": "lf-06-application-2",
+          "chapter": "lf-06",
+          "concept": "legal-writing",
+          "family": "Legal writing",
+          "difficulty": "Applied",
+          "stem": "Which conclusion best reflects footage of entry when the existence of adequate notice is contested?",
+          "choices": [
+            "The image determines liability regardless of notice.",
+            "The image is irrelevant because notice is contested.",
+            "The footage supports entry, while separate evidence is needed to assess notice and knowledge."
+          ],
+          "answer": 2,
+          "explanations": [
+            "The stipulated offense includes notice.",
+            "It remains evidence of entry.",
+            "The conclusion matches each piece of evidence to the element it supports."
+          ]
+        }
+      ],
+      "related": "jd-05"
+    }
+  ]
+}
