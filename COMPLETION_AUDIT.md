@@ -8,7 +8,7 @@
 | Chapters 5–12 | Translation, connectives, conditional reasoning, derivations, equivalence, quantifiers, syllogisms, and countermodels | Embedded applications, a 12-question formal review, and the finite-model laboratory |
 | Chapters 13–19 | Fallacies, induction, causal inference, probability, analogy, and abduction | Embedded applications and a 14-question cumulative review |
 | Chapters 20–30 | Conclusion, premises, assumptions, evidential evaluation, parallel reasoning, principles, and disagreement | Embedded and bank-linked practice |
-| Chapters 31–44 | Critical reading, context, textual inference, passage structure, rhetoric, and comparisons across disciplines | A chapter check and a worked application per chapter, plus reading passages |
+| Chapters 31–44 | Critical reading, context, textual inference, passage structure, rhetoric, and comparisons across disciplines | A chapter check, multiple worked applications and original and official linked reading practice per chapter |
 | Chapters 45–51 | Argumentative writing, plans, claims, warrants, objections, revision, and model paragraphs | Objective writing judgment, 20 optional scenarios and four annotated model essays |
 | Chapters 52–60 | Task switching, traps, error analysis, optional pacing, practice examinations, and assessing readiness | Objective chapter applications and optional unofficial simulations |
 | JD-Next lessons 01–20 | Opinions, briefing, authority, contracts, reliance, offers, acceptance, and an integrated workshop | Recorded applications, mastery checks, case questions, optional briefing and writing |
@@ -23,15 +23,15 @@ The current inventory is 86 lessons, including the 60-chapter textbook, 20 JD-Ne
 | --- | ---: |
 | Embedded objective textbook checks, including local unit reviews | 273 |
 | Existing recorded textbook chapter checks | 60 |
-| Worked-lesson applications in Chapters 31–60 | 30 |
+| Worked-lesson applications in Chapters 31–60 | 71 |
 | Cross-subject cumulative practice | 24 |
 | Quantified derivation exercises | 6 |
 | Logical Reasoning bank | 170 |
-| Reading Comprehension bank | 122 across 26 sets |
+| Reading Comprehension bank | 150 across 30 sets |
 | JD-Next bank | 62 |
 | Law School Foundations | 12 |
 
-These collections total 759 objective items, excluding legacy demonstrations and unrecorded formative checks. Items in fixed exam forms come from the banks and are counted once. The 39 new JD-Next formative checks are in addition to the 62 bank items. Assessment targets apply to coverage and transfer as well as totals. The [chapter-by-chapter counts](docs/ASSESSMENT_COVERAGE.md) identify every lesson’s bank allocation and show that 50 of 86 lessons have fewer than ten distinct linked objective items.
+These collections total 828 objective items, excluding legacy demonstrations and unrecorded formative checks. Items in fixed exam forms come from the banks and are counted once. The 39 new JD-Next formative checks are in addition to the 62 bank items. Assessment targets apply to coverage and transfer as well as totals. The [chapter-by-chapter counts](docs/ASSESSMENT_COVERAGE.md) identify every lesson’s bank allocation and show that 43 of 86 lessons have fewer than ten distinct linked objective items.
 
 ## Audit and continuation
 
@@ -56,7 +56,7 @@ The platform links official LSAC and JD-Next documentation. The LSAC current and
 
 ## Recommended study order
 
-1. Work through Chapters 1–12 on arguments, validity, and formal models. Use the proof and predicate laboratories after the corresponding examples.
+1. Follow the LSAT essentials route in the curriculum guide. Advanced symbolic derivations and laboratories are optional references, not admissions-test prerequisites.
 2. Continue through Chapters 13–30. Try the untimed cumulative sets on formal reasoning and evidence, then revisit the topics suggested under Progress on later days.
 3. Study Chapters 31–51 for reading and writing, then use the interpretation and application review. Enter the optional workshops and timed simulations after the untimed work.
 4. For legal study, start with the six Law School Foundations lessons, then proceed through the eight-week JD-Next sequence. For LSAT preparation, use the original banks and the official LawHub material for the intended administration.
@@ -65,3 +65,8 @@ The platform links official LSAC and JD-Next documentation. The LSAC current and
 ## December 9 editorial continuation
 
 The new [full-reading editorial register](docs/EDITORIAL_REVIEW_2026-12.md) covers substantive corrections to Chapters 1–19 and 89 additional original objective items. It does not classify the remaining 67 lessons as reviewed under the new directive. A second candidate extends Chapters 20–24, adds 20 embedded checks, 38 original LR items, two longer reading sets (14 RC questions), and a full 104-item August 2027-format examination using items not allocated to the other fixed forms. See [applied reasoning continuation](docs/APPLIED_REASONING_REVIEW_2026-12.md). The Chapters 20–24 release passed regression and merged as PR #19. The next candidate extends Chapters 25–30, adds 40 embedded checks and 12 original LR questions; see [integration review](docs/INTEGRATION_REVIEW_2026-12.md). The latest counts describe the candidate source, not a verified live release. Resume at Chapter 31; 56 lessons remain in the full-reading pass. The platform-wide completion claim remains open.
+
+
+## Reading Comprehension continuation (candidate)
+
+Chapters 31–44 received a complete reading and targeted substantive expansion, adding 41 five-option chapter applications and 28 questions in four extended original reading sets. All fourteen chapters now link to official LSAC reading samples and explanations, and have at least ten distinct objective items. Original question totals exclude official external assignments. Resume at Chapter 45; 42 lessons remain in the latest full-reading pass. Candidate testing, editions and live publication remain open. See [reading editorial register](docs/READING_REVIEW_2026-12.md).
