@@ -7,6 +7,15 @@ Chapters 25–30 now have substantive worked explanations, 40 embedded untimed c
 ## Mission
 Teach logic as an independent academic discipline and apply it to LSAT preparation. Preserve the existing law-school tracks, routes, chapter IDs, exercise IDs and browser storage keys.
 
+## Recommended routes (shared material, not separate duplicate courses)
+
+- **LSAT essentials:** Chapters 1–7 and 10 (ordinary-language foundations), 13–18 (informal and evidential reasoning), 20–29 (question methods), 31–44 (reading), and 45, 46, 49, 51 (writing essentials). Chapter 52 introduces task selection; use 54–57 for practice and review, 58–60 only when ready for optional examination rehearsal. Official LawHub practice complements original questions.
+- **General academic reasoning:** Chapters 1–30 and 31–44; choose writing topics as useful. Chapters 8–12 and 19/30 add academic depth; basic conditional and quantified reasoning remains central.
+- **Advanced academic logic:** Chapters 8–12 and the predicate/propositional laboratories, available as enrichment rather than a required LSAT gate. Chapter 10's ordinary-language quantifiers are relevant to both routes.
+- **Legal education:** JD-Next and Law School Foundations remain separate optional tracks. GRE remains deferred.
+
+These are recommendations, not prerequisites enforced by the software. All published chapter IDs remain accessible and every form of writing or timing remains voluntary. The official LSAT Argumentative Writing task itself requires an essay if the learner sits the examination.
+
 ## Shared sequence
 1. Chapters 1–4: argument reconstruction, truth, validity, soundness, entailment and logical relationships.
 2. Chapters 5–12: translation, connectives, conditionals, proofs, equivalences, quantification, syllogisms and countermodels.
