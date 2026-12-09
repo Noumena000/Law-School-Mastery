@@ -3871,7 +3871,7 @@
           "Whether the court's administrators cited the attendance increase.",
           "Whether the evaluation was limited to scheduled hearings.",
           "Whether attendance is a dimension of access.",
-          "Whether the original evaluation recorded meaningful participation.",
+          "Whether the researcher recommended assessing participants' ability to understand proceedings.",
           "Whether the remote option itself improved overall access after accounting for selection, concurrent changes and participation."
         ],
         "answer": 4,
@@ -3879,7 +3879,7 @@
           "Paragraph 1 explicitly reports their claim.",
           "Paragraph 1 states the measured population.",
           "The author explicitly acknowledges this dimension.",
-          "The discussion establishes attendance was the original measure and proposes measuring participation separately.",
+          "Paragraph 3 explicitly recommends assessing understanding and ability to present information.",
           "The passage proposes further evaluation rather than settling the broader causal question."
         ],
         "evidence": "¶3 proposes further work and ¶4 denies that the initial inference establishes overall access.",
