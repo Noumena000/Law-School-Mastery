@@ -30,8 +30,8 @@ with TemporaryDirectory() as web_root:
                     page.set_viewport_size({"width": width, "height": 844})
                     for route in (
                         "home", "ch1", "ch8", "ch10", "ch12", "ch13", "ch16", "ch17",
-                        "ch19-s11", "ch20", "ch22", "ch24", "ch32", "textbook", "lab-proof", "reading/shared-gate",
-                        "exams", "progress", "settings", "jd-next", "jd-brief/jd-case-hawkins",
+                        "ch19-s11", "ch20", "ch22", "ch24", "ch32", "ch36", "reading/labels-and-ownership", "textbook", "lab-proof", "reading/shared-gate",
+                        "exams", "progress", "settings", "jd-next", "jd-lesson/jd-08", "jd-brief/jd-case-hawkins",
                     ):
                         page.goto(base + "#" + route)
                         page.evaluate("document.fonts.ready")
@@ -44,7 +44,7 @@ with TemporaryDirectory() as web_root:
                         assert page.evaluate(
                             "width => document.documentElement.scrollWidth <= width", width
                         ), (width, route)
-                    print(f"WebKit {width}px · 21 representative routes without document overflow", flush=True)
+                    print(f"WebKit {width}px · 24 representative routes without document overflow", flush=True)
 
                 item = page.locator('[data-practice="section-check-17-application-1"]')
                 page.goto(base + "#ch17-s3")

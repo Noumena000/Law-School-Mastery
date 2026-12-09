@@ -2120,5 +2120,288 @@
         ]
       }
     ]
+  },
+  {
+    "id": "measured-praise",
+    "title": "Humanities · The language of a conservation report",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "The newest catalogue of the city’s murals describes several interventions as restorations. Its editors want readers to see that the murals were repeatedly damaged, altered, and repaired. A conservator involved in an earlier project uses a more emphatic description. She calls the work a recovery of the original scheme, an achievement that would make later alterations easier to identify.",
+          "The catalogue is unusually careful where it identifies which pigments the team could date. The care makes its remaining uncertainty easier to recognize. For several large areas, only thin borders survive from the period the conservator hoped to recover. The new work followed those borders while supplying color across the larger gaps. Its continuity with the earlier design is plausible, especially when a surviving photograph shows the placement of the painted figures. The photograph is monochrome, however, and provides little guidance about which pigments belong in the gaps.",
+          "As a result, the restored surfaces are valuable aids to seeing how the composition might have held together. The catalogue would serve visitors better if it identified the supplied color as an interpretation at the points where the evidence thins. Such labels would allow visitors to appreciate the work of the restorers and to see where a future discovery could change their picture of the mural."
+        ]
+      }
+    ],
+    "thesis": "The author values the catalogue and the restored composition, while seeking local labels that expose where evidence gives way to interpretation.",
+    "viewpoints": "The conservator presents recovery of an early scheme. The author accepts some reconstruction and emphasizes uncertainty about colors in areas with little surviving evidence.",
+    "analysis": [
+      "Introduces the catalogue and attributes the stronger recovery language to a conservator.",
+      "Separates evidence for layout from evidence for color and praises the catalogue’s candor about dating.",
+      "Recommends marking gaps in the evidence while acknowledging the restored surfaces’ value."
+    ],
+    "questions": [
+      {
+        "id": "rc-measured-praise-1",
+        "family": "Attitude",
+        "chapter": "ch36",
+        "difficulty": "Intermediate",
+        "stem": "Which description best captures the author’s attitude toward the catalogue?",
+        "evidence": "¶2 credits the dating discussion. ¶3 recommends a specific clarification.",
+        "choices": [
+          "Dismissive of its documentation",
+          "Unreservedly enthusiastic about its presentation",
+          "Indifferent to the accuracy of its claims",
+          "Appreciative of its care and concerned about a specific ambiguity",
+          "Hostile to presenting reconstructions to visitors"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The author credits the documentation for clarifying what can be dated.",
+          "The proposal to mark reconstructed color places a clear qualification on the praise.",
+          "The discussion of evidence and labeling makes accuracy central.",
+          "The praise and the recommendation address different features of the catalogue.",
+          "The final paragraph identifies a benefit of showing reconstructed surfaces."
+        ]
+      },
+      {
+        "id": "rc-measured-praise-2",
+        "family": "Point of view",
+        "chapter": "ch36",
+        "difficulty": "Intermediate",
+        "stem": "To whom does the passage attribute the phrase about recovering the original scheme?",
+        "evidence": "¶1 assigns the more emphatic characterization to a conservator.",
+        "choices": [
+          "A conservator involved in an earlier project",
+          "An unnamed visitor",
+          "The photographer",
+          "A future researcher",
+          "The author speaking in their own voice"
+        ],
+        "answer": 0,
+        "explanations": [
+          "The first paragraph identifies her as the speaker.",
+          "No visitor offers the characterization.",
+          "The photograph is evidence discussed in ¶2, without an attributed judgment from its maker.",
+          "A future discovery is mentioned as a possibility in ¶3.",
+          "The author reports the conservator’s description and later qualifies the case for recovery."
+        ]
+      },
+      {
+        "id": "rc-measured-praise-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "Why does the author mention that the photograph is monochrome?",
+        "evidence": "¶2 treats placement and pigment choice as different questions.",
+        "choices": [
+          "To reject its evidential value altogether",
+          "To attribute the restored pigments to the photographer",
+          "To explain a limit of the evidence for the restored colors",
+          "To explain why the catalogue contains no records of pigment dates",
+          "To identify the cause of the original damage"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The photograph provides evidence about placement.",
+          "The passage makes no such attribution.",
+          "A monochrome image can support the layout without identifying pigments in missing areas.",
+          "The catalogue does discuss some pigment dates.",
+          "The format of the photograph supplies no account of the damage."
+        ]
+      },
+      {
+        "id": "rc-measured-praise-4",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "Which new discovery most directly addresses the uncertainty identified about color?",
+        "evidence": "¶2 singles out missing pigment evidence in the filled areas.",
+        "choices": [
+          "Another monochrome photograph of the same composition",
+          "A letter praising the original painter’s use of color",
+          "A visitor survey favoring the exhibit",
+          "A second copy of the catalogue’s introduction",
+          "Dated pigment samples from the centers of the reconstructed gaps"
+        ],
+        "answer": 4,
+        "explanations": [
+          "It can corroborate placement while leaving color uncertain.",
+          "General praise does not identify pigments in the missing areas.",
+          "Visitor preference does not resolve the historical claim.",
+          "It adds no material evidence about pigment.",
+          "Samples from the relevant period and location directly inform the unknown color."
+        ]
+      },
+      {
+        "id": "rc-measured-praise-5",
+        "family": "Purpose",
+        "chapter": "ch35",
+        "difficulty": "Intermediate",
+        "stem": "What job does the final paragraph do?",
+        "evidence": "¶3 balances a benefit of reconstruction with a recommendation for labeling uncertain parts.",
+        "choices": [
+          "It calls for removing all renovated surfaces.",
+          "It proposes a way to preserve the value of the display while clarifying the evidence.",
+          "It treats the conservator’s account as proven.",
+          "It offers an alternative theory about when the mural was painted.",
+          "It argues that visitors prefer monochrome reproductions."
+        ],
+        "answer": 1,
+        "explanations": [
+          "It values their interpretive role and recommends labels.",
+          "Visitors can benefit from the reconstruction and locate its uncertain contributions.",
+          "The recommendation depends on remaining uncertainty.",
+          "The proposed change concerns presentation and evidence, without a rival dating.",
+          "The passage gives no evidence about such preferences."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "labels-and-ownership",
+    "title": "Comparative passages · Public labels and community authority",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A regional history museum asks neighborhoods to contribute accounts of informal markets that arose before the city required vendors to register. The exhibit’s editors use street names as the headings so visitors can move from one market story to another. An editorial adviser supports shared headings. Neighborhood narrators sometimes use different names for the same location, and shared headings can help visitors see that the accounts refer to one place.",
+          "The adviser would retain each narrator’s words under the heading and identify every editorial choice. These measures matter because apparent disagreement can come from comparing accounts of distinct locations, even when the narrators use the same name. The headings are indexes for orientation. They need not settle which identification is historically authoritative."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "A contributor to the same exhibit worries that a street label can silently turn a disputed identification into a settled one. One market mentioned by an older narrator probably operated on both sides of a street whose boundaries changed. Visitors encountering the new official address might assume that the market occupied a smaller area throughout its history.",
+          "Shared headings can still help visitors navigate. The contributor proposes that uncertain entries use general headings, with alternative identifications presented beside the accounts. When the evidence establishes a precise location, a precise heading would be welcome. The central concern is how confidently the museum’s design represents a contested fact."
+        ]
+      }
+    ],
+    "thesis": "Both authors value navigation and preservation of testimony. The second author makes precision conditional on the strength of location evidence.",
+    "viewpoints": "A proposes inspectable editorial headings to orient readers. B shares the navigation goal and requests visibly qualified headings for unsettled identifications.",
+    "analysis": [
+      "Identifies a benefit of common headings when accounts use different names for one place.",
+      "Separates index function from historical authority and highlights an opposite naming problem.",
+      "Identifies the risk that contemporary labels conceal historical uncertainty about boundaries.",
+      "Accepts common headings with a specific qualification about precision."
+    ],
+    "questions": [
+      {
+        "id": "rc-labels-and-ownership-1",
+        "family": "Relationship",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "How does Passage 2 relate to Passage 1?",
+        "evidence": "¶1–2 endorse transparent indexing. ¶3–4 propose qualification where precise location remains unsettled.",
+        "choices": [
+          "It rejects the navigation goal.",
+          "It explains why all oral testimony should be removed.",
+          "It adds a limit to a practice both find useful.",
+          "It defends precise headings regardless of evidence.",
+          "It disputes whether the museum has requested neighborhood accounts."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Its closing paragraph acknowledges that headings help navigation.",
+          "It asks for alternative identifications beside the accounts.",
+          "It accepts shared headings but restricts precision when evidence is unsettled.",
+          "It explicitly makes precision depend on the evidence.",
+          "It takes the exhibit as a shared subject."
+        ]
+      },
+      {
+        "id": "rc-labels-and-ownership-2",
+        "family": "Agreement",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which view do both passages support?",
+        "evidence": "¶2 treats headings as orientation aids. ¶4 endorses navigation under conditions.",
+        "choices": [
+          "A common heading should settle every disputed identification.",
+          "Only street names preserved in written records may be used.",
+          "General headings should be used even where the location is certain.",
+          "Headings can assist visitors without resolving disputed historical claims.",
+          "Every apparent disagreement results from inconsistent names."
+        ],
+        "answer": 3,
+        "explanations": [
+          "Both distinguish helpful indexing from a conclusive determination.",
+          "Neither passage imposes a written-record rule.",
+          "B welcomes precise labeling when the evidence establishes location.",
+          "A identifies an orienting function and B preserves that benefit with qualified headings.",
+          "The passages discuss a risk without making it universal."
+        ]
+      },
+      {
+        "id": "rc-labels-and-ownership-3",
+        "family": "Argumentative role",
+        "chapter": "ch39",
+        "difficulty": "Intermediate",
+        "stem": "What does the market on two sides of the street illustrate?",
+        "evidence": "¶3 uses changing boundaries to explain an inference modern labels can invite.",
+        "choices": [
+          "A modern precise label can suggest an unsupported historical boundary.",
+          "Markets could operate only on one side of a street.",
+          "Older testimony is always less credible than addresses.",
+          "Navigation works best if the exhibition omits locations.",
+          "Registration records settle the boundary."
+        ],
+        "answer": 0,
+        "explanations": [
+          "A current address can imply a stable historical location even when the street changed.",
+          "The example suggests the reverse in this case.",
+          "The address itself is the source of the misleading inference in the example.",
+          "B proposes a different level of precision, not dropping all geographic information.",
+          "Neither registration records nor a conclusive boundary determination appears."
+        ]
+      },
+      {
+        "id": "rc-labels-and-ownership-4",
+        "family": "Application",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which editing decision best implements Passage 2’s recommendation?",
+        "evidence": "¶4 recommends general headings with alternatives for uncertain entries.",
+        "choices": [
+          "Use the current street number and omit historical alternatives.",
+          "Remove all headings, including those for uncontroversial locations.",
+          "Treat the narrator’s account as a competing heading without explanation.",
+          "Use the narrowest possible heading in all entries.",
+          "Use a district heading for a disputed location and display competing addresses near the account."
+        ],
+        "answer": 4,
+        "explanations": [
+          "This can present an unsettled identification as fixed.",
+          "B endorses headings and welcomes precision where justified.",
+          "B asks the design to disclose uncertainty, not merely introduce another unexplained label.",
+          "This ignores the proposed link between precision and evidence.",
+          "This supports navigation while making the unresolved location visible."
+        ]
+      },
+      {
+        "id": "rc-labels-and-ownership-5",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Intermediate",
+        "stem": "What can be inferred from the two passages about two accounts that use exactly the same street name?",
+        "evidence": "¶2 describes same-name accounts that may concern different locations; ¶3 explains why boundaries matter.",
+        "choices": [
+          "They must refer to the same location throughout its history.",
+          "Their shared wording does not by itself settle whether the locations coincide.",
+          "At least one narrator is unreliable.",
+          "The accounts necessarily describe opposing views.",
+          "The exhibit cannot use their accounts together."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The same name may be applied to different locations or boundaries.",
+          "The design should consider the evidence for reference and historical boundaries, in addition to labels.",
+          "Naming conventions can diverge without an error by either narrator.",
+          "A relationship between names does not establish a disagreement between accounts.",
+          "Qualified presentation can put both accounts in view while preserving uncertainty."
+        ]
+      }
+    ]
   }
 ]

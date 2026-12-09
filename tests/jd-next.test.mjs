@@ -65,6 +65,11 @@ test('timing discrepancy remains documented and JD practice state does not alter
   assert.equal(f.scoredQuestions,70);
   assert.equal(f.sections.reduce((n,s)=>n+s.maximumMinutes,f.intermissionMinutes+f.writingMinutes),245);
   assert.match(f.timingNote,/245/);
+  assert.match(f.timingNote,/conflicting/);
+  assert.deepEqual(
+    [f.alternate.questions,f.alternate.scoredQuestions,f.alternate.writingMinutes,f.alternate.intermissionMinutes],
+    [80,60,30,10],
+  );
   const state=freshState();
   state.session=beginExam('Unfinished LSAT',[{type:'LR',minutes:0,breakAfter:0,ids:['lr-001'],scored:['lr-001']}],1000);
   const ids=questions.slice(-3).map(q=>q.id);

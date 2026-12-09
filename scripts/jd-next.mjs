@@ -24,6 +24,7 @@ const caseLink=(id,title)=>link('jd-case/'+id,title);
 const sourceLink=(title,url)=>'<a href="'+esc(url)+'">'+esc(title)+'</a>';
 const opinion=c=>sourceLink('Read the judicial opinion',c.source);
 const isCase=q=>q.kind.startsWith('case:');
+const lessonQuestions=(questions,id)=>questions.filter(q=>q.chapter===id&&['mastery','application'].includes(q.kind));
 const keyed=(items,id)=>items.find(x=>x.id===id);
 const lessonIndex=ch=>ch.instruction?.sections.flatMap(section=>[section.title,...section.paragraphs])??[];
 
@@ -35,7 +36,11 @@ async function overview(c) {
     '<h2>Optional eight-week sequence</h2><p>Choose any lesson or case. This sequence has no deadlines, prerequisites, or timed requirements.</p>'+
     field('jd-query','Search JD-Next lessons and cases')+'<div data-jd-index></div><h2>Official and scholarly sources</h2>'+
     list(['syllabus','preparing','overview','samples','format'].map(key=>sourceLink(sources[key].title,sources[key].url)))+
-    paragraph('The official overview lists 100 multiple-choice questions, 70 scored, and a 45-minute unscored writing sample. '+format.timingNote)+
+    paragraph('Verified '+format.verified+'. '+format.timingNote)+
+    list([
+      sourceLink('Official assessment overview',format.overview)+' · '+format.sections.reduce((total,part)=>total+part.questions,0)+' questions, '+format.scoredQuestions+' scored, '+format.writingMinutes+'-minute essay, '+format.intermissionMinutes+'-minute break',
+      sourceLink('Official Admissions Test page',format.alternate.source)+' · '+format.alternate.questions+' questions, '+format.alternate.scoredQuestions+' scored, '+format.alternate.writingMinutes+'-minute essay, '+format.alternate.intermissionMinutes+'-minute break',
+    ])+
     '<button data-jd-export>Download JD-Next textbook and casebook</button>';
   const query=$('[name=jd-query]',c.body);
   const index=$('[data-jd-index]',c.body);
@@ -59,7 +64,7 @@ async function overview(c) {
       '<style>body{max-width:72ch;margin:auto;padding:1.25em;font:1.05rem/1.6 system-ui}summary{cursor:pointer}article{break-before:page}</style>'+
       '<h1>JD-Next Preparation</h1>'+scope+'<nav aria-label="Contents">'+list(chapters.map(x=>link(x.id,x.title)).concat(cases.map(x=>link(x.id,x.title))))+'</nav>'+
       chapters.map(ch=>'<article id="'+esc(ch.id)+'"><h2>'+esc(ch.title)+'</h2>'+lessonBody(ch)+references(ch,sources,cases,true)+
-        staticQuestions(questions.filter(q=>q.chapter===ch.id&&q.kind==='mastery'))+'</article>').join('')+
+        staticQuestions(lessonQuestions(questions,ch.id))+'</article>').join('')+
       cases.map(item=>'<article id="'+esc(item.id)+'"><h2>'+esc(item.title)+'</h2>'+caseHeader(item)+caseReading(item)+facts(item)+summary(item)+
         disclosure('Fictional variation',paragraph(item.variation.prompt)+paragraph(item.variation.model))+
         staticQuestions(questions.filter(q=>q.kind==='case:'+item.id.slice(8)))+'</article>').join('');
@@ -104,7 +109,7 @@ async function lesson(c,id) {
   const refresh=()=>{const marked=c.state.marks.includes(id);button.setAttribute('aria-pressed',marked);button.textContent=marked?'Remove bookmark':'Bookmark lesson'};
   button.onclick=()=>{c.state.marks=toggle(c.state.marks,id);c.save();refresh()};
   refresh();
-  $('[data-jd-check]',c.body).append(entry(c,questions.find(q=>q.kind==='mastery'&&q.chapter===id),'JD'));
+  for(const q of lessonQuestions(questions,id)) $('[data-jd-check]',c.body).append(entry(c,q,'JD'));
 }
 
 const caseHeader=item=>paragraph(item.cite+' · '+item.court+' · '+item.date)+'<p>'+opinion(item)+'</p>';
@@ -178,7 +183,7 @@ async function brief(c,id) {
 }
 
 async function practice(c) {
-  const questions=(await read('questions')).filter(q=>q.kind==='practice'||isCase(q));
+  const questions=(await read('questions')).filter(q=>['practice','application'].includes(q.kind)||isCase(q));
   if(!c.current())return;
   const families=[...new Set(questions.map(q=>q.family))];
   c.body.innerHTML='<p>Untimed original practice. Explanations distinguish the correct option from each distractor.</p>'+

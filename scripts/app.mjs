@@ -162,6 +162,7 @@ async function lesson(c,id) {
   const titles=n=>chapters.find(ch=>ch.id==='ch'+n)?.title||'Chapter '+n;
   const previous=Number(id.slice(2))-1,next=previous+2;
   const check=assessments.find(a=>a.chapter===id);
+  const readingPractice=chapters.find(ch=>ch.id===id)?.readingPractice;
   c.body.innerHTML='<div class="course-actions print-exclude"><button data-mark>Bookmark chapter</button><button data-print>Print chapter</button></div>'+
     '<p>Related foundations · '+prerequisites.split(',').map(n=>link('ch'+n,titles(n))).join(' · ')+'</p>'+
     parts.map(block=>{
@@ -169,7 +170,8 @@ async function lesson(c,id) {
       const [content,answer]=lines.join('\n').split(/\n:: /);
       return '<section><h2>'+esc(head)+'</h2>'+content.split('\n').filter(Boolean).map(paragraph).join('')+
         (answer?disclosure('Review reasoning',paragraph(answer)):'')+'</section>';
-    }).join('')+'<div data-assessment-slot></div>'+
+    }).join('')+(readingPractice?'<p>'+link('reading/'+readingPractice,'Open the original reading practice')+'</p>':'')+
+    '<div data-assessment-slot></div>'+
     '<h2>References</h2>'+list(sources.trim().split(',').map(reference))+
     '<div class="nextprev">'+link('ch'+previous,'← '+titles(previous))+(next<=60&&chapters.some(ch=>ch.id==='ch'+next)?link('ch'+next,titles(next)+' →'):'')+'</div>';
   const marker=$('[data-mark]',c.body);
