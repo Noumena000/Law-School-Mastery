@@ -140,3 +140,56 @@ test('new original banks and the full 2027 form match the announced structure',(
  const allIds=forms.flatMap(f=>f.sections.flatMap(s=>s.ids));
  assert.equal(new Set(allIds).size,allIds.length);
 });
+
+
+test('integration continuation has stable, fully explained embedded checks',()=>{
+ const ids=[...html.matchAll(/data-practice="([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(new Set(ids).size,ids.length);
+ for(let n=25;n<=30;n++){
+  const sectionId='ch'+n+'-editorial-transfer';
+  const start=html.indexOf('id="'+sectionId+'"');
+  assert(start>=0,sectionId);
+  const section=html.slice(start,html.indexOf('</section>',start));
+  const items=[...section.matchAll(/data-practice="(section-check-editorial-\d+-[a-z]+)"[\s\S]*?<\/fieldset>[\s\S]*?Best answer:\s*([A-D])[\s\S]*?Review the supporting explanation/g)];
+  assert.equal(items.length,n===30?10:6,sectionId);
+  for(const item of items){
+   assert(item[1].startsWith('section-check-editorial-'+n+'-'));
+   assert.equal([...item[0].matchAll(/type="radio"/g)].length,4);
+   assert.equal([...item[0].matchAll(/<p><strong>[A-D]\.<\/strong>/g)].length,4);
+   assert(item[0].includes('<summary>Optional hint</summary>'));
+  }
+ }
+});
+
+test('integration examples preserve logical direction, witness scope and denominators',()=>{
+ const rows=logicRows(['A','B','C','P','Q','R']);
+ const v=(s,r)=>logicEval(logicParse(s),r);
+ const entails=(premises,conclusion)=>rows.every(r=>!premises.every(p=>v(p,r))||v(conclusion,r));
+ assert(entails(['A ∨ B','A → C','B → C'],'C'));
+ assert(entails(['P → Q','¬Q'],'¬P'));
+ assert(!entails(['P → Q','¬P'],'¬Q'));
+ assert(!entails(['P → Q','Q'],'P'));
+ assert(!entails(['(A ∧ ¬B) → C','A','B'],'¬C'));
+ assert(entails(['(A ∧ ¬B) → C','A','¬B'],'C'));
+ assert.equal(120/1200,0.1);
+ assert.equal(80/200,0.4);
+ assert.equal(20/25,0.8);
+ assert.equal(20/100,0.2);
+ assert.equal((90*2+10*20)/100,3.8);
+ assert.equal((10*1+90*18)/100,16.3);
+ const records=[{archive:true,incomplete:true,illustrated:false},{archive:false,incomplete:true,illustrated:true}];
+ assert(records.some(x=>x.archive&&x.incomplete));
+ assert(records.some(x=>x.incomplete&&x.illustrated));
+ assert(!records.some(x=>x.archive&&x.illustrated));
+});
+
+test('integration bank items provide distinct transfer practice without changing fixed exams',()=>{
+ const lr=JSON.parse(read('data/logical.json'));
+ const extra=lr.filter(q=>q.id.startsWith('lr-int26-'));
+ assert.equal(extra.length,12);
+ assert.equal(extra.filter(q=>q.chapter==='ch30').length,6);
+ assert(extra.every(q=>q.choices.length===5&&q.explanations.length===5&&q.hint&&q.trap));
+ const forms=JSON.parse(read('data/exam-forms.json'));
+ const fixed=new Set(forms.flatMap(f=>f.sections.flatMap(s=>s.ids)));
+ assert(extra.every(q=>!fixed.has(q.id)));
+});
