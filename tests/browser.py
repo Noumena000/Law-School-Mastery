@@ -329,6 +329,20 @@ try:
         original_practice.get_by_role("button", name="Reveal reasoning").click()
         expect(original_practice.locator(".practice-feedback")).to_contain_text("Best answer: C")
 
+        # Scoped conditional proof in the interactive laboratory.
+        goto("lab-proof")
+        page.locator("#lab-proof-example").select_option("5")
+        for formula, rule, refs in [("P","AS",""),("Q","MP","1,3"),("R","MP","2,4"),("P → R","CP","3,5")]:
+            page.locator("#lab-proof-formula").fill(formula)
+            page.locator("#lab-proof-rule").select_option(rule)
+            page.locator("#lab-proof-refs").fill(refs)
+            page.locator("#lab-proof-add").click()
+        expect(page.locator("#lab-proof-message")).to_contain_text("The goal has been derived")
+        page.locator("#lab-proof-formula").fill("Q")
+        page.locator("#lab-proof-rule").select_option("MP")
+        page.locator("#lab-proof-refs").fill("1,3")
+        page.locator("#lab-proof-add").click()
+        expect(page.locator("#lab-proof-message")).to_contain_text("closed subproof")
         # Embedded assessment state, written response, and export regression.
         chapter_two = goto("ch2")
         embedded = chapter_two.locator('[data-practice="section-check-2"]')
