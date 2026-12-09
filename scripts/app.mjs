@@ -222,7 +222,7 @@ async function progress(c, resume=false) {
     '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
     list(summaries)+paragraph('JD-Next chapters viewed · '+jd.filter(ch=>state.viewed[ch.id]).length+' · Case briefs saved · '+Object.keys(state.jdBriefs).length)+'<p>'+link('jd-next','Return to JD-Next')+(state.jdSession&&state.jdSession.phase!=='done'?' · '+link('jd-exam','Resume JD-Next practice'):'')+'</p>'+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
     '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
-    '<h2>Practice by concept</h2><p>Concept coverage currently spans Chapters 5–19. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
+    '<h2>Practice by concept</h2><p>Concept coverage currently spans Chapters 5–24. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
     (conceptRows.length?list(conceptRows):'<p>Try an application question in '+link('ch5','Chapter 5')+' to begin.</p>')+
     (reviews.length?'<h3>Review topics</h3>'+list(reviews):'')+
     '<h2>Confidence and first attempts</h2><p>Rate your confidence before feedback whenever you want to compare your expectations with your results. Each question contributes only if its first attempt was rated.</p>'+

@@ -376,6 +376,11 @@ try:
             for question in checks.all():
                 expect(question.get_by_role("radio")).to_have_count(3)
                 expect(question.locator(".practice-feedback li")).to_have_count(3)
+        review = goto("ch19-s11")
+        expect(review.locator('[data-practice^="section-check-19-unit-"]')).to_have_count(14)
+        for chapter in range(20, 25):
+            lesson = goto(f"ch{chapter}")
+            expect(lesson.locator(f'[data-practice^="section-check-{chapter}-application-"]')).to_have_count(3)
         probability = goto("ch17-s3")
         flag_question = probability.locator('[data-practice="section-check-17-application-1"]')
         flag_question.get_by_role("radio").nth(1).check()
@@ -412,6 +417,7 @@ try:
         exported_textbook = pathlib.Path(receipt.value.path()).read_text()
         assert "Can a valid argument have a false conclusion?" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
+        assert "Cumulative review: informal and inductive reasoning" in exported_textbook
         assert "Flagging results for 1,000 hypothetical records" in exported_textbook
         assert "What proportion of flagged applications miss a document?" in exported_textbook
         assert "B. 20/50" in exported_textbook
@@ -420,7 +426,7 @@ try:
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
 
-        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:

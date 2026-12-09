@@ -60,3 +60,7 @@ The formal logic development in PR #6 added 32 embedded questions and a 12-item 
 Chapters 13–19 add 21 original, untimed questions with concept and difficulty tags and feedback for each alternative. Internal review checked conditional and categorical countermodels, relevance to testimony, sampling frames, rivals for causal and explanatory inferences, conditional-probability denominators, relative change, and the scope of analogical conclusions. The probability example's cells, totals, and percentages were recomputed. The LSAC resources page now links official reading samples and gives an untimed reading task. Chapters 13 and 17 explicitly identify their shared official probability item.
 
 The developmental pass covers the new content and corrections in these chapters. Independent academic and learner review, full section coverage, and a separate cumulative assessment for Chapters 13–19 remain open.
+
+## Informal reasoning review and applied reasoning
+
+The Chapter 19 cumulative exercise adds 14 mixed cases. Chapters 20–24 add 15 original assessments with concept and difficulty tags. The worked cases and answer keys were internally reviewed for countermodels, claim attribution, conditional direction, scope, alternative explanations, and appropriate comparison groups. The new questions are formative chapter practice. Independent academic review and bank-level expansion remain open.
