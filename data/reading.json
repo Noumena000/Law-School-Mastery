@@ -2957,7 +2957,7 @@
           "A treats feasibility as relevant and B imposes revision safeguards.",
           "Both reject unconditional historical fidelity."
         ],
-        "evidence": "A1–3 distinguish evidence from goals; B1–3 discuss adaptation and transparent evaluation.",
+        "evidence": "A ¶1–3 distinguish evidence from goals; B ¶1–3 discuss adaptation and transparent evaluation.",
         "hint": "Compare the problems each author identifies, not just their shared vocabulary."
       },
       {
@@ -2981,7 +2981,7 @@
           "A3 and B3 explicitly make this distinction.",
           "A2 challenges one-function success and B2 requires accountable assessment."
         ],
-        "evidence": "A3 and B3 preserve the evidential value of history without requiring historical replication.",
+        "evidence": "A ¶3 and B ¶3 preserve the evidential value of history without requiring historical replication.",
         "hint": "Identify the distinction both authors make between evidence and prescription."
       },
       {
@@ -3005,7 +3005,7 @@
           "The problem is limited measurement scope, not impossibility.",
           "A defends history as useful, not exclusive."
         ],
-        "evidence": "A2: a wetland can absorb stormwater while losing species not represented by that metric.",
+        "evidence": "A ¶2: a wetland can absorb stormwater while losing species not represented by that metric.",
         "hint": "Distinguish an inadequate sole metric from a worthless metric."
       },
       {
@@ -3029,7 +3029,7 @@
           "This is a distinct feasibility problem, discussed in B1.",
           "Multiple indicators are not themselves the accountability problem."
         ],
-        "evidence": "B2 explains that changing success standards could erase evidence of poor performance.",
+        "evidence": "B ¶2 explains that changing success standards could erase evidence of poor performance.",
         "hint": "Ask what would become unavailable if old measurements were discarded."
       },
       {
@@ -3053,7 +3053,7 @@
           "A requires justification of valued features.",
           "This combines A's value and evidence distinctions with B's transparent revision safeguards."
         ],
-        "evidence": "A1–3 and B2–3 together support multiple justified objectives, historical evidence, and traceable changes.",
+        "evidence": "A ¶1–3 and B ¶2–3 together support multiple justified objectives, historical evidence, and traceable changes.",
         "hint": "Look for a policy that satisfies both the value-selection and accountability concerns."
       },
       {
@@ -3077,7 +3077,7 @@
           "The author advances a normative recommendation about program design.",
           "B specifically recommends retaining earlier measurements."
         ],
-        "evidence": "B1 introduces adaptive restoration positively; B2–3 qualify that endorsement.",
+        "evidence": "B ¶1 introduces adaptive restoration positively; B ¶2–3 qualify that endorsement.",
         "hint": "Balance the rationale for flexibility against the stated accountability condition."
       }
     ]
