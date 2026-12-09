@@ -568,5 +568,677 @@
       "It reports a judgment and supplies no independent performance evidence.",
       "Memory for the answers may explain the result."
     ]
+  },
+  {
+    "id": "lesson-rc26-31-1",
+    "chapter": "ch31",
+    "concept": "textual-evidence",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "A commentator writes: “The tribunal's published opinions contain fewer references to the doctrine than they did a decade ago. Unpublished dispositions were not examined.” Which statement can be attributed to the commentator?",
+    "choices": [
+      "The doctrine is invoked less often in all dispositions.",
+      "The tribunal no longer accepts the doctrine.",
+      "Published opinions contain fewer references; the frequency across all dispositions remains open.",
+      "The reduction was caused by a change in the tribunal's membership.",
+      "Unpublished dispositions contain more references than published opinions."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The scope extends beyond the examined opinions.",
+      "Frequency does not establish rejection.",
+      "This preserves the finding and its population limit.",
+      "No causal evidence is provided.",
+      "The unexamined dispositions cannot supply this comparison."
+    ],
+    "hint": "Identify exactly which documents were examined."
+  },
+  {
+    "id": "lesson-rc26-31-2",
+    "chapter": "ch31",
+    "concept": "textual-evidence",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "A report states: “Two independent teams endorsed the estimate, but they relied on the same underlying dataset. Their agreement does not settle whether the dataset is accurate.” What does the last sentence establish?",
+    "choices": [
+      "The dataset is inaccurate.",
+      "Neither team examined the data.",
+      "The estimate is false.",
+      "The teams deliberately coordinated their conclusions.",
+      "The agreement is insufficient to establish the accuracy of the shared data."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The author withholds a conclusion about accuracy.",
+      "The stated reliance does not establish lack of examination.",
+      "The estimate could still be correct.",
+      "Shared data does not establish collusion.",
+      "The criticism concerns the evidential limits of agreement."
+    ],
+    "hint": "Separate the conclusion about evidence from a conclusion about the estimate."
+  },
+  {
+    "id": "lesson-rc26-32-1",
+    "chapter": "ch32",
+    "concept": "ambiguity",
+    "family": "Contextual interpretation",
+    "difficulty": "Applied",
+    "stem": "A passage says: “The board described the process as open. Its meetings could be observed by any resident, although only registered representatives could speak.” Which interpretation of 'open' is supported most directly?",
+    "choices": [
+      "Any resident could observe the meetings.",
+      "Every resident was entitled to speak.",
+      "The board had no rules governing debate.",
+      "The board disclosed every document it possessed.",
+      "Any resident could become a registered representative immediately."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The subsequent sentence defines the relevant dimension of openness.",
+      "Speaking was restricted.",
+      "Observability is compatible with debate rules.",
+      "Document disclosure is not stated.",
+      "Registration conditions are unknown."
+    ],
+    "hint": "Use the sentence explaining what was open and what was restricted."
+  },
+  {
+    "id": "lesson-rc26-32-2",
+    "chapter": "ch32",
+    "concept": "contextual-inference",
+    "family": "Contextual interpretation",
+    "difficulty": "Applied",
+    "stem": "A critic writes: “The new guide is comprehensive in its treatment of published decisions. It is not a comprehensive account of the proceedings, many of which produced no published decision.” What best explains the apparent inconsistency?",
+    "choices": [
+      "The critic contradicts the initial claim.",
+      "The critic regards published decisions as inaccurate.",
+      "The guide discusses only decisions that were overturned.",
+      "The two uses of 'comprehensive' concern different domains.",
+      "The critic says unpublished proceedings are unimportant."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The domains differ, so the claims are compatible.",
+      "Accuracy is not challenged.",
+      "The passage does not specify outcomes.",
+      "Coverage of published decisions differs from coverage of all proceedings.",
+      "The omission is identified, not dismissed."
+    ],
+    "hint": "Compare the objects to which the adjective applies."
+  },
+  {
+    "id": "lesson-rc26-33-1",
+    "chapter": "ch33",
+    "concept": "main-idea",
+    "family": "Main idea",
+    "difficulty": "Applied",
+    "stem": "An essay notes that digitizing records improves discovery. It explains that some digitization projects discard marginal notes that are historically important, and recommends preserving the notes alongside searchable transcriptions. What is its main thesis?",
+    "choices": [
+      "Marginal notes are historically interesting.",
+      "Digitization can improve discovery without sacrificing valuable annotations if the project preserves them alongside transcriptions.",
+      "Every record should be digitized immediately.",
+      "Transcriptions are less reliable than handwriting.",
+      "Digital discovery is less important than all other archival goals."
+    ],
+    "answer": 1,
+    "explanations": [
+      "This is one supporting consideration.",
+      "The statement captures the benefit, objection and resolution.",
+      "The essay gives a qualified recommendation, not a universal mandate.",
+      "No accuracy comparison is stated.",
+      "The essay reconciles goals rather than ranking all goals."
+    ],
+    "hint": "Choose the option that explains why the essay includes both the benefit and the complication."
+  },
+  {
+    "id": "lesson-rc26-33-2",
+    "chapter": "ch33",
+    "concept": "main-idea",
+    "family": "Main idea",
+    "difficulty": "Applied",
+    "stem": "A passage describes a survey that initially found a rise in disputes after a rule change. After examining additional records, researchers discovered that reporting requirements had changed. The author concludes that the existing data cannot establish whether actual dispute frequency rose. Which summary is best?",
+    "choices": [
+      "The rule change increased dispute frequency.",
+      "Reporting requirements are the only cause of disputes.",
+      "Researchers should stop collecting records.",
+      "The reporting change proves disputes actually declined.",
+      "The observed increase may reflect reporting changes, so the data do not establish an increase in actual disputes."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The author explicitly withholds that inference.",
+      "A change in measurement is not a cause of the underlying disputes.",
+      "The author criticizes the evidence's interpretation, not collection.",
+      "The alternative explanation does not establish a decline.",
+      "This captures the finding and the evidential qualification."
+    ],
+    "hint": "Preserve the distinction between reported events and actual frequency."
+  },
+  {
+    "id": "lesson-rc26-34-1",
+    "chapter": "ch34",
+    "concept": "passage-structure",
+    "family": "Passage structure",
+    "difficulty": "Applied",
+    "stem": "Paragraph 1 presents a widely accepted explanation for the survival of a manuscript. Paragraph 2 presents physical evidence incompatible with one premise of that explanation. Paragraph 3 proposes an alternative consistent with the physical evidence. What is the structure?",
+    "choices": [
+      "A general claim is applied to an uncontroversial case.",
+      "Three independent examples illustrate the same conclusion.",
+      "An existing explanation is introduced, challenged, and replaced by an alternative.",
+      "A historical account is summarized without evaluation.",
+      "An objection is presented and the original explanation is then defended unchanged."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The second paragraph challenges rather than merely applies the claim.",
+      "The paragraphs have different argumentative functions.",
+      "This describes the sequence of explanatory moves.",
+      "The evidence and alternative show evaluation.",
+      "The final paragraph proposes a different explanation."
+    ],
+    "hint": "Describe the job of each paragraph rather than its topic."
+  },
+  {
+    "id": "lesson-rc26-34-2",
+    "chapter": "ch34",
+    "concept": "passage-structure",
+    "family": "Passage structure",
+    "difficulty": "Applied",
+    "stem": "A paragraph grants that a proposed uniform filing rule is inexpensive to administer but argues that some applicants face barriers not addressed by the rule. The next paragraph recommends a narrowly defined exception. What is the first paragraph's role?",
+    "choices": [
+      "It qualifies the rationale for uniformity and motivates the narrower rule.",
+      "It establishes that the uniform rule is costly.",
+      "It supplies evidence that every applicant faces a barrier.",
+      "It announces the final exception without explaining it.",
+      "It proves that the exception will be inexpensive."
+    ],
+    "answer": 0,
+    "explanations": [
+      "It acknowledges a benefit while identifying the concern motivating the remedy.",
+      "The low cost is granted.",
+      "Only some applicants are described.",
+      "The next paragraph gives the recommendation.",
+      "The exception's cost remains open."
+    ],
+    "hint": "What would be lost from the argument if the objection were removed?"
+  },
+  {
+    "id": "lesson-rc26-35-1",
+    "chapter": "ch35",
+    "concept": "rhetorical-purpose",
+    "family": "Purpose",
+    "difficulty": "Applied",
+    "stem": "An essay argues that digitization need not entail replacement of originals. It describes a project that scanned a manuscript while preserving the original in a protected archive. Why does the author include that example?",
+    "choices": [
+      "To demonstrate that preservation always costs less than replacement.",
+      "To establish the proportion of archives retaining originals.",
+      "To explain the chemical process of paper degradation.",
+      "To supply a counterexample to the claim that digitization necessarily entails replacing originals.",
+      "To prove that every digital copy preserves all features of an original."
+    ],
+    "answer": 3,
+    "explanations": [
+      "No cost comparison is offered.",
+      "One case provides no proportion.",
+      "The example concerns the relation between digitization and retention.",
+      "The project has digitization without replacement, defeating the necessary connection.",
+      "The argument does not concern perfect reproduction."
+    ],
+    "hint": "Identify the universal or necessary claim the example is meant to challenge."
+  },
+  {
+    "id": "lesson-rc26-35-2",
+    "chapter": "ch35",
+    "concept": "rhetorical-purpose",
+    "family": "Purpose",
+    "difficulty": "Applied",
+    "stem": "An author writes: “Admittedly, the proposed review procedure may increase processing time. Nevertheless, its individualized explanations may make later challenges easier to resolve.” What does the concession primarily accomplish?",
+    "choices": [
+      "It establishes that the review procedure should be rejected.",
+      "It acknowledges a possible disadvantage before identifying a countervailing benefit.",
+      "It proves that every challenge will be resolved faster.",
+      "It shows that the author has abandoned the proposal.",
+      "It asserts that processing time is the only relevant criterion."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The following sentence identifies a benefit rather than rejects the proposal.",
+      "The contrast acknowledges a cost while explaining why another consideration matters.",
+      "May does not guarantee success.",
+      "The author has not withdrawn the proposal.",
+      "The following sentence introduces another criterion."
+    ],
+    "hint": "Follow the contrast marker and identify what it concedes."
+  },
+  {
+    "id": "lesson-rc26-36-1",
+    "chapter": "ch36",
+    "concept": "author-attitude",
+    "family": "Author attitude",
+    "difficulty": "Applied",
+    "stem": "A reviewer says: “The study's approach is promising, but its results should not be generalized until the procedure has been tested on more varied samples.” Which description is most accurate?",
+    "choices": [
+      "Unqualified approval of the study's general conclusions.",
+      "Hostility toward the research method.",
+      "Indifference toward whether the approach works.",
+      "Certainty that the approach will fail on other samples.",
+      "Qualified approval of the approach combined with caution about generalization."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The author explicitly limits generalization.",
+      "Promising expresses favorable evaluation.",
+      "The author recommends further testing.",
+      "The author leaves the result of those tests open.",
+      "This preserves both praise and reservation."
+    ],
+    "hint": "Identify what the praise concerns and what the qualification limits."
+  },
+  {
+    "id": "lesson-rc26-36-2",
+    "chapter": "ch36",
+    "concept": "voice-attribution",
+    "family": "Author attitude",
+    "difficulty": "Applied",
+    "stem": "“The developers describe their system as revolutionary. Its improved search function is genuinely useful, but its underlying classification method has been in use for years.” Which attitude is the writer expressing?",
+    "choices": [
+      "Skepticism about novelty combined with approval of one practical benefit.",
+      "Enthusiasm for the system's complete originality.",
+      "Rejection of the system's search function.",
+      "Belief that the developers deliberately deceived users.",
+      "Indifference to both usefulness and novelty."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The writer praises usefulness while challenging novelty.",
+      "Revolutionary is attributed to the developers, and the final clause challenges originality.",
+      "The writer expressly calls search useful.",
+      "Skepticism about a claim does not establish dishonesty.",
+      "Both usefulness and novelty are evaluated."
+    ],
+    "hint": "Separate the developers' characterization from the writer's evaluations."
+  },
+  {
+    "id": "lesson-rc26-37-1",
+    "chapter": "ch37",
+    "concept": "implicit-claims",
+    "family": "Implicit claims",
+    "difficulty": "Applied",
+    "stem": "A report states: “The panel resumed its review after receiving the missing documents.” Which statement is most clearly conveyed by the ordinary use of 'resumed'?",
+    "choices": [
+      "The panel completed the review successfully.",
+      "The documents were deliberately withheld.",
+      "The panel had been conducting a review before an interruption.",
+      "Every missing document was relevant to the outcome.",
+      "The panel had never considered the matter before."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Resuming is not completing.",
+      "No motive is given.",
+      "Resumption presupposes a previous activity followed by an interruption.",
+      "No judgment of relevance is provided.",
+      "This conflicts with the ordinary meaning of resumed."
+    ],
+    "hint": "Identify the background that makes resumption intelligible."
+  },
+  {
+    "id": "lesson-rc26-37-2",
+    "chapter": "ch37",
+    "concept": "implicature",
+    "family": "Implicit claims",
+    "difficulty": "Applied",
+    "stem": "“Some of the applications received independent review—in fact, all of them did.” Which assessment is correct under the ordinary inclusive logical reading of 'some'?",
+    "choices": [
+      "The second clause contradicts the first.",
+      "The first clause means exactly one application was reviewed.",
+      "The first clause entails that some applications were not reviewed.",
+      "The second clause cancels a possible conversational suggestion of less than all without contradicting the existential claim.",
+      "The sentence establishes that no application was reviewed."
+    ],
+    "answer": 3,
+    "explanations": [
+      "At least one is compatible with all, given the first clause.",
+      "Some does not specify exactly one.",
+      "That may be suggested in context, not strictly entailed.",
+      "The distinction between existential meaning and pragmatic implication explains the coherence.",
+      "Both clauses describe review."
+    ],
+    "hint": "Ask whether 'at least one' excludes 'every'."
+  },
+  {
+    "id": "lesson-rc26-38-1",
+    "chapter": "ch38",
+    "concept": "textual-entailment",
+    "family": "Inference",
+    "difficulty": "Applied",
+    "stem": "A hypothetical rule states that every request granted on an expedited basis has a verified urgency record. Request M has no verified urgency record. Which conclusion must follow from this rule?",
+    "choices": [
+      "M was denied under every procedure.",
+      "M was not granted on an expedited basis.",
+      "Every request with a verified urgency record was granted.",
+      "M never involved urgency.",
+      "No requests were granted on an expedited basis."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The rule concerns one basis of granting, not all outcomes.",
+      "Absence of the necessary condition rules out expedited granting.",
+      "The rule does not establish the converse.",
+      "Absence of verification is not absence of actual urgency.",
+      "The premise concerns M, not all requests."
+    ],
+    "hint": "Apply the rule in its valid contrapositive direction."
+  },
+  {
+    "id": "lesson-rc26-38-2",
+    "chapter": "ch38",
+    "concept": "textual-entailment",
+    "family": "Inference",
+    "difficulty": "Applied",
+    "stem": "All surveyed facilities with automated alarms maintained incident logs. Some surveyed coastal facilities had automated alarms. What follows?",
+    "choices": [
+      "Every coastal facility maintained incident logs.",
+      "Every surveyed facility maintaining a log had an automated alarm.",
+      "No inland facilities maintained logs.",
+      "Some unsurveyed facilities had automated alarms.",
+      "Some surveyed coastal facilities maintained incident logs."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The evidence supplies only some coastal witnesses.",
+      "The conditional is reversed.",
+      "No such inland restriction is stated.",
+      "The premises describe surveyed facilities.",
+      "The same coastal alarm witness falls under the logging rule."
+    ],
+    "hint": "Carry one existential witness through the universal rule."
+  },
+  {
+    "id": "lesson-rc26-39-1",
+    "chapter": "ch39",
+    "concept": "argumentative-role",
+    "family": "Argumentative role",
+    "difficulty": "Applied",
+    "stem": "A writer rejects the claim that a particular record format cannot support handwritten annotation by describing a working example of such annotation. What can this example establish, assuming it is accurate and falls within the relevant class?",
+    "choices": [
+      "The claim of impossibility is false, but prevalence of the feature remains open.",
+      "Most records in the format contain annotations.",
+      "The format is superior to every alternative.",
+      "Annotations always improve accuracy.",
+      "The author has established the cause of annotation use."
+    ],
+    "answer": 0,
+    "explanations": [
+      "One actual counterexample defeats impossibility without establishing frequency.",
+      "One instance does not establish a majority.",
+      "No comparison of alternatives is made.",
+      "The case establishes possibility, not universal benefit.",
+      "No causal design is described."
+    ],
+    "hint": "Match the burden of proof to an impossibility claim."
+  },
+  {
+    "id": "lesson-rc26-39-2",
+    "chapter": "ch39",
+    "concept": "evidence-relevance",
+    "family": "Argumentative role",
+    "difficulty": "Applied",
+    "stem": "An essay gives a hypothetical case showing why a rule can create unequal burdens despite identical wording. Which statement about the example is most accurate?",
+    "choices": [
+      "It proves the rule caused unequal burdens in a particular real case.",
+      "It determines the prevalence of unequal burdens.",
+      "It illustrates a mechanism by which uniform wording could have unequal effects, without estimating actual frequency.",
+      "It proves that every uniformly worded rule is unjust.",
+      "It establishes that the rule's authors intended unequal effects."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A hypothetical case does not establish an actual occurrence.",
+      "No population data are supplied.",
+      "This describes the mechanism and the limit of illustration.",
+      "A possible case does not justify a universal moral claim.",
+      "No evidence about private intent is supplied."
+    ],
+    "hint": "Distinguish a stipulated example from observed data."
+  },
+  {
+    "id": "lesson-rc26-40-1",
+    "chapter": "ch40",
+    "concept": "comparative-reading",
+    "family": "Viewpoint comparison",
+    "difficulty": "Applied",
+    "stem": "A: A decision should include reasons whenever it adversely affects an applicant. B: Reasons should be written in language the applicant can understand. Which claim about the two positions is warranted?",
+    "choices": [
+      "B opposes giving reasons to adversely affected applicants.",
+      "A requires reasons to be technically complex.",
+      "They disagree over whether applicants should receive explanations.",
+      "Their positions can be compatible; A specifies when reasons are required, and B specifies a feature of reasons.",
+      "Both explicitly require oral rather than written explanations."
+    ],
+    "answer": 3,
+    "explanations": [
+      "B states a quality standard, not opposition to giving reasons.",
+      "A states no complexity preference.",
+      "No incompatible commitments are expressed.",
+      "The two standards address different aspects of explanation.",
+      "B explicitly concerns written language."
+    ],
+    "hint": "Align the propositions before inferring disagreement."
+  },
+  {
+    "id": "lesson-rc26-40-2",
+    "chapter": "ch40",
+    "concept": "comparative-reading",
+    "family": "Viewpoint comparison",
+    "difficulty": "Applied",
+    "stem": "A says an appeal should be allowed only if new evidence exists. B says at least one appeal should be allowed even when no new evidence exists, because the original decision misapplied its stated rule. Which issue divides them?",
+    "choices": [
+      "Whether any appeal should be allowed in the absence of new evidence.",
+      "Whether some appeals involve new evidence.",
+      "Whether misapplication of a rule ever occurs.",
+      "Whether every appeal with new evidence must succeed.",
+      "Whether the appellate body should be abolished."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A denies and B affirms a permissible no-new-evidence case.",
+      "Neither position opposes that possibility.",
+      "A does not address the occurrence of misapplication.",
+      "A states necessity rather than sufficiency, and B makes no universal claim.",
+      "Neither proposes abolition."
+    ],
+    "hint": "Identify the exact exception to A's necessary condition that B endorses."
+  },
+  {
+    "id": "lesson-rc26-41-1",
+    "chapter": "ch41",
+    "concept": "material-facts",
+    "family": "Legal application",
+    "difficulty": "Applied",
+    "stem": "In a fictional opinion, a tribunal grants a filing exception because an official portal recorded receipt before the deadline but generated confirmation afterward. Which later case is most similar in the respect emphasized by the rationale?",
+    "choices": [
+      "A party intended to file but never transmitted a document.",
+      "A party's document arrived after the deadline due to a private connection failure.",
+      "A party received confirmation before submitting a document.",
+      "A party filed late after overlooking the deadline.",
+      "An official system received a document on time but generated its acknowledgement the following day."
+    ],
+    "answer": 4,
+    "explanations": [
+      "There was no timely receipt.",
+      "The material fact of timely receipt is absent.",
+      "The described chronology differs from the rationale.",
+      "No timely receipt or official confirmation delay is given.",
+      "It preserves the distinction between official receipt and later acknowledgement."
+    ],
+    "hint": "Use the fact that explains the fictional result, not merely a late-filing theme."
+  },
+  {
+    "id": "lesson-rc26-41-2",
+    "chapter": "ch41",
+    "concept": "interpretive-evidence",
+    "family": "Humanities application",
+    "difficulty": "Applied",
+    "stem": "One critic argues that a recurring image of clocks in a novel represents institutional control; another suggests it chiefly marks changes in narrative chronology. What evidence would most directly support the first interpretation relative to the second?",
+    "choices": [
+      "The novel contains many clocks.",
+      "Clock imagery consistently appears when institutions impose schedules on characters, including scenes where no chronological transition occurs.",
+      "The author owned a clock.",
+      "Several other novels mention time.",
+      "The novel contains dated chapter headings."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Frequency alone is compatible with either explanation.",
+      "The pattern links imagery to control even without chronological transitions.",
+      "Ownership does not establish narrative function.",
+      "Other novels do not resolve this pattern.",
+      "Dated headings may support chronology rather than institutional control."
+    ],
+    "hint": "Find a textual pattern predicted more specifically by one interpretation."
+  },
+  {
+    "id": "lesson-rc26-42-1",
+    "chapter": "ch42",
+    "concept": "measurement-validity",
+    "family": "Scientific inference",
+    "difficulty": "Applied",
+    "stem": "A study uses the number of online citations as a proxy for the influence of scholarly articles. A new platform makes self-citation easier, and citation totals increase. Which concern most directly addresses the validity of the proxy?",
+    "choices": [
+      "The articles were published on different dates.",
+      "The researchers used a computer to count citations.",
+      "The increase may reflect changed self-citation behavior rather than increased influence on other researchers.",
+      "The platform's interface is available in several languages.",
+      "The citation count is an integer."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Publication dates could affect comparison but do not address the specific proxy problem.",
+      "Computational counting does not establish validity.",
+      "The measure can change independently of the intended construct.",
+      "Language availability is not linked to the stated change.",
+      "Numerical format does not establish validity."
+    ],
+    "hint": "Ask whether the measure can move without the intended outcome."
+  },
+  {
+    "id": "lesson-rc26-42-2",
+    "chapter": "ch42",
+    "concept": "causal-design",
+    "family": "Scientific inference",
+    "difficulty": "Applied",
+    "stem": "Researchers found that two sites receiving an intervention had improved water quality, but no comparison sites were studied. Which additional finding would most directly address a rival explanation involving a region-wide seasonal trend?",
+    "choices": [
+      "The researchers published the results in a journal.",
+      "The intervention was expensive.",
+      "The measuring device was easy to use.",
+      "Otherwise comparable sites not receiving the intervention did not improve over the same season.",
+      "The researchers believed the intervention was effective before beginning."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Publication does not distinguish causes.",
+      "Cost does not test the trend explanation.",
+      "Usability does not establish attribution.",
+      "This comparative evidence challenges a common regional trend as the sole explanation.",
+      "Expectation is not evidence that the seasonal explanation is false."
+    ],
+    "hint": "Compare outcomes with and without the intervention over the same period."
+  },
+  {
+    "id": "lesson-rc26-43-1",
+    "chapter": "ch43",
+    "concept": "quantifier-scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "“Not every reviewed application received a written explanation.” Which conclusion follows under the ordinary logical reading?",
+    "choices": [
+      "At least one reviewed application did not receive a written explanation.",
+      "No reviewed application received an explanation.",
+      "At least one unreviewed application received an explanation.",
+      "Every application lacking an explanation was reviewed.",
+      "At least one reviewed application received an explanation."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The negation of the universal supplies a counterinstance.",
+      "The original is compatible with some receiving explanations.",
+      "Unreviewed applications are outside the claim.",
+      "The converse is not established.",
+      "The original is compatible with none receiving explanations."
+    ],
+    "hint": "Negate the universal without negating every instance."
+  },
+  {
+    "id": "lesson-rc26-43-2",
+    "chapter": "ch43",
+    "concept": "modal-scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "A report says that under Rule R, applicants are not required to submit a paper copy. Which answer preserves the scope of the claim?",
+    "choices": [
+      "Rule R prohibits paper copies.",
+      "Every applicant is required to submit a digital copy under all applicable rules.",
+      "No paper copy was actually submitted.",
+      "Paper copies must be accepted in every circumstance.",
+      "Rule R imposes no paper-copy requirement; other obligations or permissions are not settled by that statement."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Absence of obligation is not prohibition.",
+      "No digital requirement or other rules are described.",
+      "The statement concerns a requirement, not behavior.",
+      "No universal acceptance obligation follows.",
+      "This retains the stated rule and avoids inferring a different modality."
+    ],
+    "hint": "Distinguish 'not required' from 'required not to'."
+  },
+  {
+    "id": "lesson-rc26-44-1",
+    "chapter": "ch44",
+    "concept": "reading-integration",
+    "family": "Integrated reading",
+    "difficulty": "Applied",
+    "stem": "A passage reports that a research database returned more documents after a redesign. It notes that duplicate records and irrelevant documents also increased, then proposes testing the number of relevant unique documents found within a fixed time. Which main-idea answer best captures the passage?",
+    "choices": [
+      "The redesign necessarily made research worse.",
+      "The database should be evaluated by relevant unique retrieval rather than raw document counts alone.",
+      "All duplicates must be removed from every database.",
+      "Research databases cannot be evaluated quantitatively.",
+      "The proposed test has already proved that the redesign was successful."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The result under the proposed measure remains open.",
+      "This captures the measured change, objection and proposed revision.",
+      "The author proposes a measure, not universal deletion.",
+      "The proposed test is quantitative.",
+      "A proposed test is not a reported result."
+    ],
+    "hint": "Integrate the initial result, the challenge and the proposed measure."
+  },
+  {
+    "id": "lesson-rc26-44-2",
+    "chapter": "ch44",
+    "concept": "reading-integration",
+    "family": "Integrated reading",
+    "difficulty": "Applied",
+    "stem": "A passage acknowledges that a new policy reduced processing time but notes that the evaluation excluded cases that were returned without being processed. It recommends tracking all submissions from initial receipt. Which statement is best supported?",
+    "choices": [
+      "The policy necessarily increased average processing time.",
+      "The author denies that completed cases were processed faster.",
+      "All returned cases would have taken longer than every completed case.",
+      "The author questions whether results for processed cases accurately represent the entire submission process.",
+      "The recommended tracking procedure has already been implemented."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The broader outcome is not established.",
+      "The measured reduction is acknowledged.",
+      "No universal comparison of case times is supplied.",
+      "The exclusion motivates the proposed broader measurement.",
+      "A recommendation is not evidence of implementation."
+    ],
+    "hint": "Separate the measured subset from the broader population."
   }
 ]
