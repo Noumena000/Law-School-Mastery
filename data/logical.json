@@ -2775,5 +2775,817 @@
     ],
     "hint": "Find the observation in which the rival and preferred hypotheses predict different outcomes.",
     "trap": "Picking evidence relevant to the subject but nondiscriminating between hypotheses."
+  },
+  {
+    "id": "lr-f27-01",
+    "chapter": "ch21",
+    "family": "Main conclusion",
+    "difficulty": "Intermediate",
+    "skills": [
+      "concession",
+      "argument endpoint"
+    ],
+    "stimulus": "A critic of the new edition of a philosophical text observes that the editor's decision to preserve obsolete spellings makes some passages harder to read. Yet the edition is intended primarily for research into the author's linguistic choices, and modernization would obscure some of those choices. A separate modernized edition would be useful for other readers. The research edition should retain the original spellings.",
+    "stem": "Which statement expresses the argument's main conclusion?",
+    "choices": [
+      "The edition is intended primarily for research into linguistic choices.",
+      "Obsolete spellings make some passages harder to read.",
+      "A modernized edition would serve some readers.",
+      "The research edition should retain the original spellings.",
+      "Modernization would obscure some linguistic choices."
+    ],
+    "answer": 3,
+    "explanations": [
+      "This identifies the purpose supporting the recommendation.",
+      "This is a concession to the opposing consideration.",
+      "This qualifies the recommendation's scope.",
+      "This is the recommendation supported by the purpose and the consequences of modernization.",
+      "This is a reason for retention."
+    ],
+    "hint": "Identify the recommendation rather than the reasons or qualifications.",
+    "trap": "Selecting a concession or an intermediate reason."
+  },
+  {
+    "id": "lr-f27-02",
+    "chapter": "ch21",
+    "family": "Main conclusion",
+    "difficulty": "Advanced",
+    "skills": [
+      "argument endpoint",
+      "attribution"
+    ],
+    "stimulus": "A claim that the policy would make the city's decisions more predictable may seem sufficient to justify its adoption. Predictability is valuable, but a predictably applied rule can consistently disadvantage a group without justification. Since the policy has not been evaluated against standards of fairness, its predictability alone does not establish that it should be adopted.",
+    "stem": "The argument's conclusion is that",
+    "choices": [
+      "predictability is of no value in public decision-making",
+      "the policy's predictability alone is insufficient to justify adopting it",
+      "the policy necessarily disadvantages a particular group",
+      "standards of fairness are themselves predictable",
+      "any policy not yet evaluated for fairness should be rejected permanently"
+    ],
+    "answer": 1,
+    "explanations": [
+      "The author explicitly grants its value.",
+      "The argument challenges the adequacy of the stated justification.",
+      "The example identifies a possibility, not a finding about this policy.",
+      "The predictability of standards is not asserted.",
+      "Insufficient justification now does not entail permanent rejection."
+    ],
+    "hint": "Notice the distinction between rejecting a policy and rejecting one reason for it.",
+    "trap": "Strengthening the conclusion beyond the author's limited criticism."
+  },
+  {
+    "id": "lr-f27-03",
+    "chapter": "ch21",
+    "family": "Main conclusion",
+    "difficulty": "Intermediate",
+    "skills": [
+      "argument hierarchy",
+      "scope"
+    ],
+    "stimulus": "The loss of a regional dialect need not mean that people in the region have lost the ability to express complex ideas. Nevertheless, expressions tied to local practices can be difficult to translate without reconstructing the practices that gave them meaning. An archive that records the expressions but not their practical contexts therefore risks preserving the words without preserving much of their significance.",
+    "stem": "Which statement best expresses the conclusion?",
+    "choices": [
+      "An archive risks losing significant aspects of a dialect if it records words without their practical contexts.",
+      "People whose dialect disappears lose the ability to express complex ideas.",
+      "Expressions tied to local practices can never be translated.",
+      "Every archival record should be a complete ethnographic study.",
+      "Local practices are the only source of linguistic meaning."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The claim about archival limitations is what the translation consideration supports.",
+      "The author expressly denies that this follows.",
+      "Translation is described as difficult without context, not impossible.",
+      "The conclusion is narrower than this universal requirement.",
+      "The argument concerns some expressions, not all meaning."
+    ],
+    "hint": "Identify what the observation about translation is used to establish.",
+    "trap": "Confusing an expressly rejected claim with the conclusion."
+  },
+  {
+    "id": "lr-f27-04",
+    "chapter": "ch20",
+    "family": "Argument role",
+    "difficulty": "Advanced",
+    "skills": [
+      "hypothetical concession",
+      "inference"
+    ],
+    "stimulus": "A reviewer grants, for the sake of argument, that a proposed theory explains every currently observed instance of a phenomenon. But there are other theories that explain those same instances and make incompatible predictions about a new case. The theory's success with current observations thus does not establish that it is uniquely correct.",
+    "stem": "The opening concession serves primarily to",
+    "choices": [
+      "assert that the theory is false before describing its consequences",
+      "supply evidence that the competing theories make identical predictions about every case",
+      "establish the proposed theory's unique explanatory superiority",
+      "retract a premise on which the later reasoning depends",
+      "allow the strongest stated premise in the theory's favor while arguing that a further conclusion still does not follow"
+    ],
+    "answer": 4,
+    "explanations": [
+      "No claim of falsity is established.",
+      "The new predictions are explicitly incompatible.",
+      "The concession concerns fit to current observations, not uniqueness.",
+      "The premise is granted rather than retracted.",
+      "The criticism holds even if the theory explains all the observations so far."
+    ],
+    "hint": "What does granting the premise allow the reviewer to show?",
+    "trap": "Treating a provisional concession as endorsement of a broader claim."
+  },
+  {
+    "id": "lr-f27-05",
+    "chapter": "ch20",
+    "family": "Argument role",
+    "difficulty": "Intermediate",
+    "skills": [
+      "intermediate conclusion",
+      "reasons"
+    ],
+    "stimulus": "An engineer finds that the bridge's vibration occurs only while a certain piece of machinery is operating. Similar machinery in another building produces vibrations at the same frequency. The bridge's vibration is therefore plausibly produced by the machinery rather than by wind. Replacing the bridge's wind shields is accordingly unlikely to address the source of the vibration.",
+    "stem": "The claim that the machinery plausibly produces the vibration is",
+    "choices": [
+      "the final conclusion, which receives no further inferential use",
+      "an intermediate conclusion supported by observations and used to assess a proposed remedy",
+      "a background fact assumed without evidence",
+      "an objection that the author later withdraws",
+      "a conclusion that the machinery could not produce any vibration elsewhere"
+    ],
+    "answer": 1,
+    "explanations": [
+      "The final claim concerns the likely effectiveness of wind shields.",
+      "The observations support the causal hypothesis, which supports the practical prediction.",
+      "It is inferred from frequency and timing evidence.",
+      "The author relies on it.",
+      "The author does not assert such an exclusion."
+    ],
+    "hint": "Follow the chain from the observations to the causal hypothesis to the remedy.",
+    "trap": "Stopping at the first derived claim."
+  },
+  {
+    "id": "lr-f27-06",
+    "chapter": "ch20",
+    "family": "Method of reasoning",
+    "difficulty": "Advanced",
+    "skills": [
+      "counterexample",
+      "conditional"
+    ],
+    "stimulus": "A museum's director maintains that a display can be educational only if it includes original artifacts. An educator notes that an interactive reproduction of an ancient machine lets visitors infer how its parts constrain one another, something the fragile original on display cannot show. The educator cites an assessment demonstrating that visitors learned the relevant mechanical principle from the reproduction. The director's condition is therefore too restrictive.",
+    "stem": "The educator's argument proceeds by",
+    "choices": [
+      "showing that the educational display with original artifacts teaches no visitor anything",
+      "deducing a recommendation from a definition of an original artifact",
+      "describing an instance that achieves the relevant educational result without the alleged necessary condition",
+      "establishing that reproductions always teach more than originals",
+      "challenging the director's motives for preferring original artifacts"
+    ],
+    "answer": 2,
+    "explanations": [
+      "The original display cannot demonstrate a particular relationship, but no universal failure is asserted.",
+      "The argument relies on an observed result, not a definitional deduction.",
+      "The reproduction lacks originality but achieves an educational outcome.",
+      "One case does not establish a general superiority.",
+      "The objection concerns the stated requirement."
+    ],
+    "hint": "Identify the alleged requirement and whether the example satisfies it.",
+    "trap": "Confusing a counterexample to necessity with proof of general superiority."
+  },
+  {
+    "id": "lr-f27-07",
+    "chapter": "ch22",
+    "family": "Necessary assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "causal inference",
+      "dependency"
+    ],
+    "stimulus": "A historian argues that a change in the frequency of a phrase in surviving letters reflects a change in the beliefs of the writers rather than a change in the conventions of letter writing. Her sole evidence is that the frequency of the phrase changed while the frequency of several other common phrases remained stable. She treats the latter phrases as controls for relevant changes in conventions.",
+    "stem": "Which assumption is required by the historian's stated rationale?",
+    "choices": [
+      "The stability of the other phrases is informative about whether a change in conventions could account for the target phrase's change.",
+      "Every phrase in the letters except the target phrase had exactly the same frequency throughout the period.",
+      "The writers never used conventional expressions they did not personally endorse.",
+      "All letters from both periods have survived.",
+      "The change in beliefs occurred at precisely the beginning of the later period."
+    ],
+    "answer": 0,
+    "explanations": [
+      "If the other phrases have no bearing on the convention explanation, the sole comparison loses its intended evidential force.",
+      "Exact stability of every other phrase is much stronger than the comparison requires.",
+      "Conventions may operate without eliminating all evidential significance of usage.",
+      "A representative sample might support the inference without complete survival.",
+      "A temporal boundary is unnecessary to the comparison."
+    ],
+    "hint": "Ask why the other phrases are relevant to the rival explanation.",
+    "trap": "Demanding perfect controls when the argument requires a relevant comparison."
+  },
+  {
+    "id": "lr-f27-08",
+    "chapter": "ch22",
+    "family": "Necessary assumption",
+    "difficulty": "Intermediate",
+    "skills": [
+      "net comparison",
+      "quantitative reasoning"
+    ],
+    "stimulus": "A publisher will reduce the number of printed copies of a journal while adding a digital edition. Its director predicts that the change will lower the journal's combined production and distribution costs, citing only the money saved from printing and shipping fewer copies. The digital edition has its own production and distribution costs.",
+    "stem": "Which assumption is required for the stated cost-saving rationale?",
+    "choices": [
+      "The journal will acquire no new readers.",
+      "The digital edition will cost less to produce per page than the printed edition.",
+      "Every subscriber who receives the digital edition will stop receiving print copies.",
+      "The net additional costs attributable to the digital edition will be less than the printing and shipping savings, given no other cost changes.",
+      "Printing costs are currently the publisher's largest expense."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Readership may change without erasing savings.",
+      "The relevant comparison is total costs, not cost per page.",
+      "Partial rather than complete substitution may still save money.",
+      "An equal or greater net additional cost would erase the cited savings under the stated comparison.",
+      "The original size ranking of expense categories is irrelevant."
+    ],
+    "hint": "Compare the savings with additional costs.",
+    "trap": "Confusing a lower component cost with lower total cost."
+  },
+  {
+    "id": "lr-f27-09",
+    "chapter": "ch22",
+    "family": "Necessary assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "reference class",
+      "negation"
+    ],
+    "stimulus": "A curator predicts that every object on loan from Collection L will be insured during next month's exhibition. The curator's only reason is that the museum's general insurance policy covers every object on its premises. The loans will be displayed in a satellite gallery operated by the museum.",
+    "stem": "Which assumption is required by the curator's stated reasoning?",
+    "choices": [
+      "Every museum property is insured by the same company.",
+      "The loan objects in the satellite gallery fall within the premises covered by the general policy during the exhibition.",
+      "The museum's policy covers objects only if it owns them.",
+      "The satellite gallery has never experienced an insured loss.",
+      "The objects from Collection L will remain permanently in the satellite gallery."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The identity of the insurer is not the scope condition.",
+      "Without inclusion in covered premises, the stated general policy cannot guarantee coverage of these objects.",
+      "This restriction could undermine coverage of borrowed objects.",
+      "Past losses do not establish coverage.",
+      "Coverage during next month does not require permanent retention."
+    ],
+    "hint": "Identify the membership condition needed to apply the general rule.",
+    "trap": "Assuming an institutional association automatically entails policy coverage."
+  },
+  {
+    "id": "lr-f27-10",
+    "chapter": "ch23",
+    "family": "Sufficient assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "chain",
+      "quantifier"
+    ],
+    "stimulus": "Every review that evaluates confidential evidence is subject to independent oversight. Some reviews of Procedure P evaluate confidential evidence and are conducted remotely. The investigator concludes that some remote reviews of Procedure P require a written justification.",
+    "stem": "Which statement, if assumed, guarantees the conclusion?",
+    "choices": [
+      "Every review requiring a written justification is subject to independent oversight.",
+      "Some reviews subject to independent oversight require a written justification.",
+      "Every remote review is conducted using confidential evidence.",
+      "No review of Procedure P is exempt from electronic recordkeeping.",
+      "Every review subject to independent oversight requires a written justification."
+    ],
+    "answer": 4,
+    "explanations": [
+      "This makes oversight necessary for written justification, not sufficient.",
+      "The existential witness may not be a remote P review.",
+      "The original witness already evaluates confidential evidence.",
+      "Electronic recordkeeping does not establish written justification.",
+      "The known remote P witness is subject to oversight, so the added rule entails the conclusion."
+    ],
+    "hint": "Follow the same review through each rule.",
+    "trap": "Selecting a statement with the correct predicates but wrong direction or witness."
+  },
+  {
+    "id": "lr-f27-11",
+    "chapter": "ch23",
+    "family": "Sufficient assumption",
+    "difficulty": "Advanced",
+    "skills": [
+      "contraposition",
+      "disjunction"
+    ],
+    "stimulus": "All recordings that are eligible for public release are either anonymized or covered by explicit consent. No recording covered by explicit consent lacks a permission record. Recording R has no permission record and is not anonymized. The editor concludes that R must be retained in restricted storage.",
+    "stem": "Which additional premise makes the conclusion follow?",
+    "choices": [
+      "Every recording retained in restricted storage lacks eligibility for public release.",
+      "Some recordings that are ineligible for public release are retained in restricted storage.",
+      "Every recording ineligible for public release must be retained in restricted storage.",
+      "Every recording covered by explicit consent is eligible for public release.",
+      "Only recordings lacking permission records may be retained in restricted storage."
+    ],
+    "answer": 2,
+    "explanations": [
+      "This says restricted implies ineligible, not the reverse.",
+      "The existential witness may be a different recording.",
+      "Absence of the record excludes consent; both release alternatives fail, making R ineligible. This rule completes the chain.",
+      "The conclusion concerns restrictions, not a sufficient condition for eligibility.",
+      "This gives a necessary condition for retention, not a sufficient one."
+    ],
+    "hint": "First establish whether R is eligible; then test which rule reaches storage.",
+    "trap": "Confusing only-if direction with an additional sufficient premise."
+  },
+  {
+    "id": "lr-f27-12",
+    "chapter": "ch24",
+    "family": "Strengthen",
+    "difficulty": "Advanced",
+    "skills": [
+      "causal isolation",
+      "competing hypotheses"
+    ],
+    "stimulus": "A researcher hypothesizes that a decline in the accuracy of weather predictions at a station resulted from a newly introduced data-processing procedure rather than from changes in the local climate. Both changes occurred within the same year.",
+    "stem": "Which finding most strengthens the processing-procedure explanation relative to the climate explanation?",
+    "choices": [
+      "When the same historical raw observations are processed through both procedures, the new procedure produces less accurate predictions than the old one for the same dates.",
+      "The local climate became more variable during the year.",
+      "The new procedure requires fewer computer resources.",
+      "The station employs the same number of researchers as before.",
+      "The station's current forecasts are more detailed than its earlier forecasts."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Holding raw observations and dates fixed isolates the processing method in the comparison.",
+      "This lends plausibility to the rival.",
+      "Resource use does not establish predictive accuracy.",
+      "Staffing stability leaves both candidate causes possible.",
+      "Detail and accuracy are different properties."
+    ],
+    "hint": "Find a comparison in which the environmental inputs do not change.",
+    "trap": "Preferring a finding that is relevant but nondiscriminating."
+  },
+  {
+    "id": "lr-f27-13",
+    "chapter": "ch24",
+    "family": "Strengthen",
+    "difficulty": "Intermediate",
+    "skills": [
+      "measurement validity",
+      "normative evaluation"
+    ],
+    "stimulus": "A research group concludes that making peer-review reports public improved the quality of the reviews because the average length of reports increased. The group defines high-quality review as accurate identification of important problems and provision of useful suggestions.",
+    "stem": "Which finding most strengthens the group's use of increased length as evidence of improved quality?",
+    "choices": [
+      "Public reports are more likely to begin with a summary of the manuscript.",
+      "Reviewers spend longer writing public reports than private reports.",
+      "Independent evaluators found that the additional material in the longer reports accurately identified important problems and gave useful suggestions.",
+      "Authors have access to more public reviews than before.",
+      "The group made the reports public in order to improve quality."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A summary alone does not meet the stated quality standard.",
+      "Writing time may rise without improving content.",
+      "The finding connects the increased length to the defined outcome.",
+      "Availability does not establish quality.",
+      "Intention is not evidence that the intervention succeeded."
+    ],
+    "hint": "Compare the proxy with the group's own definition of quality.",
+    "trap": "Confusing effort or volume with quality."
+  },
+  {
+    "id": "lr-f27-14",
+    "chapter": "ch24",
+    "family": "Strengthen",
+    "difficulty": "Advanced",
+    "skills": [
+      "analogy",
+      "relevant similarity"
+    ],
+    "stimulus": "A city proposes using a legal process from another jurisdiction to resolve small property disputes. An analyst predicts that the new process will reduce the time required to resolve cases, citing another city's success. The two cities differ considerably in size and case volume.",
+    "stem": "Which finding most strengthens the analogy underlying the prediction?",
+    "choices": [
+      "The cities use different terminology for their court employees.",
+      "The cities adopted their present procedures in different decades.",
+      "Both cities hold hearings in buildings of similar age.",
+      "In both cities the principal source of delay is the same procedural step, and the proposed process removes that step without substituting a comparably time-consuming one.",
+      "The other city has a larger annual budget."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Terminological variation does not establish relevance to delay.",
+      "Chronology alone does not support transfer.",
+      "Building age has no indicated relation to the mechanism.",
+      "A shared causal bottleneck and shared intervention mechanism make the other city's experience relevant.",
+      "Budget size alone does not establish the proposed mechanism."
+    ],
+    "hint": "Look for similarity in the mechanism producing the relevant outcome.",
+    "trap": "Counting surface similarities without asking whether they matter."
+  },
+  {
+    "id": "lr-f27-15",
+    "chapter": "ch24",
+    "family": "Weaken",
+    "difficulty": "Advanced",
+    "skills": [
+      "selection bias",
+      "base rates"
+    ],
+    "stimulus": "A certification board finds that candidates who used a new online course passed its examination at a higher rate than candidates who did not. The board concludes that the course caused an improvement in exam performance.",
+    "stem": "Which finding most weakens the board's causal conclusion?",
+    "choices": [
+      "The examination covered the same subjects for both groups.",
+      "Candidates with unusually high prior scores were much more likely to enroll in the course, and prior scores strongly predict exam performance.",
+      "Some candidates who took the course did not pass.",
+      "The course included a mixture of practice questions and explanations.",
+      "The exam was administered by the board rather than the course provider."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A shared exam helps comparability.",
+      "A pre-existing ability difference can explain the higher pass rate without a causal effect of the course.",
+      "An imperfect success rate is compatible with improvement.",
+      "Course format does not supply a competing cause.",
+      "Administrative separation does not explain the group difference."
+    ],
+    "hint": "What could make the groups different before the course starts?",
+    "trap": "Treating non-universal success as evidence of no benefit."
+  },
+  {
+    "id": "lr-f27-16",
+    "chapter": "ch24",
+    "family": "Weaken",
+    "difficulty": "Advanced",
+    "skills": [
+      "aggregation",
+      "measurement"
+    ],
+    "stimulus": "A transit agency reports that the average delay per train fell after a scheduling reform and concludes that passengers now experience shorter average delays. The agency's calculation gives each train equal weight, regardless of the number of passengers on it.",
+    "stem": "Which finding most weakens the inference from the reported measure to passenger experience?",
+    "choices": [
+      "The total number of trains operated each day increased.",
+      "Some passengers traveled on trains that arrived on time.",
+      "The agency publishes both its timetable and its delay statistics.",
+      "The new schedule changes the departure times of several trains.",
+      "Delays increased on the most heavily occupied trains, while improvements occurred mainly on nearly empty trains."
+    ],
+    "answer": 4,
+    "explanations": [
+      "A change in train count alone does not establish passenger-weighted delays.",
+      "On-time travel is compatible with either direction of the average.",
+      "Availability of records does not correct the weighting problem.",
+      "Departure changes do not specify passenger delays.",
+      "Passenger-weighted experience can worsen even as the unweighted train average improves."
+    ],
+    "hint": "Which population is averaged in the evidence and which in the conclusion?",
+    "trap": "Confusing a unit-level average with an individual-level average."
+  },
+  {
+    "id": "lr-f27-17",
+    "chapter": "ch24",
+    "family": "Weaken",
+    "difficulty": "Intermediate",
+    "skills": [
+      "alternative cause",
+      "historical inference"
+    ],
+    "stimulus": "An archaeologist attributes the decline in a settlement's recorded production of pottery to a shortage of clay. Her evidence is that far fewer pottery fragments dated to the later period were excavated than fragments dated to the earlier period.",
+    "stem": "Which discovery most directly weakens the inference?",
+    "choices": [
+      "Clay was also used for some architectural purposes.",
+      "The settlement had several pottery workshops in the earlier period.",
+      "Most refuse from the later period was deposited in an area not yet excavated, whereas the principal early-period refuse area was excavated extensively.",
+      "The later period followed a major political change.",
+      "Some early pottery fragments are unusually well preserved."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Other clay uses are compatible with shortage.",
+      "Prior production does not explain the observed difference.",
+      "Different coverage of refuse areas offers an alternative explanation for fragment counts without a production decline.",
+      "The political change has no specified relation to pottery output.",
+      "Some preservation variation alone does not establish a systematic sampling difference."
+    ],
+    "hint": "Ask whether the number recovered measures the number originally produced.",
+    "trap": "Taking a measured proxy as an unbiased count."
+  },
+  {
+    "id": "lr-f27-18",
+    "chapter": "ch21",
+    "family": "Must be true",
+    "difficulty": "Advanced",
+    "skills": [
+      "ordering",
+      "conditional"
+    ],
+    "stimulus": "In a collection of four dated documents, document K precedes M, and L follows K but precedes N. N precedes M. No two documents have the same date.",
+    "stem": "Which must be true?",
+    "choices": [
+      "M precedes L.",
+      "L precedes M.",
+      "K follows N.",
+      "N is the earliest of the four documents.",
+      "The interval between K and L is shorter than the interval between N and M."
+    ],
+    "answer": 1,
+    "explanations": [
+      "L precedes N and N precedes M.",
+      "Transitivity gives L before M.",
+      "K precedes L, which precedes N.",
+      "K precedes L and N.",
+      "Ordering gives no interval lengths."
+    ],
+    "hint": "Draw the ordering chain without inventing dates.",
+    "trap": "Inferring quantitative distances from ordinal relations."
+  },
+  {
+    "id": "lr-f27-19",
+    "chapter": "ch21",
+    "family": "Must be true",
+    "difficulty": "Advanced",
+    "skills": [
+      "quantifiers",
+      "exclusion"
+    ],
+    "stimulus": "No independently verified estimate is based exclusively on anonymous reports. Every estimate adopted by the committee is independently verified. At least one estimate concerning the northern region is based exclusively on anonymous reports.",
+    "stem": "Which must be true?",
+    "choices": [
+      "No estimate concerning the northern region is independently verified.",
+      "Some independently verified estimates concern the northern region.",
+      "Every estimate not adopted by the committee is based exclusively on anonymous reports.",
+      "Some anonymous reports were themselves independently verified.",
+      "At least one estimate concerning the northern region was not adopted by the committee."
+    ],
+    "answer": 4,
+    "explanations": [
+      "Only the specified witness is ruled out; others could be verified.",
+      "The premises guarantee no verified northern estimate.",
+      "Nonadoption may have many other reasons.",
+      "The premises concern estimates, not the verification status of reports.",
+      "The anonymous-only northern witness cannot be verified and hence cannot be adopted."
+    ],
+    "hint": "Apply both exclusions to the same witness.",
+    "trap": "Shifting the domain from estimates to reports."
+  },
+  {
+    "id": "lr-f27-20",
+    "chapter": "ch21",
+    "family": "Most strongly supported",
+    "difficulty": "Intermediate",
+    "skills": [
+      "comparative evidence",
+      "scope"
+    ],
+    "stimulus": "Two historians independently coded the same set of letters for explicit references to a political reform. They agreed on the presence or absence of such references in most letters, but frequently disagreed when reform was alluded to without being named. The study did not compare their coding of other political subjects.",
+    "stem": "Which statement is most strongly supported?",
+    "choices": [
+      "Agreement was generally better for the study's clearly explicit coding cases than for its indirect-reference cases.",
+      "The two historians disagreed more often about every other political topic.",
+      "The letters containing indirect references were written later than the other letters.",
+      "Neither historian was capable of understanding indirect political references.",
+      "Any pair of historians would exhibit the same pattern."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This reflects the observed contrast between ordinary explicit cases and the frequently disputed allusions, without generalizing beyond the study.",
+      "Other topics were not measured.",
+      "No dating comparison is given.",
+      "Disagreement is not proof of inability.",
+      "Two coders do not establish a universal pattern."
+    ],
+    "hint": "Limit the answer to the measured coding task.",
+    "trap": "Treating a study's local result as a universal fact."
+  },
+  {
+    "id": "lr-f27-21",
+    "chapter": "ch25",
+    "family": "Flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "conditional reversal",
+      "necessary conditions"
+    ],
+    "stimulus": "Every admissible reconstruction of the ancient building must account for the surviving foundation stones. A proposed reconstruction accounts for all those stones. Therefore it is admissible.",
+    "stem": "The reasoning is flawed because it",
+    "choices": [
+      "rejects an admissible reconstruction solely because it is unusual",
+      "assumes that every ancient building had identical foundations",
+      "fails to recognize that a reconstruction cannot be tested against physical evidence",
+      "treats a necessary condition for admissibility as sufficient to establish admissibility",
+      "infers that surviving foundation stones are admissible reconstructions"
+    ],
+    "answer": 3,
+    "explanations": [
+      "The proposed reconstruction is accepted, not rejected.",
+      "No such generalization is made.",
+      "The premises expressly use physical evidence.",
+      "Accounting for the stones is required, but other admissibility conditions may remain.",
+      "The argument does not classify the stones as reconstructions."
+    ],
+    "hint": "Identify which direction the rule actually establishes.",
+    "trap": "Affirming the consequent."
+  },
+  {
+    "id": "lr-f27-22",
+    "chapter": "ch25",
+    "family": "Flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "sample restriction",
+      "generalization"
+    ],
+    "stimulus": "A report finds that, among students who completed an optional advanced seminar, those using Method X produced better analyses than those using Method Y. It concludes that all students assigned Method X at the beginning of the semester would perform better than students assigned Method Y.",
+    "stem": "The argument is most vulnerable to criticism on the ground that it",
+    "choices": [
+      "generalizes from students who completed the seminar without establishing that completion is comparably related to method and performance in the two groups",
+      "assumes that a student cannot use more than one analytical method",
+      "confuses the total number of students with the average size of a classroom",
+      "treats participation in an advanced seminar as a necessary condition of every type of academic success",
+      "assumes that no analytical performance can be evaluated objectively"
+    ],
+    "answer": 0,
+    "explanations": [
+      "Selective completion may alter the compared groups and leave the initial assignment population unrepresented.",
+      "The argument does not require exclusivity of methods.",
+      "No classroom-size inference occurs.",
+      "The conclusion concerns this comparison, not every success.",
+      "The argument relies on performance evaluations."
+    ],
+    "hint": "Compare the studied group with the population in the conclusion.",
+    "trap": "Overlooking selection after initial assignment."
+  },
+  {
+    "id": "lr-f27-23",
+    "chapter": "ch25",
+    "family": "Flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "composition",
+      "comparison"
+    ],
+    "stimulus": "A research team established that each of its three independent data-processing stages individually takes less time with a proposed replacement than with the corresponding current stage, when each stage is tested in isolation. It concludes that replacing all three stages will reduce the total processing time, even though stages exchange data and may wait for one another.",
+    "stem": "The reasoning fails to address the possibility that",
+    "choices": [
+      "some current stages are already faster than all proposed stages when tested in isolation",
+      "the interaction and waiting times among the replacement stages offset the savings measured at each stage in isolation",
+      "each stage has a well-defined start and end point",
+      "the replacement stages process the same type of data",
+      "the team measured the time required by the current stages"
+    ],
+    "answer": 1,
+    "explanations": [
+      "This contradicts the stipulated stage-by-stage findings.",
+      "The total depends on interactions as well as isolated stage durations.",
+      "Defined boundaries do not undermine the inference.",
+      "Data type comparability alone does not identify a flaw.",
+      "The comparison presupposes measurements of both versions."
+    ],
+    "hint": "What additional component of total time was not measured?",
+    "trap": "Assuming an improvement in every isolated part guarantees improvement in the system."
+  },
+  {
+    "id": "lr-f27-24",
+    "chapter": "ch26",
+    "family": "Parallel flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "quantifier shift",
+      "parallel"
+    ],
+    "stimulus": "Some of the authors published in Journal J are professional historians. Some of the authors published in Journal J are experts on ancient pottery. Therefore some professional historians published in Journal J are experts on ancient pottery.",
+    "stem": "Which argument contains the most similar reasoning error?",
+    "choices": [
+      "Every student in a seminar is a graduate student. Some are musicians. Therefore some graduate students are musicians.",
+      "No stained painting is accepted. Some paintings are stained. Therefore some paintings are not accepted.",
+      "Some members of the orchestra are composers. Some members of the orchestra teach music. Therefore some composers in the orchestra teach music.",
+      "Every instrument in a room is repaired. Instrument K is in the room. Therefore instrument K is repaired.",
+      "Some of the reviewers are specialists. No specialist lacks training. Therefore some reviewers are trained."
+    ],
+    "answer": 2,
+    "explanations": [
+      "The universal premise permits carrying a single musician witness to the graduate category.",
+      "The stained witness falls under the exclusion.",
+      "The two existential claims may concern different members, just as the original authors may be disjoint groups.",
+      "This applies a universal to a known individual.",
+      "The specialist witness carries through the universal rule."
+    ],
+    "hint": "Check whether the two existential witnesses must be the same individual.",
+    "trap": "Matching subject matter instead of inferential form."
+  },
+  {
+    "id": "lr-f27-25",
+    "chapter": "ch26",
+    "family": "Parallel flaw",
+    "difficulty": "Advanced",
+    "skills": [
+      "denying antecedent",
+      "parallel"
+    ],
+    "stimulus": "If a manuscript contains an original signature, it is valuable to the collector. The manuscript contains no original signature. Therefore it is not valuable to the collector.",
+    "stem": "Which argument exhibits the same flaw?",
+    "choices": [
+      "If the sample contains lead, the warning light flashes. The light does not flash. Therefore the sample contains no lead.",
+      "If a route is closed, no bus uses it. No bus uses the route. Therefore the route is closed.",
+      "If a permit is valid, it has a number. The permit has a number. Therefore it is valid.",
+      "If a patient is eligible, the patient is registered. The patient is eligible. Therefore the patient is registered.",
+      "If an object is made of silver, it is suitable for the exhibit. The object is not made of silver. Therefore it is not suitable for the exhibit."
+    ],
+    "answer": 4,
+    "explanations": [
+      "This is valid modus tollens.",
+      "This reverses a conditional by affirming its consequent.",
+      "This affirms the consequent.",
+      "This is valid modus ponens.",
+      "Both deny the antecedent and incorrectly infer denial of the consequent."
+    ],
+    "hint": "Translate both the original and the candidate into a conditional form.",
+    "trap": "Confusing denying the antecedent with affirming the consequent."
+  },
+  {
+    "id": "lr-f27-26",
+    "chapter": "ch27",
+    "family": "Principle application",
+    "difficulty": "Intermediate",
+    "skills": [
+      "normative principle",
+      "application"
+    ],
+    "stimulus": "Principle: A curator should reveal an uncertainty about an artifact's attribution whenever that uncertainty would materially affect the interpretation a reasonable visitor draws from the exhibit. The curator need not disclose every minor unresolved detail.",
+    "stem": "Which action most closely conforms to the principle?",
+    "choices": [
+      "A curator notes that a painting attributed to a political movement may have been produced by a critic of that movement, because the competing attribution would change how the displayed symbolism is understood.",
+      "A curator omits uncertainty about whether an object was used ceremonially or merely decoratively, even though the exhibit's principal thesis relies on ceremonial use.",
+      "A curator reveals only uncertainties that concern the artifact's monetary value, regardless of their interpretive importance.",
+      "A curator describes every unconfirmed detail of storage history as if it were settled.",
+      "A curator discloses a dispute about a signature only after visitors have left an exhibition devoted to the question of authorship."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The uncertainty would materially change the interpretation, so disclosure meets the stated rule.",
+      "The omitted uncertainty matters directly to the thesis.",
+      "Monetary value is not the stipulated standard.",
+      "Treating unresolved information as settled does not meet the disclosure requirement.",
+      "Disclosure after the relevant exhibition does not inform the reasonable visitor's interpretation."
+    ],
+    "hint": "Identify the uncertainty and whether it changes the interpretation relevant to the exhibit.",
+    "trap": "Substituting another standard for the stated principle."
+  },
+  {
+    "id": "lr-f27-27",
+    "chapter": "ch27",
+    "family": "Principle application",
+    "difficulty": "Advanced",
+    "skills": [
+      "normative principle",
+      "exceptions"
+    ],
+    "stimulus": "Principle: In evaluating a request for an exception to a general rule, an institution should consider whether enforcing the rule in that case would frustrate the objective for which it was adopted. The institution should not grant the exception merely because compliance is inconvenient.",
+    "stem": "Which judgment best illustrates the principle?",
+    "choices": [
+      "An institution waives a safety inspection because the applicant would prefer to avoid the appointment.",
+      "An institution refuses every exception, including cases where compliance would defeat the rule's objective.",
+      "An institution waives a requirement that complaints be submitted in person when a remote submission is the only accessible means and the rule was adopted to ensure complaints are received and authenticated, both of which remote submission can achieve.",
+      "An institution grants an exception because the applicant is more influential than others.",
+      "An institution grants exceptions only to people who have never previously complied with the rule."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Preference or inconvenience alone is insufficient.",
+      "This fails to consider whether enforcement frustrates the rule's purpose.",
+      "The exception preserves the objective where literal enforcement would prevent a valid complaint.",
+      "Influence is not a relevant reason under the principle.",
+      "Prior compliance status is not the stated standard."
+    ],
+    "hint": "Ask whether the proposed exception preserves rather than defeats the rule's purpose.",
+    "trap": "Treating equitable exceptions as permission to disregard a rule for any reason."
+  },
+  {
+    "id": "lr-f27-28",
+    "chapter": "ch28",
+    "family": "Resolve or explain",
+    "difficulty": "Advanced",
+    "skills": [
+      "denominator",
+      "apparent paradox"
+    ],
+    "stimulus": "A laboratory introduced a more sensitive contamination detector. After introduction, the number of samples labeled contaminated increased, even though the laboratory had not changed its cleaning procedures and an independent, more comprehensive assay indicated that the actual prevalence of contamination remained stable.",
+    "stem": "Which fact most helps explain the apparent discrepancy?",
+    "choices": [
+      "The laboratory processed the same number of samples before and after the change.",
+      "The old detector was calibrated on the same day as the new detector.",
+      "The cleaning staff continued to use the same cleaning supplies.",
+      "The new detector identifies low-concentration contamination that the old detector systematically missed.",
+      "The independent assay was performed by researchers unaware of the detector change."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Equal sample counts do not explain increased detection at stable prevalence.",
+      "Shared calibration timing does not explain detection differences.",
+      "Unchanged cleaning is consistent with the stable prevalence but not the changed label count.",
+      "Improved sensitivity can increase observed positives without changing actual contamination.",
+      "Blinding supports the assay's reliability but does not itself explain the rise in detections."
+    ],
+    "hint": "Separate a change in detection from a change in the underlying phenomenon.",
+    "trap": "Assuming an observed count tracks actual prevalence without regard to sensitivity."
   }
 ]
