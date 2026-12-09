@@ -1,3 +1,4 @@
+import { initSectionChecks } from './section-checks.mjs';
 import { initMobileSymbols } from './mobile-symbols.mjs';
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
 import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat } from './state.mjs';
@@ -335,6 +336,7 @@ function route() {
 }
 initTextbook();
 initMobileSymbols();
+initSectionChecks({getState:()=>state,save,log});
 window.addEventListener('hashchange',route);
 route();
 
