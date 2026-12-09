@@ -1,5 +1,9 @@
 # Law School Mastery progress
 
+## Scope consolidation (current candidate)
+
+The owner has narrowed the project to LSAT preparation, legal reasoning, JD-Next and law school foundations. General philosophy and advanced academic logic development belong in the separate Philosophy Mastery repository. Existing advanced resources are supplementary reference; GRE is deferred and omitted from active menus, with its direct route preserved. Homepage, track directory, export title and permanent standards reflect this scope. Targeted edits to Chapters 31, 32, 35, 43, 53 and 54 distinguish overlapping concepts and remove redundant explanation; these are not full chapter reviews. Resume the full pass at Chapter 31, prioritizing exam relevance and legal applications. No chapters, assessments or learner records were deleted. PR #20's initial regression run reported 35/36 Node tests passing and mobile WebKit passing; a matcher for hyphenated exercise IDs was corrected. Fresh regression, editions and live deployment remain unverified.
+
 ## Applied reasoning and integration continuation (candidate)
 
 Chapters 25–30 received a full reading and substantive revision, with 40 embedded untimed checks and 12 new five-option LR items. Candidate inventory: 86 lessons, 759 objective items, 170 LR questions, 122 RC questions in 26 sets. All six revised chapters now have 17–23 distinct linked questions. The previous Chapters 20–24 release passed regression and merged as PR #19. See [integration review](docs/INTEGRATION_REVIEW_2026-12.md). Resume at Chapter 31; 56 lessons still require the new full-reading pass. Candidate regression and publication remain pending.
