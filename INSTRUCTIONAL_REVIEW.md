@@ -1,5 +1,9 @@
 # Instructional review register
 
+## Reading Comprehension continuation (candidate)
+
+The [reading review register](docs/READING_REVIEW_2026-12.md) documents Chapters 31–44, 41 new chapter exercises, four new passage sets with 28 questions, and authentic external LSAC assignments. Chapters 1–44 have received substantive review increments; 42 lessons remain. Resume at Chapter 45. Independent assessment validation remains open. PR #20 was merged and its final regression run completed successfully.
+
 ## Scope consolidation checkpoint
 
 The current candidate narrows the core to LSAT and law-school preparation. Existing advanced formal chapters remain reference material; general philosophy expansion is deferred to Philosophy Mastery. Chapters 31, 32, 35, 43, 53 and 54 received targeted overlap and relevance edits, not full-reading review certification. The full editorial pass resumes at Chapter 31. See the [curriculum mission](LOGIC-CURRICULUM.md) and [progress register](PROGRESS.md).
