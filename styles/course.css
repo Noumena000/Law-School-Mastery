@@ -77,3 +77,11 @@
 .section-check label span {min-width:0;overflow-wrap:anywhere}
 .section-check button,.section-check summary {min-height:44px}
 .section-check .practice-feedback[hidden]{display:none}
+
+/* Reflow constructed-response controls independently of multiple-choice rows. */
+.section-check > label {display:block;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.section-check > label > textarea,.section-check > label > select {display:block;width:100%;min-width:0;max-width:100%;margin-top:.5em}
+.section-check > label > textarea {resize:vertical}
+.section-check :is(p,legend,summary,button,a) {overflow-wrap:anywhere;max-width:100%}
+.learning-figure,.learning-table,.section-check {max-width:100%}
+@media(max-width:375px){.chapter .practice-item label {min-width:0;padding:.5em;gap:.45em}.chapter .practice-item label span{min-width:0;overflow-wrap:anywhere}.chapter figure{margin-inline:0;max-width:100%}.chapter .diagram .node{min-width:0;overflow-wrap:anywhere}}
