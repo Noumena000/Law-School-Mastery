@@ -1,0 +1,116 @@
+[
+  {
+    "id": "predicate-derivation-01",
+    "chapter": "ch10",
+    "concept": "quantification",
+    "family": "Quantification",
+    "difficulty": "Applied",
+    "stem": "Line 1 is ∀x(P(x) → Q(x)). Line 2 is P(a). What can be inserted before using conditional elimination to derive Q(a)?",
+    "answer": 1,
+    "choices": [
+      "P(a) → Q(b)",
+      "P(a) → Q(a), by universal elimination from line 1",
+      "∃x Q(x)"
+    ],
+    "explanations": [
+      "One instantiation substitutes the same term for each free occurrence of x in the scope.",
+      "Instantiate both occurrences of x with a. The resulting antecedent matches line 2.",
+      "The existence of a Q is a later consequence. It does not supply the required conditional."
+    ]
+  },
+  {
+    "id": "predicate-derivation-02",
+    "chapter": "ch10",
+    "concept": "quantification",
+    "family": "Quantification",
+    "difficulty": "Applied",
+    "stem": "You have Q(a) ∧ R(a) and seek ∃x Q(x). Which two-step move reaches the goal?",
+    "answer": 2,
+    "choices": [
+      "Infer Q(b) directly and introduce the existential.",
+      "Derive ∀x Q(x) directly and then infer ∃x Q(x).",
+      "Use conjunction elimination to get Q(a), then existential introduction."
+    ],
+    "explanations": [
+      "The conjunction concerns a, and supplies no basis for changing names to b.",
+      "No arbitrariness condition allows this generalization from the given conjunction.",
+      "The first rule isolates Q(a). The second records that at least one object is Q."
+    ]
+  },
+  {
+    "id": "predicate-derivation-03",
+    "chapter": "ch10",
+    "concept": "existential-import",
+    "family": "Existential import",
+    "difficulty": "Applied",
+    "stem": "From ∃x P(x), a learner immediately writes P(a), where a was used for the archive’s director in an earlier premise. What is the problem?",
+    "answer": 0,
+    "choices": [
+      "The existential does not establish that the previously named director is its witness.",
+      "P(a) is always false whenever ∃x P(x) holds.",
+      "The existential premise guarantees P(a) but cannot guarantee an existential conclusion."
+    ],
+    "explanations": [
+      "Existential elimination introduces a fresh witness parameter in a subproof and constrains what may be taken out.",
+      "The named person may satisfy P. The premises simply do not guarantee it.",
+      "This reverses the semantic relation. The existential does not identify a particular named witness."
+    ]
+  },
+  {
+    "id": "predicate-derivation-04",
+    "chapter": "ch10",
+    "concept": "existential-import",
+    "family": "Existential import",
+    "difficulty": "Applied",
+    "stem": "Given ∃x P(x) and ∀x(P(x) → Q(x)), suppose a fresh parameter c satisfies P in a subproof. You derive Q(c) and then ∃x Q(x). Which claim can leave the subproof by existential elimination?",
+    "answer": 1,
+    "choices": [
+      "P(c)",
+      "∃x Q(x)",
+      "Q(c)"
+    ],
+    "explanations": [
+      "This depends on the temporary witness assumption and contains the fresh parameter.",
+      "The conclusion no longer contains the fresh parameter and the derivation establishes it for any suitable witness.",
+      "This is derived inside the subproof, but also contains the witness parameter."
+    ]
+  },
+  {
+    "id": "predicate-derivation-05",
+    "chapter": "ch10",
+    "concept": "quantification",
+    "family": "Quantification",
+    "difficulty": "Applied",
+    "stem": "From ∀x(P(x) → Q(x)) and ∀x(Q(x) → R(x)), a proof instantiates each conditional at a new arbitrary object c. It assumes P(c), derives R(c), and discharges the assumption to obtain P(c) → R(c). What is licensed next?",
+    "answer": 2,
+    "choices": [
+      "Generalize to ∀x R(x) directly from the temporary line R(c).",
+      "Add P(c) as a premise and infer ∀x P(x).",
+      "Infer ∀x(P(x) → R(x)) by universal introduction, provided c occurs in no undischarged assumption."
+    ],
+    "explanations": [
+      "That line was obtained under the discharged assumption P(c) and is unavailable at outer scope.",
+      "No line establishes P(c) in the outer proof.",
+      "The conditional was derived for an arbitrary parameter, and the earlier P(c) assumption has been discharged."
+    ]
+  },
+  {
+    "id": "predicate-derivation-06",
+    "chapter": "ch10",
+    "concept": "quantification",
+    "family": "Quantification",
+    "difficulty": "Applied",
+    "stem": "A derivation contains an undischarged premise P(a). The learner obtains P(a) ∨ Q(a) by disjunction introduction. Why is universal introduction to ∀x(P(x) ∨ Q(x)) unavailable?",
+    "answer": 0,
+    "choices": [
+      "The line depends on an undischarged premise about the same parameter a.",
+      "A disjunction cannot occur within a universal formula.",
+      "Universal introduction can never follow disjunction introduction."
+    ],
+    "explanations": [
+      "The reasoning establishes the disjunction for a specifically assumed case. It does not establish it for an arbitrary object.",
+      "The grammar permits disjunction inside a quantifier’s scope.",
+      "The restriction concerns dependence on assumptions, not the name of the previous rule."
+    ]
+  }
+]

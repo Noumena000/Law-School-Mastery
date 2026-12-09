@@ -182,7 +182,7 @@ async function brief(c,id) {
     '\n\nMarked facts\n'+record.materialFacts.join(', ')+'\n\nAnnotations\n'+Object.entries(record.annotations).map(([k,v])=>k+': '+v).join('\n'));
 }
 
-async function practice(c) {
+async function practice(c,id) {
   const questions=(await read('questions')).filter(q=>['practice','application'].includes(q.kind)||isCase(q));
   if(!c.current())return;
   const families=[...new Set(questions.map(q=>q.family))];
@@ -198,6 +198,7 @@ async function practice(c) {
   family.onchange=filter;
   picker.onchange=show;
   filter();
+  if(questions.some(q=>q.id===id)){picker.value=id;show();}
 }
 
 async function socratic(c,id) {

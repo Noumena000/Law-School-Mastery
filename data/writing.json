@@ -37,7 +37,25 @@
       "Publish edited versions with explicit annotations and preserve complete originals for supervised research.",
       "Delay public release of disputed segments until a review panel makes findings about risk and historical value."
     ],
-    "task": "Decide what should be available, to whom, and on what terms. Address a serious concern about suppressing testimony or exposing third parties."
+    "task": "Decide what should be available, to whom, and on what terms. Address a serious concern about suppressing testimony or exposing third parties.",
+    "model": [
+      {
+        "text": "The archive should publish contextualized excerpts online and maintain controlled access to the complete recordings. The most important tradeoff concerns what online publication does to testimony given for a different audience. A catalog that acknowledges disputes and provides a path to the full material can serve public inquiry without giving every allegation unlimited reach.",
+        "note": "Chooses a tiered policy and identifies the difference between preserving testimony and distributing it publicly."
+      },
+      {
+        "text": "Complete public release offers a real scholarly benefit. Researchers can hear hesitations, questions, and disagreement that an edited excerpt may omit. Yet access by search engines changes the practical audience for an accusation. The fact that a speaker agreed to educational use once does not settle whether public online circulation fits the circumstances of that agreement. The archive should document original permissions before publishing and invite affected people to supply contextual responses where feasible.",
+        "note": "Presents the strongest case for full release before explaining why the original permissions and distribution setting matter."
+      },
+      {
+        "text": "A controlled reading process introduces risks of its own. It may favor researchers with scarce time or institutional connections, and staff could use discretion to suppress uncomfortable material. To answer this objection, the archive should publish a neutral access standard, permit remote requests, and identify when an excerpt was withheld and why at a level that does not repeat the disputed accusation. A review procedure would make denial contestable.",
+        "note": "Concedes a genuine access and fairness problem, then gives specific safeguards tied to the chosen policy."
+      },
+      {
+        "text": "This approach preserves the original record, exposes the archive’s editorial role, and leaves room for changes when new permissions or reliable contextual records emerge. It gives public access priority where the record can be presented responsibly and requires a narrower channel where searchable circulation would create a foreseeable risk.",
+        "note": "Draws the recommendation together and specifies when later information could change the initial decision."
+      }
+    ]
   },
   {
     "id": "civic-project",
@@ -172,7 +190,25 @@
       "Fund fewer new studies but require preregistered confirmatory stages for strong claims.",
       "Leave exploratory methods flexible and invest in public reporting of negative results."
     ],
-    "task": "Defend a funding portfolio and make clear which kinds of uncertainty it addresses."
+    "task": "Defend a funding portfolio and make clear which kinds of uncertainty it addresses.",
+    "model": [
+      {
+        "text": "The agency should reserve a modest share of its budget for replicating findings that could influence several later projects, and keep the remainder open to exploratory proposals. Replication protects the expected value of follow-on work, while exploratory studies provide the hypotheses worth checking. Allocating by downstream stakes preserves both functions.",
+        "note": "States a conditional funding priority and distinguishes the complementary purpose of replication and exploration."
+      },
+      {
+        "text": "A promising exploratory study can be worth conducting even when its result is uncertain. Trouble arises when several laboratories use that single result to justify expensive next steps. If the result depended on an unrecognized feature of the original sample, checking it under prespecified comparable conditions may prevent duplicated investment. Give priority to claims with a clear test and a well-described design.",
+        "note": "Explains the mechanism by which selective replication can protect research resources."
+      },
+      {
+        "text": "The strongest objection is opportunity cost. A fixed share may crowd out original work in fields where there are few mature findings ready for a direct test. A response is to cap the reserved share and allow unused funds to return to the main competition when no proposal meets the novelty and consequence criteria. This makes the cost visible instead of assuming that every replication is equally valuable.",
+        "note": "States a serious counterargument and gives a feasible rule that limits the tradeoff."
+      },
+      {
+        "text": "Review the policy after multiple funding cycles using evidence about whether supported replications informed later decisions. A result that differs from the original is not automatically a failure of the program. Its value can lie in identifying a limit on generalization, especially if the comparison was planned and interpretable.",
+        "note": "Adds an evaluation criterion and explains why a discrepant result can be informative."
+      }
+    ]
   },
   {
     "id": "crosswalk",

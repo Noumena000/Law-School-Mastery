@@ -1,12 +1,12 @@
 import { cumulativeReview, reviewLibrary } from './cumulative-review.mjs';
 import { foundationsLibrary, lawFoundations } from './law-foundations.mjs';
-import { predicateLab } from './predicate.mjs';
+import { predicateLab, predicateProofs } from './predicate.mjs';
 import { initSectionChecks, sectionEvidence, retrievalSuggestions } from './section-checks.mjs';
 import { initMobileSymbols } from './mobile-symbols.mjs';
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
 import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat, confidenceOptions } from './state.mjs';
 import { initTextbook } from './textbook.mjs';
-import { choices, entry, logical, reading, exams, readingSets } from './practice.mjs';
+import { entry, logical, logicalItems, reading, exams, readingSets } from './practice.mjs';
 import { writing, flashcards, journal, planner } from './workshops.mjs';
 import { exportGlossary, exportTextbook } from './export.mjs';
 import { compareFormulas } from './logic.mjs';
@@ -132,16 +132,10 @@ function assessmentPanel(check) {
   const section=document.createElement('section');
   section.className='course-panel';
   section.dataset.assessment=check.id;
-  section.innerHTML='<h2>Record a mastery check</h2><form>'+choices(check)+
-    '<button>Submit answer</button><div role="status"></div></form>';
-  const form=$('form',section);
-  form.onsubmit=e=>{
-    e.preventDefault();
-    const selected=Number(new FormData(form).get('choice'));
-    state.attempts.push({id:check.id,area:'lesson',selected,correct:selected===check.answer,at:Date.now()});
-    save();
-    $('[role=status]',form).textContent=(selected===check.answer?'Correct. ':'Revisit this distinction. ')+check.explanations[selected];
-  };
+  section.innerHTML='<h2>Record a mastery check</h2>';
+  const form=entry({state,save,log},check,'lesson');
+  $('button[type="submit"]',form).textContent='Submit answer';
+  section.append(form);
   return section;
 }
 async function addLegacyAssessment(id,token) {
@@ -169,7 +163,7 @@ async function lesson(c,id,focusQuestion) {
   const titles=n=>chapters.find(ch=>ch.id==='ch'+n)?.title||'Chapter '+n;
   const previous=Number(id.slice(2))-1,next=previous+2;
   const check=assessments.find(a=>a.chapter===id);
-  const readingPractice=chapters.find(ch=>ch.id===id)?.readingPractice;
+  const {readingPractice,writingPractice=[]}=chapters.find(ch=>ch.id===id)||{};
   c.body.innerHTML='<div class="course-actions print-exclude"><button data-mark>Bookmark chapter</button><button data-print>Print chapter</button></div>'+
     '<p>Related foundations · '+prerequisites.split(',').map(n=>link('ch'+n,titles(n))).join(' · ')+'</p>'+
     parts.map(block=>{
@@ -178,6 +172,7 @@ async function lesson(c,id,focusQuestion) {
       return '<section><h2>'+esc(head)+'</h2>'+content.split('\n').filter(Boolean).map(paragraph).join('')+
         (answer?disclosure('Review reasoning',paragraph(answer)):'')+'</section>';
     }).join('')+(readingPractice?'<p>'+link('reading/'+readingPractice,'Open the original reading practice')+'</p>':'')+
+    (writingPractice.length?'<h2>Further model essays</h2>'+list(writingPractice.map(item=>link('writing/'+item.id,item.title))):'')+
     '<section data-lesson-practice><h2>Apply the method</h2></section><div data-assessment-slot></div>'+
     '<h2>References</h2>'+list(sources.trim().split(',').map(reference))+
     '<div class="nextprev">'+link('ch'+previous,'← '+titles(previous))+(next<=60&&chapters.some(ch=>ch.id==='ch'+next)?link('ch'+next,titles(next)+' →'):'')+'</div>';
@@ -201,9 +196,11 @@ async function lesson(c,id,focusQuestion) {
   if(check)$('[data-assessment-slot]',c.body).replaceWith(assessmentPanel(check));
 }
 async function progress(c, resume=false) {
-  const [,jd,examples,foundations,reviewGroups]=await Promise.all([
+  const [,jd,examples,foundations,reviewGroups,mastery,lr,rc,jdQuestions,derivations]=await Promise.all([
     indexReady,jdChapters().catch(()=>[]),load('data/lesson-practice.json'),
     foundationsLibrary().catch(()=>({chapters:[]})),reviewLibrary().catch(()=>[]),
+    load('data/assessments.json').catch(()=>[]),logicalItems().catch(()=>[]),readingSets().catch(()=>[]),
+    load('data/jd-next/questions.json').catch(()=>[]),predicateProofs().catch(()=>[]),
   ]);
   if(!c.current())return;
   for(const item of examples) sectionItems.set(item.id,{concept:item.concept,section:item.chapter+'/'+item.id});
@@ -213,6 +210,16 @@ async function progress(c, resume=false) {
   for(const review of reviewGroups) for(const item of review.questions) {
     sectionItems.set(item.id,{concept:item.concept,section:'cumulative/'+review.id});
   }
+  const tag=(item,area,section)=>{
+    const concept=item.concept||String(item.family||"General practice").toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+    sectionItems.set(item.id,{concept,area,section});
+  };
+  for(const item of mastery)tag(item,'lesson',item.chapter);
+  for(const item of derivations)tag(item,'lesson','predicate/proofs/'+item.id);
+  for(const item of lr)tag(item,'LR','logical/'+item.id);
+  for(const passage of rc)for(const item of passage.questions)tag(item,'RC','reading/'+passage.id+'/'+item.id);
+  for(const item of jdQuestions)tag(item,'JD',item.kind==='mastery'||item.kind==='application'
+    ?'jd-lesson/'+item.chapter:'jd-practice/'+item.id);
   const recent=Object.entries(state.viewed).sort((a,b)=>b[1]-a[1]).slice(0,5);
   const legacy=readLegacy(localStorage);
   const marks=[...new Set([...state.marks,...(legacy.marks||[]).map(n=>'ch'+n)])];
@@ -260,7 +267,7 @@ async function progress(c, resume=false) {
     '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
     list(summaries)+paragraph('JD-Next chapters viewed · '+jd.filter(ch=>state.viewed[ch.id]).length+' · Case briefs saved · '+Object.keys(state.jdBriefs).length)+'<p>'+link('jd-next','Return to JD-Next')+(state.jdSession&&state.jdSession.phase!=='done'?' · '+link('jd-exam','Resume JD-Next practice'):'')+'</p>'+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
     '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
-    '<h2>Practice by concept</h2><p>Concept coverage includes tagged textbook and foundation questions and cumulative reviews. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
+    '<h2>Practice by concept</h2><p>Concept evidence includes textbook checks, cumulative reviews, and the Logical Reasoning, Reading Comprehension, and JD-Next banks. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
     (conceptRows.length?list(conceptRows):'<p>Try an application question in '+link('ch5','Chapter 5')+' to begin.</p>')+
     (reviews.length?'<h3>Review topics</h3>'+list(reviews):'')+
     '<h3>Spaced retrieval</h3><p>Suggestions are based on your recent practice. A concept returns after one day following an answer to revisit, or seven days following a correct answer. New examples take priority when available.</p>'+
@@ -371,7 +378,8 @@ function route() {
   const token=++active;
   const legacy=readLegacy(localStorage);
   const raw=location.hash.slice(1)||legacy.last||'platform';
-  const [id,arg]=raw.split('/');
+  const [id,...path]=raw.split('/');
+  const arg=path.join('/');
   if(/^ch[1-9][0-9]?(?:-s[0-9]+)?$/.test(id)){
     const chapter=id.split('-')[0];
     state.viewed[chapter]=Date.now();

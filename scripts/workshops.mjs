@@ -25,7 +25,7 @@ export async function writing(c, selectedId, jd=false) {
     ['Application','Link each relevant fact to a rule element.'],['Counterargument','Give the strongest competing interpretation.'],
     ['Conclusion and remedy','Qualify the result and distinguish liability from relief.']
   ]:rubric;
-  c.body.innerHTML=(jd?'<p>For a neutral memorandum, predict rather than advocate. For an examination answer, apply each supplied rule to facts and counterfacts. For philosophical analysis, assess the rule’s justification separately. The official writing window is 45 minutes overall, including suggested preparation. Use the 45-minute button once to practise both within one window. <a href="'+esc(spec.source)+'">Official format</a>.</p>':
+  c.body.innerHTML=(jd?'<p>For a neutral memorandum, predict rather than advocate. For an examination answer, apply each supplied rule to facts and counterfacts. For philosophical analysis, assess the rule’s justification separately. Use the optional 45-minute practice timer for planning and writing together. The provider publishes conflicting writing windows. Review the formats on the '+link('jd-next','JD-Next track page')+'.</p>':
     '<p>Use the untimed workshop by default. Standard LSAC timing uses '+spec.analysisMinutes+' minutes of analysis and '+spec.essayMinutes+' minutes of writing. On the official task the option to advance opens after '+spec.earliestTransitionMinutes+' minutes. <a href="'+esc(spec.source)+'">LSAC writing requirements</a>.</p>')+
     select('scenario','Original writing scenario',scenarios.map(s=>[s.id,s.title]))+'<div data-workshop></div>';
   const selector=$('[name=scenario]',c.body);

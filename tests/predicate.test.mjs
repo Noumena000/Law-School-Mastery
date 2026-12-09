@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {evaluatePredicate,inspectPredicateCase} from '../scripts/predicate.mjs';
 
 test('quantifier order distinguishes independent witnesses from a common witness',()=>{
@@ -32,5 +33,17 @@ test('all sixteen relation matrices obey row and column semantics',()=>{
     const result=inspectPredicateCase('order',positions.filter((_,i)=>mask & (1<<i)));
     assert.equal(result.premises[0],(aa||ab)&&(ba||bb));
     assert.equal(result.conclusion,(aa&&ba)||(ab&&bb));
+  }
+});
+
+test('quantified derivations practice scope, introduction, elimination and fresh witnesses',()=>{
+  const items=JSON.parse(readFileSync(new URL('../data/predicate-derivations.json',import.meta.url)));
+  assert.equal(items.length,6);
+  assert.equal(new Set(items.map(q=>q.id)).size,6);
+  assert.deepEqual(items.map(q=>q.answer),[1,2,0,1,2,0]);
+  for(const q of items) {
+    assert.equal(q.choices.length,3);
+    assert.equal(q.explanations.length,3);
+    assert(q.explanations.every(text=>text.length>30));
   }
 });

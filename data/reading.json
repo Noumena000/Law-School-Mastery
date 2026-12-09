@@ -2403,5 +2403,336 @@
         ]
       }
     ]
+  },
+  {
+    "id": "stream-sampling",
+    "title": "Science · Balancing a stream-monitoring design",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A regional water program estimated that a small stream became cleaner after a new treatment process began. Monitors collected three samples upstream and three downstream on each scheduled visit. The program compared mean downstream turbidity, a measure of how much suspended material clouds the water, for the month before and the month after treatment.",
+          "A hydrologist notes that sampling was scheduled separately from weather. In the earlier month, several visits followed storms, while every later visit occurred during dry weather. Heavy rain can increase turbidity even when the treatment process has no effect. Increasing the number of samples collected at a given visit could make the estimate of turbidity on that day more precise if the samples provide additional independent information, without correcting the difference in which days were measured.",
+          "The hydrologist proposes sampling both sites at fixed intervals during storms and during dry conditions. Measurements before and after treatment should share the same weather categories. The upstream readings can supply context because treatment is applied between the two sites. However, a tributary enters between them. Its flow may vary independently, so upstream turbidity alone cannot settle whether a downstream change came from treatment.",
+          "The program can still act on its preliminary measurements, for example by scheduling a closer inspection. The author treats them as a reason for inquiry and emphasizes that a persuasive evaluation depends on a design that turns rival explanations into observations the program can compare."
+        ]
+      }
+    ],
+    "thesis": "The preliminary downstream change warrants investigation, but a monitoring design must address weather and tributary variation before confidently attributing it to treatment.",
+    "viewpoints": "The program reports a favorable temporal comparison. The hydrologist identifies a selection problem and proposes measurements that address it while noting another possible influence.",
+    "analysis": [
+      "Defines the outcome and the initial before-and-after comparison.",
+      "Shows that the schedule can confound weather with timing, and separates measurement precision from coverage.",
+      "Proposes a stronger comparison and qualifies the use of an upstream baseline.",
+      "Explains the evidence’s provisional practical use and the purpose of a better design."
+    ],
+    "questions": [
+      {
+        "id": "rc-stream-sampling-1",
+        "chapter": "ch33",
+        "family": "Main idea",
+        "difficulty": "Intermediate",
+        "stem": "Which choice best expresses the passage’s main point?",
+        "evidence": "¶2–4 explain why the result can motivate inquiry and what the design must distinguish.",
+        "answer": 2,
+        "choices": [
+          "Treatment reliably reduces turbidity whenever storms are absent.",
+          "Monitoring should disregard weather and record only differences between sites.",
+          "A lower downstream reading warrants inquiry, but a better design is needed to attribute it to treatment.",
+          "Storm sampling should replace all dry-weather testing.",
+          "Upstream sampling is useless because a tributary enters below it."
+        ],
+        "explanations": [
+          "The existing design does not establish a treatment effect.",
+          "Weather is a central source of variation to compare.",
+          "This preserves both the provisional significance and the methodological qualification.",
+          "The proposed design includes both categories.",
+          "The hydrologist says it supplies context with a limitation."
+        ]
+      },
+      {
+        "id": "rc-stream-sampling-2",
+        "chapter": "ch42",
+        "family": "Argumentative role",
+        "difficulty": "Intermediate",
+        "stem": "Why is collecting more samples at an existing visit mentioned?",
+        "evidence": "¶2 distinguishes estimating daily turbidity from selecting comparable days.",
+        "answer": 1,
+        "choices": [
+          "It explains why storms became less frequent.",
+          "It illustrates a precision gain that leaves the comparison bias intact.",
+          "It establishes that the after-treatment findings must be wrong.",
+          "It gives a way to remove the tributary’s influence.",
+          "It describes the final benefit of a randomized treatment trial."
+        ],
+        "explanations": [
+          "Sample counts do not affect weather.",
+          "More observations within a visit do not change when the program visited.",
+          "The concern concerns attribution rather than the truth of the measured values.",
+          "The tributary issue is separate from repeated measurement at a given day.",
+          "The author does not describe randomized assignment."
+        ]
+      },
+      {
+        "id": "rc-stream-sampling-3",
+        "chapter": "ch42",
+        "family": "Inference",
+        "difficulty": "Intermediate",
+        "stem": "Why does the tributary matter to the proposed comparison?",
+        "evidence": "¶3 identifies an intervening influence that may vary independently.",
+        "answer": 4,
+        "choices": [
+          "It establishes that the upstream readings are fabricated.",
+          "It proves that treatment can never work.",
+          "It shows that both sites receive treatment at once.",
+          "It explains why weather should be omitted from the design.",
+          "It can affect downstream turbidity independently of changes seen upstream."
+        ],
+        "explanations": [
+          "An intervening tributary does not discredit prior upstream measurement.",
+          "Another influence does not eliminate the possibility of a treatment effect.",
+          "Treatment is applied between the sites.",
+          "Weather remains an independent problem in the original comparison.",
+          "A between-site input makes simple attribution uncertain even when upstream data are known."
+        ]
+      },
+      {
+        "id": "rc-stream-sampling-4",
+        "chapter": "ch36",
+        "family": "Attitude",
+        "difficulty": "Intermediate",
+        "stem": "Which describes the author’s attitude toward the original measurements?",
+        "evidence": "¶4 accepts their use for closer inspection while limiting causal conclusions.",
+        "answer": 0,
+        "choices": [
+          "Provisionally useful for inquiry, with substantial limits on attribution.",
+          "Fully dismissive of any practical use.",
+          "Confident that treatment caused the improvement.",
+          "Hostile to water monitoring generally.",
+          "Indifferent to whether the result was attributable to treatment."
+        ],
+        "explanations": [
+          "The author credits their investigative value and specifies the need for a stronger comparison.",
+          "The author explicitly permits scheduling an inspection.",
+          "That confidence would exceed the comparison’s basis.",
+          "The author supports a stronger monitoring design.",
+          "The source of the change is central to the evaluation."
+        ]
+      },
+      {
+        "id": "rc-stream-sampling-5",
+        "chapter": "ch42",
+        "family": "Application",
+        "difficulty": "Intermediate",
+        "stem": "Which new comparison most directly addresses the weather concern?",
+        "evidence": "¶2–3 show the original periods differed in weather and propose comparing within categories.",
+        "answer": 3,
+        "choices": [
+          "Compare the instruments’ serial numbers.",
+          "Take ten additional dry samples in the after-treatment month alone.",
+          "Compare only after-treatment storm samples and before-treatment dry samples.",
+          "Compare before and after separately within planned storm and dry sampling windows.",
+          "Average all upstream readings without recording weather."
+        ],
+        "explanations": [
+          "Equipment identifiers do not align sampling conditions.",
+          "The original imbalance between kinds of days remains.",
+          "This reverses the imbalance rather than addressing it.",
+          "This aligns the relevant weather categories in the two periods.",
+          "Pooling without weather strata does not address the problem named."
+        ]
+      },
+      {
+        "id": "rc-stream-sampling-6",
+        "chapter": "ch38",
+        "family": "Entailment",
+        "difficulty": "Intermediate",
+        "stem": "Which claim is explicitly supported by the passage?",
+        "evidence": "¶1 and ¶2 give the original sampling schedule and conditions.",
+        "answer": 2,
+        "choices": [
+          "The first program sampled only after storms.",
+          "The tributary increased turbidity on every visit.",
+          "The later scheduled visits all took place during dry weather.",
+          "Every day in the first month had rain.",
+          "The hydrologist sampled the tributary and found the same pattern as downstream."
+        ],
+        "explanations": [
+          "Several before visits followed storms, and the passage leaves the others open.",
+          "Its effect is raised as a possibility.",
+          "The statement appears in the comparison of the two observed months.",
+          "The claim concerns samples after storms, not weather on every calendar day.",
+          "No tributary measurement is reported."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "written-reasons",
+    "title": "Comparative passages · Public reasons and administrative practice",
+    "groups": [
+      {
+        "title": "Passage 1",
+        "paragraphs": [
+          "A municipal advisory panel recommends publishing brief reasons whenever a decision changes a resident’s access to a public facility. The panel expects public reasons to expose inconsistency. Residents can compare whether similar requests were distinguished by a relevant rule rather than by assumptions about who deserves the service.",
+          "The panel does not propose posting every internal discussion. It would publish the rules cited, a summary of material facts, and the reason the rule applies. With suitable removal of personal details, the panel argues, a reader can assess the disposition without seeing confidential records or learning who spoke privately."
+        ]
+      },
+      {
+        "title": "Passage 2",
+        "paragraphs": [
+          "A legal researcher agrees that decisions should be open to scrutiny, but warns that official statements of reasons can converge on generic explanations. When officials use the same approved words to explain different decisions, comparability of wording can conceal rather than expose inconsistency. An archive of summaries should therefore be evaluated for informational value.",
+          "The researcher proposes a review sample in which independently authorized reviewers compare a summary to the underlying evidence. Their reports could describe recurrent omissions without publishing private files. The goal is to test whether the public reason follows the materials used to reach the decision. Useful scrutiny depends both on access to reasons and on knowing when the reasons are too thin to support a comparison."
+        ]
+      }
+    ],
+    "thesis": "A emphasizes the transparency gains of sufficiently detailed published reasons, while B adds a way to check whether summaries deliver those gains.",
+    "viewpoints": "Both favor public scrutiny with privacy. B is especially concerned that a formal requirement could generate boilerplate.",
+    "analysis": [
+      "Introduces the proposal and how comparable reasons can expose unequal application.",
+      "Defines what to publish and how to limit intrusion into private deliberation.",
+      "Identifies formal compliance that undermines the intended comparison.",
+      "Suggests limited expert review as a check while retaining privacy."
+    ],
+    "questions": [
+      {
+        "id": "rc-written-reasons-1",
+        "chapter": "ch40",
+        "family": "Relationship",
+        "difficulty": "Intermediate",
+        "stem": "How does Passage 2 relate to the panel’s proposal?",
+        "evidence": "¶1–2 set out a disclosure mechanism and ¶3–4 address the quality of its implementation.",
+        "answer": 1,
+        "choices": [
+          "It rejects the goal of letting residents scrutinize decisions.",
+          "It adds a way to test whether published reasons are adequate for scrutiny.",
+          "It requires publication of internal correspondence.",
+          "It defends generic wording as a sign of consistency.",
+          "It argues that reasons should concern different public facilities."
+        ],
+        "explanations": [
+          "B agrees with scrutiny.",
+          "B acknowledges usefulness and proposes testing whether summaries support comparison.",
+          "B proposes review by authorized people without releasing the underlying files.",
+          "B attributes a masking risk to generic wording.",
+          "The distinction is about informational quality, not the topic or body."
+        ]
+      },
+      {
+        "id": "rc-written-reasons-2",
+        "chapter": "ch40",
+        "family": "Agreement",
+        "difficulty": "Intermediate",
+        "stem": "Which position is shared?",
+        "evidence": "¶2 and ¶4 combine public accountability with limits on opening private material.",
+        "answer": 4,
+        "choices": [
+          "Written reasons are always sufficient for meaningful comparisons.",
+          "Records can be evaluated only by officials who made the decisions.",
+          "An explanation should never include relevant facts about the event.",
+          "Every private record should be posted with a decision.",
+          "The public can benefit from access to informative reasons while private material is withheld."
+        ],
+        "explanations": [
+          "B specifically challenges that assumption.",
+          "B proposes independent review.",
+          "A wants summaries of material facts.",
+          "Both describe ways to avoid general publication of those records.",
+          "A proposes this and B assumes it in advocating a quality check."
+        ]
+      },
+      {
+        "id": "rc-written-reasons-3",
+        "chapter": "ch39",
+        "family": "Argumentative role",
+        "difficulty": "Intermediate",
+        "stem": "What role does the observation about generic language play in Passage 2?",
+        "evidence": "¶3 uses similar language as a case where outward uniformity does not demonstrate equal treatment.",
+        "answer": 0,
+        "choices": [
+          "It identifies a possible mechanism by which the disclosure policy could fall short of its goal.",
+          "It proves all published decisions are arbitrary.",
+          "It establishes that nonpublic materials are irrelevant.",
+          "It illustrates how the public can already identify officials by name.",
+          "It describes the panel’s rule for deciding which facility to close."
+        ],
+        "explanations": [
+          "It explains how publishing a reason may fail to create an informative comparison.",
+          "The warning is conditional.",
+          "B recommends their restricted inspection.",
+          "Names are not the issue in the example.",
+          "The passage concerns reasoning summaries, not an operational closing rule."
+        ]
+      },
+      {
+        "id": "rc-written-reasons-4",
+        "chapter": "ch41",
+        "family": "Material facts",
+        "difficulty": "Intermediate",
+        "stem": "Which summary would both authors have strongest reason to find useful?",
+        "evidence": "¶2 requests material facts and a cited rule. ¶4 adds concern that reasons match the evidence.",
+        "answer": 2,
+        "choices": [
+          "One that simply says “normal procedure was followed.”",
+          "One that reproduces every private discussion without explaining the decision.",
+          "One that names the governing rule and connects it to the facts that actually determined the result, with identifying details removed.",
+          "One that records the same reason for every outcome regardless of the record.",
+          "One that omits the disposition entirely."
+        ],
+        "explanations": [
+          "This is the type of generic reason B worries about and gives little of A’s proposed detail.",
+          "Disclosure by itself lacks A’s comparison structure and conflicts with both passages’ privacy concerns.",
+          "This serves A’s transparency goal and satisfies B’s evidential concern.",
+          "This prevents substantive comparison.",
+          "A reader cannot assess how the rule was applied if the outcome is missing."
+        ]
+      },
+      {
+        "id": "rc-written-reasons-5",
+        "chapter": "ch40",
+        "family": "Inference",
+        "difficulty": "Intermediate",
+        "stem": "Which view is attributed to the legal researcher but is left open by the advisory panel?",
+        "evidence": "¶4 calls for a separate comparison process. ¶1–2 describes publication and privacy without settling how to audit quality.",
+        "answer": 3,
+        "choices": [
+          "Publication should include confidential files.",
+          "Meaningful scrutiny of decisions matters.",
+          "A summary may cite a rule.",
+          "Authorized reviewers should inspect a sample against the underlying evidence.",
+          "Residents never benefit from comparing decisions."
+        ],
+        "explanations": [
+          "Neither supports general release of private files.",
+          "Both support this aim.",
+          "A explicitly proposes citing rules.",
+          "B recommends this particular implementation, while A does not address it.",
+          "Neither makes this categorical claim."
+        ]
+      },
+      {
+        "id": "rc-written-reasons-6",
+        "chapter": "ch37",
+        "family": "Scope",
+        "difficulty": "Intermediate",
+        "stem": "What can reasonably be inferred from Passage 1 about withholding internal discussions?",
+        "evidence": "¶2 says the material facts and reasons may be summarized with suitable redaction.",
+        "answer": 1,
+        "choices": [
+          "The panel believes every private remark is immaterial.",
+          "The panel thinks public scrutiny can proceed without general access to internal discussions.",
+          "The panel denies anyone should ever inspect the original files.",
+          "The panel thinks written rules should be hidden.",
+          "The panel would let officials publish only their preferences."
+        ],
+        "explanations": [
+          "A general publication restriction does not settle each remark’s importance.",
+          "Its proposal intentionally relies on an informative summary instead.",
+          "The passage addresses public release, not all restricted inspection.",
+          "Its summary includes the rules cited.",
+          "The proposal links the rule to the material facts."
+        ]
+      }
+    ]
   }
 ]
