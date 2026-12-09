@@ -2988,13 +2988,13 @@
       "net comparison",
       "quantitative reasoning"
     ],
-    "stimulus": "A publisher will reduce the number of printed copies of a journal while adding a digital edition. Its director predicts that the change will lower the journal's combined production and distribution costs, citing only the money saved from printing and shipping fewer copies. The digital edition has its own production and distribution costs.",
+    "stimulus": "A publisher will reduce the number of printed copies of a journal while adding a digital edition. Its director predicts that the change will lower the journal's combined production and distribution costs, citing only the money saved from printing and shipping fewer copies. The digital edition has its own production and distribution costs; apart from the two changes described, all costs will remain the same.",
     "stem": "Which assumption is required for the stated cost-saving rationale?",
     "choices": [
       "The journal will acquire no new readers.",
       "The digital edition will cost less to produce per page than the printed edition.",
       "Every subscriber who receives the digital edition will stop receiving print copies.",
-      "The net additional costs attributable to the digital edition will be less than the printing and shipping savings, given no other cost changes.",
+      "The additional net cost of producing and distributing the digital edition is less than the printing and shipping savings.",
       "Printing costs are currently the publisher's largest expense."
     ],
     "answer": 3,
@@ -3336,7 +3336,7 @@
       "comparative evidence",
       "scope"
     ],
-    "stimulus": "Two historians independently coded the same set of letters for explicit references to a political reform. They agreed on the presence or absence of such references in most letters, but frequently disagreed when reform was alluded to without being named. The study did not compare their coding of other political subjects.",
+    "stimulus": "Two historians independently coded the same set of letters for explicit references to a political reform. They agreed substantially more often when coding letters that named the reform than when coding letters that alluded to the reform without naming it. The study did not compare their coding of other political subjects.",
     "stem": "Which statement is most strongly supported?",
     "choices": [
       "Agreement was generally better for the study's clearly explicit coding cases than for its indirect-reference cases.",
@@ -3347,7 +3347,7 @@
     ],
     "answer": 0,
     "explanations": [
-      "This reflects the observed contrast between ordinary explicit cases and the frequently disputed allusions, without generalizing beyond the study.",
+      "The option reports the specified comparative agreement and limits it to the coding task.",
       "Other topics were not measured.",
       "No dating comparison is given.",
       "Disagreement is not proof of inability.",
