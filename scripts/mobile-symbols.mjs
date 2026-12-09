@@ -8,7 +8,7 @@ export function initMobileSymbols(root=document) {
     const existing=[...document.querySelectorAll('[data-lab-target]')].filter(b=>b.dataset.labTarget===field.id);
     // Extend existing controls rather than displaying a duplicate toolbar.
     const previous=existing[0]?.parentElement;
-    if(previous)previous.hidden=true;
+    if(previous)previous.style.display='none';
     field.autocomplete='off'; field.spellcheck=false;
     const toolbar=document.createElement('div');
     toolbar.className='symbol-toolbar';toolbar.setAttribute('role','group');toolbar.setAttribute('aria-label','Logic symbols for '+(field.labels?.[0]?.textContent.trim()||field.id||field.name));
