@@ -78,7 +78,7 @@ const indexReady=load('content/index.json').then(newChapters=>{
     newChapters.filter(ch=>ch.part===i+6).map(ch=>link(ch.id,ch.id.slice(2)+' · '+ch.title)).join('')).join(''));
   const end=$('#ch30 .nextprev');
   if(end&&newChapters.length)end.insertAdjacentHTML('beforeend',link(newChapters[0].id,'Next chapter →'));
-  const requested=location.hash.slice(1);
+  const requested=location.hash.slice(1).split('/')[0];
   if(newChapters.some(ch=>ch.id===requested))window.dispatchEvent(new HashChangeEvent('hashchange'));
   return chapters;
 }).catch(error=>{storageStatus.textContent=error.message;return chapters});
