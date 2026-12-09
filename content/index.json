@@ -2,27 +2,32 @@
   {
     "id": "ch31",
     "title": "The Epistemology of Reading",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-hearing-access"
   },
   {
     "id": "ch32",
     "title": "Contextual Interpretation and Textual Evidence",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-narrative-gaps"
   },
   {
     "id": "ch33",
     "title": "Main Ideas and Central Theses",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-migratory-measure"
   },
   {
     "id": "ch34",
     "title": "Passage Structure and Organization",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-review-standards"
   },
   {
     "id": "ch35",
     "title": "Authorial Intention and Rhetorical Purpose",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-review-standards"
   },
   {
     "id": "ch36",
@@ -33,17 +38,20 @@
   {
     "id": "ch37",
     "title": "Explicit and Implicit Claims",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-hearing-access"
   },
   {
     "id": "ch38",
     "title": "Textual Inference and Entailment",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-migratory-measure"
   },
   {
     "id": "ch39",
     "title": "Evidence, Examples, and Argumentative Roles",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-narrative-gaps"
   },
   {
     "id": "ch40",
@@ -66,12 +74,14 @@
   {
     "id": "ch43",
     "title": "Ambiguity, Scope, and Interpretive Constraints",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-migratory-measure"
   },
   {
     "id": "ch44",
     "title": "Advanced Reading Comprehension Workshop",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-hearing-access"
   },
   {
     "id": "ch45",
