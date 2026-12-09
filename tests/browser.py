@@ -540,6 +540,8 @@ try:
         assert "section-check-editorial-4-12" in exported_textbook
         assert "section-check-editorial-19-03" in exported_textbook
         assert "section-check-editorial-24-bayes" in exported_textbook
+        assert "section-check-editorial-30-layers" in exported_textbook
+        assert "Capstone: coordinating the standards of rational evaluation" in exported_textbook
         assert "Extended reasoning and independent transfer" in exported_textbook
         assert "Pairwise compatibility does not settle a whole theory" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
@@ -554,7 +556,7 @@ try:
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
 
-        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch26-s7", "ch28", "ch32", "ch36", "ch40", "reading/labels-and-ownership", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-lesson/jd-08", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch25-editorial-transfer", "ch26-s7", "ch27-editorial-transfer", "ch28", "ch29-editorial-transfer", "ch30-editorial-transfer", "ch32", "ch36", "ch40", "reading/labels-and-ownership", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-lesson/jd-08", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:

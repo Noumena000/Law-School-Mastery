@@ -1,5 +1,9 @@
 # Content validation
 
+## December 9 applied reasoning and integration reviews
+
+See [Chapters 20–24](docs/APPLIED_REASONING_REVIEW_2026-12.md) and [Chapters 25–30](docs/INTEGRATION_REVIEW_2026-12.md) for substantive academic changes, reviewed examples, assessment additions, internal reasoning checks, and outstanding limitations. PR #19 passed its regression gate and merged. The integration candidate's source checks passed; its complete technical gate and independent academic validation remain open.
+
 ## Foundational instructional increment
 
 The internal review covered LSAT Chapters 2–4 and JD-Next lessons 2–6. It checked the truth and validity distinction, interpretation and proof steps, the contrast between contrary and contradictory claims, quantifier denial, source attribution, case posture, and the scope of judicial decisions. Simplified disputes precede the opinion applications. Primary opinions checked include [Hawkins](https://opencasebook.org/casebooks/11593-contracts-2024/resources/1.1.1-hawkins-v-mcgee/), [Wood and Hamer](https://opencasebook.org/casebooks/477-contracts-casebook-digital-version/as-printable-html/1/), and [Lefkowitz](https://law.justia.com/cases/minnesota/supreme-court/1957/37-220.html). Logic checks use [forall x: Calgary](https://forallx.openlogicproject.org/html/) and [Logical Consequence](https://plato.stanford.edu/entries/logical-consequence/).

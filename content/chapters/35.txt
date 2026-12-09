@@ -1,6 +1,6 @@
 35 | Authorial Intention and Rhetorical Purpose | 32,34 | hermeneutics,pragmatics
-## Communicative functions
-An author may introduce a story to motivate a distinction, cite a rival to expose a dilemma, or concede a point to isolate disagreement. Purpose questions ask about publicly recoverable functions. Inferring a private motive such as embarrassment requires different and usually unavailable evidence.
+## Rhetorical function in LSAT passages
+Chapter 32 distinguishes textually supported interpretation from speculation about private motives. Here the task is narrower: identify what a particular sentence, example, or concession contributes to the author's argument. A detail may introduce a problem, supply evidence, illustrate a distinction, or qualify a thesis. Choose the function at the scope requested by the question, not a general description of the passage's subject.
 ## Objectives and prerequisites
 Explain a detail's purpose at the right level of scope. Distinguish a deliberately framed contrast from an incidental effect on a reader. Review contextual inference and structure.
 ## Worked example

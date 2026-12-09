@@ -1,7 +1,19 @@
 # Logic & Reasoning Mastery
 
+## Current integration checkpoint
+
+Chapters 25–30 now have substantive worked explanations, 40 embedded untimed checks and 12 original five-option LR questions. The preceding applied reasoning release passed CI and merged as PR #19. Resume the next editorial increment at Chapter 31, with the [integration register](docs/INTEGRATION_REVIEW_2026-12.md) controlling scope and verification. The latest candidate is not yet a verified release.
+
 ## Mission
-Teach logic as an independent academic discipline and apply it to LSAT preparation. Preserve the existing law-school tracks, routes, chapter IDs, exercise IDs and browser storage keys.
+Prepare learners for the LSAT, JD-Next and law school. Teach logic, reasoning, reading and argumentation in proportion to their relevance to those purposes. The separate Philosophy Mastery repository is the home of general philosophy and advanced academic logic; do not expand those subjects here as independent ends. Preserve existing advanced resources as optional reference and retain all existing chapter IDs, routes, exercise IDs and browser storage keys.
+
+## Recommended routes (shared material, not separate duplicate courses)
+
+- **LSAT essentials:** Chapters 1–7 and 10 (ordinary-language foundations), 13–18 (informal and evidential reasoning), 20–29 (question methods), 31–44 (reading), and 45, 46, 49, 51 (writing essentials). Chapter 52 introduces task selection; use 54–57 for practice and review, 58–60 for optional examination rehearsal. Official LawHub practice complements original questions.
+- **Supporting reference:** Existing advanced formal chapters and laboratories, Chapter 19 on abduction, and Chapter 30's applied capstone remain accessible for targeted review. Do not treat them as required prerequisites or expand them into an independent academic curriculum.
+- **Legal education:** JD-Next and Law School Foundations remain separate optional tracks. GRE remains deferred.
+
+These are recommendations, not prerequisites enforced by the software. All published chapter IDs remain accessible and every form of writing or timing remains voluntary. The official LSAT Argumentative Writing task itself requires an essay if the learner sits the examination.
 
 ## Shared sequence
 1. Chapters 1–4: argument reconstruction, truth, validity, soundness, entailment and logical relationships.

@@ -1,7 +1,7 @@
 import { $, $$, esc, link, load, download, paragraph, disclosure, list, letter } from './ui.mjs';
 
 const liveCourse='https://noumena000.github.io/Law-School-Mastery/';
-const title='Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation';
+const title='LSAT & Legal Reasoning Mastery: Preparation for Law School';
 const strip=element=>{
   const clone=element.cloneNode(true);
   clone.removeAttribute('hidden');

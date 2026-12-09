@@ -1,6 +1,6 @@
 31 | The Epistemology of Reading | 3,15 | pragmatics,argument
-## What successful reading establishes
-Reading an argumentative passage yields several different kinds of knowledge. You can learn that a writer asserts a proposition, that the writer has offered a reason for it, or that it is supported by the passage as a whole. Only the first of those follows directly from an unqualified assertion in the author's voice. The writer could make a claim without establishing it. Conversely, the passage could support an implication that the writer never states in a single sentence.
+## What an LSAT reading answer must establish
+Reading Comprehension requires distinguishing what a passage explicitly states, what it warrants by inference, and whether its argument is sound. A passage can report an opposing view without endorsing it. It can assert a conclusion without proving it. A correct answer to a textual-inference question need not be a true claim about the world; it must meet the degree of support the question asks for. Chapter 32 develops contextual evidence, Chapter 35 treats rhetorical function, and Chapter 38 addresses strict textual consequence.
 ## Objectives and prerequisites
 Distinguish content attribution, inference, and evaluation. Rank interpretations by their textual support. Review semantic entailment and inductive strength before using them as categories of support.
 ## Worked comparison

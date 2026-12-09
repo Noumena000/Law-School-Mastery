@@ -1,6 +1,6 @@
 53 | Distractor Analysis and Common Traps | 25,52 | lsat,argument
 ## Diagnose attraction
-A distractor can state a true fact while missing the question, mirror key vocabulary with a changed target, or offer a stronger claim than the evidence warrants. Track the particular word or scope shift that makes the tempting choice different from the supported one.
+This chapter classifies why tempting wrong answers fail. Chapter 54 puts that diagnosis into a two-finalist comparison procedure. A distractor can preserve the stimulus's words while changing its claim, or state a true fact while answering a different question. Identify the precise mismatch rather than memorize a list of suspicious words.
 ## Objectives and prerequisites
 Classify wrong answers by failure mechanism and invent a counterexample to an overstatement. Review scope and question types.
 ## Worked example
