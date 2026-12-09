@@ -38,6 +38,10 @@ test('chapter identifiers, references, prerequisites and assessments resolve',()
     if (chapter.readingPractice) {
       assert(rc.some(set=>set.id===chapter.readingPractice&&set.questions.some(q=>q.chapter===chapter.id)));
     }
+    if (chapter.writingPractice) {
+      const scenarios=data('writing');
+      for(const link of chapter.writingPractice)assert(scenarios.some(s=>s.id===link.id&&s.model.length===4));
+    }
   }
 });
 
@@ -55,6 +59,7 @@ test('all questions have valid keys, rationales, types and unique stable identif
   const all=[...lr,...rc.flatMap(p=>p.questions),...assessments,...examples];
   assert.equal(all.length,new Set(all.map(q=>q.id)).size);
   for(const q of all){
+    if (q.id.startsWith('assessment-')) assert(q.concept&&q.difficulty&&q.family,q.id);
     assert(q.stem.trim().length>0,q.id);
     assert(chapterIds.includes(q.chapter),q.id);
     assert(q.choices.length===5||(q.id.startsWith('assessment-')||q.id.startsWith('lesson-transfer-'))&&q.choices.length===3,q.id);
@@ -261,4 +266,28 @@ test('spaced review waits, prioritizes unfamiliar examples and preserves retry h
   assert.deepEqual(retrievalSuggestions(items,attempts,7*86_400_000+1).map(x=>x.id),['b','c']);
   assert.deepEqual(retrievalSuggestions(items,[...attempts,{id:'a',area:'lesson',at:86_400_002,correct:true}],86_400_002),[]);
   assert.equal(attempts.length,2);
+});
+
+test('retrieval keeps exam-family history separate from same-named lesson records',async()=>{
+  const {retrievalSuggestions,sectionEvidence}=await import('../scripts/section-checks.mjs');
+  const items=new Map([
+    ['example-1',{concept:'task-fit',area:'RC',section:'reading/example/one'}],
+    ['example-2',{concept:'task-fit',area:'RC',section:'reading/example/two'}],
+  ]);
+  const attempts=[{id:'example-1',area:'RC',at:5,correct:false},{id:'example-2',area:'lesson',at:7,correct:true}];
+  const {concepts}=sectionEvidence(items,attempts);
+  assert.equal(concepts.get('task-fit').tried,1);
+  assert.equal(retrievalSuggestions(items,attempts,86_400_005)[0].id,'example-2');
+});
+
+test('the install manifest stays course-scoped and names both valid PNG sizes',()=>{
+  const manifest=JSON.parse(read('manifest.webmanifest'));
+  assert.equal(manifest.start_url,'./');
+  assert.equal(manifest.scope,'./');
+  assert.equal(manifest.display,'standalone');
+  for(const icon of manifest.icons) {
+    const png=readFileSync(new URL('../'+icon.src,import.meta.url));
+    assert.equal(png.subarray(1,4).toString(),'PNG');
+    assert.equal(icon.sizes,png.readUInt32BE(16)+'x'+png.readUInt32BE(20));
+  }
 });

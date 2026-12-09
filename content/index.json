@@ -54,12 +54,14 @@
   {
     "id": "ch41",
     "title": "Legal and Humanities Passages",
-    "part": 6
+    "part": 6,
+    "readingPractice": "written-reasons"
   },
   {
     "id": "ch42",
     "title": "Scientific and Social Science Passages",
-    "part": 6
+    "part": 6,
+    "readingPractice": "stream-sampling"
   },
   {
     "id": "ch43",
@@ -104,7 +106,17 @@
   {
     "id": "ch51",
     "title": "Model Essays and Argumentative Writing Workshop",
-    "part": 7
+    "part": 7,
+    "writingPractice": [
+      {
+        "id": "oral-history",
+        "title": "Annotated essay on oral-history access"
+      },
+      {
+        "id": "scientific-replication",
+        "title": "Annotated essay on replication funding"
+      }
+    ]
   },
   {
     "id": "ch52",

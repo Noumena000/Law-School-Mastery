@@ -1,0 +1,104 @@
+# Assessment coverage by lesson
+
+Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct items referenced to each lesson. Embedded counts include local unit reviews. Bank and mixed-set questions are optional practice reached through their respective activity pages. The reporting benchmark is ten objective items per lesson. Item count measures coverage only in a limited sense. Check concepts, distractors, difficulty, and success on unfamiliar examples before judging instructional adequacy.
+
+## Logic, reasoning, and LSAT
+
+| Chapter | Title | Embedded and lesson checks | Related bank or mixed questions | Total |
+| --- | --- | ---: | ---: | ---: |
+| 1 | The Anatomy of an Argument | 2 | 6 | 8 |
+| 2 | Truth, Validity and Soundness | 2 | 1 | 3 |
+| 3 | Inference and Entailment | 2 | 1 | 3 |
+| 4 | Logical Relationships | 2 | 1 | 3 |
+| 5 | Logical Translation | 6 | 2 | 8 |
+| 6 | Logical Connectives | 6 | 2 | 8 |
+| 7 | Necessary and Sufficient Conditions | 6 | 2 | 8 |
+| 8 | Rules of Inference | 6 | 2 | 8 |
+| 9 | Logical Equivalences | 6 | 2 | 8 |
+| 10 | Quantifiers | 6 | 9 | 15 |
+| 11 | Categorical Syllogisms | 6 | 2 | 8 |
+| 12 | Demonstrating Validity and Invalidity | 18 | 2 | 20 |
+| 13 | Formal Fallacies | 5 | 1 | 6 |
+| 14 | Informal Fallacies | 5 | 3 | 8 |
+| 15 | Inductive Reasoning | 5 | 2 | 7 |
+| 16 | Causal Reasoning | 5 | 7 | 12 |
+| 17 | Probability and Statistical Reasoning | 5 | 4 | 9 |
+| 18 | Analogical Reasoning | 5 | 3 | 8 |
+| 19 | Abductive Reasoning | 19 | 3 | 22 |
+| 20 | Argument Structure and Method | 5 | 8 | 13 |
+| 21 | Drawing Inferences | 5 | 13 | 18 |
+| 22 | Necessary Assumptions | 5 | 6 | 11 |
+| 23 | Sufficient Assumptions | 5 | 6 | 11 |
+| 24 | Strengthening and Weakening | 5 | 5 | 10 |
+| 25 | Identifying Flawed Reasoning | 2 | 9 | 11 |
+| 26 | Parallel Reasoning | 2 | 8 | 10 |
+| 27 | Principles and Their Application | 2 | 12 | 14 |
+| 28 | Resolving Apparent Paradoxes | 2 | 7 | 9 |
+| 29 | Disagreement and Argument Evaluation | 2 | 12 | 14 |
+| 30 | Advanced Critical Reasoning | 2 | 1 | 3 |
+| 31 | The Epistemology of Reading | 2 | 0 | 2 |
+| 32 | Contextual Interpretation and Textual Evidence | 2 | 2 | 4 |
+| 33 | Main Ideas and Central Theses | 2 | 15 | 17 |
+| 34 | Passage Structure and Organization | 2 | 12 | 14 |
+| 35 | Authorial Intention and Rhetorical Purpose | 2 | 3 | 5 |
+| 36 | Tone, Attitude, and Perspective | 2 | 8 | 10 |
+| 37 | Explicit and Implicit Claims | 2 | 2 | 4 |
+| 38 | Textual Inference and Entailment | 2 | 12 | 14 |
+| 39 | Evidence, Examples, and Argumentative Roles | 2 | 15 | 17 |
+| 40 | Comparative Reading and Multiple Perspectives | 2 | 22 | 24 |
+| 41 | Legal and Humanities Passages | 2 | 4 | 6 |
+| 42 | Scientific and Social Science Passages | 2 | 4 | 6 |
+| 43 | Ambiguity, Scope, and Interpretive Constraints | 2 | 0 | 2 |
+| 44 | Advanced Reading Comprehension Workshop | 2 | 12 | 14 |
+| 45 | Understanding LSAT Argumentative Writing | 2 | 0 | 2 |
+| 46 | Developing and Defending a Thesis | 2 | 0 | 2 |
+| 47 | Constructing Coherent Arguments | 2 | 1 | 3 |
+| 48 | Evaluating Competing Perspectives | 2 | 0 | 2 |
+| 49 | Objections, Counterarguments, and Rebuttals | 2 | 1 | 3 |
+| 50 | Organization, Clarity, Precision, and Revision | 2 | 0 | 2 |
+| 51 | Model Essays and Argumentative Writing Workshop | 2 | 0 | 2 |
+| 52 | Understanding Question Stems and Task Requirements | 2 | 0 | 2 |
+| 53 | Distractor Analysis and Common Traps | 2 | 0 | 2 |
+| 54 | Eliminating Incorrect Answers | 2 | 0 | 2 |
+| 55 | Mixed Logical Reasoning Workshop | 2 | 0 | 2 |
+| 56 | Mixed Reading Comprehension Workshop | 2 | 0 | 2 |
+| 57 | Error Analysis and Metacognition | 2 | 0 | 2 |
+| 58 | Pacing and Examination Strategies | 2 | 0 | 2 |
+| 59 | Full-Length Practice Examinations | 2 | 0 | 2 |
+| 60 | Test Readiness and Continued Development | 2 | 0 | 2 |
+
+## JD-Next
+
+| Lesson | Title | Recorded items including mixed review |
+| --- | --- | ---: |
+| jd-01 | Introduction to JD-Next | 2 |
+| jd-02 | The Nature of Legal Reasoning | 1 |
+| jd-03 | Reading Judicial Opinions | 1 |
+| jd-04 | Procedural Posture and Material Facts | 2 |
+| jd-05 | Case Briefing and FIRAC | 1 |
+| jd-06 | Issues, Rules, Exceptions, and Holdings | 1 |
+| jd-07 | Precedent and Judicial Authority | 4 |
+| jd-08 | Analogical Legal Reasoning | 4 |
+| jd-09 | Foundations of Contract Law | 2 |
+| jd-10 | Contractual Promises and Expectation Damages | 4 |
+| jd-11 | Gratuitous Promises | 5 |
+| jd-12 | Consideration and Bargained-for Exchange | 5 |
+| jd-13 | Past Consideration and Illusory Promises | 4 |
+| jd-14 | Promissory Estoppel | 4 |
+| jd-15 | Objective Theory of Mutual Assent | 4 |
+| jd-16 | Mutual Mistake and Misunderstanding | 4 |
+| jd-17 | Offers and Advertisements | 4 |
+| jd-18 | Acceptance and Acceptance by Performance | 4 |
+| jd-19 | Reliance on Contract Offers | 4 |
+| jd-20 | Comprehensive Legal Analysis Workshop | 3 |
+
+## Law School Foundations
+
+| Lesson | Title | Recorded items including mixed review |
+| --- | --- | ---: |
+| lf-01 | Courts, jurisdiction, and authority | 2 |
+| lf-02 | Civil litigation and procedural posture | 3 |
+| lf-03 | Statutes, regulations, and legal research | 3 |
+| lf-04 | Contracts and civil wrongs | 2 |
+| lf-05 | Property interests, permissions, and remedies | 2 |
+| lf-06 | Criminal elements, burdens, and close legal writing | 2 |

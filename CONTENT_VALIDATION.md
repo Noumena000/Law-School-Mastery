@@ -91,3 +91,11 @@ Spaced review uses the latest answer to a tagged textbook concept and existing v
 ## Cross-subject cumulative practice
 
 Twenty-four original applications mix translation, proof scope, finite models, evidential alternatives, rates, source comparison, writing decisions, and legal reasoning. Internal checks recomputed the denominators and relative change, verified the truth-value explanations and case qualifications, and checked that every answer is supported by the item’s own facts. The sets use the existing attempt and confidence record.
+
+## Chapter checks and quantified derivations
+
+The sixty existing chapter checks now use the same feedback, confidence, answer restoration, and spaced-review records as the question banks. Their identifiers and answer keys are preserved. Concept tags describe the skill tested, with difficulty as an instructional classification. Six new quantified decision exercises distinguish instantiation, existential introduction, fresh witness scope, and unrestricted generalization. Each explanation was checked against the applicable introduction or elimination rule.
+
+## Extended reading and annotated writing
+
+The two new six-question reading sets test scientific study design and comparative claims about public reasons. Every question names textual evidence from the supplied passage. The new writing models analyze publication of oral histories and investment in scientific replication through qualified theses, competing perspectives, implementation, and a criterion for review. The JD-Next writing workshop now refers to the conflicting provider descriptions and labels the 45-minute timer as practice.

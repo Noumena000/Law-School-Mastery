@@ -1,4 +1,5 @@
-import { $, $$, esc, link } from './ui.mjs';
+import { $, $$, esc, link, load, select } from './ui.mjs';
+import { entry } from './practice.mjs';
 
 const atom = (predicate, ...variables) => ({predicate, variables});
 const quantifier = (op, variable, body) => ({op, variable, body});
@@ -75,14 +76,32 @@ export function inspectPredicateCase(id, members) {
   return {premises,conclusion,countermodel:premises.every(Boolean)&&!conclusion};
 }
 
+export const predicateProofs = () => load('data/predicate-derivations.json');
+
+async function derivations(c,requested) {
+  const items=await predicateProofs();
+  if(!c.current())return;
+  c.body.innerHTML='<p>'+link('predicate/order','Return to finite models')+' · '+link('ch10','Review quantifiers')+'</p>'+
+    '<h2>Quantified derivations</h2>'+
+    '<p>Use universal elimination to instantiate a universal formula and existential introduction to record a witness. Universal introduction requires an arbitrary parameter without an undischarged assumption about it. Existential elimination uses a fresh temporary witness whose name does not occur in the conclusion or unrelated open assumptions. These exercises isolate decisions about rule use and scope.</p>'+
+    select('derivation','Choose a derivation',items.map((q,i)=>[q.id,'Exercise '+(i+1)]))+'<div data-derivation></div>';
+  const finder=$('[name=derivation]',c.body);
+  if(items.some(q=>q.id===requested))finder.value=requested;
+  const display=()=>$('[data-derivation]',c.body).replaceChildren(entry(c,items.find(q=>q.id===finder.value),'lesson'));
+  finder.onchange=display;
+  display();
+}
+
 export function predicateLab(c, id) {
+  const [experiment,exercise]=(id||'').split('/');
+  if(experiment==='proofs')return derivations(c,exercise);
   const example = cases.find(item=>item.id===id)||cases[0];
   const input = (value,label) => '<label><input type="checkbox" name="member" value="'+value+
     '"'+(example.initial.includes(value)?' checked':'')+'> '+label+'</label>';
   const related = ['a','b'].flatMap(x=>['a','b'].map(y=>input('R:'+x+':'+y,'R('+x+','+y+')'))).join('');
   const membership = predicate => ['a','b'].map(x=>input(predicate+':'+x,predicate+'('+x+')')).join('');
   c.body.innerHTML = '<p>Choose a model and predict what the sentences say. The domain contains two objects, a and b. Marked entries belong to a predicate or relation. Unmarked entries do not.</p>'+
-    '<p>'+link('ch10','Read Chapter 10 on quantifiers')+' · '+link('ch12','Read Chapter 12 on countermodels')+'</p>'+
+    '<p>'+link('ch10','Read Chapter 10 on quantifiers')+' · '+link('ch12','Read Chapter 12 on countermodels')+' · '+link('predicate/proofs','Practise quantified derivations')+'</p>'+
     '<label>Experiment <select name="experiment">'+cases.map(item=>'<option value="'+item.id+'"'+
     (item===example?' selected':'')+'>'+item.title+'</option>').join('')+'</select></label>'+
     '<h2>'+example.title+'</h2><p>'+example.setup+'</p>'+

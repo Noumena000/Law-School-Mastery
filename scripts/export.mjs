@@ -47,6 +47,8 @@ export async function exportTextbook(references) {
         const [heading,...rows]=part.split('\n');
         return '<section><h2>'+esc(heading)+'</h2>'+rows.filter(Boolean).map(row=>row.startsWith(':: ')?disclosure('Show model response',paragraph(row.slice(3))):paragraph(row)).join('')+'</section>';
       }).join('')+(ch.readingPractice?'<p><a href="'+liveCourse+'#reading/'+esc(ch.readingPractice)+'">Open the original reading practice online</a></p>':'')+
+      (ch.writingPractice?.length?'<h2>Further model essays</h2>'+
+        list(ch.writingPractice.map(item=>'<a href="'+liveCourse+'#writing/'+esc(item.id)+'">'+esc(item.title)+'</a>')):'')+
       examples.filter(item=>item.chapter===ch.id).map(item=>checkMarkup(item,'Apply the method')).join('')+
       checkMarkup(checks.find(item=>item.chapter===ch.id),'Mastery check')+'<p>References · '+refs.split(',').map(id=>link('export-ref-'+id,id)).join(' · ')+'</p></article>';
   });

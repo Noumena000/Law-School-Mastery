@@ -1,3 +1,4 @@
+import { load } from './ui.mjs';
 import { preferencesPrefix } from './state.mjs';
 import { logicParse, logicEval, logicFormat, logicAtoms, logicRows, logicSame, logicRule, proofStep } from './logic.mjs';
 export function initTextbook() {
@@ -66,8 +67,80 @@ function initDemos(article){
 
 const fontButton=$('#readingfont');function readingFont(v){root.dataset.readingFont=v;fontButton.textContent=v==='serif'?'Sans':'Serif';fontButton.setAttribute('aria-label',v==='serif'?'Use sans-serif font':'Use serif font');save('readingfont',v)}readingFont(get('readingfont','sans'));fontButton.onclick=()=>readingFont(root.dataset.readingFont==='serif'?'sans':'serif');
 $$('.practice-reveal').forEach(b=>{b.setAttribute('aria-expanded','false');b.onclick=()=>{let f=$('.practice-feedback',b.parentElement);f.hidden=!f.hidden;b.setAttribute('aria-expanded',String(!f.hidden));b.textContent=f.hidden?'Reveal reasoning':'Hide reasoning';}});
+const searchInput=$('#fullsearch');
+const searchOutput=$('#searchresults');
+const searchStatus=$('#searchstatus');
 let searchIndex;
-$('#fullsearch').addEventListener('focus',()=>{searchIndex ??= $$('.chapter section').filter(s=>!['Guided exercise','An LSAT-style puzzle','Additional independent practice'].includes($('h2',s)?.textContent)).map(s=>{let a=s.closest('article');return{id:s.id,title:$('h1',a).textContent,section:$('h2',s).textContent,body:s.textContent}})});$('#fullsearch').oninput=e=>{let q=e.target.value.trim().toLowerCase();let out=$('#searchresults');out.replaceChildren();if(!q){$('#searchstatus').textContent='';return}let hits=(searchIndex ?? []).filter(x=>(x.title+' '+x.section+' '+x.body).toLowerCase().includes(q));$('#searchstatus').textContent=hits.length?hits.length+' matching sections':'No matching sections';hits.slice(0,60).forEach(x=>{let d=document.createElement('div');d.className='search-row';let a=document.createElement('a');a.href='#'+x.id;a.textContent=x.title+' · '+x.section;let p=document.createElement('p');let i=x.body.toLowerCase().indexOf(q);p.textContent=(i>50?'…':'')+x.body.slice(Math.max(0,i-50),Math.max(0,i-50)+160)+'…';d.append(a,p);out.append(d)})};
+let searchRequest=0;
+
+function originalSections() {
+  return $$('.chapter section[id]').filter(section=>
+    !['Guided exercise','An LSAT-style puzzle','Additional independent practice'].includes($('h2',section)?.textContent)
+  ).map(section=>{
+    const clone=section.cloneNode(true);
+    $$('[data-practice],.section-check,details',clone).forEach(node=>node.remove());
+    return {id:section.id,title:$('h1',section.closest('article')).textContent,
+      section:$('h2',section)?.textContent||'',body:clone.textContent};
+  });
+}
+
+async function expandedSections() {
+  const [manifest,jd,foundation]=await Promise.all([
+    load('content/index.json'),load('data/jd-next/chapters.json'),load('data/law-foundations/lessons.json'),
+  ]);
+  const extended=await Promise.all(manifest.map(async chapter=>{
+    const content=await load('content/chapters/'+chapter.id.slice(2)+'.txt','text');
+    return content.trim().split(/\n## /).slice(1).map(block=>{
+      const [heading,...lines]=block.split('\n');
+      return {id:chapter.id,title:chapter.title,section:heading,
+        body:lines.filter(line=>!line.startsWith(':: ')).join(' ')};
+    });
+  }));
+  const legal=jd.flatMap(chapter=>[
+    {id:'jd-lesson/'+chapter.id,title:chapter.title,section:'Overview',body:chapter.paragraphs.join(' ')},
+    ...(chapter.instruction?.sections||[]).map(section=>({
+      id:'jd-lesson/'+chapter.id,title:chapter.title,section:section.title,body:section.paragraphs.join(' '),
+    })),
+  ]);
+  const foundations=foundation.chapters.flatMap(chapter=>chapter.sections.map(section=>({
+    id:'law-foundations/'+chapter.id,title:chapter.title,section:section.title,body:section.paragraphs.join(' '),
+  })));
+  return [...extended.flat(),...legal,...foundations];
+}
+
+searchInput.oninput=async()=>{
+  const request=++searchRequest;
+  const query=searchInput.value.trim().toLowerCase();
+  searchOutput.replaceChildren();
+  searchStatus.textContent=query?'Searching the textbook…':'';
+  if(!query)return;
+  let partial=false;
+  searchIndex??=expandedSections().then(sections=>[...originalSections(),...sections]).catch(()=>{
+    searchIndex=null;
+    return null;
+  });
+  const loaded=await searchIndex;
+  if(request!==searchRequest)return;
+  const sections=loaded||originalSections();
+  if(!loaded)partial=true;
+  const hits=sections.filter(item=>(item.title+' '+item.section+' '+item.body).toLowerCase().includes(query));
+  searchStatus.textContent=(hits.length?hits.length+' matching sections':'No matching sections')+
+    (partial?' · Only the core chapters are available to search.':'');
+  for(const item of hits.slice(0,60)){
+    const row=document.createElement('div');
+    row.className='search-row';
+    const anchor=document.createElement('a');
+    anchor.href='#'+item.id;
+    anchor.textContent=item.title+' · '+item.section;
+    const excerpt=document.createElement('p');
+    const position=item.body.toLowerCase().indexOf(query);
+    const start=Math.max(0,position-50);
+    const end=Math.min(item.body.length,Math.max(0,position-50)+160);
+    excerpt.textContent=(start?'…':'')+item.body.slice(start,end)+(end<item.body.length?'…':'');
+    row.append(anchor,excerpt);
+    searchOutput.append(row);
+  }
+};
 
 const labProofs=[{"title":"Conditional chain","premises":["P → Q","Q → R","P"],"goal":"R","context":"P: a policy meets a stated condition; Q: it qualifies for review; R: it receives review. Treat the conditionals as stipulated.","hint":"First derive Q from lines 1 and 3. Then combine Q with line 2.","solution":[["Q","MP",[1,3]],["R","MP",[2,4]]]},{"title":"Working backward","premises":["L → T","T → J","¬J"],"goal":"¬L","context":"L: a claim is legally enforceable; T: it is recorded; J: it is available to a judge. These are hypothetical rules.","hint":"Use modus tollens twice, starting from the negated final consequent.","solution":[["¬T","MT",[2,3]],["¬L","MT",[1,4]]]},{"title":"Alternative explanations","premises":["P ∨ Q","¬P","Q → R"],"goal":"R","context":"P and Q are stipulated as exhaustive explanations, not necessarily mutually exclusive. Evidence rules out P.","hint":"Use disjunctive syllogism, then modus ponens.","solution":[["Q","DS",[1,2]],["R","MP",[3,4]]]},{"title":"Combining evidence","premises":["A ∧ B","B → C"],"goal":"A ∧ C","context":"A and B are established facts. B suffices for C.","hint":"Extract A and B separately; derive C; conjoin the results.","solution":[["A","ANDE",[1]],["B","ANDE",[1]],["C","MP",[2,4]],["A ∧ C","ANDI",[3,5]]]},{"title":"Prove a new conditional","premises":["P → Q","Q → R"],"goal":"P → R","context":"This exercise uses hypothetical syllogism as a derived rule. It does not require opening a temporary assumption.","hint":"Chain the two conditionals.","solution":[["P → R","HS",[1,2]]]},{"title":"Conditional proof with a temporary assumption","premises":["P → Q","Q → R"],"goal":"P → R","context":"Use a temporary assumption to demonstrate the conditional rather than hypothetical syllogism.","hint":"Assume P; derive Q and then R. Discharge P by citing the assumption and the final line.","solution":[["P","AS",[]],["Q","MP",[1,3]],["R","MP",[2,4]],["P → R","CP",[3,5]]]}],labCounterCases=[{"title":"Affirming the consequent","premises":"P → Q\nQ","conclusion":"P","hint":"Make Q true without making P true."},{"title":"Denying the antecedent","premises":"P → Q\n¬P","conclusion":"¬Q","hint":"P false and Q true is permitted by the conditional."},{"title":"A missing bridge","premises":"P → Q\nR → Q","conclusion":"P → R","hint":"To falsify the conclusion, set P true and R false; decide Q."},{"title":"An actual entailment","premises":"P ∨ Q\n¬P","conclusion":"Q","hint":"A countermodel would need P false and Q false, which would falsify the first premise."},{"title":"An inconsistent premise set","premises":"P\n¬P","conclusion":"Q","hint":"No valuation satisfies both premises. Classical entailment is vacuous here, not evidence that Q is actually true."}],labRuleLabels={"MP":"Modus ponens (→ elimination)","MT":"Modus tollens","HS":"Hypothetical syllogism","ANDI":"Conjunction introduction (∧I)","ANDE":"Conjunction elimination (∧E)","ORI":"Disjunction introduction (∨I)","DS":"Disjunctive syllogism","DN":"Double negation","AS":"Temporary assumption","CP":"Conditional proof"};
 (function initLab(){

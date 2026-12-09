@@ -6,7 +6,7 @@ export function sectionEvidence(items, attempts) {
   for (const attempt of attempts) {
     const key=attempt.area+':'+attempt.id;
     if (!first.has(key) || attempt.at < first.get(key).at) first.set(key, attempt);
-    if (attempt.area==='lesson' && items.has(attempt.id) &&
+    if (matchesArea(items,attempt) &&
         (!latest.has(attempt.id) || attempt.at >= latest.get(attempt.id).at)) latest.set(attempt.id, attempt);
   }
 
@@ -18,7 +18,7 @@ export function sectionEvidence(items, attempts) {
       rating.rated++;
       if (attempt.correct) rating.correct++;
     }
-    if (attempt.area!=='lesson' || !items.has(attempt.id)) continue;
+    if (!matchesArea(items,attempt)) continue;
     const {concept, section} = items.get(attempt.id);
     if (!concept) continue;
     if (!concepts.has(concept)) {
@@ -39,13 +39,17 @@ export function sectionEvidence(items, attempts) {
 }
 
 const day = 86_400_000;
+function matchesArea(items, attempt) {
+  const item=items.get(attempt.id);
+  return item && (item.area||'lesson')===attempt.area;
+}
 
 // Suggestions use recent practice, with unfamiliar examples preferred when available.
 export function retrievalSuggestions(items, attempts, now=Date.now()) {
   const latestByItem = new Map();
   const latestByConcept = new Map();
   for (const attempt of attempts) {
-    if (attempt.area!=='lesson') continue;
+    if (!matchesArea(items,attempt)) continue;
     const item = items.get(attempt.id);
     if (!item?.concept) continue;
     if ((latestByItem.get(attempt.id)?.at??-1)<=attempt.at) latestByItem.set(attempt.id,attempt);

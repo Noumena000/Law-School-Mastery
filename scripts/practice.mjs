@@ -106,12 +106,13 @@ function passageText(p, highlights=[], showAnalysis=false) {
       '<ol>'+p.analysis.map(note=>'<li>'+esc(note)+'</li>').join('')+'</ol>'):'');
 }
 export async function reading(c, selectedId) {
+  const [passageId,questionId]=(selectedId||'').split('/');
   const passages=await readingSets();
   if(!c.current())return;
   c.body.innerHTML='<p>Original, unofficial practice. Paragraph numbers run across both passages in a comparative set.</p>'+
     select('passage','Passage or comparative set',passages.map(p=>[p.id,p.title]))+'<div class="reading-grid" data-reading></div>';
   const selector=$('[name=passage]',c.body);
-  if(passages.some(p=>p.id===selectedId))selector.value=selectedId;
+  if(passages.some(p=>p.id===passageId))selector.value=passageId;
   selector.onchange=()=>{location.hash='reading/'+selector.value};
   const p=passages.find(p=>p.id===selector.value);
   const grid=$('[data-reading]',c.body);
@@ -137,6 +138,7 @@ export async function reading(c, selectedId) {
     else{start=Date.now();timer.textContent='Pause reading timer'}
   };
   const question=$('[name=question]',grid);
+  if(p.questions.some(item=>item.id===questionId))question.value=questionId;
   const show=()=>$('[data-question]',grid).replaceChildren(entry(c,p.questions.find(q=>q.id===question.value),'RC'));
   question.onchange=show;
   show();
