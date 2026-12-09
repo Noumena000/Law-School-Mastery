@@ -1,6 +1,16 @@
 # Law School Mastery progress
 
-## Foundational instructional increment
+## Current curriculum checkpoint
+
+Chapters 5–24 have new worked lessons or a substantive second formal logic pass. Chapters 25–30 have new worked examples, Chapters 36 and 40 have linked reading exercises, and JD-Next lessons 07 and 08 have new source-based analyses and applications. The course added 119 original multiple-choice items across embedded, Logical Reasoning, Reading Comprehension and JD-Next practice. The Chapter 12 and Chapter 19 cumulative reviews are untimed. Chapter 12 also has four optional synthesis problems.
+
+The banks now contain 120 Logical Reasoning items, 96 Reading Comprehension questions across 22 sets, and 49 JD-Next items. Optional confidence ratings are collected before feedback in embedded and bank practice. The progress page reports first encounters and suggests targeted review for covered concepts. Users can hide score summaries and practice examination clocks. The version-1 record and backups remain compatible.
+
+The remaining curriculum work includes the rest of the advanced reading, writing and JD-Next instructional review, more unfamiliar transfer questions, concept-linked spaced practice, predicate proof and model tools, and broader mobile accessibility and editorial review. See [instructional review](INSTRUCTIONAL_REVIEW.md), [content validation](CONTENT_VALIDATION.md), and [test results](TEST_REPORT.md).
+
+## Earlier checkpoints
+
+### Foundational instructional increment
 
 Nine of the 80 published chapters now have substantive revisions and internal instructional review, including the previously revised Chapter 1. The remaining 71 retain their initial screening. The latest increment revises LSAT Chapters 2–4 and JD-Next lessons 2–6 and reviews the associated practice, case-reading and writing material. The [instructional review register](INSTRUCTIONAL_REVIEW.md) tracks scope by chapter.
 
