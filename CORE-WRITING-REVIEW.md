@@ -71,3 +71,10 @@ All 30 inline chapters have now received revisions on this branch: Chapter 1 sch
 - Chapter 28: 999 words
 - Chapter 29: 976 words
 - Chapter 30: 1231 words
+
+## Formal logic development increment
+The previous core revision (PR #5, tested head 270dc1a77528a89d476e83f9530b494a48f46440) passed 15 Node tests and Chromium regression, including 17 routes at six widths, and merged at 29635749a8f20c5f2d7bc858a11c01533dba49a7. Native iOS testing and full academic review remain open.
+Chapters 5–7 received a further scholarly development pass: learning objectives, worked translations and evaluations, advanced philosophical discussions, and twelve new original multiple-choice checks with explanations for all alternatives across sections 2, 3, 5 and 9. Existing identifiers retained. New changes require regression and academic review. Next: chapters 8–12 and cumulative formal logic assessment.
+
+### Formal logic unit continuation
+PR #6 earlier head 97eaa88b17370a50d4660f3510a03c6e221679a3 passed Course regression (run 48203546605). Chapters 8–12 have now received a further development pass covering scope and conditional proof, equivalence and substitution, first-order interpretations and assignments, categorical witness transfer, countermodels and limits of decision procedures. Added 20 original embedded section checks, each with three answer-choice explanations. The cumulative unit review in Chapter 12 adds 12 mixed objective questions (persistent individually) and four independent synthesis problems with model responses. No separate cumulative score or validated mastery threshold is claimed. Existing IDs preserved; new browser assertions cover cumulative review persistence, export and narrow layouts. Regression and independent academic review remain pending for the expanded head. Predicate proof checking remains manual.
