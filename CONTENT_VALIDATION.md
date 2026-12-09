@@ -64,3 +64,7 @@ The developmental pass covers the new content and corrections in these chapters.
 ## Informal reasoning review and applied reasoning
 
 The Chapter 19 cumulative exercise adds 14 mixed cases. Chapters 20–24 add 15 original assessments with concept and difficulty tags. The worked cases and answer keys were internally reviewed for countermodels, claim attribution, conditional direction, scope, alternative explanations, and appropriate comparison groups. The new questions are formative chapter practice. Independent academic review and bank-level expansion remain open.
+
+## Reading passages and JD-Next authority
+
+The new reading sets were checked against their numbered paragraphs for attribution, scope, author attitude, function of evidence, shared commitments, and plausible but unsupported inferences. The legal lessons distinguish fictional problems from historical holdings. Hamer was checked against the Historical Society of the New York Courts and Kirksey against the reported decision. Three live provider descriptions were compared. The Assessment Overview and the detailed structure describe a different question count, writing duration, and break from the Admissions Test landing page. The detailed timing components also sum to 245 minutes despite the stated four-hour total. The platform now presents the conflicting provider descriptions and retains optional practice timing. Independent review remains open.

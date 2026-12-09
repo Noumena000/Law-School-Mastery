@@ -5,6 +5,10 @@ Track each author's question, thesis, grounds, and qualification before drawing 
 Build a two-column commitment ledger and distinguish continuity, criticism and complementary emphasis. Review point-at-issue reasoning.
 ## Worked example
 Author A says agencies should publish every final disciplinary decision to establish precedent even when appeals remain possible. Author B argues agencies should delay publication until appeals end because premature disclosure can stigmatize an employee. Both can accept transparency in principle. They differ on whether publication should occur during the appeal window, and offer distinct grounds for their policy.
+## Align the proposition, then compare commitment
+Imagine that author A supports public summaries of completed hearings to make past decisions intelligible. Author B supports the same summaries only when names are removed. Their shared commitment is to some identifiable form of publication. A's language, as given, leaves treatment of names open. B adds a condition. Unless A goes on to permit publication with names, their positions are compatible.
+Now add that A explicitly requires names to be printed in every summary. The new claim puts A and B on opposite sides of a specific decision. For the proposition “Publish the summary with names,” A affirms and B denies. Their reasons for disclosure could still overlap. A disagreement about implementation need not imply opposition about a goal.
+On a first pass, record each author's thesis without comparison. On the second, formulate a sentence whose subject, action, and conditions are held fixed, then check each text for affirmation, denial, or silence. Use the two statuses together before choosing a description of the relationship.
 ## Guided practice
 B also says summaries of employment law should be public. Is that the point of agreement?
 :: A's commitment concerns disciplinary decisions. Unless A addresses legal summaries, their positions on summaries cannot be compared directly.

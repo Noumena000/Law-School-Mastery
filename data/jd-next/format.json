@@ -7,5 +7,6 @@
   "intermissionMinutes":15,
   "sections":[{"questions":40,"maximumMinutes":75},{"questions":60,"maximumMinutes":110}],
   "scoredQuestions":70,
-  "timingNote":"The provider describes four hours total, including writing and a required 15-minute break. The published component maximums (45 + 75 + 15 + 110) add to 245 minutes. Confirm current session instructions with JD-Next. This edition uses optional practice timers and supplies no official total-time preset."
+  "alternate":{"source":"https://jdnext.org/explore-jd-next/admissions-test/","questions":80,"scoredQuestions":60,"writingMinutes":30,"intermissionMinutes":10},
+  "timingNote":"Provider pages give conflicting assessment formats. The detailed timing table describes four hours total, but its component maximums (45 + 75 + 15 + 110) add to 245 minutes. Confirm question count, writing time, and intermission for your administration with JD-Next. The drills offer optional practice timing."
 }

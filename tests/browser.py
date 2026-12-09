@@ -218,17 +218,25 @@ try:
 
         jd = goto("jd-next")
         expect(jd.get_by_role("heading", name="Week 8 · Precontractual reliance and synthesis")).to_be_visible()
+        expect(jd).to_contain_text("100 questions, 70 scored")
+        expect(jd).to_contain_text("80 questions, 60 scored")
         jd.get_by_label("Search JD-Next lessons and cases").fill("Duff-Gordon")
         expect(jd.get_by_role("link",name="Wood v. Lucy, Lady Duff-Gordon")).to_be_visible()
         jd.get_by_label("Search JD-Next lessons and cases").fill("headnote")
         expect(jd.get_by_role("link",name="Reading Judicial Opinions")).to_be_visible()
-        for number in range(2, 7):
+        for number in range(2, 9):
             lesson = goto(f"jd-lesson/jd-{number:02}")
             expect(lesson.get_by_role("heading",name="What to take into the next case")).to_be_visible()
             model = lesson.get_by_text("Read feedback",exact=True).first
             model.focus()
             page.keyboard.press("Enter")
             expect(model.locator("..")).to_have_attribute("open", "")
+        analogy = goto("jd-lesson/jd-08")
+        expect(analogy.locator("[data-jd-check] form")).to_have_count(4)
+        attribution = analogy.locator("[data-jd-check] form").filter(has_text="Which proposition accurately attributes the disagreement in Kirksey?")
+        attribution.get_by_role("radio").first.check()
+        attribution.get_by_role("button", name="Check answer").click()
+        expect(attribution).to_contain_text("Best answer A")
         expect(goto("jd-lesson/jd-14").get_by_role("heading",name="Promissory Estoppel",exact=True)).to_be_visible()
         case = goto("jd-case/jd-case-hawkins")
         expect(case.get_by_role("link",name="Read the judicial opinion")).to_be_visible()
@@ -290,6 +298,7 @@ try:
         exported=pathlib.Path(receipt.value.path()).read_text()
         assert exported.count('<article id=') == 31
         assert 'Court of Exchequer' in exported
+        assert 'Which proposition accurately attributes the disagreement in Kirksey?' in exported
         assert 'headnote' in exported and 'Review the reading notes' in exported
         print("JD-Next briefing, annotation, writing, independent exam and textbook export checks passed.", flush=True)
 
@@ -298,6 +307,17 @@ try:
             expect(article).to_have_attribute("id", f"ch{chapter}")
             expect(article.get_by_role("heading", level=1)).to_be_visible()
         print("All 60 chapter fragments resolved.", flush=True)
+        for chapter, passage, title in [
+            (36, "measured-praise", "The language of a conservation report"),
+            (40, "labels-and-ownership", "Public labels and community authority"),
+        ]:
+            lesson = goto(f"ch{chapter}")
+            lesson.get_by_role("link", name="Open the original reading practice").click()
+            reading = page.locator("#reading")
+            expect(reading.get_by_label("Passage or comparative set")).to_have_value(passage)
+            expect(reading.get_by_label("Passage or comparative set").locator("option:checked")).to_contain_text(title)
+            expect(reading.get_by_label("Choose a question").locator("option")).to_have_count(5)
+
 
         for section in range(1, 11):
             page.goto(url + f"#ch1-s{section}")
@@ -426,7 +446,7 @@ try:
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
 
-        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19-s11", "ch20", "ch21", "ch22", "ch23", "ch24", "ch32", "ch36", "ch40", "reading/labels-and-ownership", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-lesson/jd-08", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:

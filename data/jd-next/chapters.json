@@ -357,7 +357,49 @@
     ],
     "exercise": {
       "prompt": "Explain what would make a historical sister-state case useful in a local memo.",
-      "model": "Identify the unsettled local issue, explain the shared rationale and relevant facts, disclose that the authority is persuasive, and check for local statutes and later controlling decisions."
+      "model": "Identify the unsettled local issue, explain the shared rationale and relevant facts, disclose that the authority is persuasive, and check for local statutes and later controlling decisions.",
+      "note": "Try the objective applications below for an untimed route through the same skill."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Authority begins with the question",
+          "paragraphs": [
+            "Consider a fictional junior tribunal asked whether an emailed notice satisfies a provincial filing rule. A decision from its reviewing court on a different notice procedure and a decision from a neighboring province on the same wording offer different reasons. A reasoner must identify the governing source and issue before ranking the decisions. Cite the reviewing court for the rule or reasoning it actually supplies."
+          ],
+          "check": {
+            "prompt": "What must you identify before treating either ruling as governing?",
+            "feedback": "Identify the issue, the governing law, and the court’s place in the system that hears the dispute. Similar reasoning can be relevant before its legal weight is established."
+          }
+        },
+        {
+          "title": "Separate the result from the breadth of the language",
+          "paragraphs": [
+            "Suppose the reviewing court held that an emailed notice was sufficient when receipt was acknowledged before the deadline. It also observed that paper notices are becoming unusual. A later case involving disputed receipt can differ on a fact that supported the original judgment. The observation about paper notices gives historical context but does not resolve a dispute about whether the email arrived."
+          ],
+          "check": {
+            "prompt": "Which fact would help you assess whether the earlier ruling applies to the later case?",
+            "feedback": "Ask whether the recipient acknowledged timely receipt. That fact connects to the rationale behind treating the notice as sufficient."
+          }
+        },
+        {
+          "title": "Compare the institutional roles",
+          "paragraphs": [
+            "Following a precedent applies its decision to a materially comparable case. Distinguishing gives a reason why a fact or issue outside the earlier decision matters. Overruling displaces the earlier rule through an authorized decision. The fiction assumes a hierarchical system. Within it, a lower tribunal can identify a limited earlier holding, but dissatisfaction with that holding supplies no authority to displace it."
+          ],
+          "check": {
+            "prompt": "A lower tribunal finds an earlier decision unfair and applies the opposite rule on materially identical facts. What should you question?",
+            "feedback": "Identify the tribunal’s authority to depart from the earlier rule. Its disagreement goes to the rule itself, rather than to a distinction in the case before it."
+          }
+        },
+        {
+          "title": "The justification for precedent",
+          "paragraphs": [
+            "Consistency supports planning and limits arbitrary treatment. It also raises a philosophical question about institutional reasons: how should a court weigh reliance on an earlier rule when its best reading of the original issue would be different? A legal system’s rules of authority and the normative arguments for retaining those rules are distinct subjects of inquiry."
+          ]
+        }
+      ],
+      "takeaway": "Name the governing source, the controlling issue, and the facts on which the earlier judgment depends."
     }
   },
   {
@@ -378,7 +420,49 @@
     ],
     "exercise": {
       "prompt": "Compare both cases if the homeowner asks a relative to move in specifically to run the family store.",
-      "model": "Exchanging housing for running the store is stronger evidence of an intended bargain than the invitation alone. Hamer supports examining the requested reciprocal conduct; Kirksey supplies the contrary reading if the move is merely a condition for receiving aid."
+      "model": "Exchanging housing for running the store is stronger evidence of an intended bargain than the invitation alone. Hamer supports examining the requested reciprocal conduct; Kirksey supplies the contrary reading if the move is merely a condition for receiving aid.",
+      "note": "Try the objective applications below for an untimed route through the same skill."
+    },
+    "instruction": {
+      "sections": [
+        {
+          "title": "Identify what would make the requested act matter",
+          "paragraphs": [
+            "Compare two fictional promises. In the first, a credit union promises a stipend in exchange for a member’s agreeing to collect oral histories for its archive. In the second, a relative offers furniture and says it can be picked up on Saturday. Both recipients may expend time or money. The relevant question for a bargain analysis is whether the promisor sought the conduct in exchange or whether the conduct simply enabled receipt of a gift."
+          ],
+          "check": {
+            "prompt": "Does a cost incurred by the recipient answer that question by itself?",
+            "feedback": "No. Ask what the promisor sought and how the language and surrounding conduct connect the cost to the promise."
+          }
+        },
+        {
+          "title": "Read the two holdings at their own level of generality",
+          "paragraphs": [
+            "In Hamer v. Sidway the New York court treated requested forbearance as consideration. The executor’s argument about lack of tangible benefit did not defeat the promise on the stated facts. In Kirksey v. Kirksey the Alabama court reversed after the other judges treated the promise as gratuitous. Ormond, writing the decision, expressed a contrary inclination about the inconvenience of relocation. Attribute the court’s result to the controlling view and treat Ormond’s stated inclination as a separate judgment."
+          ],
+          "check": {
+            "prompt": "Which part of Kirksey carries the disposition?",
+            "feedback": "The judgment was reversed according to the controlling view that the promise was gratuitous. Ormond’s different view did not control the result."
+          }
+        },
+        {
+          "title": "Make the analogy and the distinction explicit",
+          "paragraphs": [
+            "Consider a fictional relative who offers money if a family member declines paid work elsewhere so that the family member can maintain records for a family business. A comparison with Hamer identifies requested forbearance associated with a promised return. A rival comparison with Kirksey must explain why the language or surrounding facts instead suggest assistance without an exchange. Family ties appear in both cases and therefore do little by themselves to settle the classification."
+          ],
+          "check": {
+            "prompt": "What new fact would sharpen the distinction?",
+            "feedback": "A prior statement that the family had already agreed to pay the money as a gift, with the work arrangement mentioned separately afterward, would weaken the exchange inference."
+          }
+        },
+        {
+          "title": "Keep the analogy within its evidentiary limits",
+          "paragraphs": [
+            "A historical comparison can organize the question without resolving current law. An advocate must check the law of the governing jurisdiction and consider separately any theory based on reliance. The common structure of the cases can help explain why a factual difference would be material even when neither case governs the later dispute."
+          ]
+        }
+      ],
+      "takeaway": "Compare what conduct was sought and what role it played before characterizing an act as a bargain or as a condition of receiving a gift."
     }
   },
   {

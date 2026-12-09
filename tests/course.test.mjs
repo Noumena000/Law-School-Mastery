@@ -34,6 +34,9 @@ test('chapter identifiers, references, prerequisites and assessments resolve',()
       assert(sections.some(s=>s.startsWith(expected)),chapter.id+' missing '+expected);
     }
     assert.equal(assessments.filter(q=>q.chapter===chapter.id).length,1);
+    if (chapter.readingPractice) {
+      assert(rc.some(set=>set.id===chapter.readingPractice&&set.questions.some(q=>q.chapter===chapter.id)));
+    }
   }
 });
 

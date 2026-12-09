@@ -815,5 +815,119 @@
       "Overlap and other limitations must be examined."
     ],
     "answer": 0
+  },
+  {
+    "id": "jd-q-044",
+    "chapter": "jd-07",
+    "family": "Authority",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "A fictional local trial court faces a controlling decision of its reviewing court and a materially similar opinion from a sister jurisdiction. What is the sound starting point?",
+    "choices": [
+      "Apply the reviewing court’s governing rule and use the other opinion for any persuasive reasoning it offers.",
+      "Choose whichever opinion is more recent.",
+      "Treat both decisions as controlling because their facts match."
+    ],
+    "explanations": [
+      "Hierarchy and applicable law determine which decision controls the local issue.",
+      "A newer persuasive opinion does not displace a controlling local ruling.",
+      "Similarity alone does not supply authority over the forum."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-045",
+    "chapter": "jd-07",
+    "family": "Distinguishing",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "A ruling treats emailed notice as effective when the recipient acknowledged it before a deadline. Which changed fact bears most on distinguishing a later case?",
+    "choices": [
+      "The later email used a different subject line.",
+      "The later record has no acknowledgment and receipt before the deadline is disputed.",
+      "The sender’s name is shorter."
+    ],
+    "explanations": [
+      "The subject line is incidental unless it changes proof of timely receipt.",
+      "This changes the fact supporting the earlier notice determination.",
+      "Name length does not bear on when the notice arrived."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-046",
+    "chapter": "jd-07",
+    "family": "Holding and dicta",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "A precedent decides a case on timely acknowledgment and adds that electronic filing will someday make all paper notice obsolete. What can a student infer about the latter comment?",
+    "choices": [
+      "It abolishes paper notice in all pending cases.",
+      "It becomes mandatory because the court wrote it.",
+      "Its weight differs from the reasoning that supports the actual notice decision."
+    ],
+    "explanations": [
+      "A prediction does not itself issue an operative rule.",
+      "Authorship alone does not make an observation necessary to the decision.",
+      "The observation was incidental to the controlling issue and must be read with that limitation."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "jd-q-047",
+    "chapter": "jd-08",
+    "family": "Bargain or gift",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "In a fictional dispute a person offers a gift and asks the recipient to collect it at a particular place. What further fact most supports a comparison with a bargain?",
+    "choices": [
+      "The recipient drove a long distance to pick it up.",
+      "The giver explicitly requested delivery of business records in return for the item.",
+      "The parties are related and use informal language."
+    ],
+    "explanations": [
+      "Travel can be costly without being what the giver sought in return.",
+      "The specified return performance supports the inference that the promise sought an exchange.",
+      "A family relationship and informal language can occur with either type of promise."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "jd-q-048",
+    "chapter": "jd-08",
+    "family": "Case attribution",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "Which proposition accurately attributes the disagreement in Kirksey?",
+    "choices": [
+      "Ormond treated the relocation as potentially sufficient consideration. The controlling view treated the promise as gratuitous.",
+      "The controlling view awarded recovery based on the expense of relocation.",
+      "The court held the dispute involved no promise of assistance."
+    ],
+    "explanations": [
+      "The written decision distinguishes the authoring judge’s inclination from the judgment followed by the court.",
+      "The court reversed under the controlling gratuity view.",
+      "The case treats a promise of assistance as given and considers whether suit can lie for breach."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "jd-q-049",
+    "chapter": "jd-08",
+    "family": "Material analogy",
+    "difficulty": "Applied",
+    "kind": "application",
+    "stem": "A fictional employer promises a bonus if a worker forgoes a lawful outside engagement in order to meet a staffing need. Which shared feature best supports comparison with Hamer?",
+    "choices": [
+      "Both promisees must have incurred identical losses.",
+      "Both promises must have been made by relatives.",
+      "Both promises request forbearance as a return for the promised payment."
+    ],
+    "explanations": [
+      "The facts supply no comparison of losses, and that is not the rationale at issue.",
+      "The fictional promise comes from an employer. The requested exchange matters more than family identity.",
+      "The comparison targets the relationship between the promised payment and the conduct requested in exchange."
+    ],
+    "answer": 2
   }
 ]
