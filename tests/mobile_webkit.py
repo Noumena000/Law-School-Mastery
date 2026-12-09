@@ -31,7 +31,7 @@ with TemporaryDirectory() as web_root:
                     for route in (
                         "home", "ch1", "ch8", "ch10", "ch12", "ch13", "ch16", "ch17",
                         "ch19-s11", "ch20", "ch22", "ch24", "ch26-s7", "logical/lr-applied-01", "ch32", "ch36", "reading/labels-and-ownership", "textbook", "lab-proof", "predicate/order", "reading/shared-gate",
-                        "exams", "progress", "settings", "jd-next", "jd-lesson/jd-08", "jd-brief/jd-case-hawkins",
+                        "exams", "progress", "settings", "law-foundations/lf-01", "jd-next", "jd-lesson/jd-08", "jd-brief/jd-case-hawkins",
                     ):
                         page.goto(base + "#" + route)
                         page.evaluate("document.fonts.ready")
@@ -44,7 +44,7 @@ with TemporaryDirectory() as web_root:
                         assert page.evaluate(
                             "width => document.documentElement.scrollWidth <= width", width
                         ), (width, route)
-                    print(f"WebKit {width}px · 27 representative routes without document overflow", flush=True)
+                    print(f"WebKit {width}px · 28 representative routes without document overflow", flush=True)
 
                 item = page.locator('[data-practice="section-check-17-application-1"]')
                 page.goto(base + "#ch17-s3")

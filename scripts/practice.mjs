@@ -8,12 +8,14 @@ export function choices(q,selected,disabled=false) {
     '<label><input type="radio" name="choice" value="'+i+'" '+(selected===i?'checked':'')+' required> <span>'+letter(i)+'. '+esc(c)+'</span></label>').join('')+'</fieldset>';
 }
 function explanation(q, selected) {
+  const chapter=q.chapter.startsWith('jd-')?'jd-lesson/'+q.chapter:
+    q.chapter.startsWith('lf-')?'law-foundations/'+q.chapter:q.chapter;
   const evidence=q.evidence?'<p><strong>Textual evidence</strong> '+esc(q.evidence)+'</p>':'';
   return '<p><strong>'+ (selected===undefined?'Unanswered. ':selected===q.answer?'Correct. ':'Incorrect. ')+'Best answer '+letter(q.answer)+'</strong></p>'+
     '<ol type="A">'+q.explanations.map(e=>'<li>'+esc(e)+'</li>').join('')+'</ol>'+evidence+
     (q.trap?'<p><strong>Common trap</strong> '+esc(q.trap)+'</p>':'')+
     (q.formal?'<pre>'+esc(q.formal)+'</pre>':'')+
-    '<p>'+link(q.chapter.startsWith('jd-')?'jd-lesson/'+q.chapter:q.chapter,'Review related chapter')+'</p>';
+    '<p>'+link(chapter,'Review related chapter')+'</p>';
 }
 export function entry(c,q,area,onAnswered) {
   const form=document.createElement('form');
