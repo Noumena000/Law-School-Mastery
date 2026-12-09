@@ -1,5 +1,9 @@
 # Logic & Reasoning Mastery
 
+## Current integration checkpoint
+
+Chapters 25–30 now have substantive worked explanations, 40 embedded untimed checks and 12 original five-option LR questions. The preceding applied reasoning release passed CI and merged as PR #19. Resume the next editorial increment at Chapter 31, with the [integration register](docs/INTEGRATION_REVIEW_2026-12.md) controlling scope and verification. The latest candidate is not yet a verified release.
+
 ## Mission
 Teach logic as an independent academic discipline and apply it to LSAT preparation. Preserve the existing law-school tracks, routes, chapter IDs, exercise IDs and browser storage keys.
 
