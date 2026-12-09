@@ -116,9 +116,9 @@ try:
         article.get_by_role("link", name="32. Contextual Interpretation and Textual Evidence").click()
         expect(page.locator("#ch32")).to_be_visible()
         page.locator("#ch32").get_by_role("button", name="Bookmark chapter").click()
-        page.locator("#ch32").get_by_role("radio").nth(1).check()
-        page.locator("#ch32").get_by_role("button", name="Submit answer").click()
-        expect(page.locator("#ch32").get_by_role("status")).to_contain_text("Correct")
+        page.locator("#ch32 [data-assessment]").get_by_role("radio").nth(1).check()
+        page.locator("#ch32 [data-assessment]").get_by_role("button", name="Submit answer").click()
+        expect(page.locator("#ch32 [data-assessment]").get_by_role("status")).to_contain_text("Correct")
         expect(goto("progress").get_by_role("link", name="Contextual Interpretation and Textual Evidence").first).to_be_visible()
 
         lr = goto("logical")
