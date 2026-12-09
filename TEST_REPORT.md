@@ -1,5 +1,11 @@
 # Test report
 
+## December 9 applied reasoning release and integration candidate
+
+PR #19 head `046df6ca2342569f8cc73ab8268ffd6c750db1b8` passed [Course regression run 48321199845](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48321199845), including Node tests, Chromium, iPhone-profile WebKit, sampled axe accessibility, and rebuilt edition validation. It merged at `d516989eb43700bc8515cb5a530865076c48ccd1`. Download the verified textbook editions from that workflow artifact while retained. Live deployment was not independently checked in this session.
+
+The subsequent Chapters 25–30 integration candidate preserves the previous 275 practice IDs and answer letters and 421 HTML IDs, and leaves previous bank records and fixed forms unchanged. Source-level schema, inventory and question structure checks passed. Candidate CI, browser, accessibility, and edition verification are pending; do not infer them from the prior run.
+
 ## December 9, 2026 editorial verification
 
 Candidate `05137b233382951f0276205b8e303b20cc4b2cb1` passed [Course regression run 48306945475](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48306945475): 30 Node tests, Chromium workflows, sampled two-theme axe checks, iPhone-profile WebKit, and regenerated HTML/tagged PDF/EPUB 3/glossary validation. These are actual executed results. The initial candidate's confidence fixture failure was corrected to count the new incorrect first attempt, and new links were tested against the existing predicate routes.
