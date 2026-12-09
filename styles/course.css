@@ -96,3 +96,5 @@
 .predicate-editor dd {margin-inline-start:1rem;margin-block-end:.55rem}
 
 .home a.primary {display:inline-flex;align-items:center;min-height:44px;padding-inline:.65em}
+
+.home-study-links a {display:inline-flex;align-items:center;min-block-size:44px;padding:.45rem .6rem}

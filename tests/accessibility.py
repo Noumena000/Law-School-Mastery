@@ -46,7 +46,7 @@ with TemporaryDirectory() as web_root:
                         page.add_script_tag(path=AXE)
                         violations = page.evaluate("""async () => (await axe.run({
                           runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}
-                        })).violations.map(rule=>({id:rule.id,targets:rule.nodes.map(node=>node.target.join(' '))}))""")
+                        })).violations.map(rule=>({id:rule.id,targets:rule.nodes.map(node=>({target:node.target.join(' '),details:node.failureSummary}))}))""")
                         for violation in violations:
                             failures.append((theme, route, violation))
                 browser.close()
