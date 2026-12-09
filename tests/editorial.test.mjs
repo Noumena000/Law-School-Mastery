@@ -150,7 +150,7 @@ test('integration continuation has stable, fully explained embedded checks',()=>
   const start=html.indexOf('id="'+sectionId+'"');
   assert(start>=0,sectionId);
   const section=html.slice(start,html.indexOf('</section>',start));
-  const items=[...section.matchAll(/data-practice="(section-check-editorial-\d+-[a-z]+)"[\s\S]*?<\/fieldset>[\s\S]*?Best answer:\s*([A-D])[\s\S]*?Review the supporting explanation/g)];
+  const items=[...section.matchAll(/data-practice="(section-check-editorial-\d+-[a-z]+(?:-[a-z]+)*)"[\s\S]*?<\/fieldset>[\s\S]*?Best answer:\s*([A-D])[\s\S]*?Review the supporting explanation/g)];
   assert.equal(items.length,n===30?10:6,sectionId);
   for(const item of items){
    assert(item[1].startsWith('section-check-editorial-'+n+'-'));
