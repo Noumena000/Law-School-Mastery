@@ -34,7 +34,7 @@ function addPage(id,title) {
 for(const [id,title] of Object.entries(routes))addPage(id,title);
 for(const [id,[title]] of Object.entries(jdRoutes))addPage(id,title);
 for(const track of tracks.filter(item=>!item.available))addPage(track.id,track.title);
-$('#course-menu').innerHTML=Object.entries(routes).filter(([id])=>id!=='platform').map(([id,title])=>link(id,title)).join('')+link('jd-next','JD-Next Preparation');
+$('#course-menu').innerHTML=Object.entries(routes).filter(([id])=>id!=='platform'&&!tracks.some(track=>track.id===id&&track.deferred)).map(([id,title])=>link(id,title)).join('')+link('jd-next','JD-Next Preparation');
 const initialOld=$$('.chapter').map(a=>({id:a.id,title:$('h1',a).lastChild.textContent.trim(),part:Number(a.id.slice(2))<=4?1:Number(a.id.slice(2))<=12?2:Number(a.id.slice(2))<=19?3:Number(a.id.slice(2))<=29?4:5}));
 let chapters=[...initialOld];
 let state;
@@ -283,13 +283,13 @@ async function progress(c, resume=false) {
 }
 function platform(c) {
   c.body.innerHTML='<p class="subtitle">A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation</p>'+
-    '<ul class="platform-tracks">'+tracks.map(track=>'<li><h2>'+link(track.id,track.title)+'</h2>'+paragraph(track.description)+
+    '<ul class="platform-tracks">'+tracks.filter(track=>!track.deferred).map(track=>'<li><h2>'+link(track.id,track.title)+'</h2>'+paragraph(track.description)+
       (track.available?'':'<p class="course-metadata">Planned curriculum</p>')+'</li>').join('')+'</ul>'+
     '<p>Use '+link('settings','Settings')+' to review your local data or import a backup.</p>';
 }
 function plannedTrack(c,id) {
   const track=tracks.find(item=>item.id===id);
-  c.body.innerHTML=paragraph(track.description)+paragraph('This track is planned. The Logic & Reasoning Mastery textbook and practice tools are available now.')+
+  c.body.innerHTML=paragraph(track.description)+paragraph(track.deferred?'This track is deferred to keep development focused on reasoning and LSAT preparation. The existing reasoning and reading library remains available.':'This track is planned. The Logic & Reasoning Mastery textbook and practice tools are available now.')+
     '<p>'+link('home','Open Logic & Reasoning Mastery')+'</p>';
 }
 function settings(c) {
