@@ -2587,7 +2587,7 @@
       "The old method recovered more correct words per manuscript.",
       "The new method achieved more correct reconstructions but also more errors on the tested material.",
       "The new method is preferable whenever reconstruction accuracy is important.",
-      "The old method abstained from reconstruction more frequently."
+      "The old method left exactly twice as many words unreconstructed as the new method."
     ],
     "answer": 2,
     "explanations": [
@@ -2595,7 +2595,7 @@
       "The total correct count was greater for the newer method on the same manuscripts.",
       "Both reported findings are preserved without adding a rate or recommendation.",
       "Preference depends on the costs of errors and omissions, among other factors.",
-      "The number of attempts was not given."
+      "Neither total opportunities nor counts of unreconstructed words are reported."
     ],
     "hint": "Which option preserves both reported outcomes without adding an unknown denominator?",
     "trap": "Inferring proportions or recommendations from raw counts."
