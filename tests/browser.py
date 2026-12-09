@@ -446,6 +446,22 @@ try:
         expect(page.locator('[data-practice="section-check-2"] input').first).to_be_checked()
         expect(page.locator("#ch2").get_by_role("textbox", name="Your response (saved on this device)")).to_have_value("A valid inference can have a false premise.")
         assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).notes['section-response-ch2-review']==='satisfactory'""")
+        # Editorial applications retain hint, rating, first answer and retry separately.
+        review = goto("ch2").locator('[data-practice="section-check-editorial-2-02"]')
+        review.get_by_text("Optional hint", exact=True).click()
+        expect(review).to_contain_text("Keep both premises true")
+        review.get_by_role("radio").nth(0).check()
+        review.get_by_label("Confidence (optional)").select_option(index=1)
+        review.get_by_role("button", name="Check answer", exact=True).click()
+        expect(review.locator(".practice-feedback")).to_contain_text("Six is even")
+        review.get_by_role("button", name="Try again", exact=True).click()
+        review.get_by_role("radio").nth(2).check()
+        review.get_by_role("button", name="Check answer", exact=True).click()
+        page.reload()
+        expect(page.locator('[data-practice="section-check-editorial-2-02"] input').nth(2)).to_be_checked()
+        evidence = page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).attempts.filter(a=>a.id==='section-check-editorial-2-02')""")
+        assert len(evidence)==2 and not evidence[0]['correct'] and evidence[1]['correct']
+        assert evidence[0]['confidence'] and 'confidence' not in evidence[1]
         # Cumulative formal logic items use distinct persistent assessment IDs.
         formal_review = goto("ch12")
         unit_checks = formal_review.locator('[data-practice^="section-check-12-unit-"]')
@@ -516,6 +532,8 @@ try:
             textbook.get_by_role("button", name="Download standalone textbook").click()
         exported_textbook = pathlib.Path(receipt.value.path()).read_text()
         assert "Can a valid argument have a false conclusion?" in exported_textbook
+        assert "section-check-editorial-4-12" in exported_textbook
+        assert "Pairwise compatibility does not settle a whole theory" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
         assert "Cumulative review: informal and inductive reasoning" in exported_textbook
         assert "Flagging results for 1,000 hypothetical records" in exported_textbook

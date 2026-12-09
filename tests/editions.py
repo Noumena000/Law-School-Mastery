@@ -11,6 +11,8 @@ stem = directory / "LSAT-Mastery-Textbook"
 html = stem.with_suffix(".html").read_text(encoding="utf-8")
 assert 'id="ch10"' in html and 'id="ch60"' in html
 assert "Try quantifier order in a finite model" in html
+assert "section-check-editorial-4-12" in html
+assert "Pairwise compatibility does not settle a whole theory" in html
 
 class BookAnchors(HTMLParser):
     def __init__(self):

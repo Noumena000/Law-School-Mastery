@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "section-check-editorial-1-01",
+    "chapter": "ch1",
+    "section": "ch1-s3",
+    "concept": "argument-roles",
+    "difficulty": "Introductory",
+    "stem": "A critic writes: “The final stanza changes the meaning of the poem. It repeats the opening image but places it in the voice of the person previously excluded.” Which claim is the conclusion?",
+    "hint": "Ask which claim the other sentence is meant to make credible.",
+    "answer": 0,
+    "choices": [
+      "The final stanza changes the poem’s meaning.",
+      "The final stanza repeats the opening image.",
+      "The final speaker was previously excluded.",
+      "Repetition always changes a poem’s meaning."
+    ],
+    "explanations": [
+      "The first sentence states the interpretation defended by the evidence about image and voice. A conclusion can precede its reasons.",
+      "This observation supplies part of the critic’s evidence for the interpretation; it is not the claim being defended here.",
+      "This describes a feature the critic uses to explain the significance of the new voice.",
+      "This general rule is neither stated nor required. The critic explains why this repetition matters in this context."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-02",
+    "chapter": "ch1",
+    "section": "ch1-s4",
+    "concept": "argument-roles",
+    "difficulty": "Intermediate",
+    "stem": "“The second copy contains an error found only in the first. It probably derives from the first. We should therefore not count the two copies as independent witnesses.” What role does the derivation claim play?",
+    "hint": "Trace both the support entering the claim and the use made of it.",
+    "answer": 2,
+    "choices": [
+      "It is a premise for which the passage offers no support.",
+      "It is the final recommendation.",
+      "It is an intermediate conclusion used to support the final recommendation.",
+      "It is a concession opposed to the author’s position."
+    ],
+    "explanations": [
+      "The shared distinctive error is offered as evidence for derivation.",
+      "The final recommendation concerns whether to count the copies independently.",
+      "The error supports probable derivation; probable derivation then supports treating the witnesses as dependent.",
+      "The author endorses the derivation claim and uses it to support the recommendation."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-03",
+    "chapter": "ch1",
+    "section": "ch1-s4",
+    "concept": "argument-structure",
+    "difficulty": "Intermediate",
+    "stem": "A simplified diagnostic rule states that a mineral is of type M whenever it has both streak S and hardness H. A specimen has S and H, so the analyst classifies it as M. How do the two observations function under this rule?",
+    "hint": "Test what the stated rule permits when only one observation is supplied.",
+    "answer": 1,
+    "choices": [
+      "Convergently: the rule makes either observation sufficient.",
+      "As linked support, together satisfying the diagnostic condition.",
+      "Serially: streak S establishes hardness H.",
+      "As an explanation that assumes the classification without defending it."
+    ],
+    "explanations": [
+      "The rule requires their conjunction; it does not supply either single-feature route.",
+      "Neither S alone nor H alone satisfies the stated sufficient condition. Their combination does.",
+      "No claim connects streak to hardness. They are separate observations used jointly.",
+      "The analyst offers the observations as grounds for classifying the specimen."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-04",
+    "chapter": "ch1",
+    "section": "ch1-s5",
+    "concept": "argument-explanation",
+    "difficulty": "Introductory",
+    "stem": "Everyone in a discussion accepts that a glacier retreated. A researcher proposes warmer summers to explain the retreat. What is the immediate function of that proposal in this context?",
+    "hint": "Identify the question the discussion treats as unsettled.",
+    "answer": 3,
+    "choices": [
+      "To establish that the retreat occurred.",
+      "To demonstrate that all glaciers are retreating.",
+      "To establish that no alternative explanation is possible.",
+      "To account for an accepted event."
+    ],
+    "explanations": [
+      "That event is already accepted in the described discussion.",
+      "The proposal addresses this retreat and gives no universal claim.",
+      "Offering a cause does not by itself exclude other explanations.",
+      "The disputed issue is why the retreat happened, so the proposal functions as an explanation. Its correctness still needs evidence."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-05",
+    "chapter": "ch1",
+    "section": "ch1-s9",
+    "concept": "argument-reconstruction",
+    "difficulty": "Advanced",
+    "stem": "“The archive should open on Sunday: many readers cannot visit on weekdays.” Which reconstruction best preserves the author’s proposal while making a missing bridge visible?",
+    "hint": "Separate an attributed premise from a principle you would personally prefer.",
+    "answer": 1,
+    "choices": [
+      "Every service must be available whenever anyone requests it.",
+      "Access for these readers gives the archive a reason to open on Sunday, assuming a feasible arrangement and no overriding obstacle.",
+      "The archive already opens on Sunday, so access is adequate.",
+      "Opening on Sunday is right because opening on Sunday is right."
+    ],
+    "explanations": [
+      "This universal duty is far stronger than the proposal requires and lacks textual support.",
+      "This identifies a defeasible normative bridge and marks conditions still needing support, without pretending they were stated.",
+      "This replaces the recommendation with an unsupported factual claim.",
+      "This repeats the conclusion and fails to connect the reason about readers to it."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-06",
+    "chapter": "ch1",
+    "section": "ch1-s4",
+    "concept": "argument-structure",
+    "difficulty": "Advanced",
+    "stem": "Two reviews independently appear to support the authenticity of a painting. Later you learn both simply repeat the same dealer’s report. What should change in the analysis?",
+    "hint": "Distinguish the apparent paths of support from their evidential sources.",
+    "answer": 0,
+    "choices": [
+      "The reviews should not be counted as two independent confirmations.",
+      "The painting must now be classified as inauthentic.",
+      "The reviews cease to contain arguments.",
+      "The dealer’s report becomes two separate sources because two reviews cite it."
+    ],
+    "explanations": [
+      "Their shared source creates dependence. This undermines the proposed multiplication of support without proving the painting inauthentic.",
+      "Dependence in the evidence does not establish falsity of the conclusion.",
+      "An argument can rely on dependent or unreliable premises and remain an argument.",
+      "Repeated publication does not create an additional independent observation."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-07",
+    "chapter": "ch1",
+    "section": "ch1-s3",
+    "concept": "argument-reconstruction",
+    "difficulty": "Intermediate",
+    "stem": "“The inscriptions share an unusual spelling, so the scribes may have used a common source.” Which standard-form conclusion is faithful?",
+    "hint": "Preserve the original level of commitment.",
+    "answer": 2,
+    "choices": [
+      "The scribes certainly copied each other.",
+      "All shared spellings result from shared sources.",
+      "The scribes may have used a common source.",
+      "The inscriptions have different sources."
+    ],
+    "explanations": [
+      "This strengthens “may” to certainty and replaces a common source with direct copying.",
+      "This invents a universal claim absent from the passage.",
+      "This preserves both the proposed relationship and its qualified status.",
+      "This reverses the direction of the proposed inference."
+    ]
+  },
+  {
+    "id": "section-check-editorial-1-08",
+    "chapter": "ch1",
+    "section": "ch1-s9",
+    "concept": "argument-reconstruction",
+    "difficulty": "Advanced",
+    "stem": "A philosopher writes, “Some pleasures damage friendships; pleasure is therefore not the sole measure of a good life.” Which issue must a charitable reconstruction still make visible?",
+    "hint": "A reconstruction should expose the bridge rather than silently endorse it.",
+    "answer": 3,
+    "choices": [
+      "Whether every pleasure damages friendships.",
+      "Whether the author explicitly denies that pleasure has any value.",
+      "Whether a premise can appear after a conclusion.",
+      "Why damage to friendship counts against a life even when it involves pleasure."
+    ],
+    "explanations": [
+      "The conclusion does not require that universal claim.",
+      "Denying that pleasure is the sole measure is compatible with assigning it some value.",
+      "Sentence order is not the inferential issue in this passage.",
+      "The inference needs a normative connection between friendship and evaluation of a life. A charitable reading can propose it but must not treat it as established by the damage claim alone."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-01",
+    "chapter": "ch2",
+    "section": "ch2-s1",
+    "concept": "deductive-validity",
+    "difficulty": "Introductory",
+    "stem": "A deductively valid argument has a false conclusion. What follows about its premises?",
+    "hint": "Identify the combination that validity excludes.",
+    "answer": 1,
+    "choices": [
+      "Every premise is false.",
+      "At least one premise is false.",
+      "The premises must contradict one another.",
+      "Nothing follows about the premises."
+    ],
+    "explanations": [
+      "Validity requires at least one false premise here, not that all fail.",
+      "If they were all true, validity would require a true conclusion. The observed false conclusion rules that out.",
+      "A single false premise can occur in a perfectly consistent set.",
+      "Validity supplies the constraint that they cannot all be true in this case."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-02",
+    "chapter": "ch2",
+    "section": "ch2-s2",
+    "concept": "countermodels",
+    "difficulty": "Intermediate",
+    "stem": "“Every multiple of four is even; n is even; therefore n is a multiple of four.” Which value of n supplies a counterexample over the integers?",
+    "hint": "Keep both premises true while making the conclusion false.",
+    "answer": 2,
+    "choices": [
+      "8",
+      "5",
+      "6",
+      "12"
+    ],
+    "explanations": [
+      "Eight is even and a multiple of four, so the conclusion is true. It is not a counterexample.",
+      "Five falsifies the second premise. A counterexample must retain it.",
+      "Six is even but not a multiple of four. The universal premise remains true, so both premises are true and the conclusion false.",
+      "Twelve satisfies the conclusion as well as the premises."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-03",
+    "chapter": "ch2",
+    "section": "ch2-s2",
+    "concept": "countermodels",
+    "difficulty": "Intermediate",
+    "stem": "Every annotated manuscript is catalogued. Some catalogued manuscripts are illustrated. Therefore some annotated manuscripts are illustrated. Which collection refutes the inference?",
+    "hint": "The illustrated witness need not be an annotated witness.",
+    "answer": 0,
+    "choices": [
+      "One annotated, catalogued, unillustrated manuscript and one unannotated, catalogued, illustrated manuscript; no others.",
+      "One annotated manuscript that is not catalogued.",
+      "One manuscript that is annotated, catalogued and illustrated.",
+      "No catalogued manuscripts."
+    ],
+    "explanations": [
+      "All annotated manuscripts are catalogued and an illustrated catalogue member exists, but no annotated manuscript is illustrated.",
+      "This violates the first premise and does not establish the second.",
+      "This makes the conclusion true, so it does not refute the inference.",
+      "This falsifies the existential premise that some catalogued manuscripts are illustrated."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-04",
+    "chapter": "ch2",
+    "section": "ch2-s3",
+    "concept": "soundness",
+    "difficulty": "Intermediate",
+    "stem": "All K objects are L objects; a is K; therefore a is L. The inference is valid, but you have not established either premise. Which verdict is justified?",
+    "hint": "Separate a logical property already established from a factual question still open.",
+    "answer": 3,
+    "choices": [
+      "The argument is known to be sound.",
+      "The argument is known to be unsound.",
+      "The conclusion is known to be false.",
+      "Validity is established; soundness remains unsettled on the information available."
+    ],
+    "explanations": [
+      "Soundness also requires the actual truth of the premises, which has not been established.",
+      "Lack of knowledge that premises are true is not knowledge that they are false.",
+      "No information given establishes its falsity.",
+      "An argument may in fact be sound even when a particular evaluator has not justified its premises."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-05",
+    "chapter": "ch2",
+    "section": "ch2-s5",
+    "concept": "soundness",
+    "difficulty": "Intermediate",
+    "stem": "Independent evidence establishes that an artefact is ancient. A proposed argument for its age relies on a false premise about its discovery. What follows?",
+    "hint": "Keep the independent evidence separate from the defective argument.",
+    "answer": 0,
+    "choices": [
+      "This argument is unsound, but the artefact can still be ancient.",
+      "The artefact cannot be ancient.",
+      "The argument must be invalid.",
+      "The independent evidence makes every premise of the argument true."
+    ],
+    "explanations": [
+      "A false premise defeats soundness without reversing a conclusion independently established.",
+      "A defective argument for a proposition does not establish its negation.",
+      "A valid inference can have a false premise; its form needs a separate assessment.",
+      "Evidence for a conclusion does not repair a false premise elsewhere in the argument."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-06",
+    "chapter": "ch2",
+    "section": "ch2-s2",
+    "concept": "deductive-validity",
+    "difficulty": "Intermediate",
+    "stem": "Over ordinary integers: “Every multiple of six is even; 9 is a multiple of six; therefore 9 is even.” How should this be classified?",
+    "hint": "Test the inclusion pattern separately from the numerical facts.",
+    "answer": 2,
+    "choices": [
+      "Invalid because 9 is odd.",
+      "Sound because it has an inclusion pattern.",
+      "Valid but unsound.",
+      "Valid with all true premises and a false conclusion."
+    ],
+    "explanations": [
+      "A false conclusion alone does not show invalidity when a premise is false.",
+      "A valid pattern is not enough: 9 is not a multiple of six.",
+      "If both premises were true the conclusion would follow. The second premise is false, so the argument is unsound.",
+      "That combination is excluded by validity; the second premise is false."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-07",
+    "chapter": "ch2",
+    "section": "ch2-s9",
+    "concept": "deductive-validity",
+    "difficulty": "Advanced",
+    "stem": "In classical logic, the premises are P and ¬P. Why do they entail an arbitrary conclusion Q?",
+    "hint": "Apply the definition of countermodel to the whole premise set.",
+    "answer": 1,
+    "choices": [
+      "Because P and ¬P make Q actually true.",
+      "Because no interpretation makes all the premises true and Q false.",
+      "Because Q must mean the same thing as P.",
+      "Because one can choose whichever premise happens to support Q."
+    ],
+    "explanations": [
+      "The inconsistent premises supply no true description from which actual truth is warranted.",
+      "No interpretation makes both premises true at all. This explains classical entailment without making the argument sound.",
+      "The result holds even for an unrelated conclusion.",
+      "Entailment is assessed against the entire premise set, not a convenient selection."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-08",
+    "chapter": "ch2",
+    "section": "ch2-s9",
+    "concept": "soundness",
+    "difficulty": "Advanced",
+    "stem": "“The painting is authentic; therefore the painting is authentic.” Its premise is in fact true. Which assessment is most accurate?",
+    "hint": "Distinguish deductive standards from the ability to resolve a listener’s doubt.",
+    "answer": 3,
+    "choices": [
+      "Invalid because the conclusion repeats the premise.",
+      "Unsound because every sound argument must provide new information.",
+      "A decisive independent reason for anyone who doubts authenticity.",
+      "Sound, but it offers no independent support to someone who doubts the premise."
+    ],
+    "explanations": [
+      "Repetition cannot make a true premise yield a false conclusion.",
+      "Soundness requires validity and true premises, not novelty.",
+      "Someone who doubts the conclusion also doubts the identical premise.",
+      "The inference is valid and the premise true; its persuasive or justificatory usefulness is a separate issue."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-09",
+    "chapter": "ch2",
+    "section": "ch2-s1",
+    "concept": "countermodels",
+    "difficulty": "Introductory",
+    "stem": "To refute a proposed deductive inference, what must one admissible case show?",
+    "hint": "Count which premises the case must satisfy.",
+    "answer": 2,
+    "choices": [
+      "A false conclusion and at least one false premise.",
+      "A true conclusion despite false premises.",
+      "Every premise true and the conclusion false.",
+      "Premises that seem implausible."
+    ],
+    "explanations": [
+      "That combination is compatible with validity.",
+      "That combination is also compatible with validity.",
+      "This is precisely the combination ruled out by deductive validity.",
+      "Implausibility concerns belief in premises and does not establish an invalid inference."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-10",
+    "chapter": "ch2",
+    "section": "ch2-s5",
+    "concept": "evidential-strength",
+    "difficulty": "Intermediate",
+    "stem": "A small but reliable sample supports a population estimate. A different population value remains possible. What has that possibility alone established?",
+    "hint": "A possibility can refute a guarantee without settling how probable an estimate is.",
+    "answer": 0,
+    "choices": [
+      "The sample does not deductively guarantee that exact estimate.",
+      "The sample provides no evidence about the population.",
+      "The estimate is false.",
+      "The sample observations must be false."
+    ],
+    "explanations": [
+      "A compatible alternative defeats entailment, though the evidence may still support a strong statistical inference.",
+      "Lack of a guarantee is compatible with substantial non-deductive support.",
+      "An alternative being possible does not make it actual.",
+      "True sample observations can support an uncertain generalization."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-11",
+    "chapter": "ch2",
+    "section": "ch2-s2",
+    "concept": "countermodels",
+    "difficulty": "Advanced",
+    "stem": "An argument has premises A and B. A proposed countermodel makes A true, B false, and the conclusion false. What is wrong with the attempted refutation?",
+    "hint": "A countermodel grants the reasons together.",
+    "answer": 1,
+    "choices": [
+      "Countermodels must make every premise false.",
+      "It does not satisfy the whole premise set.",
+      "It uses a false conclusion, which is not allowed.",
+      "It must describe the actual world rather than a possible interpretation."
+    ],
+    "explanations": [
+      "They must do the opposite: preserve all premises as true.",
+      "The falsity of B disqualifies the case, regardless of what it shows about A alone.",
+      "A false conclusion is required for a countermodel.",
+      "An admissible possible interpretation suffices; actuality is not required."
+    ]
+  },
+  {
+    "id": "section-check-editorial-2-12",
+    "chapter": "ch2",
+    "section": "ch2-s9",
+    "concept": "deductive-validity",
+    "difficulty": "Advanced",
+    "stem": "A learner says a true premise is therefore a logically valid formula. Which response is correct?",
+    "hint": "Compare truth in one interpretation with truth in every interpretation.",
+    "answer": 3,
+    "choices": [
+      "The learner is correct because validity and truth are synonyms.",
+      "The term “valid” can never apply to formulas.",
+      "Every valid formula must be false in the actual world.",
+      "An actually true premise need not be a valid formula; validity of a formula requires truth in every interpretation."
+    ],
+    "explanations": [
+      "Truth in one interpretation does not establish truth in every interpretation.",
+      "Formal logic does use “valid formula” for a formula true in every interpretation.",
+      "Its validity requires truth there too, if the actual interpretation is among those admitted.",
+      "This preserves the technical formula-level use while distinguishing it from actual truth and argument validity."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-01",
+    "chapter": "ch3",
+    "section": "ch3-s1",
+    "concept": "semantic-consequence",
+    "difficulty": "Introductory",
+    "stem": "Every restored fresco is documented. Fresco F is restored. Which conclusion follows from those premises?",
+    "hint": "Apply the universal rule in its stated direction.",
+    "answer": 2,
+    "choices": [
+      "Every documented fresco is restored.",
+      "F is the only documented fresco.",
+      "F is documented.",
+      "F was restored because it was documented."
+    ],
+    "explanations": [
+      "That reverses the inclusion.",
+      "Nothing establishes uniqueness.",
+      "F belongs to the restored class, every member of which is documented.",
+      "The rule supplies a classification, not a causal explanation."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-02",
+    "chapter": "ch3",
+    "section": "ch3-s3",
+    "concept": "semantic-consequence",
+    "difficulty": "Intermediate",
+    "stem": "On one truth-table row P is false and Q is false, so P → Q is true. What does this establish?",
+    "hint": "A row and an entire table answer different questions.",
+    "answer": 0,
+    "choices": [
+      "The conditional is true on that row; this alone does not establish that P entails Q.",
+      "P entails Q in all interpretations.",
+      "Q follows from P because both happen to be false.",
+      "P and Q are contradictory."
+    ],
+    "explanations": [
+      "Entailment requires checking every row with P true, not one row with P false.",
+      "One true conditional row does not establish a universal consequence claim.",
+      "Matching values on one row cannot establish preservation of truth on all rows.",
+      "Both are false on the described row, so they are not contradictories."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-03",
+    "chapter": "ch3",
+    "section": "ch3-s3",
+    "concept": "syntactic-derivability",
+    "difficulty": "Intermediate",
+    "stem": "A proof of C from Γ uses the rules of calculus S. No relationship between S and the intended semantics has been established. What is licensed?",
+    "hint": "Identify which claim concerns rules and which concerns models.",
+    "answer": 1,
+    "choices": [
+      "Γ semantically entails C, regardless of the calculus.",
+      "Γ ⊢ C in S; semantic entailment requires soundness or a separate semantic argument.",
+      "The premises in Γ are actually true.",
+      "C is false whenever no independent model check was performed."
+    ],
+    "explanations": [
+      "An unsound calculus can derive a non-consequence.",
+      "A derivation establishes the syntactic claim relative to its rules. It needs a bridge to the semantics.",
+      "A derivation does not establish the actual truth of its starting premises.",
+      "Lack of a model check does not establish falsity."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-04",
+    "chapter": "ch3",
+    "section": "ch3-s3",
+    "concept": "syntactic-derivability",
+    "difficulty": "Advanced",
+    "stem": "A calculus is sound and complete for its stated classical semantics. You fail to find a proof of C after ten attempts. What follows?",
+    "hint": "An existence theorem does not certify that your search exhausted the possibilities.",
+    "answer": 3,
+    "choices": [
+      "Γ does not entail C.",
+      "The calculus is incomplete.",
+      "C must follow because the calculus is complete.",
+      "The search remains inconclusive unless a further decisive argument is supplied."
+    ],
+    "explanations": [
+      "Failure of a limited search does not establish non-derivability.",
+      "You have not shown an entailment without a proof.",
+      "Completeness guarantees proofs of actual entailments, not of every proposed conclusion.",
+      "A proof may exist beyond those attempts. A countermodel or a complete applicable decision procedure could instead settle the question."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-05",
+    "chapter": "ch3",
+    "section": "ch3-s2",
+    "concept": "evidential-defeaters",
+    "difficulty": "Intermediate",
+    "stem": "A museum dates a letter by an expert’s report. It discovers the expert used a catalogue with the wrong inventory number. No new dating evidence is available. What is the immediate effect?",
+    "hint": "Distinguish a reason against the date from a reason to distrust this route to it.",
+    "answer": 0,
+    "choices": [
+      "The original evidential route is undermined; the date may still be correct.",
+      "The letter is proved to come from a different century.",
+      "The expert’s original report never existed.",
+      "The logical principle that true premises preserve truth has failed."
+    ],
+    "explanations": [
+      "The inventory mismatch challenges the report’s relevance to this letter without establishing a different date.",
+      "The defect does not identify the letter’s actual date.",
+      "The discovery concerns the report’s basis, not its existence.",
+      "The issue is evidential reliability, not a counterexample to valid deduction."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-06",
+    "chapter": "ch3",
+    "section": "ch3-s2",
+    "concept": "evidential-defeaters",
+    "difficulty": "Intermediate",
+    "stem": "A manuscript is attributed to 1200. Authenticated evidence establishes that its original paper was first manufactured in 1450, and a text cannot predate its original paper. What kind of objection does this provide?",
+    "hint": "Follow the new evidence to the proposed date itself.",
+    "answer": 2,
+    "choices": [
+      "Only a complaint that the original researcher was untrustworthy.",
+      "No objection, because the initial claim was only tentative.",
+      "Evidence against the date itself, under the stated assumptions.",
+      "Proof that all manuscripts attributed to 1200 are misdated."
+    ],
+    "explanations": [
+      "The objection supplies evidence about the manuscript, independent of that researcher’s character.",
+      "Tentative claims can still be challenged by contrary evidence.",
+      "The original paper cannot predate 1450 and the writing cannot predate it, so attribution to 1200 is ruled out.",
+      "The evidence concerns this manuscript, not every manuscript."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-07",
+    "chapter": "ch3",
+    "section": "ch3-s9",
+    "concept": "monotonicity",
+    "difficulty": "Advanced",
+    "stem": "Γ classically entails C. A new premise is added without removing any member of Γ. Why does the enlarged set still entail C?",
+    "hint": "Compare models of the larger set with models of the original.",
+    "answer": 1,
+    "choices": [
+      "The new premise must be true.",
+      "Every model of the enlarged set was already a model of Γ.",
+      "Every added premise is equivalent to C.",
+      "Adding a premise increases the number of models."
+    ],
+    "explanations": [
+      "Monotonicity does not require the added premise’s actual truth.",
+      "The surviving models all satisfy C. Adding constraints cannot create a new countermodel.",
+      "No equivalence is required.",
+      "It can only preserve or reduce that number."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-08",
+    "chapter": "ch3",
+    "section": "ch3-s9",
+    "concept": "monotonicity",
+    "difficulty": "Advanced",
+    "stem": "A researcher withdraws an unreliable premise and no longer endorses a conclusion previously deduced from it. Does this refute classical monotonicity?",
+    "hint": "Check whether the premise collection was enlarged or revised.",
+    "answer": 3,
+    "choices": [
+      "Yes, because rational belief must never change.",
+      "Yes, because the earlier argument has become formally invalid.",
+      "No, because every withdrawn premise is necessarily false.",
+      "No; removal changes the premise set in a way the monotonicity claim does not address."
+    ],
+    "explanations": [
+      "Monotonicity is about a consequence relation, not a prohibition on revising beliefs.",
+      "Withdrawing belief in a premise does not change the original argument’s logical structure.",
+      "A premise can be withdrawn for insufficient warrant even if it is true.",
+      "Monotonicity concerns addition while retaining the original premises, not retraction."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-09",
+    "chapter": "ch3",
+    "section": "ch3-s1",
+    "concept": "semantic-consequence",
+    "difficulty": "Intermediate",
+    "stem": "Exactly two sculptures are on display, and both are bronze. Which inference is warranted without additional information?",
+    "hint": "Preserve existence and avoid adding unstated transactions.",
+    "answer": 0,
+    "choices": [
+      "At least one bronze sculpture is on display.",
+      "Both sculptures have been purchased.",
+      "All sculptures owned by the museum are bronze.",
+      "No other bronze sculptures exist."
+    ],
+    "explanations": [
+      "Exactly two displayed sculptures provides witnesses; both are bronze.",
+      "Display does not entail purchase.",
+      "The statement restricts what is on display, not the whole collection.",
+      "The stated count concerns this display only."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-10",
+    "chapter": "ch3",
+    "section": "ch3-s3",
+    "concept": "countermodels",
+    "difficulty": "Advanced",
+    "stem": "A finite-model activity finds no countermodel on a domain of two objects. The proposed argument concerns arbitrary nonempty domains. What should the learner conclude?",
+    "hint": "Distinguish the tested domain size from the scope of the validity claim.",
+    "answer": 2,
+    "choices": [
+      "The argument is valid over every nonempty domain.",
+      "The argument is invalid because a proof was not shown.",
+      "No countermodel was found within the tested scope; general validity remains unsettled.",
+      "Finite models cannot ever refute a universal validity claim."
+    ],
+    "explanations": [
+      "A two-object search does not exhaust larger or infinite domains.",
+      "Absence of a proof here does not establish invalidity.",
+      "A countermodel in one admissible domain would refute validity, but checking only one size cannot in general establish it.",
+      "One admissible finite countermodel is sufficient to refute it."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-11",
+    "chapter": "ch3",
+    "section": "ch3-s3",
+    "concept": "inference-rules",
+    "difficulty": "Intermediate",
+    "stem": "If the sample contains mineral M, the detector responds. If the detector responds, a mark is recorded. The sample contains M. Which intermediate claim connects the premises to a recorded mark?",
+    "hint": "Follow the output of the first conditional into the input of the second.",
+    "answer": 1,
+    "choices": [
+      "The mark caused the sample to contain M.",
+      "The detector responds.",
+      "Only samples containing M can produce a mark.",
+      "No detector response occurred."
+    ],
+    "explanations": [
+      "This introduces a causal reversal absent from the premises.",
+      "The first conditional and the sample fact establish the response; the second conditional then establishes the mark.",
+      "The premises do not exclude other routes to a mark.",
+      "This conflicts with what the first two relevant premises entail."
+    ]
+  },
+  {
+    "id": "section-check-editorial-3-12",
+    "chapter": "ch3",
+    "section": "ch3-s2",
+    "concept": "evidential-strength",
+    "difficulty": "Intermediate",
+    "stem": "A reliable but fallible source supports H. Which further finding specifically rules out deductive entailment while leaving the strength of support open?",
+    "hint": "A strict guarantee and an evidential judgment use different standards.",
+    "answer": 3,
+    "choices": [
+      "The source is sometimes correct.",
+      "H is interesting but disputed.",
+      "The reader feels uncertain.",
+      "There is an admissible situation in which all the stated evidence is true and H false."
+    ],
+    "explanations": [
+      "Correctness on some occasions does not establish either entailment or its absence here.",
+      "Dispute alone does not determine logical consequence.",
+      "Psychological confidence is not a test of entailment.",
+      "That supplies a countermodel to a guarantee. How likely such situations are remains relevant to non-deductive support."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-01",
+    "chapter": "ch4",
+    "section": "ch4-s2",
+    "concept": "quantifier-negation",
+    "difficulty": "Introductory",
+    "stem": "What is the exact denial of “Every surviving fragment contains a date”?",
+    "hint": "Find the minimum counterexample needed to defeat “every.”",
+    "answer": 1,
+    "choices": [
+      "No surviving fragment contains a date.",
+      "At least one surviving fragment contains no date.",
+      "At least one surviving fragment contains a date.",
+      "Every dated object is a surviving fragment."
+    ],
+    "explanations": [
+      "This excludes all dated fragments and is stronger than the exact denial.",
+      "One undated surviving fragment makes the universal false, even if all others are dated.",
+      "This can hold together with the original universal.",
+      "This reverses the classification rather than negating it."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-02",
+    "chapter": "ch4",
+    "section": "ch4-s1",
+    "concept": "logical-opposition",
+    "difficulty": "Intermediate",
+    "stem": "A completed match must be a win, loss or draw for this team, exactly one. What relation holds between “the team won” and “the team lost”?",
+    "hint": "Check joint truth and joint falsity separately.",
+    "answer": 3,
+    "choices": [
+      "Contradictory, because winning excludes losing.",
+      "Equivalent, because both describe the same match.",
+      "Consistent, because both outcomes were possible before play.",
+      "Contrary, because both cannot be true but both can be false."
+    ],
+    "explanations": [
+      "Excluding joint truth is insufficient: a draw makes both false.",
+      "A win makes one true and the other false.",
+      "Separate possible outcomes do not establish a single outcome where both claims are true.",
+      "The exclusive outcomes prohibit joint truth; the draw supplies joint falsity."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-03",
+    "chapter": "ch4",
+    "section": "ch4-s2",
+    "concept": "logical-opposition",
+    "difficulty": "Advanced",
+    "stem": "A committee has exactly one member, who either voted or did not vote. Compare “All committee members voted” with “No committee members voted,” relative to these assumptions.",
+    "hint": "Check whether a mixed group is possible under the fixed membership size.",
+    "answer": 0,
+    "choices": [
+      "Contradictory.",
+      "Contrary, since a mixed committee makes both false.",
+      "Compatible because an empty committee makes both true.",
+      "Equivalent because both quantify over the same committee."
+    ],
+    "explanations": [
+      "With one member, voting makes the first true and the second false; not voting reverses them. No mixed or empty case is admitted.",
+      "A mixed committee requires at least two members and violates the stated assumption.",
+      "The committee is stipulated to have exactly one member.",
+      "The two claims have opposite values under each admitted case."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-04",
+    "chapter": "ch4",
+    "section": "ch4-s2",
+    "concept": "existential-import",
+    "difficulty": "Intermediate",
+    "stem": "In standard first-order semantics, there are no S objects in a nonempty domain. What are the truth values of “All S are P” and “No S are P”?",
+    "hint": "A universal fails only if an object violates it.",
+    "answer": 2,
+    "choices": [
+      "The first is false and the second true.",
+      "Both are false because S has no members.",
+      "Both are true.",
+      "The first is true and the second false."
+    ],
+    "explanations": [
+      "The first has no S object that could violate its condition.",
+      "These universals do not assert the existence of an S object.",
+      "There is neither an S outside P nor an S inside P. Neither universal has a counterexample.",
+      "The second has no S that is P to falsify it."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-05",
+    "chapter": "ch4",
+    "section": "ch4-s3",
+    "concept": "joint-consistency",
+    "difficulty": "Advanced",
+    "stem": "Which assessment of the set P, Q, ¬(P ∧ Q) is correct in classical logic?",
+    "hint": "Use one valuation for the whole set, then compare the pairs.",
+    "answer": 1,
+    "choices": [
+      "All three are jointly satisfiable because each pair is.",
+      "Each pair is satisfiable, but the full set is not.",
+      "No pair can be true together.",
+      "All three are logically equivalent."
+    ],
+    "explanations": [
+      "Pairwise satisfiability does not guarantee a model shared by all three.",
+      "P and Q jointly require P ∧ Q, which the third denies. Each pair separately permits a valuation.",
+      "P and Q can both be true; P with ¬(P ∧ Q) works when Q is false, and the other pair works symmetrically.",
+      "For example, P true and Q false gives them different values."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-06",
+    "chapter": "ch4",
+    "section": "ch4-s5",
+    "concept": "logical-equivalence",
+    "difficulty": "Intermediate",
+    "stem": "The current edition is illustrated and has an index. Does this establish equivalence between “the edition is illustrated” and “the edition has an index”?",
+    "hint": "Agreement in one case is different from agreement across every admissible case.",
+    "answer": 3,
+    "choices": [
+      "Yes, because both claims are actually true.",
+      "No, because equivalent claims must use exactly the same words.",
+      "Yes, because both refer to the same edition.",
+      "No; an admissible illustrated edition without an index would separate their truth values."
+    ],
+    "explanations": [
+      "Actual agreement does not establish necessary agreement.",
+      "Different expressions can be logically equivalent.",
+      "Shared reference does not make the properties coextensive.",
+      "Such a case is not excluded by the information, so equivalence has not been established."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-07",
+    "chapter": "ch4",
+    "section": "ch4-s5",
+    "concept": "logical-equivalence",
+    "difficulty": "Advanced",
+    "stem": "Compare P ∧ ¬P and Q ∧ ¬Q in classical logic. Which statement is correct?",
+    "hint": "Evaluate both expressions on every assignment.",
+    "answer": 0,
+    "choices": [
+      "They are equivalent but not jointly satisfiable.",
+      "They are jointly satisfiable because they are equivalent.",
+      "They are contradictory to each other.",
+      "They are not equivalent because the letters differ."
+    ],
+    "explanations": [
+      "Both are false on every assignment, so their values always match and neither can be true.",
+      "Equivalence requires matching values, not a shared true row.",
+      "They are both false on every row, whereas contradictories cannot both be false.",
+      "The letters differ, but the contradictory structure forces both formulas always to be false."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-08",
+    "chapter": "ch4",
+    "section": "ch4-s3",
+    "concept": "semantic-consequence",
+    "difficulty": "Intermediate",
+    "stem": "Which valuation shows that P does not entail P ∧ Q?",
+    "hint": "Make the premise true and the conclusion false.",
+    "answer": 2,
+    "choices": [
+      "P false, Q false.",
+      "P true, Q true.",
+      "P true, Q false.",
+      "P false, Q true."
+    ],
+    "explanations": [
+      "The premise P is false, so this is not a countermodel.",
+      "The conclusion is true, so it does not refute entailment.",
+      "P is true while the conjunction fails because Q is false.",
+      "Again P is false, so the premise has not been preserved."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-09",
+    "chapter": "ch4",
+    "section": "ch4-s5",
+    "concept": "quantification",
+    "difficulty": "Intermediate",
+    "stem": "One theorist says some traditions are justified. Another says some traditions are unjustified. Does this alone establish disagreement?",
+    "hint": "Check whether the existential claims must concern the same object.",
+    "answer": 1,
+    "choices": [
+      "Yes, because the predicates have opposite meanings.",
+      "No; one justified tradition and another unjustified tradition satisfy both.",
+      "No, because both claims are universally quantified.",
+      "Yes, because “some” means “all” in formal logic."
+    ],
+    "explanations": [
+      "The opposite predicates can apply to different traditions.",
+      "The witnesses need not coincide, so the two claims can be true together.",
+      "“Some” is existential, not universal.",
+      "“Some” means at least one, not every."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-10",
+    "chapter": "ch4",
+    "section": "ch4-s2",
+    "concept": "quantifier-negation",
+    "difficulty": "Intermediate",
+    "stem": "What is the exact denial of “Some admissible interpretation makes every premise true”?",
+    "hint": "Negate the existence of a successful interpretation, not just its conclusion.",
+    "answer": 3,
+    "choices": [
+      "Every interpretation makes every premise false.",
+      "Some interpretation makes a premise false.",
+      "Every premise is false in the actual world.",
+      "No admissible interpretation makes all the premises true."
+    ],
+    "explanations": [
+      "This is far stronger: the premise that fails may differ between interpretations.",
+      "That is compatible with another interpretation making all premises true.",
+      "Actual truth values do not settle what interpretations are possible.",
+      "This denies the proposed joint possibility. In each admissible interpretation at least one premise fails."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-11",
+    "chapter": "ch4",
+    "section": "ch4-s1",
+    "concept": "logical-opposition",
+    "difficulty": "Intermediate",
+    "stem": "“The door was open at noon” and “the door was not open at one” are both reported. Must the reports contradict?",
+    "hint": "Hold the referent, time and meaning fixed before applying a logical opposition.",
+    "answer": 0,
+    "choices": [
+      "No; the door can change state between those times.",
+      "Yes, because a claim and any sentence containing “not” contradict.",
+      "Yes, because a door can never be open and closed.",
+      "No, because claims about the past have no truth values."
+    ],
+    "explanations": [
+      "The reports concern different times, so they can both be true.",
+      "Negation must target the same claim, including its time.",
+      "Even an exclusive state at each time permits a change over time.",
+      "Nothing in classical reasoning excludes past-tense claims from truth assessment."
+    ]
+  },
+  {
+    "id": "section-check-editorial-4-12",
+    "chapter": "ch4",
+    "section": "ch4-s3",
+    "concept": "joint-consistency",
+    "difficulty": "Advanced",
+    "stem": "There are three proposed principles. Every pair can be satisfied, but no single interpretation satisfies all three. What has the investigation established?",
+    "hint": "Ask which collection has been tested for joint truth.",
+    "answer": 2,
+    "choices": [
+      "Each principle is individually false.",
+      "The principles are collectively consistent.",
+      "The principles are collectively inconsistent even though pairwise compatible.",
+      "Any two principles entail the negation of each of their own members."
+    ],
+    "explanations": [
+      "Individual or pairwise satisfaction is possible; the failure concerns their combination.",
+      "Collective consistency needs one shared model, which is absent.",
+      "The findings distinguish the full set from its two-member subsets.",
+      "That would make those pairs unsatisfiable, contrary to the given finding."
+    ]
+  },
+  {
+    "id": "section-check-editorial-5-01",
+    "chapter": "ch5",
+    "section": "ch5-s3",
+    "concept": "formalization",
+    "difficulty": "Intermediate",
+    "stem": "F means the first edition is illustrated; S means the second is illustrated. “If the first is illustrated, the second is too; the first is not illustrated.” Which conclusion is warranted?",
+    "hint": "Keep the two editions distinct and test both possibilities for S.",
+    "answer": 1,
+    "choices": [
+      "¬S",
+      "Neither S nor ¬S follows from the two premises alone.",
+      "S",
+      "F ↔ S"
+    ],
+    "explanations": [
+      "An unillustrated first edition does not rule out an illustrated second edition.",
+      "F false makes the conditional true with either value of S. Both possibilities remain open.",
+      "The conditional has not been supplied with a true antecedent.",
+      "The premises do not establish the reverse direction or matching values."
+    ]
+  },
+  {
+    "id": "section-check-editorial-5-02",
+    "chapter": "ch5",
+    "section": "ch5-s3",
+    "concept": "formalization",
+    "difficulty": "Intermediate",
+    "stem": "A key uses V for “the violinist can perform the sonata.” A later step uses V as “the violinist performs it tonight.” What is the problem?",
+    "hint": "Ask whether ability and actual performance assert the same thing.",
+    "answer": 3,
+    "choices": [
+      "The letter V cannot represent a whole sentence.",
+      "Formalization requires every sentence to concern the same time.",
+      "Ability statements cannot be considered in any formal analysis.",
+      "The key changes meaning and may erase the distinction between ability and performance."
+    ],
+    "explanations": [
+      "A letter can represent a whole fixed sentence.",
+      "Different times can be represented if their claims remain distinct.",
+      "They can be represented as whole claims, or analyzed in an appropriate richer language.",
+      "A person can have the ability without exercising it tonight. Keeping one letter silently substitutes a different claim."
+    ]
+  },
+  {
+    "id": "section-check-editorial-5-03",
+    "chapter": "ch5",
+    "section": "ch5-s2",
+    "concept": "formalization",
+    "difficulty": "Intermediate",
+    "stem": "“The fossil is neither damaged nor incomplete.” Let D mean damaged and I mean incomplete. Which translation preserves this assertion?",
+    "hint": "Evaluate what the sentence says about each property separately.",
+    "answer": 0,
+    "choices": [
+      "¬D ∧ ¬I",
+      "¬(D ∧ I)",
+      "D ∨ I",
+      "D ↔ I"
+    ],
+    "explanations": [
+      "Both damage and incompleteness are denied.",
+      "This allows exactly one of the unwanted properties and denies only their conjunction.",
+      "This asserts that at least one unwanted property is present.",
+      "This permits both properties to be present, contrary to “neither.”"
+    ]
+  },
+  {
+    "id": "section-check-editorial-6-01",
+    "chapter": "ch6",
+    "section": "ch6-s3",
+    "concept": "truth-functions",
+    "difficulty": "Intermediate",
+    "stem": "Which assignment satisfies (P ∨ Q) ∧ ¬P?",
+    "hint": "Evaluate the negation and disjunction before the outer conjunction.",
+    "answer": 2,
+    "choices": [
+      "P true, Q false.",
+      "P true, Q true.",
+      "P false, Q true.",
+      "P false, Q false."
+    ],
+    "explanations": [
+      "The negation ¬P is false.",
+      "Again ¬P is false even though the disjunction is true.",
+      "The disjunction is true and ¬P is true, so their conjunction is true.",
+      "The disjunction is false."
+    ]
+  },
+  {
+    "id": "section-check-editorial-6-02",
+    "chapter": "ch6",
+    "section": "ch6-s3",
+    "concept": "truth-functions",
+    "difficulty": "Intermediate",
+    "stem": "A complete truth table uses three independent atomic letters. Why does it need eight rows?",
+    "hint": "Count assignments, not connectives or empirical frequencies.",
+    "answer": 0,
+    "choices": [
+      "Each letter has two values, and each existing assignment splits into two when another letter is added.",
+      "Every formula contains eight connectives.",
+      "Each of the three letters must occur equally often in nature.",
+      "Eight examples are always sufficient to prove a universal claim."
+    ],
+    "explanations": [
+      "Multiplying 2 × 2 × 2 enumerates all assignments exactly once.",
+      "The number of connectives varies and does not determine the row count.",
+      "Truth tables list possibilities rather than observed frequencies.",
+      "The enumeration is exhaustive only for the three independent truth values being considered."
+    ]
+  },
+  {
+    "id": "section-check-editorial-6-03",
+    "chapter": "ch6",
+    "section": "ch6-s2",
+    "concept": "truth-functions",
+    "difficulty": "Intermediate",
+    "stem": "A material conditional P → Q is true because P is false. What follows about a causal relationship between P and Q?",
+    "hint": "Separate the stipulated truth function from a causal explanation.",
+    "answer": 3,
+    "choices": [
+      "P causes Q.",
+      "Q causes P.",
+      "P and Q cannot be causally related.",
+      "No causal relationship is established or ruled out by that fact alone."
+    ],
+    "explanations": [
+      "The truth table contains no causal mechanism.",
+      "No reverse causal mechanism is supplied either.",
+      "The formula’s truth does not exclude an independently established relationship.",
+      "Truth-functional evaluation records the values; causal claims require additional information."
+    ]
+  },
+  {
+    "id": "section-check-editorial-7-01",
+    "chapter": "ch7",
+    "section": "ch7-s5",
+    "concept": "necessary-and-sufficient-conditions",
+    "difficulty": "Intermediate",
+    "stem": "In a fictional controlled study, a treatment improves germination, but some treated seeds fail and some untreated seeds germinate. Which assessment fits these facts?",
+    "hint": "Test guarantees and requirements separately from contributions.",
+    "answer": 1,
+    "choices": [
+      "The treatment must be sufficient because it helps.",
+      "It is neither necessary nor sufficient by itself, though it contributes under the stated study conditions.",
+      "The treatment has no effect because it is neither necessary nor sufficient.",
+      "It must be necessary because some treated seeds succeed."
+    ],
+    "explanations": [
+      "Improvement in probability is compatible with treated failures.",
+      "Untreated successes refute necessity and treated failures refute sufficiency. Neither fact contradicts the stated improvement.",
+      "A contribution need not be an exceptionless condition.",
+      "Success with treatment does not exclude success without it."
+    ]
+  },
+  {
+    "id": "section-check-editorial-7-02",
+    "chapter": "ch7",
+    "section": "ch7-s3",
+    "concept": "necessary-and-sufficient-conditions",
+    "difficulty": "Intermediate",
+    "stem": "A rule states ((T ∧ E) ∨ Q) → C. T and E are false and Q is true. What follows?",
+    "hint": "Evaluate the entire antecedent, including its alternative route.",
+    "answer": 2,
+    "choices": [
+      "¬C",
+      "T ∧ E",
+      "C",
+      "C ↔ Q"
+    ],
+    "explanations": [
+      "The Q route makes the antecedent true despite failure of the other route.",
+      "Q does not establish the other disjunct.",
+      "Q suffices for the disjunction, and that antecedent together with the rule yields C.",
+      "The facts in this case do not establish Q as a necessary condition in all cases."
+    ]
+  },
+  {
+    "id": "section-check-editorial-7-03",
+    "chapter": "ch7",
+    "section": "ch7-s9",
+    "concept": "necessary-and-sufficient-conditions",
+    "difficulty": "Intermediate",
+    "stem": "A theory claims intention is necessary for responsibility. Which case, if established, directly challenges that claim?",
+    "hint": "Write the implication before choosing a counterexample.",
+    "answer": 0,
+    "choices": [
+      "Responsibility without intention.",
+      "Intention without responsibility.",
+      "Responsibility with intention.",
+      "Neither responsibility nor intention."
+    ],
+    "explanations": [
+      "The theory says responsibility implies intention; this case keeps responsibility and denies its proposed requirement.",
+      "That challenges sufficiency of intention, which the theory did not assert.",
+      "That satisfies the proposed condition.",
+      "That does not violate a rule applying when responsibility is present."
+    ]
+  },
+  {
+    "id": "section-check-editorial-8-01",
+    "chapter": "ch8",
+    "section": "ch8-s3",
+    "concept": "inference-rules",
+    "difficulty": "Intermediate",
+    "stem": "Given (A ∨ B) → C and A, which step supplies exactly what modus ponens needs?",
+    "hint": "Inspect the whole antecedent of the conditional.",
+    "answer": 3,
+    "choices": [
+      "Derive B from A.",
+      "Derive A ∧ B from A.",
+      "Derive C → A by reversing the premise.",
+      "Derive A ∨ B by disjunction introduction, then use modus ponens."
+    ],
+    "explanations": [
+      "A alone does not entail B.",
+      "Conjunction introduction would also require B.",
+      "The converse is not licensed.",
+      "The disjunction matches the full antecedent of the conditional, so the second step is justified."
+    ]
+  },
+  {
+    "id": "section-check-editorial-8-02",
+    "chapter": "ch8",
+    "section": "ch8-s3",
+    "concept": "countermodels",
+    "difficulty": "Intermediate",
+    "stem": "Which valuation refutes the move from (A ∧ B) → C and A to C?",
+    "hint": "Make C false while respecting the whole conditional.",
+    "answer": 1,
+    "choices": [
+      "A true, B true, C false.",
+      "A true, B false, C false.",
+      "A false, B true, C false.",
+      "A true, B true, C true."
+    ],
+    "explanations": [
+      "This falsifies the conditional premise.",
+      "The conjunction is false, so the conditional is true; A is true and C false.",
+      "This falsifies the premise A.",
+      "The conclusion is true, so this cannot refute the inference."
+    ]
+  },
+  {
+    "id": "section-check-editorial-8-03",
+    "chapter": "ch8",
+    "section": "ch8-s2",
+    "concept": "conditional-proof",
+    "difficulty": "Intermediate",
+    "stem": "A proof assumes A, derives B using standing premises, and closes that subproof with A → B. What can be used immediately outside it?",
+    "hint": "Discharge preserves the dependence in a conditional.",
+    "answer": 2,
+    "choices": [
+      "A as an established fact.",
+      "B without qualification solely because it was proved inside.",
+      "A → B, together with any still-accessible standing premises.",
+      "B → A."
+    ],
+    "explanations": [
+      "A was a temporary assumption, not an unconditional premise.",
+      "B may still depend on A.",
+      "Conditional introduction incorporates the assumption into the result and does not open the closed internal lines.",
+      "The proof establishes the forward dependence, not its converse."
+    ]
+  },
+  {
+    "id": "section-check-editorial-9-01",
+    "chapter": "ch9",
+    "section": "ch9-s3",
+    "concept": "logical-equivalence",
+    "difficulty": "Intermediate",
+    "stem": "Which formula results from applying De Morgan’s law only to the antecedent of ¬(P ∨ Q) → R?",
+    "hint": "Keep the outer connective and consequent in place.",
+    "answer": 0,
+    "choices": [
+      "(¬P ∧ ¬Q) → R",
+      "(¬P ∨ ¬Q) → R",
+      "¬((P ∨ Q) → R)",
+      "R → (¬P ∧ ¬Q)"
+    ],
+    "explanations": [
+      "The negated disjunction becomes a conjunction of negations; the outer conditional is unchanged.",
+      "This uses the wrong inner connective and allows either single failure to satisfy the antecedent.",
+      "This moves the negation outside the conditional, changing its scope.",
+      "This reverses the conditional as well as rewriting its antecedent."
+    ]
+  },
+  {
+    "id": "section-check-editorial-9-02",
+    "chapter": "ch9",
+    "section": "ch9-s3",
+    "concept": "logical-equivalence",
+    "difficulty": "Intermediate",
+    "stem": "Which valuation distinguishes ¬(P ∨ Q) → R from (¬P ∨ ¬Q) → R?",
+    "hint": "Look for a row where the two antecedents differ and R cannot hide the difference.",
+    "answer": 2,
+    "choices": [
+      "P false, Q false, R false.",
+      "P true, Q true, R false.",
+      "P false, Q true, R false.",
+      "P false, Q true, R true."
+    ],
+    "explanations": [
+      "Both antecedents are true, so both conditionals are false.",
+      "Both antecedents are false, so both conditionals are true.",
+      "The original antecedent is false and the altered antecedent true. The original is true and the altered conditional false.",
+      "A true R makes both conditionals true, obscuring the antecedent difference."
+    ]
+  },
+  {
+    "id": "section-check-editorial-9-03",
+    "chapter": "ch9",
+    "section": "ch9-s2",
+    "concept": "logical-equivalence",
+    "difficulty": "Intermediate",
+    "stem": "Why can equivalent subformulas replace each other inside a truth-functional compound?",
+    "hint": "Consider what information the surrounding connective uses.",
+    "answer": 1,
+    "choices": [
+      "They must have the same spelling.",
+      "They supply the same truth value on every valuation, so the surrounding truth functions receive unchanged inputs.",
+      "They must each be tautologies.",
+      "They must have the same conversational emphasis."
+    ],
+    "explanations": [
+      "Equivalent expressions can be syntactically different.",
+      "That is the semantic reason substitution preserves the compound’s truth value.",
+      "Contingent formulas can be equivalent too.",
+      "Pragmatic emphasis can differ without altering truth conditions."
+    ]
+  },
+  {
+    "id": "section-check-editorial-10-01",
+    "chapter": "ch10",
+    "section": "ch10-s3",
+    "concept": "predicate-interpretations",
+    "difficulty": "Intermediate",
+    "stem": "Domain: Ada and Bo. R(x,y) means x recommends y. Only R(Ada,Ada) and R(Bo,Ada) hold. Which statement is true?",
+    "hint": "Keep the recommender in the first coordinate and the recommended person in the second.",
+    "answer": 3,
+    "choices": [
+      "Someone recommends everyone.",
+      "Everyone recommends Bo.",
+      "Bo recommends nobody.",
+      "Someone is recommended by everyone."
+    ],
+    "explanations": [
+      "Neither person recommends Bo, so no recommender covers everyone.",
+      "No listed pair has Bo as its second coordinate.",
+      "R(Bo,Ada) is explicitly present.",
+      "Ada is the common second coordinate in a pair for each person."
+    ]
+  },
+  {
+    "id": "section-check-editorial-10-02",
+    "chapter": "ch10",
+    "section": "ch10-s3",
+    "concept": "formalization",
+    "difficulty": "Intermediate",
+    "stem": "L(x,y) means “x reads y.” A translation replaces “Every scholar can read some manuscript” with ∀x(S(x) → ∃y(M(y) ∧ L(x,y))). What is lost?",
+    "hint": "Inspect the predicate meaning as well as the quantifiers.",
+    "answer": 0,
+    "choices": [
+      "The difference between ability and actual reading.",
+      "The difference between every and some.",
+      "Every possible existential witness.",
+      "The requirement that the domain be empty."
+    ],
+    "explanations": [
+      "The formula states actual reading by each scholar. A separate ability predicate or richer analysis is needed to preserve “can.”",
+      "The formula has both quantifier types in the stated order; that is not the particular defect.",
+      "The formula explicitly requires a manuscript witness for each scholar.",
+      "No such requirement appears in the English claim or the formula."
+    ]
+  },
+  {
+    "id": "section-check-editorial-10-03",
+    "chapter": "ch10",
+    "section": "ch10-s3",
+    "concept": "predicate-interpretations",
+    "difficulty": "Intermediate",
+    "stem": "R={(Ada,Ada),(Bo,Ada)} on the two-person domain. Which formula expresses the false claim “Someone recommends everyone”?",
+    "hint": "Distinguish a common recommender from a common target.",
+    "answer": 2,
+    "choices": [
+      "∃y∀x R(x,y)",
+      "∀x∃y R(x,y)",
+      "∃x∀y R(x,y)",
+      "∃x∃y R(x,y)"
+    ],
+    "explanations": [
+      "This expresses a common recommended target and is true for Ada.",
+      "This expresses that everyone recommends someone and is true here.",
+      "This requires a recommender x with an outgoing pair to both people. Neither has a pair to Bo.",
+      "This merely requires some pair; there are two."
+    ]
+  },
+  {
+    "id": "section-check-editorial-11-01",
+    "chapter": "ch11",
+    "section": "ch11-s3",
+    "concept": "categorical-witnesses",
+    "difficulty": "Intermediate",
+    "stem": "Some preserved poems are anonymous; some anonymous works are translations. Must some preserved poems be translations?",
+    "hint": "Track which witness each existential premise supplies.",
+    "answer": 1,
+    "choices": [
+      "Yes, because the middle term occurs in both premises.",
+      "No; the preserved anonymous poem may differ from the anonymous translation.",
+      "No, because existential premises can never support a conclusion.",
+      "Yes, because “some” always means the same one object."
+    ],
+    "explanations": [
+      "Shared vocabulary does not identify the two witnesses.",
+      "A two-work model can satisfy both premises without any preserved poem being a translation.",
+      "Existential premises support conclusions when other constraints connect their witnesses appropriately.",
+      "Each existential claim can have its own witness."
+    ]
+  },
+  {
+    "id": "section-check-editorial-11-02",
+    "chapter": "ch11",
+    "section": "ch11-s3",
+    "concept": "categorical-witnesses",
+    "difficulty": "Intermediate",
+    "stem": "Which change would license the preceding conclusion from “Some preserved poems are anonymous”?",
+    "hint": "Find a rule that forces that witness into the target class.",
+    "answer": 3,
+    "choices": [
+      "Some translations are anonymous.",
+      "All translations are anonymous.",
+      "Some preserved poems are not translations.",
+      "All anonymous works are translations."
+    ],
+    "explanations": [
+      "That still permits a different witness.",
+      "This puts translations inside anonymous works, but does not put the poem among translations.",
+      "That adds a witness outside the target rather than guaranteeing one inside it.",
+      "The anonymous preserved poem must then be a translation, so the same witness satisfies the conclusion."
+    ]
+  },
+  {
+    "id": "section-check-editorial-11-03",
+    "chapter": "ch11",
+    "section": "ch11-s3",
+    "concept": "categorical-witnesses",
+    "difficulty": "Intermediate",
+    "stem": "Which model shows that “Some S are not P” does not entail “Some P are not S”?",
+    "hint": "The reversed claim needs a witness in a different class.",
+    "answer": 0,
+    "choices": [
+      "A domain containing one S object and no P objects.",
+      "A domain with one P object and no S objects.",
+      "A domain with one object in both S and P and no others.",
+      "A domain with one S-only object and one P-only object."
+    ],
+    "explanations": [
+      "The S object satisfies the original, but there is no P witness for the conclusion.",
+      "The original is false because it has no S witness.",
+      "The original is false: its only S is P.",
+      "Both original and conclusion are true, so this is not a countermodel."
+    ]
+  },
+  {
+    "id": "section-check-editorial-12-01",
+    "chapter": "ch12",
+    "section": "ch12-s3",
+    "concept": "conditional-proof",
+    "difficulty": "Intermediate",
+    "stem": "Standing premises A ∨ B and ¬B are given. Assuming ¬A yields B and hence a contradiction. In classical indirect proof, what does discharging ¬A establish?",
+    "hint": "Distinguish the temporary supposition from the standing premises.",
+    "answer": 2,
+    "choices": [
+      "B as an unconditional result.",
+      "¬A as an unconditional result.",
+      "A.",
+      "That the standing premises are inconsistent."
+    ],
+    "explanations": [
+      "B arose under the temporary assumption and conflicts with the standing ¬B.",
+      "The temporary supposition was refuted, not established.",
+      "The contradiction rules out ¬A relative to the standing premises; classical indirect proof licenses A.",
+      "They have a model with A true and B false. The contradiction required the additional supposition."
+    ]
+  },
+  {
+    "id": "section-check-editorial-12-02",
+    "chapter": "ch12",
+    "section": "ch12-s2",
+    "concept": "countermodels",
+    "difficulty": "Intermediate",
+    "stem": "A proposed countermodel branch is impossible. What is needed before this establishes validity?",
+    "hint": "One failed branch may leave another way to falsify the conclusion.",
+    "answer": 1,
+    "choices": [
+      "Nothing: every unsuccessful branch proves validity.",
+      "An argument that all ways of satisfying the premises and falsifying the conclusion have been excluded.",
+      "Proof that the conclusion is true in the actual world.",
+      "A claim that the conclusion sounds plausible."
+    ],
+    "explanations": [
+      "A different branch might satisfy every premise and falsify the conclusion.",
+      "The scope of the exclusion must match the universal claim of validity.",
+      "Actual truth alone does not establish entailment.",
+      "Plausibility does not settle the semantic possibilities."
+    ]
+  },
+  {
+    "id": "section-check-editorial-12-03",
+    "chapter": "ch12",
+    "section": "ch12-s3",
+    "concept": "semantic-consequence",
+    "difficulty": "Intermediate",
+    "stem": "An exhaustive propositional truth table finds no row satisfying all the premises. How should a reported validity result be interpreted?",
+    "hint": "Check the premise set before treating consequence as a reason for belief.",
+    "answer": 3,
+    "choices": [
+      "The conclusion must be false.",
+      "The argument is sound because no countermodel exists.",
+      "The truth-table method failed.",
+      "Classical entailment holds vacuously, but the premises cannot provide a sound argument."
+    ],
+    "explanations": [
+      "An inconsistent premise set does not determine the conclusion’s actual truth.",
+      "Soundness also requires true premises; the premise set cannot be jointly true.",
+      "This is a legitimate classical result, not a failure of enumeration.",
+      "There is no true-premise row that could falsify the conclusion, and no jointly true premise set either."
+    ]
+  }
+]

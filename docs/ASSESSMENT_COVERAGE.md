@@ -6,18 +6,18 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 
 | Chapter | Title | Embedded and lesson checks | Related bank or mixed questions | Total |
 | --- | --- | ---: | ---: | ---: |
-| 1 | The Anatomy of an Argument | 2 | 6 | 8 |
-| 2 | Truth, Validity and Soundness | 2 | 1 | 3 |
-| 3 | Inference and Entailment | 2 | 1 | 3 |
-| 4 | Logical Relationships | 2 | 1 | 3 |
-| 5 | Logical Translation | 6 | 2 | 8 |
-| 6 | Logical Connectives | 6 | 2 | 8 |
-| 7 | Necessary and Sufficient Conditions | 6 | 2 | 8 |
-| 8 | Rules of Inference | 6 | 2 | 8 |
-| 9 | Logical Equivalences | 6 | 2 | 8 |
-| 10 | Quantifiers | 6 | 9 | 15 |
-| 11 | Categorical Syllogisms | 6 | 2 | 8 |
-| 12 | Demonstrating Validity and Invalidity | 18 | 2 | 20 |
+| 1 | The Anatomy of an Argument | 10 | 6 | 16 |
+| 2 | Truth, Validity and Soundness | 14 | 1 | 15 |
+| 3 | Inference and Entailment | 14 | 1 | 15 |
+| 4 | Logical Relationships | 14 | 1 | 15 |
+| 5 | Logical Translation | 9 | 2 | 11 |
+| 6 | Logical Connectives | 9 | 2 | 11 |
+| 7 | Necessary and Sufficient Conditions | 9 | 2 | 11 |
+| 8 | Rules of Inference | 9 | 2 | 11 |
+| 9 | Logical Equivalences | 9 | 2 | 11 |
+| 10 | Quantifiers | 9 | 9 | 18 |
+| 11 | Categorical Syllogisms | 9 | 2 | 11 |
+| 12 | Demonstrating Validity and Invalidity | 21 | 2 | 23 |
 | 13 | Formal Fallacies | 5 | 1 | 6 |
 | 14 | Informal Fallacies | 5 | 3 | 8 |
 | 15 | Inductive Reasoning | 5 | 2 | 7 |
