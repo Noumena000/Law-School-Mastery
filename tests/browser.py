@@ -98,6 +98,15 @@ try:
         page.locator("#lab-truth-run").click()
         expect(page.locator("#lab-truth-output")).to_contain_text("Tautology")
         expect(goto("laboratory").get_by_role("button", name="Compare formulas")).to_be_visible()
+        predicate = goto("predicate/order")
+        predicate.get_by_role("button", name="Evaluate model").click()
+        expect(predicate.get_by_role("status")).to_contain_text("This is a countermodel")
+        predicate.get_by_label("R(b,a)", exact=True).check()
+        predicate.get_by_role("button", name="Evaluate model").click()
+        expect(predicate.get_by_role("status")).to_contain_text("premises and conclusion are true")
+        predicate.get_by_role("button", name="Reset model").click()
+        expect(predicate.get_by_label("R(b,a)", exact=True)).not_to_be_checked()
+
         page.get_by_role("button", name="Compare formulas").click()
         expect(page.get_by_role("status").last).to_contain_text("Equivalent")
 
@@ -509,6 +518,9 @@ try:
         expect(page.locator("#jd-lesson")).to_contain_text("Promissory Estoppel")
         page.goto(url + "#ch1-s3")
         expect(page.locator("#ch1-s3")).to_contain_text("Thursday’s workshop")
+        page.goto(url + "#predicate/witness")
+        page.locator("#predicate").get_by_role("button", name="Evaluate model").click()
+        expect(page.locator("#predicate").get_by_role("status")).to_contain_text("This is a countermodel")
         context.set_offline(False)
         assert not errors, errors
         print("Navigation, study workflows, timer, backup, offline and keyboard checks passed.", flush=True)

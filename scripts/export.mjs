@@ -4,7 +4,7 @@ const liveCourse='https://noumena000.github.io/Law-School-Mastery/';
 const title='Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation';
 const strip=element=>{
   const clone=element.cloneNode(true);
-  $$('a[href="#journal"],a[href^="#logical/"]',clone).forEach(anchor=>{
+  $$('a[href="#journal"],a[href^="#logical/"],a[href^="#predicate/"]',clone).forEach(anchor=>{
     anchor.href=liveCourse+anchor.getAttribute('href');
   });
   clone.removeAttribute('hidden');

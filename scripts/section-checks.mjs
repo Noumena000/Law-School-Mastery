@@ -38,6 +38,33 @@ export function sectionEvidence(items, attempts) {
   return {concepts, ratings};
 }
 
+const day = 86_400_000;
+
+// Suggestions use recent practice, with unfamiliar examples preferred when available.
+export function retrievalSuggestions(items, attempts, now=Date.now()) {
+  const latestByItem = new Map();
+  const latestByConcept = new Map();
+  for (const attempt of attempts) {
+    if (attempt.area!=='lesson') continue;
+    const item = items.get(attempt.id);
+    if (!item?.concept) continue;
+    if ((latestByItem.get(attempt.id)?.at??-1)<=attempt.at) latestByItem.set(attempt.id,attempt);
+    if ((latestByConcept.get(item.concept)?.at??-1)<=attempt.at) latestByConcept.set(item.concept,attempt);
+  }
+  const plans = new Map();
+  for (const [id,item] of items) {
+    const last = latestByConcept.get(item.concept);
+    if (!last) continue;
+    const itemAttempt = latestByItem.get(id);
+    const prior = plans.get(item.concept);
+    if (prior && (prior.itemAttempt?.at??-1)<=(itemAttempt?.at??-1)) continue;
+    const due = last.at + day * (last.correct?7:1);
+    plans.set(item.concept,{id,itemAttempt,due,unfamiliar:!itemAttempt});
+  }
+  return [...plans].map(([concept,plan])=>({concept,id:plan.id,unfamiliar:plan.unfamiliar,due:plan.due}))
+    .filter(plan=>plan.due<=now).sort((a,b)=>a.due-b.due);
+}
+
 // Embedded academic checks share the existing version-1 study record.
 export function initSectionChecks({getState,save,log}) {
   const items = new Map();

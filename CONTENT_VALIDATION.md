@@ -72,3 +72,9 @@ The new reading sets were checked against their numbered paragraphs for attribut
 ## Logical Reasoning bank follow-up
 
 Nine original items were added across parallel reasoning, principle justification, and points of agreement or disagreement. Internal review compared route and direction in the parallel items, tested whether the intended principle actually supported the recommendation, and checked each speaker's commitment without filling in silence. The weighted-wait example in Chapter 28 was checked using both group proportions. No new item is described as an official question.
+
+## Quantified models and spaced retrieval
+
+Four editable finite-model exercises link from Chapters 10–12. They distinguish quantifier order, empty predicates, shared witnesses, and the negation of a universal. The model reports truth values and explains how a single countermodel demonstrates invalidity. Internal checking enumerated all sixteen binary relations on the two-object domain and compared evaluation against independent row and column conditions. Quantifier semantics were compared with [forall x: Calgary](https://forallx.openlogicproject.org/).
+
+Spaced review uses the latest answer to a tagged textbook concept and existing version-1 records. The suggested delay is one day after an incorrect answer and seven days after a correct answer. The queue prefers unseen items and otherwise selects the oldest attempt. These are study intervals, without a validated prediction of long-term retention.

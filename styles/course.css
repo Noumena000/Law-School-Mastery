@@ -89,3 +89,8 @@
 .practice-confidence {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
 .practice-confidence[hidden] {display:none}
 .practice-confidence select {min-height:44px;max-width:100%}
+
+.predicate-editor fieldset {min-width:0;margin-block:1rem}
+.predicate-editor fieldset label {display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding-inline:.4rem;margin-inline-end:.45rem}
+.predicate-editor dt {font-weight:650}
+.predicate-editor dd {margin-inline-start:1rem;margin-block-end:.55rem}
