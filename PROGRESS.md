@@ -1,8 +1,12 @@
 # Law School Mastery progress
 
-## Applied reasoning continuation (candidate)
+## Applied reasoning and integration continuation (candidate)
 
-Chapters 20–24 now have extended worked explanations, 20 new embedded transfer checks and 38 five-option LR items. Two substantial original reading sets add 14 questions. The full August 2027-format examination has 104 items, including 77 counted, with no reuse across fixed forms. Candidate source inventory: 86 lessons, 707 objective items, 158 LR questions, 122 RC questions in 26 sets. Resume the full chapter pass at Chapter 25. This branch is not yet a verified published release; see [review record](docs/APPLIED_REASONING_REVIEW_2026-12.md).
+Chapters 25–30 received a full reading and substantive revision, with 40 embedded untimed checks and 12 new five-option LR items. Candidate inventory: 86 lessons, 759 objective items, 170 LR questions, 122 RC questions in 26 sets. All six revised chapters now have 17–23 distinct linked questions. The previous Chapters 20–24 release passed regression and merged as PR #19. See [integration review](docs/INTEGRATION_REVIEW_2026-12.md). Resume at Chapter 31; 56 lessons still require the new full-reading pass. Candidate regression and publication remain pending.
+
+## Earlier applied reasoning release (PR #19)
+
+Chapters 20–24 now have extended worked explanations, 20 new embedded transfer checks and 38 five-option LR items. Two substantial original reading sets add 14 questions. The full August 2027-format examination has 104 items, including 77 counted, with no reuse across fixed forms. Candidate source inventory: 86 lessons, 707 objective items, 158 LR questions, 122 RC questions in 26 sets. Resume the full chapter pass at Chapter 25. This checkpoint passed regression and was merged; live publication was not independently checked. See [review record](docs/APPLIED_REASONING_REVIEW_2026-12.md).
 
 ## December 9 editorial checkpoint
 
