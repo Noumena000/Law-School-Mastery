@@ -97,7 +97,7 @@ const references={
   writing:['LSAC · Argumentative Writing','https://www.lsac.org/lsat/about/lsat-argumentative-writing'],
   formats:['LSAC · August 2027 format','https://www.lsac.org/lsat-will-look-little-different-starting-august-2027'],
   prep:['LSAC · Prepare for the LSAT','https://www.lsac.org/lsat/prepare'],
-  lawhub:['Official LawHub preparation','https://lawhub.lsac.org/']
+  lawhub:['Official LawHub preparation','https://lawhub.org/']
 };
 function reference(id) {const [title,url]=references[id];return '<a href="'+esc(url)+'">'+esc(title)+'</a>'}
 async function textbook(c) {

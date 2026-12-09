@@ -181,7 +181,7 @@ export async function exams(c, jd=false) {
       };
       return;
     }
-    c.body.innerHTML='<p>Unofficial practice. Use untimed exploration or set a timer. Any timing multiplier is a practice preference. For authentic scaled results use <a href="https://lawhub.lsac.org/">LawHub</a>.</p>'+
+    c.body.innerHTML='<p>Unofficial practice. Use untimed exploration or set a timer. Any timing multiplier is a practice preference. For authentic scaled results use <a href="https://lawhub.org/">LawHub</a>.</p>'+
       '<h2>Practice sections</h2><form data-config class="course-filters">'+select('type','Practice type',[['LR','Logical Reasoning'],['RC','Reading Comprehension'],['mixed','Mixed practice']])+
       field('count','Maximum questions','10','number')+field('time','Minutes (0 for untimed)','0','number')+
       '<label><input name="random" type="checkbox"> Shuffle questions or passage groups</label><button>Start custom practice</button></form><p role="status"></p>'+
