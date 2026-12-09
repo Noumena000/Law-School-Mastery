@@ -93,7 +93,7 @@ test('applied-reasoning continuation has stable, fully explained embedded checks
   const start=html.indexOf('id="'+sectionId+'"');
   assert(start>=0,sectionId);
   const section=html.slice(start,html.indexOf('</section>',start));
-  const items=[...section.matchAll(/data-practice="(section-check-editorial-\d+-[a-z]+)"[\s\S]*?<\/fieldset>[\s\S]*?Best answer:\s*([A-D])[\s\S]*?<\/ul>/g)];
+  const items=[...section.matchAll(/data-practice="(section-check-editorial-\d+-[a-z]+(?:-[a-z]+)*)"[\s\S]*?<\/fieldset>[\s\S]*?Best answer:\s*([A-D])[\s\S]*?<\/ul>/g)];
   assert.equal(items.length,4,sectionId);
   for(const item of items){
    assert(item[1].startsWith('section-check-editorial-'+n+'-'));
