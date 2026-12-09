@@ -1,5 +1,44 @@
+import { confidenceOptions } from './state.mjs';
+
+export function sectionEvidence(items, attempts) {
+  const first = new Map();
+  const latest = new Map();
+  for (const attempt of attempts) {
+    if (attempt.area !== 'lesson' || !items.has(attempt.id)) continue;
+    if (!first.has(attempt.id) || attempt.at < first.get(attempt.id).at) first.set(attempt.id, attempt);
+    if (!latest.has(attempt.id) || attempt.at >= latest.get(attempt.id).at) latest.set(attempt.id, attempt);
+  }
+
+  const concepts = new Map();
+  const ratings = new Map(confidenceOptions.map(([rating]) => [rating, {rated:0, correct:0}]));
+  for (const [id, attempt] of first) {
+    if (attempt.confidence) {
+      const rating = ratings.get(attempt.confidence);
+      rating.rated++;
+      if (attempt.correct) rating.correct++;
+    }
+    const {concept, section} = items.get(id);
+    if (!concept) continue;
+    if (!concepts.has(concept)) {
+      concepts.set(concept, {section, tried:0, correct:0, dates:new Set(), review:null});
+    }
+    const result = concepts.get(concept);
+    result.tried++;
+    if (attempt.correct) {
+      result.correct++;
+      result.dates.add(Math.floor(attempt.at/86_400_000));
+    }
+    const last = latest.get(id);
+    if (!last.correct && (result.review === null || last.at > result.review.at)) {
+      result.review = {section, at:last.at};
+    }
+  }
+  return {concepts, ratings};
+}
+
 // Embedded academic checks share the existing version-1 study record.
 export function initSectionChecks({getState,save,log}) {
+  const items = new Map();
   for(const item of document.querySelectorAll('[data-practice^="section-check-"]')){
     const id=item.dataset.practice, chapter=item.closest('.chapter').id;
     const feedback=item.querySelector('.practice-feedback');
@@ -8,15 +47,29 @@ export function initSectionChecks({getState,save,log}) {
     if(!match)continue;
     const answer=match[1].charCodeAt(0)-65;
     const radios=[...item.querySelectorAll('input[type="radio"]')];
+    items.set(id, {concept:item.dataset.concept, section:item.closest('section[id]')?.id||chapter});
+    const confidenceLabel=document.createElement('label');
+    confidenceLabel.className='practice-confidence';
+    confidenceLabel.textContent='Confidence (optional)';
+    const confidence=document.createElement('select');
+    confidence.append(new Option('Skip rating',''));
+    for (const [value,label] of confidenceOptions) confidence.append(new Option(label,value));
+    confidenceLabel.append(confidence);
+    reveal.before(confidenceLabel);
     const q={id,chapter,answer,choices:radios.map(r=>r.closest('label').textContent.trim())};
     const status=document.createElement('p');status.setAttribute('role','status');
     reveal.before(status);
     const journal=document.createElement('button');journal.type='button';journal.textContent='Review in error journal';journal.hidden=true;
     feedback.after(journal);
     const retry=document.createElement('button');retry.type='button';retry.textContent='Try again';retry.hidden=true;journal.after(retry);
+    function resetConfidence() {
+      confidence.value='';
+      confidenceLabel.hidden=false;
+    }
     function restore(){
       const last=getState().attempts.filter(a=>a.id===id).at(-1);
       radios.forEach((r,i)=>r.checked=last?.selected===i);
+      resetConfidence();
       status.textContent=last?'Previous attempt saved. Choose an answer to practise again.':'Choose an answer, then check it.';
       feedback.hidden=true;journal.hidden=true;retry.hidden=!last;reveal.setAttribute('aria-expanded','false');
     }
@@ -29,7 +82,10 @@ export function initSectionChecks({getState,save,log}) {
       if(reveal.textContent==='Review reasoning'){feedback.hidden=false;reveal.setAttribute('aria-expanded','true');reveal.textContent='Hide reasoning';const last=getState().attempts.filter(a=>a.id===id).at(-1);journal.hidden=last?.correct!==false;return;}
       const state=getState(),correct=selected===answer;
       if(state.attempts.length>=20000){status.textContent='Attempt history is full. Export your progress before starting a new record.';return;}
-      state.attempts.push({id,area:'lesson',selected,correct,at:Date.now()});
+      const attempt={id,area:'lesson',selected,correct,at:Date.now()};
+      if (confidence.value) attempt.confidence=confidence.value;
+      state.attempts.push(attempt);
+      confidenceLabel.hidden=true;
       const saved=save();
       status.textContent=(state.settings.deferFeedback?'Answer recorded.':correct?'Correct.':'Review the reasoning.')+(saved?' Saved on this device.':' Could not save.');
       feedback.hidden=state.settings.deferFeedback;reveal.setAttribute('aria-expanded',String(!feedback.hidden));
@@ -37,8 +93,8 @@ export function initSectionChecks({getState,save,log}) {
       journal.hidden=correct||state.settings.deferFeedback;retry.hidden=false;
       journal.onclick=()=>log(q,selected);
     };
-    retry.onclick=()=>{radios.forEach(r=>r.checked=false);feedback.hidden=true;journal.hidden=true;reveal.textContent='Check answer';reveal.setAttribute('aria-expanded','false');status.textContent='Choose an answer for a fresh attempt.'};
-    radios.forEach(r=>r.addEventListener('change',()=>{feedback.hidden=true;journal.hidden=true;reveal.textContent='Check answer';reveal.setAttribute('aria-expanded','false');status.textContent='Ready to check your answer.'}));
+    retry.onclick=()=>{resetConfidence();radios.forEach(r=>r.checked=false);feedback.hidden=true;journal.hidden=true;reveal.textContent='Check answer';reveal.setAttribute('aria-expanded','false');status.textContent='Choose an answer for a fresh attempt.'};
+    radios.forEach(r=>r.addEventListener('change',()=>{if(confidenceLabel.hidden)resetConfidence();feedback.hidden=true;journal.hidden=true;reveal.textContent='Check answer';reveal.setAttribute('aria-expanded','false');status.textContent='Ready to check your answer.'}));
   }
   for(const box of document.querySelectorAll('.section-check')){
     if(!box.querySelector('.eyebrow')?.textContent.includes('CONSTRUCTED RESPONSE'))continue;
@@ -56,4 +112,5 @@ export function initSectionChecks({getState,save,log}) {
     const persist=()=>{const notes=getState().notes;notes[id]=input.value;notes[id+'-review']=select.value;status.textContent=save()?'Saved on this device.':'Could not save your response.'};
     input.addEventListener('input',()=>{select.value='';persist()});select.addEventListener('change',persist);
   }
+  return items;
 }

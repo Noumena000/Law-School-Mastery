@@ -38,3 +38,9 @@ Record the chapter ID and review scope in [CONTENT_VALIDATION.md](CONTENT_VALIDA
 Apply the same progression and feedback requirements to case studies, laboratories, flashcards, glossaries, study guides and instructional interface text. In legal education, work a simplified dispute before expecting an independent case brief. In reading practice, identify the precise evidence for an interpretation and compare a plausible alternative. In mathematics, justify each operation and make intermediate calculations visible. In writing, annotate the author's choices, provide incremental tasks and explain how to use the rubric.
 
 Use the [reusable pedagogical standard](docs/REUSABLE_PEDAGOGICAL_STANDARD.md) in new course repositories or in a shared course engine. This repository's standard and review register remain authoritative for Law School Mastery. For a released chapter, record its initial screen, deficiency and priority, revision, academic and assessment review, technical testing, and publication as separate facts.
+
+## Confidence and evidence of learning
+
+Use untimed, objective practice as the main route through the core textbook. Provide optional written synthesis and laboratories when they teach a skill that benefits from construction. Keep examination rehearsal separate and voluntary. Allow learners to hide score summaries and exam clocks, and describe the effect of either setting in the interface.
+
+Invite an optional confidence rating before feedback. In progress reporting, separate reading, attempts, results on previously unseen items, retries, and any observations across dates. A rating describes a learner’s expectation on one attempt. Counts of correct answers and ratings are study records, without a validated mastery threshold, inference about intellectual ability, or predicted exam score.

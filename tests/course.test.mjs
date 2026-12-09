@@ -4,6 +4,8 @@ import { readFileSync } from 'node:fs';
 import { logicParse,logicEval,logicRule,logicRows,compareFormulas,countermodel } from '../scripts/logic.mjs';
 import { advanceExam,beginExam,examMetrics,freshState,key,parseBackup,readLegacy,readState,scheduleCard,families,validateState,migrateLegacy,preferencesPrefix,migrationKey } from '../scripts/state.mjs';
 
+import { sectionEvidence } from '../scripts/section-checks.mjs';
+
 const read = path => readFileSync(new URL('../'+path,import.meta.url),'utf8');
 const data = file => JSON.parse(read('data/'+file+'.json'));
 const legacy = read('index.html');
@@ -200,4 +202,35 @@ test('same-origin migration copies both schemas once without changing legacy key
   assert.equal(migrateLegacy(brokenStorage),'partial');
   assert.equal(broken.get('lsatmastery:v1'),'garbled');
   assert.deepEqual(readLegacy(brokenStorage),{theme:'dark'});
+});
+
+test('first encounters, later practice, confidence and older backups remain distinct',()=>{
+  const items=new Map([
+    ['a',{concept:'conditional-probability',section:'ch17-s3'}],
+    ['b',{concept:'conditional-probability',section:'ch17-s5'}],
+    ['c',{concept:'conditional-probability',section:'ch17-s9'}],
+  ]);
+  const attempt=(id,correct,at,confidence)=>({id,area:'lesson',selected:0,correct,at,...(confidence?{confidence}:{})});
+  const attempts=[
+    attempt('a',false,10,'confident'),
+    attempt('a',true,86_400_000,'confident'),
+    attempt('a',false,86_400_002),
+    attempt('b',true,10,'unsure'),
+    attempt('c',true,86_400_005),
+    {...attempt('b',false,86_400_006),area:'LR'},
+  ];
+  const {concepts,ratings}=sectionEvidence(items,attempts);
+  assert.deepEqual(concepts.get('conditional-probability'),{
+    section:'ch17-s3',tried:3,correct:2,dates:new Set([0,1]),review:{section:'ch17-s3',at:86_400_002},
+  });
+  assert.deepEqual(ratings.get('confident'),{rated:1,correct:0});
+  assert.deepEqual(ratings.get('unsure'),{rated:1,correct:1});
+
+  const previous=freshState();
+  delete previous.settings.hideTimers;
+  previous.attempts=[attempt('a',true,1)];
+  assert.equal(validateState(previous).settings.hideTimers,false);
+  const current={...freshState(),attempts};
+  assert.deepEqual(parseBackup(JSON.stringify({format:'law-school-mastery-backup',state:current,legacy:{}})).state.attempts,attempts);
+  assert.throws(()=>validateState({...current,attempts:[attempt('a',true,1,'guaranteed')]}));
 });

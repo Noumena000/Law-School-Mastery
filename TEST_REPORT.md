@@ -66,3 +66,9 @@ The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena0
 - Compared with the previous release. HTML outside LSAT Chapters 2–4 was unchanged. Chapter fragments and original interaction data matched. The affected JD-Next data and recorded assessments retained chapter, question, case and card IDs, answer choices, answer keys, and source references.
 - This suite does not establish educational effectiveness, provide new independent legal review, or replace native assistive-technology testing.
 - Production verification for merge `1e6749d`: the exact case-sensitive GitHub Pages URL served HTML, JD-Next curriculum data and the JD-Next renderer matching the released Git objects. Interaction and layout checks above used the local browser suite.
+
+## Formal and inductive reasoning releases
+
+- PR #6 merged at `f571595` after Course regression run `48204940867` passed. Verified the published HTML matches the tested formal logic revision. Added cumulative-item persistence, standalone export, and the Chapter 12 responsive route.
+- PR #7 merged at `778d8d7` after Course regression run `48226360354` passed. The browser suite checks all 60 chapter fragments, 24 routes at six widths, the new item feedback and persistence, export of the probability exercise, the linked official reading resource, and the existing storage, offline, examination and JD-Next workflows.
+- The confidence and concept practice increment adds Node tests for first encounters, retries and version-1 backups, plus Chromium integration for confidence, score visibility and expiry with a hidden clock. The WebKit job exercises iPhone-sized layouts and touch interaction in browser emulation. These are automated browser tests. Physical iOS, VoiceOver and installed home-screen mode still require device checks.
