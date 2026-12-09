@@ -1,5 +1,5 @@
 import { $, $$, esc, link, list, panel, paragraph, select, field, textarea, disclosure, letter, load, toggle, formatTime } from './ui.mjs';
-import { families, beginExam, advanceExam, examMetrics } from './state.mjs';
+import { families, beginExam, advanceExam, examMetrics, confidenceOptions } from './state.mjs';
 
 export const logicalItems = async () => Promise.all([load('data/logical.json'),load('data/legacy-lr.json')]).then(values=>values.flat());
 export const readingSets = async () => Promise.all([load('data/reading.json'),load('data/legacy-rc.json')]).then(values=>values.flat());
@@ -21,18 +21,36 @@ export function entry(c,q,area,onAnswered) {
   form.innerHTML='<p class="course-metadata">'+esc(q.family)+' · '+esc(q.difficulty)+'</p>'+
     (q.stimulus?paragraph(q.stimulus):'')+choices(q)+
     (q.hint?disclosure('Hint',paragraph(q.hint)):'')+
+    '<div class="practice-confidence">'+select('confidence','Confidence (optional)',[['','Skip rating'],...confidenceOptions])+'</div>'+
     '<div class="course-actions"><button type="submit">Check answer</button><button type="button" data-flag aria-pressed="'+c.state.flags.includes(q.id)+'">Flag question</button></div>'+
     '<div role="status" data-feedback></div>';
   $('[data-flag]',form).onclick=e=>{
     c.state.flags=toggle(c.state.flags,q.id); c.save();
     e.currentTarget.setAttribute('aria-pressed',c.state.flags.includes(q.id));
   };
+  const rating=$('.practice-confidence',form);
+  const feedback=$('[data-feedback]',form);
+  form.onchange=e=>{
+    if (e.target.name==='choice' && rating.hidden) {
+      form.elements.confidence.value='';
+      rating.hidden=false;
+      feedback.replaceChildren();
+    }
+  };
   form.onsubmit=e=>{
     e.preventDefault();
-    attempt=Number(new FormData(form).get('choice'));
-    c.state.attempts.push({id:q.id,area,selected:attempt,correct:attempt===q.answer,at:Date.now()});
+    if (c.state.attempts.length>=20000) {
+      feedback.textContent='Attempt history is full. Export your progress before starting a new record.';
+      return;
+    }
+    const fields=new FormData(form);
+    attempt=Number(fields.get('choice'));
+    const record={id:q.id,area,selected:attempt,correct:attempt===q.answer,at:Date.now()};
+    const confidence=fields.get('confidence');
+    if (!rating.hidden && confidence) record.confidence=confidence;
+    c.state.attempts.push(record);
+    rating.hidden=true;
     c.save();
-    const feedback=$('[data-feedback]',form);
     const journal=attempt===q.answer?'':'<button type="button" data-log>Log this error</button>';
     feedback.innerHTML=c.state.settings.deferFeedback?disclosure('Review saved answer',explanation(q,attempt)+journal):explanation(q,attempt)+journal;
     const log=$('[data-log]',feedback);
@@ -42,7 +60,7 @@ export function entry(c,q,area,onAnswered) {
   return form;
 }
 
-export async function logical(c) {
+export async function logical(c,selectedId) {
   const items=await logicalItems();
   if(!c.current())return;
   c.body.innerHTML='<p>Original, unofficial LSAT-style practice. Difficulty labels are internal estimates. Inherited textbook questions are marked unclassified.</p>'+
@@ -50,6 +68,7 @@ export async function logical(c) {
     select('difficulty','Difficulty',[['','All levels'],'Introductory','Intermediate','Advanced','Unclassified'])+
     '<label><input type="checkbox" name="flagged"> Flagged only</label></form><p role="status"></p><div data-bank></div>';
   const filters=$('form',c.body);
+  if(items.some(q=>q.id===selectedId)) filters.elements.query.value=selectedId;
   function render() {
     const f=new FormData(filters);
     const needle=f.get('query').trim().toLowerCase();

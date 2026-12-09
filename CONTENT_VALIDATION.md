@@ -68,3 +68,7 @@ The Chapter 19 cumulative exercise adds 14 mixed cases. Chapters 20–24 add 15 
 ## Reading passages and JD-Next authority
 
 The new reading sets were checked against their numbered paragraphs for attribution, scope, author attitude, function of evidence, shared commitments, and plausible but unsupported inferences. The legal lessons distinguish fictional problems from historical holdings. Hamer was checked against the Historical Society of the New York Courts and Kirksey against the reported decision. Three live provider descriptions were compared. The Assessment Overview and the detailed structure describe a different question count, writing duration, and break from the Admissions Test landing page. The detailed timing components also sum to 245 minutes despite the stated four-hour total. The platform now presents the conflicting provider descriptions and retains optional practice timing. Independent review remains open.
+
+## Logical Reasoning bank follow-up
+
+Nine original items were added across parallel reasoning, principle justification, and points of agreement or disagreement. Internal review compared route and direction in the parallel items, tested whether the intended principle actually supported the recommendation, and checked each speaker's commitment without filling in silence. The weighted-wait example in Chapter 28 was checked using both group proportions. No new item is described as an official question.

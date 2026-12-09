@@ -130,3 +130,7 @@ Chapter 19 now includes a 14-item, untimed cumulative review of Chapters 13–19
 
 - Chapters 36 and 40 now teach separate passes for voice, target, and force, and for aligning the proposition before comparing commitments. Each chapter links a new original reading set with five supported questions.
 - JD-Next lessons 07 and 08 now work through fictional authority and bargain problems, then apply the reasoning to Hamer and Kirksey. Added three recorded applications per lesson and kept the original mastery IDs. The legal analysis checks the fact required by the prior decision and separates Ormond's opinion from the controlling view in Kirksey.
+
+## Logical Reasoning and integration follow-up
+
+Chapters 25–30 add worked reasoning on causal flaws, structural matching, justificatory principles, weighted-group explanations, speaker commitment, and multi-part evaluation. Chapters 26, 27, and 29 link to nine new bank items across three previously underrepresented families.
