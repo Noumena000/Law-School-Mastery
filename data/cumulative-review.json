@@ -1,0 +1,479 @@
+[
+  {
+    "id": "formal",
+    "title": "Formal reasoning across representations",
+    "description": "Move among translation, proof, truth conditions, and finite quantified models.",
+    "questions": [
+      {
+        "id": "review-formal-01",
+        "chapter": "ch5",
+        "concept": "necessary-and-sufficient-conditions",
+        "family": "Necessary and sufficient conditions",
+        "difficulty": "Applied",
+        "stem": "A museum may lend a work only if it is insured and either has a travel case or stays in the city. Which formula states the rule? Use L, I, T, C in that order.",
+        "choices": [
+          "[I ∧ (T ∨ C)] → L",
+          "L → [I ∧ (T ∨ C)]",
+          "L → [(I ∧ T) ∨ C]"
+        ],
+        "answer": 1,
+        "explanations": [
+          "This makes the listed requirements jointly sufficient. The rule makes them necessary.",
+          "A loan requires both insurance and one of the two travel conditions.",
+          "This would let staying in the city substitute for insurance."
+        ]
+      },
+      {
+        "id": "review-formal-02",
+        "chapter": "ch6",
+        "concept": "truth-functionality",
+        "family": "Truth functionality",
+        "difficulty": "Applied",
+        "stem": "When is (P → Q) ∧ ¬Q true?",
+        "choices": [
+          "P false and Q false",
+          "P true and Q false",
+          "P false and Q true"
+        ],
+        "answer": 0,
+        "explanations": [
+          "A false antecedent makes the conditional true, and false Q makes ¬Q true.",
+          "This falsifies the conditional.",
+          "The conditional holds but ¬Q fails."
+        ]
+      },
+      {
+        "id": "review-formal-03",
+        "chapter": "ch7",
+        "concept": "necessary-and-sufficient-conditions",
+        "family": "Necessary and sufficient conditions",
+        "difficulty": "Applied",
+        "stem": "A practice token is issued exactly when an application is complete and a slot is open. Today no token was issued. What must be true?",
+        "choices": [
+          "The application was incomplete and the slot was closed.",
+          "The application was incomplete.",
+          "The application was incomplete or the slot was closed, possibly both."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Failure of the conjunction requires at least one failing conjunct, without deciding both.",
+          "A complete application and closed slot would also prevent a token.",
+          "The biconditional makes the conjunction sufficient, so no token entails its negation."
+        ]
+      },
+      {
+        "id": "review-formal-04",
+        "chapter": "ch8",
+        "concept": "conditional-proof",
+        "family": "Conditional proof",
+        "difficulty": "Applied",
+        "stem": "From A → B and B → C, you temporarily assume A and derive C. Which step is licensed after that assumption is discharged?",
+        "choices": [
+          "Enter C as a theorem of the outer proof.",
+          "Enter A → C in the outer proof.",
+          "Enter A as an additional premise."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The cited derivation of C depends on the temporary A.",
+          "This records what follows from A while leaving A unasserted outside the subproof.",
+          "Discharge closes the subordinate assumption."
+        ]
+      },
+      {
+        "id": "review-formal-05",
+        "chapter": "ch9",
+        "concept": "logical-equivalence",
+        "family": "Logical equivalence",
+        "difficulty": "Applied",
+        "stem": "Which formula is equivalent to ¬(P → Q) ∨ R?",
+        "choices": [
+          "(P ∧ ¬Q) ∨ R",
+          "(¬P ∧ Q) ∨ R",
+          "P ∧ (¬Q ∨ R)"
+        ],
+        "answer": 0,
+        "explanations": [
+          "P true and Q false is exactly the row in which the original conditional is false.",
+          "This assigns the wrong polarity to both parts of the countercase.",
+          "This incorrectly requires P even if R is true."
+        ]
+      },
+      {
+        "id": "review-formal-06",
+        "chapter": "ch10",
+        "concept": "quantifier-order",
+        "family": "Quantifier order",
+        "difficulty": "Applied",
+        "stem": "There are exactly two researchers and two folders. Which model falsifies “Every researcher uses a folder, therefore a folder is used by every researcher”?",
+        "choices": [
+          "Neither researcher uses a folder.",
+          "Each researcher uses both folders.",
+          "Each researcher uses a distinct folder and uses no other folder."
+        ],
+        "answer": 2,
+        "explanations": [
+          "This falsifies the premise.",
+          "This makes the conclusion true.",
+          "Each researcher has a witness, but neither folder is used by both."
+        ]
+      },
+      {
+        "id": "review-formal-07",
+        "chapter": "ch11",
+        "concept": "categorical-witnesses",
+        "family": "Categorical witnesses",
+        "difficulty": "Applied",
+        "stem": "Every instrument in the case is calibrated. No calibrated instrument is obsolete. Some items in the case are loans. What follows?",
+        "choices": [
+          "No loaned instrument anywhere is obsolete.",
+          "At least one loan is not obsolete.",
+          "All calibrated instruments are loans."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The premises cover loans in the case, not all loans.",
+          "Take a loan in the case and apply the calibration rule and the exclusion rule to the same witness.",
+          "The existential loan premise does not classify the whole calibrated class."
+        ]
+      },
+      {
+        "id": "review-formal-08",
+        "chapter": "ch12",
+        "concept": "countermodels",
+        "family": "Countermodels",
+        "difficulty": "Applied",
+        "stem": "Which valuation refutes P ∨ Q, Q → R, therefore R?",
+        "choices": [
+          "P true, Q false, R false",
+          "P false, Q true, R false",
+          "P true, Q true, R true"
+        ],
+        "answer": 0,
+        "explanations": [
+          "P satisfies the disjunction, and false Q makes Q → R true while R is false.",
+          "This violates the second premise.",
+          "The conclusion is true on this row."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inquiry",
+    "title": "Evidence, causation, and explanation",
+    "description": "Distinguish the strength of an inference from the truth of its conclusion. Check denominators, comparison groups, and competing explanations.",
+    "questions": [
+      {
+        "id": "review-inquiry-01",
+        "chapter": "ch14",
+        "concept": "equivocation",
+        "family": "Equivocation",
+        "difficulty": "Applied",
+        "stem": "A review says software is “open” because anyone may inspect its source. It concludes that any staff member may edit the production version. What changes in the argument?",
+        "choices": [
+          "The identity of the stated product",
+          "The time at which access was offered",
+          "Permission to inspect becomes permission to modify a deployment"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Both claims concern the same software.",
+          "The text supplies no time shift.",
+          "The relevant privileges differ, and the first does not by itself establish the second."
+        ]
+      },
+      {
+        "id": "review-inquiry-02",
+        "chapter": "ch15",
+        "concept": "sample-coverage",
+        "family": "Sample coverage",
+        "difficulty": "Applied",
+        "stem": "A campus estimates all students’ access to charging stations by polling students at charging stations. Which revision most directly addresses undercoverage?",
+        "choices": [
+          "Poll twice as many people at charging stations.",
+          "Sample from the full student roster, including people who never use a station.",
+          "Run the survey during two different hours at the stations."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Increasing the size of the same frame leaves people who never reach a station out.",
+          "The broader frame can reach students who experience barriers to access.",
+          "This broadens times but still excludes the group absent from stations."
+        ]
+      },
+      {
+        "id": "review-inquiry-03",
+        "chapter": "ch16",
+        "concept": "causal-confounding",
+        "family": "Causal confounding",
+        "difficulty": "Applied",
+        "stem": "A tutoring program was offered to classes where instructors had already increased individual feedback. Tutored classes improved more. What alternative most directly threatens attribution?",
+        "choices": [
+          "Increased instructor feedback may cause the improvement independently of tutoring.",
+          "Classrooms may have different furniture colors.",
+          "Some students did not attend every session."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The feature varies with assignment and can plausibly affect the outcome.",
+          "No connection to the outcome or assignment mechanism is supplied.",
+          "That matters to exposure but is a different concern from the prior feedback imbalance."
+        ]
+      },
+      {
+        "id": "review-inquiry-04",
+        "chapter": "ch17",
+        "concept": "conditional-probability",
+        "family": "Conditional probability",
+        "difficulty": "Applied",
+        "stem": "A panel reviews 90 complete forms and 10 incomplete forms. It flags 9 complete and 8 incomplete forms. What fraction of flagged forms are incomplete?",
+        "choices": [
+          "8/10",
+          "8/100",
+          "8/17"
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is the flagging rate among incomplete forms, the reverse conditioning.",
+          "This is the share of all forms that are incomplete and flagged.",
+          "There are 17 flagged forms, and 8 of them are incomplete."
+        ]
+      },
+      {
+        "id": "review-inquiry-05",
+        "chapter": "ch17",
+        "concept": "absolute-relative-change",
+        "family": "Absolute relative change",
+        "difficulty": "Applied",
+        "stem": "An error rate falls from 8% to 6%. Which statement accurately describes the relative change?",
+        "choices": [
+          "A decrease of 25 percentage points.",
+          "A decrease of 25% relative to the previous rate.",
+          "A decrease of 2% relative to the previous rate."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The absolute decrease is two percentage points.",
+          "The two-point drop is one quarter of the eight-point baseline.",
+          "Two points divided by the baseline rate of eight is one quarter."
+        ]
+      },
+      {
+        "id": "review-inquiry-06",
+        "chapter": "ch18",
+        "concept": "analogy-relevance",
+        "family": "Analogy relevance",
+        "difficulty": "Applied",
+        "stem": "A city waives booking fees for groups barred from using free rooms elsewhere. Which similarity gives the strongest analogy for waiving equipment-rental fees?",
+        "choices": [
+          "Eligible renters also lack access to any free substitute.",
+          "The booking and rental forms use the same colors.",
+          "The programs were announced in the same year."
+        ],
+        "answer": 0,
+        "explanations": [
+          "This carries the original reason to the comparison case.",
+          "This leaves the access rationale untouched.",
+          "Contemporaneity does not affect access to substitutes."
+        ]
+      },
+      {
+        "id": "review-inquiry-07",
+        "chapter": "ch19",
+        "concept": "explanatory-discrimination",
+        "family": "Explanatory discrimination",
+        "difficulty": "Applied",
+        "stem": "A plant’s leaves wilt after a new window shade is installed. Possible explanations are insufficient water or inadequate light. Which observation best begins to distinguish them?",
+        "choices": [
+          "The plant has leaves that visibly droop.",
+          "The shade was purchased last month.",
+          "Comparable wilted plants recover when water is restored while light remains unchanged."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Both proposed explanations were introduced to account for that observation.",
+          "The date does not isolate the water or light factor.",
+          "The result separates a change in water from a change in light, subject to design quality."
+        ]
+      },
+      {
+        "id": "review-inquiry-08",
+        "chapter": "ch28",
+        "concept": "weighted-comparisons",
+        "family": "Weighted comparisons",
+        "difficulty": "Applied",
+        "stem": "During a new scheduling policy, both small and large jobs finish faster on average, but turnaround across all jobs rises. Which fact could reconcile the statistics?",
+        "choices": [
+          "No percentage share of either job size changes.",
+          "The share of slow large jobs rises enough to offset progress in each category.",
+          "The absolute number of both types increases at the same rate."
+        ],
+        "answer": 1,
+        "explanations": [
+          "With unchanged weights, a fall in both group means lowers their weighted average.",
+          "The overall mean uses job proportions as weights, so a composition change can raise it.",
+          "This maintains the same proportions and cannot by itself produce the reversal."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "interpretation",
+    "title": "Interpretation, argument, and legal application",
+    "description": "Track what claims are supported, which reasons answer which objections, and how procedural or textual limits affect a conclusion.",
+    "questions": [
+      {
+        "id": "review-interpretation-01",
+        "chapter": "ch32",
+        "concept": "contextual-interpretation",
+        "family": "Contextual interpretation",
+        "difficulty": "Applied",
+        "stem": "A board rule says delivered reports must be “final.” A linked policy defines final as signed by the chair. What does the definition most directly settle?",
+        "choices": [
+          "Whether each signed report is accurate.",
+          "Which condition a report must meet to count as final for this rule.",
+          "Whether late submissions are excused."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Accuracy is a different property.",
+          "The policy specifies the status the ambiguous term carries here.",
+          "The definition leaves deadline exceptions open."
+        ]
+      },
+      {
+        "id": "review-interpretation-02",
+        "chapter": "ch37",
+        "concept": "implicature",
+        "family": "Implicature",
+        "difficulty": "Applied",
+        "stem": "A guide says “Some small exhibits are free, and in fact all of them are.” Why can both claims hold?",
+        "choices": [
+          "The existential claim is consistent with every small exhibit being free.",
+          "The first claim means exactly half are free.",
+          "The second claim retracts the fact that any exhibit is free."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The second clause cancels an ordinary suggestion that the number is less than all.",
+          "Some does not fix a proportion.",
+          "Universal freedom entails at least one free exhibit if there are small exhibits."
+        ]
+      },
+      {
+        "id": "review-interpretation-03",
+        "chapter": "ch40",
+        "concept": "speaker-commitment",
+        "family": "Speaker commitment",
+        "difficulty": "Applied",
+        "stem": "A favors a temporary levy to fund bridge repairs. B favors repairing the bridge and proposes using existing reserves. What can be attributed to both?",
+        "choices": [
+          "A commitment to a levy as the best mechanism.",
+          "A denial that reserves can ever be used.",
+          "A commitment to repairing the bridge."
+        ],
+        "answer": 2,
+        "explanations": [
+          "B proposes a different source.",
+          "B endorses using them here, and A does not settle their general role.",
+          "Both favor the outcome, although they choose different funding mechanisms."
+        ]
+      },
+      {
+        "id": "review-interpretation-04",
+        "chapter": "ch47",
+        "concept": "argument-warrant",
+        "family": "Argument warrant",
+        "difficulty": "Applied",
+        "stem": "A writer argues for later library hours because a survey found that commuters arrive after closing. What further claim would most directly support the inference?",
+        "choices": [
+          "The library was built last century.",
+          "A substantial share of late-arriving commuters would use the library if it were open and late service is feasible.",
+          "Daytime users prefer the existing catalog design."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The building’s age does not make extended hours effective.",
+          "The claim connects the observed timing to likely benefits from the proposed change.",
+          "That preference does not address the described opening-hours barrier."
+        ]
+      },
+      {
+        "id": "review-interpretation-05",
+        "chapter": "ch49",
+        "concept": "rebuttal",
+        "family": "Rebuttal",
+        "difficulty": "Applied",
+        "stem": "A critic says reported reading gains may reflect students repeating the same test questions. Which response addresses that objection?",
+        "choices": [
+          "Comparable gains occurred on unseen passages with different questions.",
+          "The project was launched with a small budget.",
+          "Students enjoyed the questions."
+        ],
+        "answer": 0,
+        "explanations": [
+          "A novel test weakens the specific explanation that gains reflect memorized items.",
+          "Cost is separate from evidence of skill improvement.",
+          "Enjoyment does not distinguish memorization from transfer."
+        ]
+      },
+      {
+        "id": "review-interpretation-06",
+        "chapter": "lf-02",
+        "concept": "procedural-posture",
+        "family": "Procedural posture",
+        "difficulty": "Applied",
+        "stem": "A fictional appellate court says the complaint adequately alleges notice and returns the case to the trial court. What remains open?",
+        "choices": [
+          "Whether the claim may proceed past the reviewed pleading decision.",
+          "Whether the appellate court reviewed a pleading.",
+          "Whether the plaintiff can prove notice and other disputed facts."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The remand and judgment answer that procedural question on the stated record.",
+          "The procedural summary provides that information.",
+          "Adequate allegations do not settle the evidence at later stages."
+        ]
+      },
+      {
+        "id": "review-interpretation-07",
+        "chapter": "lf-03",
+        "concept": "statutory-scope",
+        "family": "Statutory scope",
+        "difficulty": "Applied",
+        "stem": "A fictional rule prohibits “motor vehicles in marked pedestrian corridors,” except emergency vehicles. An answer says every vehicle used by an emergency worker is exempt everywhere. What has it changed?",
+        "choices": [
+          "Only the color of markings.",
+          "It expands the location and substitutes the worker’s identity for the category of vehicle.",
+          "Only the effective date."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The answer does not concern the markings themselves.",
+          "Both changes remove restrictions expressed in the provision.",
+          "No proposed date appears in the restatement."
+        ]
+      },
+      {
+        "id": "review-interpretation-08",
+        "chapter": "jd-11",
+        "concept": "bargain-or-gift",
+        "family": "Bargain or gift",
+        "difficulty": "Applied",
+        "stem": "A fictitious patron offers a keyboard as a gift if the recipient collects it. Which change best supports a bargain instead?",
+        "choices": [
+          "The patron offers the keyboard in exchange for repairing another instrument.",
+          "The recipient travels particularly far.",
+          "The patron tells a family member about the gift."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The fact identifies a distinct act sought as the return for the promise.",
+          "Collection may be a condition of obtaining the gift even when inconvenient.",
+          "Disclosure does not by itself identify a return performance."
+        ]
+      }
+    ]
+  }
+]

@@ -1,6 +1,7 @@
 """Verify the generated textbook editions from a build directory."""
 import subprocess
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree
 from zipfile import ZipFile
@@ -10,6 +11,26 @@ stem = directory / "LSAT-Mastery-Textbook"
 html = stem.with_suffix(".html").read_text(encoding="utf-8")
 assert 'id="ch10"' in html and 'id="ch60"' in html
 assert "Try quantifier order in a finite model" in html
+
+class BookAnchors(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+        self.fragments = set()
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if "id" in attributes:
+            self.ids.add(attributes["id"])
+        href = attributes.get("href", "")
+        if tag == "a" and href.startswith("#"):
+            self.fragments.add(href[1:])
+
+
+anchors = BookAnchors()
+anchors.feed(html)
+assert anchors.fragments <= anchors.ids, sorted(anchors.fragments - anchors.ids)
+
 pdf = stem.with_suffix(".pdf")
 metadata = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
 assert any(line.startswith("Tagged:") and line.endswith("yes") for line in metadata.splitlines())

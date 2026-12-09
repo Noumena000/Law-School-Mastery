@@ -76,3 +76,9 @@ The canonical URL is [noumena000.github.io/Law-School-Mastery/](https://noumena0
 PR #8 passed Node, Chromium and the new WebKit job in run `48226812796`. PR #9 passed the same jobs in run `48227226795` with the cumulative informal reasoning review and applied chapters. The WebKit job uses a desktop-hosted WebKit build with an iPhone profile at 320, 375, 390 and 430 CSS pixels.
 
 PR #10 passed both browser jobs and the Node suite in run `48227770673`, including the linked reading sets and recorded JD-Next examples. The Logical Reasoning increment extends those checks to deep links into the question bank and to confidence ratings on bank items. The updated banks contain 120 LR items, 96 RC questions in 22 sets, and 49 JD-Next items. These are curriculum counts.
+
+## Autonomous development follow-up
+
+- PR #12 passed 20 Node tests, Chromium, WebKit, and generation and checks of standalone HTML, tagged PDF, EPUB 3, and glossary. The learner workflow tests include finite countermodels, offline lab loading, and scoped proof regression. [Run](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48231150062)
+- PR #13 passed 21 Node tests and both browser jobs. It exercises a fresh chapter-application deep link, stored answer restoration, and edition generation. [Run](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48231924864)
+- PR #14 passed 22 Node tests, all 20 JD-Next lesson routes, the Law School Foundations workflow and HTML export, mobile WebKit, and the course edition checks. [Run](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48232260843)
