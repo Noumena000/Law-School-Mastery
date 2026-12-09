@@ -87,3 +87,7 @@ The new worked cases and keys were reviewed against each lesson’s main objecti
 Four editable finite-model exercises link from Chapters 10–12. They distinguish quantifier order, empty predicates, shared witnesses, and the negation of a universal. The model reports truth values and explains how a single countermodel demonstrates invalidity. Internal checking enumerated all sixteen binary relations on the two-object domain and compared evaluation against independent row and column conditions. Quantifier semantics were compared with [forall x: Calgary](https://forallx.openlogicproject.org/).
 
 Spaced review uses the latest answer to a tagged textbook concept and existing version-1 records. The suggested delay is one day after an incorrect answer and seven days after a correct answer. The queue prefers unseen items and otherwise selects the oldest attempt. These are study intervals, without a validated prediction of long-term retention.
+
+## Cross-subject cumulative practice
+
+Twenty-four original applications mix translation, proof scope, finite models, evidential alternatives, rates, source comparison, writing decisions, and legal reasoning. Internal checks recomputed the denominators and relative change, verified the truth-value explanations and case qualifications, and checked that every answer is supported by the item’s own facts. The sets use the existing attempt and confidence record.

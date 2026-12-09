@@ -4,9 +4,6 @@ const liveCourse='https://noumena000.github.io/Law-School-Mastery/';
 const title='Logic & Reasoning Mastery: Logic, Critical Thinking and LSAT Preparation';
 const strip=element=>{
   const clone=element.cloneNode(true);
-  $$('a[href="#journal"],a[href^="#logical/"],a[href^="#predicate/"]',clone).forEach(anchor=>{
-    anchor.href=liveCourse+anchor.getAttribute('href');
-  });
   clone.removeAttribute('hidden');
   $$('[data-assessment],button,input,textarea,select,fieldset,.practice-confidence,.demo .result,.lab-output,.chapter-jump,.symbol-toolbar',clone).forEach(node=>node.remove());
   $$('.section-check label, .section-check [role=status]',clone).forEach(node=>node.remove());
@@ -56,10 +53,16 @@ export async function exportTextbook(references) {
   const commonSources='<article><h1>References for Parts VI–VIII</h1><ul>'+Object.entries(references).map(([id,[name,url]])=>'<li id="export-ref-'+id+'"><a href="'+esc(url)+'">'+esc(name)+'</a></li>').join('')+'</ul></article>';
   const offline='<style>'+css+'\n'+courseCss+'\nbody main{margin:0 auto;padding:1.2rem;max-width:880px}article{margin:2rem auto}article a{overflow-wrap:anywhere}.printonly{display:block}@media print{details{break-inside:avoid}}</style>';
   const home='<article id="home" class="home"><h1>'+esc(title)+'</h1><p>Independent educational textbook. Course practice is original and unofficial.</p><h2>Contents</h2><ul>'+navigation+'</ul></article>';
+  const book=document.createElement('template');
+  book.innerHTML=home+original.filter(el=>el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+
+    articles.join('')+original.filter(el=>!el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+commonSources;
+  const targets=new Set($$('[id]',book.content).map(element=>element.id));
+  for(const anchor of $$('a[href^="#"]',book.content)){
+    const fragment=anchor.getAttribute('href');
+    if(!targets.has(fragment.slice(1)))anchor.href=liveCourse+fragment;
+  }
   download('LSAT-Mastery-Textbook.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+
-    esc(title)+'</title>'+offline+'</head><body><main>'+home+original.filter(el=>el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+
-    articles.join('')+original.filter(el=>!el.classList.contains('chapter')).map(el=>el.outerHTML).join('')+commonSources+
-    '</main></body></html>','text/html');
+    esc(title)+'</title>'+offline+'</head><body><main>'+book.innerHTML+'</main></body></html>','text/html');
 }
 
 export function exportGlossary(cards) {

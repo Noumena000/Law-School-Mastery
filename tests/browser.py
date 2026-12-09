@@ -226,6 +226,17 @@ try:
             expect(page.locator("#settings").get_by_role("button", name="Export progress")).to_be_visible()
             assert json.loads(page.evaluate("localStorage.getItem('lawschoolmastery:state:v1')"))["drafts"]["transit-data"]["essay"]
 
+        cumulative = goto("cumulative/formal")
+        expect(cumulative.locator("[data-review-count]")).to_contain_text("0 of 8")
+        cumulative.get_by_role("radio").nth(1).check()
+        cumulative.get_by_role("button", name="Check answer").click()
+        expect(cumulative).to_contain_text("Best answer B")
+        expect(cumulative.locator("[data-review-count]")).to_contain_text("1 of 8")
+        page.reload()
+        expect(cumulative.get_by_label("Choose a question")).to_have_value("review-formal-02")
+        cumulative.get_by_label("Choose a question").select_option("review-formal-01")
+        expect(cumulative.get_by_role("radio").nth(1)).to_be_checked()
+
         foundation = goto("law-foundations")
         foundation.get_by_role("link", name="Courts, jurisdiction, and authority").click()
         law_lesson = page.locator("#law-foundations")
