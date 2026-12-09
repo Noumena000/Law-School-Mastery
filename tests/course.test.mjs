@@ -239,3 +239,15 @@ test('first encounters, later practice, confidence and older backups remain dist
   assert.deepEqual(parseBackup(JSON.stringify({format:'law-school-mastery-backup',state:current,legacy:{}})).state.attempts,attempts);
   assert.throws(()=>validateState({...current,attempts:[attempt('a',true,1,'guaranteed')]}));
 });
+
+test('spaced review waits, prioritizes unfamiliar examples and preserves retry history',async()=>{
+  const {retrievalSuggestions}=await import('../scripts/section-checks.mjs');
+  const items=new Map([['a',{concept:'order'}],['b',{concept:'order'}],['c',{concept:'scope'}]]);
+  const attempts=[{id:'a',area:'lesson',at:1,correct:false},{id:'c',area:'lesson',at:1,correct:true}];
+  assert.deepEqual(retrievalSuggestions(items,attempts,86_400_000),[]);
+  assert.deepEqual(retrievalSuggestions(items,attempts,86_400_001),
+    [{concept:'order',id:'b',unfamiliar:true,due:86_400_001}]);
+  assert.deepEqual(retrievalSuggestions(items,attempts,7*86_400_000+1).map(x=>x.id),['b','c']);
+  assert.deepEqual(retrievalSuggestions(items,[...attempts,{id:'a',area:'lesson',at:86_400_002,correct:true}],86_400_002),[]);
+  assert.equal(attempts.length,2);
+});

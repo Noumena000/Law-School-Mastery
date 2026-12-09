@@ -1,4 +1,5 @@
-import { initSectionChecks, sectionEvidence } from './section-checks.mjs';
+import { predicateLab } from './predicate.mjs';
+import { initSectionChecks, sectionEvidence, retrievalSuggestions } from './section-checks.mjs';
 import { initMobileSymbols } from './mobile-symbols.mjs';
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
 import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat, confidenceOptions } from './state.mjs';
@@ -13,7 +14,7 @@ import { jdRoutes, jdChapters } from './jd-next.mjs';
 const routes={
   platform:'Law School Mastery',
   continue:'Continue Learning',textbook:'Textbook',logical:'Logical Reasoning',reading:'Reading Comprehension',
-  writing:'Argumentative Writing',laboratory:'Logic Laboratory',practice:'Practice Questions',exams:'Practice Examinations',
+  writing:'Argumentative Writing',laboratory:'Logic Laboratory',predicate:'Predicate Logic Laboratory',practice:'Practice Questions',exams:'Practice Examinations',
   flashcards:'Flashcards',errors:'Error Journal',planner:'Study Planner',progress:'Progress',
   resources:'Resources',settings:'Settings'
 };
@@ -197,6 +198,9 @@ async function progress(c, resume=false) {
   });
   const {concepts, ratings} = sectionEvidence(sectionItems,state.attempts);
   const conceptName = concept => concept.replaceAll('-',' ');
+  const due= retrievalSuggestions(sectionItems,state.attempts).slice(0,5)
+    .map(plan=>link(plan.id,conceptName(plan.concept))+' · '+(plan.unfamiliar?'new example':'retrieve a previously answered example'));
+
   const conceptRows = [...concepts].map(([concept,result]) => link(result.section,conceptName(concept))+
     ' · '+result.tried+' distinct '+(result.tried===1?'item':'items')+' tried'+
     (state.settings.hideScores?'':' · '+result.correct+' correct on first attempt'+
@@ -227,6 +231,8 @@ async function progress(c, resume=false) {
     '<h2>Practice by concept</h2><p>Concept coverage currently spans Chapters 5–24. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
     (conceptRows.length?list(conceptRows):'<p>Try an application question in '+link('ch5','Chapter 5')+' to begin.</p>')+
     (reviews.length?'<h3>Review topics</h3>'+list(reviews):'')+
+    '<h3>Spaced retrieval</h3><p>Suggestions are based on your recent practice. A concept returns after one day following an answer to revisit, or seven days following a correct answer. New examples take priority when available.</p>'+
+    (due.length?list(due):'<p>No concept reviews are due. You can keep studying at your own pace.</p>')+
     '<h2>Confidence and first attempts</h2><p>Rate your confidence before feedback whenever you want to compare your expectations with your results. Each question contributes only if its first attempt was rated.</p>'+
     (ratingRows.length?list(ratingRows):'<p>No confidence ratings on first attempts yet.</p>')+
     '<h2>Recent chapters</h2>'+(recent.length?list(recent.map(([id])=>target(id))):'<p>No chapter history yet.</p>')+
@@ -309,7 +315,7 @@ async function resources(c) {
     '<p>'+link('bibliography','Original textbook bibliography')+'</p>';
 }
 function laboratory(c) {
-  c.body.innerHTML=list([link('lab-truth','Truth tables and formula evaluation'),link('lab-proof','Guided inference rules'),
+  c.body.innerHTML=list([link('predicate','Finite models and quantified arguments'),link('lab-truth','Truth tables and formula evaluation'),link('lab-proof','Guided inference rules'),
     link('lab-counter','Validity and countermodels'),link('lab-passages','Original laboratory passages'),
     link('ch11-s4','Categorical reasoning diagram'),link('ch16-s4','Causal reasoning visualization'),link('ch17-s4','Bayesian reasoning demonstration')])+
     '<h2>Propositional equivalence</h2><p>Compare classical truth conditions for up to five uppercase atoms using ¬, ∧, ∨, → and ↔.</p><form class="course-panel">'+
@@ -324,7 +330,7 @@ function laboratory(c) {
   };
 }
 
-const renderers={continue:c=>progress(c,true),textbook,logical,practice:logical,reading,writing,laboratory,exams,flashcards,errors:journal,planner,progress,resources,settings};
+const renderers={continue:c=>progress(c,true),textbook,logical,practice:logical,reading,writing,laboratory,predicate:predicateLab,exams,flashcards,errors:journal,planner,progress,resources,settings};
 let active=0, timers=[];
 let glossaryAdded=false;
 function route() {

@@ -11,7 +11,7 @@ function nav(open){document.body.classList.toggle('hidden-nav',!open);$('#navtog
 function show(){
 let id=location.hash.slice(1)||get('last','platform');
 if(id==='main'){$('#main').focus();return;}
-let dest=document.getElementById(id)||$('#home');
+let dest=document.getElementById(id)||(id.startsWith('section-check-')?$('[data-practice="'+CSS.escape(id)+'"]'):null)||$('#home');
 let art=dest.closest('article')||$('#home');
 if(!art.id)art=$('#home');
 $$('main > article').forEach(a=>a.hidden=a!==art);
