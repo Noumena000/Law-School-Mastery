@@ -2734,5 +2734,352 @@
         ]
       }
     ]
+  },
+  {
+    "id": "ed26-testimony-archives",
+    "title": "Philosophy and history · Testimony, corroboration, and the archive",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "Historians sometimes treat agreement among contemporary witnesses as an antidote to the uncertainty that attaches to any individual report. Yet an archive may contain a dozen mutually consistent descriptions of an event without preserving a dozen independent observations. A common newspaper dispatch, an influential eyewitness, or even the conventions of a particular genre may account for the resemblance. The epistemological issue is not whether agreement matters, but whether its evidential weight depends on the processes that produced it. A historian who counts documents without examining their relationships risks treating repeated transmission as repeated confirmation.",
+          "An influential response to this problem is to reconstruct a genealogy of testimony. A shared error can be especially revealing: if a manuscript repeats a peculiar mistake found in an earlier text, the hypothesis of textual dependence may explain the resemblance more economically than the hypothesis of independent observation. Nevertheless, genealogical analysis has limitations. Two writers may inherit a convention that leads them independently to describe an event in similar terms, or a later witness may copy a report while also possessing firsthand knowledge of the event. Establishing some dependence therefore does not automatically settle how much independent information survives.",
+          "A second complication is that the documents selected for preservation need not reflect the distribution of views held at the time. An institution that retained only accounts conforming to its own narrative could generate an apparently unanimous archive from an originally divided population. It would be mistaken, however, to infer from the possibility of such selection that every agreement is evidentially worthless. The significance of the selection mechanism depends on its relationship to the event and the content of the accounts. A preservation policy that retained documents by size, for instance, might distort the record of certain genres without preferentially preserving either favorable or unfavorable reports of the event.",
+          "The appropriate conclusion is methodological rather than skeptical. Multiple sources can provide substantially more evidence than a single source, but this depends on what would explain their agreement under competing historical hypotheses. Where the mechanisms of transmission and preservation are poorly understood, an investigator should make the limits of corroboration explicit rather than convert uncertainty into a categorical verdict. The ambition of historical reasoning is not to eliminate dependence, which is often unavoidable, but to distinguish evidence that genuinely discriminates among hypotheses from evidence whose apparent multiplication merely reproduces a common origin."
+        ]
+      }
+    ],
+    "thesis": "The evidential significance of agreement depends on the transmission and preservation processes that generated the surviving testimony; this calls for calibrated historical judgment, not wholesale skepticism.",
+    "viewpoints": "The author criticizes naive counting, acknowledges genealogical analysis, qualifies both its reach and the consequences of archival selection, and endorses a conditional account of corroboration.",
+    "analysis": [
+      "Introduces the distinction between number of reports and number of independent observations; establishes the central epistemological problem.",
+      "Presents genealogical analysis, then qualifies what evidence of copying establishes about remaining independent knowledge.",
+      "Extends the problem from dependence to selection of surviving records; rejects the inference that possible bias destroys all evidential value.",
+      "Synthesizes a non-skeptical methodological conclusion: assess discriminating evidence under rival hypotheses and report limitations."
+    ],
+    "questions": [
+      {
+        "id": "rc-ed26-testimony-archives-1",
+        "family": "Main idea",
+        "chapter": "ch33",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best expresses the passage's main point?",
+        "choices": [
+          "Agreement among documents is evidentially significant only when every writer independently observed the event.",
+          "Genealogical analysis makes the accuracy of historical testimony irrelevant.",
+          "Historical corroboration should be assessed in light of transmission and preservation mechanisms rather than by merely counting agreeing sources.",
+          "Institutional preservation policies generally make historical knowledge impossible.",
+          "Shared mistakes are more reliable evidence of historical events than direct eyewitness reports."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Paragraph 2 allows mixtures of dependent and independent information; full independence is not an absolute requirement.",
+          "The author seeks to assess the evidence for events, not abandon its accuracy.",
+          "This captures the central distinction and methodological conclusion in paragraphs 1 and 4.",
+          "Paragraphs 3–4 expressly reject categorical skepticism.",
+          "Shared errors may be evidence about textual relationships, not necessarily the event itself."
+        ],
+        "evidence": "¶1 identifies the problem; ¶4 states the qualified methodological conclusion.",
+        "hint": "Look for the view that incorporates both the value and limitations of corroboration."
+      },
+      {
+        "id": "rc-ed26-testimony-archives-2",
+        "family": "Structure",
+        "chapter": "ch34",
+        "difficulty": "Intermediate",
+        "stem": "The second paragraph primarily serves to",
+        "choices": [
+          "describe a method for investigating textual dependence and then explain why its results require qualified interpretation",
+          "establish that no historical report can originate in firsthand knowledge",
+          "present an example that disproves the argument of the first paragraph",
+          "contrast institutional preservation policies with genre conventions",
+          "demonstrate that shared errors provide independent confirmation of the reported event"
+        ],
+        "answer": 0,
+        "explanations": [
+          "The genealogy approach is introduced and then qualified with two complications.",
+          "The paragraph allows firsthand knowledge even where copying occurs.",
+          "It develops the first paragraph's concern rather than contradicting it.",
+          "Preservation policies are introduced in paragraph 3.",
+          "The shared error is evidence about dependence, not independent event confirmation."
+        ],
+        "evidence": "¶2 introduces genealogy, gives the shared-error example, and qualifies its significance.",
+        "hint": "Distinguish the paragraph's method from its caveats."
+      },
+      {
+        "id": "rc-ed26-testimony-archives-3",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Advanced",
+        "stem": "Which claim would the author most likely accept?",
+        "choices": [
+          "If a witness copied any part of an earlier account, the later report cannot add evidence about the event.",
+          "A preservation policy can affect an archive's genre composition without necessarily favoring one account of an event over another.",
+          "An archive cannot contain reliable testimony unless the processes of preservation are known with certainty.",
+          "A shared error demonstrates that the two writers lacked firsthand knowledge of the event.",
+          "The number of agreeing documents determines corroboration once one copying relationship has been identified."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Paragraph 2 explicitly allows copying and firsthand knowledge to coexist.",
+          "Paragraph 3's size-based policy illustrates exactly this possibility.",
+          "Paragraph 4 calls for explicit limitations, not certainty as a prerequisite.",
+          "Shared error may indicate textual dependence without ruling out firsthand knowledge.",
+          "The author requires broader analysis of relationships and selection."
+        ],
+        "evidence": "¶3 describes a size-based retention policy and distinguishes distortion of genre from preferential preservation of viewpoints.",
+        "hint": "Identify the example that separates a general distortion from a directional bias."
+      },
+      {
+        "id": "rc-ed26-testimony-archives-4",
+        "family": "Function",
+        "chapter": "ch39",
+        "difficulty": "Advanced",
+        "stem": "The example of retaining documents by size is introduced principally to",
+        "choices": [
+          "show that preservation by institutional actors is generally neutral",
+          "suggest that short documents are more credible than long ones",
+          "establish that historians can infer the original population of views from surviving genres",
+          "illustrate why a selective preservation mechanism need not systematically favor a particular account of the event",
+          "explain why copying between manuscripts is difficult to discover"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The author does not generalize neutrality across institutions.",
+          "Document size is a retention criterion, not a credibility ranking.",
+          "A genre distortion can limit such reconstruction.",
+          "The example qualifies the consequences of archival selection for evidence about an event.",
+          "Copying is the distinct issue of paragraph 2."
+        ],
+        "evidence": "¶3: a size policy may distort genres without favoring positive or negative reports.",
+        "hint": "Ask which inference the example is meant to block."
+      },
+      {
+        "id": "rc-ed26-testimony-archives-5",
+        "family": "Application",
+        "chapter": "ch41",
+        "difficulty": "Advanced",
+        "stem": "Which new discovery would most directly strengthen the case for treating two previously suspect reports as independent evidence of an event?",
+        "choices": [
+          "Both accounts were published in the same year.",
+          "Both reports were written in the same literary genre.",
+          "The reports were preserved in a single institution that favored their common conclusion.",
+          "One report was copied into a larger collection containing the other report.",
+          "Dated notebooks show the two authors recorded relevant details separately before either could have encountered the other's report or a common dispatch."
+        ],
+        "answer": 4,
+        "explanations": [
+          "Simultaneous publication does not rule out common transmission.",
+          "Genre can itself contribute to resemblance.",
+          "This raises a selection concern.",
+          "Co-preservation does not show independent observation.",
+          "The dated records address the relevant alternative source of agreement."
+        ],
+        "evidence": "¶1–2 identify common transmission as the rival explanation for agreement.",
+        "hint": "Look for evidence about how the reports were produced, rather than where they ended up."
+      },
+      {
+        "id": "rc-ed26-testimony-archives-6",
+        "family": "Authorial perspective",
+        "chapter": "ch36",
+        "difficulty": "Advanced",
+        "stem": "The author's attitude toward genealogical analysis of testimony is best described as",
+        "choices": [
+          "unqualified approval because it conclusively determines witness credibility",
+          "cautious approval of its explanatory value combined with recognition of its limits",
+          "indifference because the method addresses textual history rather than historical truth",
+          "rejection because it necessarily produces skepticism",
+          "approval only when an archive contains no shared conventions"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Paragraph 2 explicitly describes limitations.",
+          "The author accepts the method but distinguishes some dependence from total lack of information.",
+          "Textual history matters precisely because it bears on corroboration.",
+          "The author endorses a qualified methodological approach.",
+          "Shared conventions complicate interpretation but do not invalidate the method."
+        ],
+        "evidence": "¶2 introduces an influential response and immediately notes limitations; ¶4 rejects blanket skepticism.",
+        "hint": "Preserve both the author's endorsement and qualifications."
+      }
+    ]
+  },
+  {
+    "id": "ed26-ecological-baselines",
+    "title": "Science · Ecological baselines and shifting standards of restoration",
+    "groups": [
+      {
+        "title": "Passage A",
+        "paragraphs": [
+          "Ecological restoration is often described as returning a damaged landscape to a historical condition. A reconstruction of preindustrial vegetation or species abundance can provide a useful benchmark against which recent losses become visible. Yet a historical baseline is not a self-justifying goal. Selecting a date for restoration requires judgments about which ecological features matter, whether the associated environmental conditions can be recreated, and whose activities count as part of the landscape's history. A baseline can be indispensable as evidence of change while remaining contestable as a prescription for the future.",
+          "Some critics respond by proposing that contemporary ecosystems should be evaluated entirely according to their current functioning. This proposal is attractive where climatic shifts make the historical assemblage unsustainable. However, function can be defined at several levels. A wetland may retain its capacity to absorb stormwater while losing species whose ecological significance is not captured by that capacity. Judging success by the one function most easily measured could preserve a useful service while concealing an important loss. The choice is therefore not simply between a backward-looking and a forward-looking standard; either approach requires an explicit account of the features it is designed to protect.",
+          "A defensible restoration program should distinguish the evidential role of historical data from the normative role of its objectives. Historical data may reveal a decline that present-day observers would otherwise overlook. The decision whether to reverse that decline must also consider feasibility, ecological value, and the competing consequences of intervention. Historical fidelity should be neither an unquestionable requirement nor an irrelevant concern."
+        ]
+      },
+      {
+        "title": "Passage B",
+        "paragraphs": [
+          "Managers of river systems increasingly encounter circumstances in which returning a channel to its recorded nineteenth-century course would reduce resilience to contemporary flood conditions. Such examples have motivated adaptive restoration: rather than fixing a single target state, managers set measurable goals, monitor interventions, and revise goals or techniques as conditions change. A plan initially designed to sustain a particular plant community may be redirected toward maintaining a mosaic of habitats when long-term monitoring shows that the original community cannot persist.",
+          "The flexibility of adaptive restoration creates a distinctive accountability problem. If the standard of success changes whenever performance deteriorates, almost any intervention can be described as successful after the fact. Monitoring can distinguish a responsible adjustment from a convenient redefinition only when the program specifies why a target may be revised, documents the evidence supporting the change, and retains earlier measurements alongside the revised objectives. The point is not to prohibit learning from failure but to prevent the new standard from erasing evidence of it.",
+          "Historical records retain an important role even for managers who do not treat historical conditions as mandatory targets. Such records allow investigators to assess whether the revised goal responds to an unavoidable change or merely accommodates avoidable degradation. Adaptive management can thus be prospective in its prescriptions while remaining historical in its evaluation. A project that never revisits its goals may be rigid; a project that forgets why its goals changed cannot be properly evaluated."
+        ]
+      }
+    ],
+    "thesis": "Both authors distinguish historical data from fixed historical restoration targets. A emphasizes choosing and defending ecological values; B emphasizes transparent target revision and accountability in adaptive restoration.",
+    "viewpoints": "A is concerned with the normative basis and scope of restoration objectives. B accepts adaptation but insists that historical evidence and explicit revision criteria prevent post hoc success claims.",
+    "analysis": [
+      "A1 distinguishes historical benchmarks from justified prescriptions.",
+      "A2 criticizes exclusive reliance on present functioning by showing that ecological functions are multidimensional.",
+      "A3 proposes separating evidence of change from the evaluation of intervention goals.",
+      "B1 introduces adaptive restoration under changing physical conditions.",
+      "B2 identifies an accountability problem and specifies safeguards for target changes.",
+      "B3 explains how historical evidence remains necessary to evaluating prospective adaptation."
+    ],
+    "questions": [
+      {
+        "id": "rc-ed26-ecological-baselines-1",
+        "family": "Relationship",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which statement most accurately characterizes the relationship between the passages?",
+        "choices": [
+          "A argues against using any historical information, whereas B endorses it as a fixed goal.",
+          "A primarily discusses how ecological objectives are justified, whereas B examines how revising objectives can remain accountable; both retain a role for historical evidence.",
+          "A defends a single measure of ecosystem function, whereas B argues that no ecological functions can be measured.",
+          "A rejects changing restoration goals under any circumstances, whereas B accepts every change in goals.",
+          "Both passages argue that historical fidelity is always preferable to ecological resilience."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Both give historical data an evidential role without treating historical states as mandatory.",
+          "This identifies the different emphases and shared distinction.",
+          "A criticizes reliance on a single function; B advocates measurable goals.",
+          "A treats feasibility as relevant and B imposes revision safeguards.",
+          "Both reject unconditional historical fidelity."
+        ],
+        "evidence": "A1–3 distinguish evidence from goals; B1–3 discuss adaptation and transparent evaluation.",
+        "hint": "Compare the problems each author identifies, not just their shared vocabulary."
+      },
+      {
+        "id": "rc-ed26-ecological-baselines-2",
+        "family": "Viewpoint comparison",
+        "chapter": "ch40",
+        "difficulty": "Intermediate",
+        "stem": "Which proposition would both authors most likely endorse?",
+        "choices": [
+          "A landscape's historical condition should always determine its restoration target.",
+          "Historical data become irrelevant when environmental conditions change.",
+          "Restoration objectives should be evaluated independently of any evidence about past ecological conditions.",
+          "A historical record can remain important for assessing ecological change even when recreating the historical state is not the appropriate goal.",
+          "Once one measurable ecosystem function is restored, the project should be deemed successful."
+        ],
+        "answer": 3,
+        "explanations": [
+          "Both qualify the role of historical conditions as goals.",
+          "Both retain a role for past evidence.",
+          "Both rely on historical information in evaluation.",
+          "A3 and B3 explicitly make this distinction.",
+          "A2 challenges one-function success and B2 requires accountable assessment."
+        ],
+        "evidence": "A3 and B3 preserve the evidential value of history without requiring historical replication.",
+        "hint": "Identify the distinction both authors make between evidence and prescription."
+      },
+      {
+        "id": "rc-ed26-ecological-baselines-3",
+        "family": "Inference",
+        "chapter": "ch38",
+        "difficulty": "Advanced",
+        "stem": "Passage A's discussion of stormwater absorption supports which inference?",
+        "choices": [
+          "Preserving a measurable ecological service can be compatible with losing features relevant to a more comprehensive conception of ecological value.",
+          "Stormwater absorption cannot contribute to ecological restoration goals.",
+          "Species loss is always more significant than flood protection.",
+          "Current ecosystem functions are in principle impossible to measure.",
+          "A historical baseline is the only method of identifying ecological losses."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The example contrasts retained function with species loss and challenges a single metric.",
+          "A does not deny the value of stormwater absorption.",
+          "The author does not rank these values categorically.",
+          "The problem is limited measurement scope, not impossibility.",
+          "A defends history as useful, not exclusive."
+        ],
+        "evidence": "A2: a wetland can absorb stormwater while losing species not represented by that metric.",
+        "hint": "Distinguish an inadequate sole metric from a worthless metric."
+      },
+      {
+        "id": "rc-ed26-ecological-baselines-4",
+        "family": "Function",
+        "chapter": "ch39",
+        "difficulty": "Advanced",
+        "stem": "In Passage B, the requirement to retain earlier measurements primarily addresses the possibility that",
+        "choices": [
+          "a program might use historical data to choose an ecologically undesirable initial goal",
+          "the measurements may prevent any later goal from being specified",
+          "an intervention's deficiencies may be obscured when its objectives are revised",
+          "historical landscapes may be impossible to reconstruct accurately",
+          "managers will use more than one indicator of success"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The concern is evaluating revisions, not selecting the first goal.",
+          "The author encourages revision under suitable conditions.",
+          "Keeping earlier measurements preserves evidence of performance against the original standard.",
+          "This is a distinct feasibility problem, discussed in B1.",
+          "Multiple indicators are not themselves the accountability problem."
+        ],
+        "evidence": "B2 explains that changing success standards could erase evidence of poor performance.",
+        "hint": "Ask what would become unavailable if old measurements were discarded."
+      },
+      {
+        "id": "rc-ed26-ecological-baselines-5",
+        "family": "Application",
+        "chapter": "ch42",
+        "difficulty": "Advanced",
+        "stem": "Which proposed policy best satisfies both authors' concerns?",
+        "choices": [
+          "Fix the restoration target permanently at a recorded historical year, regardless of climate projections.",
+          "Replace historical records with an annual index of stormwater absorption and evaluate projects only by that index.",
+          "Allow managers to revise targets at any time and report only performance against the final target.",
+          "Measure current ecosystem function without explaining which ecological features are valued or why.",
+          "Use historical species and habitat records to identify losses, state multiple ecological objectives, specify evidence-based revision criteria, and preserve performance records under old and new targets."
+        ],
+        "answer": 4,
+        "explanations": [
+          "A rejects automatic historical prescriptions and B permits adaptation.",
+          "Both preserve historical evidence; A cautions against single-function measurement.",
+          "B expressly rejects erasing earlier results.",
+          "A requires justification of valued features.",
+          "This combines A's value and evidence distinctions with B's transparent revision safeguards."
+        ],
+        "evidence": "A1–3 and B2–3 together support multiple justified objectives, historical evidence, and traceable changes.",
+        "hint": "Look for a policy that satisfies both the value-selection and accountability concerns."
+      },
+      {
+        "id": "rc-ed26-ecological-baselines-6",
+        "family": "Tone and perspective",
+        "chapter": "ch36",
+        "difficulty": "Advanced",
+        "stem": "Passage B's attitude toward adaptive restoration is best described as",
+        "choices": [
+          "hostile because changing goals necessarily disguises failure",
+          "conditionally favorable, with emphasis on safeguards against retrospective redefinition",
+          "unreservedly enthusiastic because measurable goals make oversight unnecessary",
+          "neutral because the passage merely describes competing theories",
+          "skeptical of monitoring because earlier measurements are usually obsolete"
+        ],
+        "answer": 1,
+        "explanations": [
+          "B supports responsible adjustment rather than categorical rejection.",
+          "B1 presents its benefits; B2–3 specify safeguards.",
+          "B emphasizes accountability as essential.",
+          "The author advances a normative recommendation about program design.",
+          "B specifically recommends retaining earlier measurements."
+        ],
+        "evidence": "B1 introduces adaptive restoration positively; B2–3 qualify that endorsement.",
+        "hint": "Balance the rationale for flexibility against the stated accountability condition."
+      }
+    ]
   }
 ]
