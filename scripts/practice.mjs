@@ -208,9 +208,11 @@ export async function exams(c, jd=false) {
       return esc(key)+' · '+rows.filter(r=>r.correct).length+'/'+rows.length+' correct';
     });
     const pct=stats.total?Math.round(stats.correct/stats.total*100)+'%':'No scored questions';
-    return '<h2>Raw results</h2><p>'+stats.correct+'/'+stats.total+' correct · '+pct+' · '+stats.unanswered+' unanswered</p>'+
-      '<h3>By question family</h3>'+list(by('family'))+'<h3>By difficulty</h3>'+list(by('difficulty'))+
-      '<h3>Section time</h3>'+list(s.elapsed.map((ms,i)=>'Section '+(i+1)+' · '+(s.sections[i].minutes?formatTime(ms):'Untimed')))+
+    const scoreSummary=c.state.settings.hideScores?'':'<h2>Raw results</h2><p>'+stats.correct+'/'+stats.total+' correct · '+pct+' · '+stats.unanswered+' unanswered</p>'+
+      '<h3>By question family</h3>'+list(by('family'))+'<h3>By difficulty</h3>'+list(by('difficulty'));
+    const timeSummary=c.state.settings.hideTimers?'':'<h3>Section time</h3>'+
+      list(s.elapsed.map((ms,i)=>'Section '+(i+1)+' · '+(s.sections[i].minutes?formatTime(ms):'Untimed')));
+    return scoreSummary+timeSummary+
       '<h3>Answer review</h3>'+s.sections.flatMap(x=>x.ids).map(id=>disclosure(id+(stats.rows.some(r=>r.id===id)?'':' · Unscored'),
         (passageMap.has(id)?passageText(passageMap.get(id)):'')+paragraph(questionMap.get(id).stimulus||'')+choices(questionMap.get(id),s.answers[id],true)+explanation(questionMap.get(id),s.answers[id]))).join('');
   };
@@ -266,7 +268,8 @@ export async function exams(c, jd=false) {
     if(!node)return;
     const s=c.state[sessionKey];
     if(s.deadline!==null&&s.deadline<=Date.now()){forward();return}
-    node.textContent=s.deadline===null?'Untimed':formatTime(s.deadline-Date.now())+' remaining';
+    node.hidden=c.state.settings.hideTimers;
+    if (!node.hidden) node.textContent=s.deadline===null?'Untimed':formatTime(s.deadline-Date.now())+' remaining';
   }
   c.tick(updateClock);
   render();

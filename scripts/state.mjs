@@ -5,6 +5,11 @@ export const backupFormat = 'law-school-mastery-backup';
 export const legacyKeys = ['marks', 'journal', 'last', 'theme', 'size', 'readingfont'];
 export const families = ['Main conclusion','Argument role','Method of reasoning','Necessary assumption','Sufficient assumption','Strengthen','Weaken','Must be true','Most strongly supported','Flaw','Parallel reasoning','Parallel flaw','Principle application','Principle justification','Resolve or explain','Evaluate the argument','Point of agreement or disagreement'];
 export const errorTypes = ['Misread question stem','Misidentified conclusion','Confused necessary and sufficient conditions','Invalid inference','Unsupported assumption','Scope shift','Quantifier confusion','Causal reasoning error','Extreme answer choice','Confused author viewpoints','Relied on outside knowledge','Time pressure','Careless reading','Other'];
+export const confidenceOptions = [
+  ['unsure', 'Unsure'],
+  ['somewhat', 'Somewhat confident'],
+  ['confident', 'Confident'],
+];
 const safeId = /^[a-z0-9][a-z0-9-]{0,100}$/i;
 const object = value => value && typeof value === 'object' && !Array.isArray(value);
 const isText = value => typeof value === 'string' && value.length <= 200_000;
@@ -16,7 +21,8 @@ const array = (value, check) => Array.isArray(value) && value.length <= 20000 &&
 const textFields = (value, keys) => object(value) && keys.every(k => isText(value[k]));
 const checks = {
   viewed: value => record(value, date),
-  attempts: value => array(value, a => object(a) && isId(a.id) && ['LR','RC','lesson','JD'].includes(a.area) && choice(a.selected) && typeof a.correct === 'boolean' && date(a.at)),
+  attempts: value => array(value, a => object(a) && isId(a.id) && ['LR','RC','lesson','JD'].includes(a.area) && choice(a.selected) && typeof a.correct === 'boolean' && date(a.at) &&
+    (a.confidence === undefined || confidenceOptions.some(([rating]) => rating === a.confidence))),
   marks: value => array(value, isId),
   notes: value => record(value, isText),
   highlights: value => record(value, values => array(values, n => Number.isInteger(n) && n > 0 && n <= 100)),
@@ -25,7 +31,7 @@ const checks = {
   cards: value => record(value, c => object(c) && date(c.due) && Number.isInteger(c.box) && c.box >= 0 && c.box <= 4 && typeof c.suspended === 'boolean'),
   errors: value => array(value, e => textFields(e,['id','question','selected','correct','type','reflection','revision','chapter','confidence','status']) && isId(e.id)),
   plan: value => value === null || (textFields(value,['preset','minutes','days','subject','weakness','end']) && typeof value.timed === 'boolean'),
-  settings: value => object(value) && typeof value.hideScores === 'boolean' && typeof value.deferFeedback === 'boolean' && Number.isInteger(value.reviewDays) && value.reviewDays >= 1 && value.reviewDays <= 30,
+  settings: value => object(value) && typeof value.hideScores === 'boolean' && typeof value.hideTimers === 'boolean' && typeof value.deferFeedback === 'boolean' && Number.isInteger(value.reviewDays) && value.reviewDays >= 1 && value.reviewDays <= 30,
   session: value => value === null || validSession(value),
   jdSession: value => value === null || validSession(value),
   jdBriefs: value => record(value, brief => textFields(brief,['facts','issue','rule','analysis','holding','posture','disposition','authority']) &&
@@ -45,10 +51,13 @@ function validSession(s) {
 }
 
 export function freshState() {
-  return {version:1, viewed:{}, attempts:[], marks:[], notes:{}, highlights:{}, flags:[], drafts:{}, cards:{}, errors:[], plan:null, settings:{hideScores:false,deferFeedback:false,reviewDays:1}, session:null, jdSession:null, jdBriefs:{}};
+  return {version:1, viewed:{}, attempts:[], marks:[], notes:{}, highlights:{}, flags:[], drafts:{}, cards:{}, errors:[], plan:null, settings:{hideScores:false,hideTimers:false,deferFeedback:false,reviewDays:1}, session:null, jdSession:null, jdBriefs:{}};
 }
 export function validateState(value) {
-  if(object(value))value={jdSession:null,jdBriefs:{},...value};
+  if (object(value)) {
+    value = {jdSession:null,jdBriefs:{},...value};
+    if (object(value.settings)) value.settings = {hideTimers:false,...value.settings};
+  }
   if (!object(value) || value.version !== 1 || !Object.entries(checks).every(([k, validate]) => validate(value[k]))) {
     throw new Error('This file does not contain a valid version 1 study record.');
   }

@@ -1,7 +1,7 @@
-import { initSectionChecks } from './section-checks.mjs';
+import { initSectionChecks, sectionEvidence } from './section-checks.mjs';
 import { initMobileSymbols } from './mobile-symbols.mjs';
 import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
-import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat } from './state.mjs';
+import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat, confidenceOptions } from './state.mjs';
 import { initTextbook } from './textbook.mjs';
 import { choices, logical, reading, exams, readingSets } from './practice.mjs';
 import { writing, flashcards, journal, planner } from './workshops.mjs';
@@ -193,6 +193,21 @@ async function progress(c, resume=false) {
       ' · '+attempts.length+' attempts on '+distinct+' distinct items'+
       (state.settings.hideScores||!attempts.length?'':' · '+attempts.filter(a=>a.correct).length+' correct');
   });
+  const {concepts, ratings} = sectionEvidence(sectionItems,state.attempts);
+  const conceptName = concept => concept.replaceAll('-',' ');
+  const conceptRows = [...concepts].map(([concept,result]) => link(result.section,conceptName(concept))+
+    ' · '+result.tried+' distinct '+(result.tried===1?'item':'items')+' tried'+
+    (state.settings.hideScores?'':' · '+result.correct+' correct on first attempt'+
+      (result.dates.size>1?' across '+result.dates.size+' dates':''))
+  );
+  const reviews = [...concepts].filter(([,result])=>result.review)
+    .sort(([,a],[,b])=>b.review.at-a.review.at).slice(0,3)
+    .map(([concept,result])=>link(result.review.section,'Review '+conceptName(concept)));
+  const ratingRows = confidenceOptions.filter(([rating])=>ratings.get(rating).rated)
+    .map(([rating,label])=>{
+      const {rated,correct}=ratings.get(rating);
+      return esc(label)+' · '+(state.settings.hideScores?rated+' rated':correct+' correct of '+rated+' rated');
+    });
   const counts={};
   for(const error of state.errors)counts[error.type]=(counts[error.type]||0)+1;
   const firstUnread=chapters.find(ch=>!state.viewed[ch.id]);
@@ -207,6 +222,11 @@ async function progress(c, resume=false) {
     '<h2>Course activity</h2><p>'+chapters.filter(ch=>state.viewed[ch.id]).length+' of '+chapters.length+' chapters viewed since tracking began. Viewing, practice, and assessment completion are recorded separately.</p>'+
     list(summaries)+paragraph('JD-Next chapters viewed · '+jd.filter(ch=>state.viewed[ch.id]).length+' · Case briefs saved · '+Object.keys(state.jdBriefs).length)+'<p>'+link('jd-next','Return to JD-Next')+(state.jdSession&&state.jdSession.phase!=='done'?' · '+link('jd-exam','Resume JD-Next practice'):'')+'</p>'+paragraph('Writing drafts · '+Object.keys(state.drafts).length+' · Flashcard records · '+Object.keys(state.cards).length)+
     '<p>Repeated attempts contribute to these totals. Provisional mastery requires repeated success on unfamiliar material over time. This dashboard does not calculate a mastery score.</p>'+
+    '<h2>Practice by concept</h2><p>Concept coverage currently spans Chapters 5–19. The first result for each question records your initial application. Review suggestions use the most recent answer to each question.</p>'+
+    (conceptRows.length?list(conceptRows):'<p>Try an application question in '+link('ch5','Chapter 5')+' to begin.</p>')+
+    (reviews.length?'<h3>Review topics</h3>'+list(reviews):'')+
+    '<h2>Confidence and first attempts</h2><p>Rate your confidence before feedback whenever you want to compare your expectations with your results. Each question contributes only if its first attempt was rated.</p>'+
+    (ratingRows.length?list(ratingRows):'<p>No confidence ratings on first attempts yet.</p>')+
     '<h2>Recent chapters</h2>'+(recent.length?list(recent.map(([id])=>target(id))):'<p>No chapter history yet.</p>')+
     '<h2>Bookmarks</h2>'+(marks.length?list(marks.map(id=>passageNames.has(id)?link('reading/'+id,passageNames.get(id)):target(id))):'<p>No bookmarks yet.</p>')+
     '<h2>Error patterns</h2>'+(state.errors.length?list(Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([name,count])=>esc(name)+' · '+count)):'<p>No errors logged.</p>')+
@@ -227,7 +247,8 @@ function plannedTrack(c,id) {
 }
 function settings(c) {
   c.body.innerHTML='<p>Progress, notes, settings and drafts are saved in this browser. Use a backup to move them between devices or before clearing site data.</p>'+
-    '<form class="course-panel"><label><input name="scores" type="checkbox" '+(state.settings.hideScores?'checked':'')+'> Hide practice scores on dashboard</label>'+
+    '<form class="course-panel"><label><input name="scores" type="checkbox" '+(state.settings.hideScores?'checked':'')+'> Hide score summaries</label>'+
+    '<label><input name="timers" type="checkbox" '+(state.settings.hideTimers?'checked':'')+'> Hide exam clocks. Selected time limits still apply.</label>'+
     '<label><input name="defer" type="checkbox" '+(state.settings.deferFeedback?'checked':'')+'> Let me open answer feedback when ready</label>'+
     field('days','Flashcard interval multiplier in days',state.settings.reviewDays,'number')+'<button>Save preferences</button><p role="status"></p></form>'+
     '<h2>Local data</h2>'+paragraph(migrationMessage[migration]||migrationMessage.none)+'<div class="course-actions"><button data-export>Export progress</button><button data-reset>Reset platform progress</button></div>'+
@@ -244,7 +265,7 @@ function settings(c) {
   const form=$('form',c.body);
   form.elements.days.min=1;form.elements.days.max=30;
   form.onsubmit=e=>{
-    e.preventDefault();state.settings={hideScores:form.elements.scores.checked,deferFeedback:form.elements.defer.checked,reviewDays:Number(form.elements.days.value)};
+    e.preventDefault();state.settings={hideScores:form.elements.scores.checked,hideTimers:form.elements.timers.checked,deferFeedback:form.elements.defer.checked,reviewDays:Number(form.elements.days.value)};
     $('[role=status]',form).textContent=save()?'Preferences saved.':'Preferences could not be saved.';
   };
   $('[data-export]',c.body).onclick=()=>download('law-school-mastery-progress.json',JSON.stringify({format:backupFormat,state,legacy:readLegacy(localStorage)},null,2),'application/json');
@@ -346,7 +367,7 @@ function route() {
 }
 initTextbook();
 initMobileSymbols();
-initSectionChecks({getState:()=>state,save,log});
+const sectionItems=initSectionChecks({getState:()=>state,save,log});
 window.addEventListener('hashchange',route);
 route();
 

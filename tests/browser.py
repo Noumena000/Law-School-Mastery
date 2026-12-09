@@ -379,10 +379,31 @@ try:
         probability = goto("ch17-s3")
         flag_question = probability.locator('[data-practice="section-check-17-application-1"]')
         flag_question.get_by_role("radio").nth(1).check()
+        flag_question.get_by_label("Confidence (optional)").select_option("unsure")
         flag_question.get_by_role("button", name="Check answer").click()
         expect(flag_question.locator(".practice-feedback")).to_contain_text("Best answer: B")
         page.reload()
         expect(flag_question.get_by_role("radio").nth(1)).to_be_checked()
+        progress = goto("progress")
+        expect(progress).to_contain_text("conditional probability · 1 distinct item tried · 1 correct on first attempt")
+        expect(progress).to_contain_text("Unsure · 1 correct of 1 rated")
+        prefs = goto("settings")
+        prefs.get_by_label("Hide score summaries").check()
+        prefs.get_by_label("Hide exam clocks").check()
+        prefs.get_by_role("button", name="Save preferences").click()
+        progress = goto("progress")
+        expect(progress).to_contain_text("Unsure · 1 rated")
+        expect(progress).not_to_contain_text("correct on first attempt")
+        form = goto("exams")
+        if form.get_by_role("button", name="Choose new practice").count():
+            form.get_by_role("button", name="Choose new practice").click()
+        form.get_by_label("Minutes (0 for untimed)").fill("1")
+        form.get_by_role("button", name="Start custom practice").click()
+        expect(form.locator("[data-clock]")).to_be_hidden()
+        page.clock.fast_forward(61_000)
+        expect(form.get_by_role("heading", name="Answer review")).to_be_visible()
+        expect(form.get_by_role("heading", name="Raw results")).to_have_count(0)
+        expect(form.get_by_role("heading", name="Section time")).to_have_count(0)
         resources = goto("resources")
         expect(resources.get_by_role("link", name="Official Reading Comprehension sample questions")).to_be_visible()
         textbook = goto("textbook")
@@ -394,6 +415,7 @@ try:
         assert "Flagging results for 1,000 hypothetical records" in exported_textbook
         assert "What proportion of flagged applications miss a document?" in exported_textbook
         assert "B. 20/50" in exported_textbook
+        assert "Confidence (optional)" not in exported_textbook
         assert ".learning-figure" in exported_textbook
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
