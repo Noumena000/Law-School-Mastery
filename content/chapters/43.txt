@@ -1,12 +1,12 @@
 43 | Ambiguity, Scope, and Interpretive Constraints | 10,32 | ambiguity,compositionality
-## Where scope changes conclusions
-A quantifier, negation, or modal operator can affect more or less of an expression depending on its scope. Maintain the domain of a claim and label deontic or epistemic modals. When the text supports a narrow and a broad reading, prefer consequences that survive both for a must-be-true question.
+## Where scope changes LSAT answers
+Chapter 32 introduces lexical and structural ambiguity. Here we focus on the scope of quantifiers, negation, and expressions of obligation or possibility. Ask which words the operator governs and which objects the claim ranges over. If the text leaves multiple readings admissible, a must-be-true answer must follow under each reading; a strongly-supported answer can instead depend on contextual evidence favoring one reading.
 ## Objectives and prerequisites
 Formalize competing scope readings, find a distinguishing case, and use surrounding text to resolve or preserve ambiguity. Review quantification.
 ## Worked example
 “Every applicant consulted an adviser” permits a distinct adviser per applicant, represented as ∀x(Ax → ∃y(Dy ∧ Cxy)). The claim that one adviser met every applicant has the stronger form ∃y(Dy ∧ ∀x(Ax → Cxy)). Two applicants with disjoint advisers distinguish the readings. A later sentence that the office assigned everyone to one adviser may resolve the issue if the assignment is shown to govern actual consultations.
 ## Change the scope and see what instructions require
-A policy says, “Do not send a draft and the key together.” One interpretation prohibits only sending both. It allows sending the draft alone or the key alone. A stronger interpretation forbids either item. Test the difference with a single-item transmission. It is allowed on the first reading and disallowed on the second.
+A policy says, “Do not send a draft and the key together.” One interpretation prohibits only sending both. It does not itself forbid sending the draft alone or the key alone; other rules might do so. A stronger interpretation forbids either item. Test the difference with a single-item transmission. The stated prohibition does not cover it on the first reading but does on the second.
 Quantified rules can produce a different scope puzzle. “Each member uses a cabinet” can be fulfilled by separate cabinets, unless context requires a common one. A rule explaining that all members share a unique cabinet would add the common-witness requirement. Draw a two-person case with different cabinets to expose the difference.
 ## Guided practice
 “Employees are not required to work weekends.” Does the sentence forbid weekend work?
