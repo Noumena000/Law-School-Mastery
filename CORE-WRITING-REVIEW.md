@@ -71,3 +71,7 @@ All 30 inline chapters have now received revisions on this branch: Chapter 1 sch
 - Chapter 28: 999 words
 - Chapter 29: 976 words
 - Chapter 30: 1231 words
+
+## Formal logic development increment
+The previous core revision (PR #5, tested head 270dc1a77528a89d476e83f9530b494a48f46440) passed 15 Node tests and Chromium regression, including 17 routes at six widths, and merged at 29635749a8f20c5f2d7bc858a11c01533dba49a7. Native iOS testing and full academic review remain open.
+Chapters 5–7 received a further scholarly development pass: learning objectives, worked translations and evaluations, advanced philosophical discussions, and twelve new original multiple-choice checks with explanations for all alternatives across sections 2, 3, 5 and 9. Existing identifiers retained. New changes require regression and academic review. Next: chapters 8–12 and cumulative formal logic assessment.
