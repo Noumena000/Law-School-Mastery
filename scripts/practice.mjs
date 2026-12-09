@@ -18,8 +18,9 @@ function explanation(q, selected) {
 export function entry(c,q,area,onAnswered) {
   const form=document.createElement('form');
   let attempt;
+  const previous=c.state.attempts.filter(record=>record.id===q.id&&record.area===area).at(-1);
   form.innerHTML='<p class="course-metadata">'+esc(q.family)+' · '+esc(q.difficulty)+'</p>'+
-    (q.stimulus?paragraph(q.stimulus):'')+choices(q)+
+    (q.stimulus?paragraph(q.stimulus):'')+choices(q,previous?.selected)+
     (q.hint?disclosure('Hint',paragraph(q.hint)):'')+
     '<div class="practice-confidence">'+select('confidence','Confidence (optional)',[['','Skip rating'],...confidenceOptions])+'</div>'+
     '<div class="course-actions"><button type="submit">Check answer</button><button type="button" data-flag aria-pressed="'+c.state.flags.includes(q.id)+'">Flag question</button></div>'+

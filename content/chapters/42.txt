@@ -5,6 +5,9 @@ Read scientific passages as organized inquiries. Identify the phenomenon, the hy
 Distinguish mechanism from association and recover the design feature introduced to address a concern. Review confounding and base rates.
 ## Worked example
 A city reports higher library visits after extending hours. A second town provides a comparison because it saw the same school calendar change and retained its hours. If visits also rose there, the evidence for the first city's causal interpretation weakens. A remaining difference could still reflect differences in municipal programs, so comparison improves a design without guaranteeing identification.
+## Separate a proposed mechanism from a tested effect
+A school installs bottle refilling stations in some buildings. Refilling increases in those buildings. The proposed mechanism is that travel to a refill point takes less time. But the selected buildings already had student groups organizing an environmental campaign. Selection can therefore produce the same observed difference even if walking distance makes little difference.
+A randomized rollout balances such factors in expectation, but it does not by itself measure whether reduced walking caused the behavior change. To study the mechanism, measure walking time and compare interventions that differ in convenience while holding publicity stable. Distinguish whether the intervention worked from how it produced its effect.
 ## Guided practice
 The passage says the instrument detects salt concentrations accurately in clear water but was used in cloudy samples. What concern is raised?
 :: Validity of measurement in the application context. Precision under one condition can coexist with systematic bias under another.

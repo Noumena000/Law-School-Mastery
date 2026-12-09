@@ -5,6 +5,9 @@ An author may introduce a story to motivate a distinction, cite a rival to expos
 Explain a detail's purpose at the right level of scope. Distinguish a deliberately framed contrast from an incidental effect on a reader. Review contextual inference and structure.
 ## Worked example
 A legal essay begins with two hypothetical buildings carrying identical facade restrictions. One has occupants with only one exit. The essay then argues that facially uniform rules may impose unequal burdens. The buildings function as a controlled contrast. They are hypothetical and provide no estimate of the prevalence of the problem. Their role is to make the mechanism inspectable by holding the written rule fixed.
+## Separate observable function from private motive
+A public letter begins with two examples of inconsistent permit decisions and ends by recommending that the city publish written reasons. The examples do observable argumentative work: they establish the problem the proposed policy addresses. They can also make an audience feel frustrated, but an audience’s reaction does not establish that the writer intended to provoke that reaction.
+Suppose an answer says the author included the examples to embarrass officials. The examples may have that effect. To justify a claim about their rhetorical purpose, connect them to the explicit remedy. Private resentment is superfluous to this explanation and unsupported unless the passage supplies additional evidence.
 ## Guided practice
 The author grants that the rule is easier to enforce when uniform. Why include the concession?
 :: The concession recognizes a reason for uniformity and narrows the disagreement to how that benefit should be weighed against burdens. It does not establish that the author endorses the rule overall.

@@ -5,6 +5,9 @@ A distractor can state a true fact while missing the question, mirror key vocabu
 Classify wrong answers by failure mechanism and invent a counterexample to an overstatement. Review scope and question types.
 ## Worked example
 A report indicates a mentoring program may have raised retention among first-year hires. “The program improved productivity across departments” repeats the favorable direction but changes outcome, population and certainty. Even a real productivity increase would not make that option a warranted paraphrase of the report.
+## Diagnose a tempting choice by locating its exact substitution
+A writer says stricter inspections probably reduced mislabeling among imported food products in one region. A distractor says inspections eliminated mislabeling in all food products. Mark three changes: probably becomes certainty, reduced becomes eliminated, and imported products in one region becomes all food products.
+Some incorrect choices preserve vocabulary and still shift one crucial parameter. Compare strength, population, time frame, polarity, and speaker separately. When a choice fails more than one parameter, record the earliest decisive mismatch. This prevents a general feeling of doubt from replacing a reproducible reason.
 ## Guided practice
 For a causal flaw question, why might “the argument ignores that outcomes matter” be an attractive but poor answer?
 :: It resembles a criticism but supplies no specific gap between the cited evidence and the causal conclusion. Look for an actual competing explanation or identification problem.

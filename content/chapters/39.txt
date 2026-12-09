@@ -5,6 +5,9 @@ An example can witness existence, refute a universal, illustrate a mechanism, mo
 Identify what an example contributes, and test whether it licenses broader frequency claims. Review argument structure and the difference between deduction and induction.
 ## Worked example
 A writer states that centralized records need not prevent local correction, citing a registry that let branches attach verified annotations. One functioning registry refutes a claim of impossibility. It supplies little information about how common that design is. If the writer next compares staffing conditions, the case may also identify an enabling mechanism.
+## Identify what an example is offered to establish
+A guide explains that asymmetric information can exist even when everyone speaks honestly. Its example is a seller who knows how often a machine was repaired and a buyer who lacks the records. The example illustrates a mechanism and shows why dishonesty is unnecessary. It provides no estimate of how frequently buyers lack records.
+A survey of randomly selected transactions could address frequency if it measured access to maintenance information. The two examples would have different jobs. One connects an abstract distinction to a concrete case, while the other provides evidence for a population claim.
 ## Guided practice
 An article cites a single failed trial after arguing that “all pilots succeed under these conditions.” What role does the example play if the conditions were satisfied?
 :: It is a counterexample to the universal claim. The failure may invite a revised account of the enabling conditions.

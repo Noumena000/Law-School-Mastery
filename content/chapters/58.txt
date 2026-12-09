@@ -5,6 +5,9 @@ Untimed study gives you space to test a representation and examine competing ans
 Set an optional pacing experiment, record results and separate timing failures from conceptual ones. Review the error journal.
 ## Worked example
 A learner repeatedly spends several minutes choosing between two causal answers while getting early inference questions right. A useful intervention is to flag the uncertain causal item after articulating the dispute, finish easier items, then return with a comparison question. The intervention preserves reasoning quality and changes allocation.
+## Keep pacing evidence separate from reasoning evidence
+Begin with a small untimed set of new questions. Record answers before reviewing feedback. When the skill feels stable, try a comparable set under a generous optional time limit. Record unanswered questions and distinguish questions answered incorrectly with time to reason from those you did not reach.
+A drop in the timed set may reflect format, difficulty, or pacing. Treat small comparisons as clues. For example, if you can justify answers afterward and repeatedly leave the last items blank, practise moving past questions that consume disproportionate time. If the same conceptual error appears untimed, work on that reasoning error before changing pace.
 ## Guided practice
 Compare an untimed set and a short timed set using different items with similar skill demands. What should be recorded?
 :: Item count, correct and unanswered items, time where relevant, confidence, and what failed in the reasoning path. Note that imperfect matching limits causal interpretation.

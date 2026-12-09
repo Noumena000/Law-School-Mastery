@@ -5,6 +5,9 @@ A thesis should answer the actual question at the smallest level of generality t
 Convert a topic into a disputable thesis, identify its burden, and make limitations operational. Review chapter 33.
 ## Worked example
 “Public access matters” supplies a value. “Publish transit reliability data by route, withhold trip-level identifiers, and require an audit channel for complaints” makes a policy choice. It now owes an argument that route aggregates have oversight value and that the audit channel addresses relevant blind spots. If identifiers are necessary to verify a class of complaints, the thesis needs an exception or alternative verifier.
+## Revise the thesis until its scope matches its reasons
+Start with “Universities should record every lecture.” A privacy objection exposes the scope: the reason offered concerns access when students miss class, but it does not support recording sensitive discussion indiscriminately. Narrow the policy to ordinary instructional lectures. Then add an accessible alternative when recording is incompatible with privacy or classroom format.
+The revised thesis can guide paragraph selection. Explain why missed-class access matters. Then name how the exception handles the strongest objection. A qualification is useful when it identifies a decision-relevant boundary. A sentence that retreats to “sometimes helpful” lacks a recommendation that the reasons can test.
 ## Guided practice
 Revise “Universities should promote civic engagement” for a prompt about mandatory service.
 :: “Require a civic project, provided students can choose research, service, or advocacy and receive credit for existing commitments.” This stakes out how to require civic work while handling burdens.

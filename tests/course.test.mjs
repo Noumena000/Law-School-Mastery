@@ -15,6 +15,7 @@ const chapterIds = [...legacy.matchAll(/<article class="chapter" id="(ch[0-9]+)"
 const lr = [...data('legacy-lr'),...data('logical')];
 const rc = [...data('legacy-rc'),...data('reading')];
 const assessments = data('assessments');
+const examples = data('lesson-practice');
 const forms = data('exam-forms');
 
 test('chapter identifiers, references, prerequisites and assessments resolve',()=>{
@@ -40,13 +41,23 @@ test('chapter identifiers, references, prerequisites and assessments resolve',()
   }
 });
 
+test('every reading, writing and advanced workshop has a tagged application',()=>{
+  assert.equal(examples.length,30);
+  for(const chapter of index) {
+    const items=examples.filter(q=>q.chapter===chapter.id);
+    assert.equal(items.length,1,chapter.id);
+    assert.match(items[0].concept,/^[a-z]+(?:-[a-z]+)*$/);
+    assert.equal(items[0].difficulty,'Applied');
+  }
+});
+
 test('all questions have valid keys, rationales, types and unique stable identifiers',()=>{
-  const all=[...lr,...rc.flatMap(p=>p.questions),...assessments];
+  const all=[...lr,...rc.flatMap(p=>p.questions),...assessments,...examples];
   assert.equal(all.length,new Set(all.map(q=>q.id)).size);
   for(const q of all){
     assert(q.stem.trim().length>0,q.id);
     assert(chapterIds.includes(q.chapter),q.id);
-    assert(q.choices.length===5||q.id.startsWith('assessment-')&&q.choices.length===3,q.id);
+    assert(q.choices.length===5||(q.id.startsWith('assessment-')||q.id.startsWith('lesson-transfer-'))&&q.choices.length===3,q.id);
     assert.equal(new Set(q.choices).size,q.choices.length,q.id);
     assert(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.choices.length,q.id);
     assert.equal(q.explanations.length,q.choices.length,q.id);

@@ -5,6 +5,9 @@ Legal passages often distinguish holdings, reasons, proposed rules and applicati
 Find the rationale of a precedent, identify a material similarity, and track competing readings of cultural evidence. Review analogy and contextual interpretation.
 ## Worked example
 A tribunal protected a worker's notes because they documented a safety complaint. A later writer claims the decision protects all personal notes kept at work. The common feature “notes” is too general if the rationale concerns evidence of safety reporting. A case involving an audio record of a hazard might share the rationale more clearly despite the changed medium.
+## Read a rule with attention to the facts that make it apply
+Consider a fictional decision that a late form should be accepted where the portal failed and the applicant attempted to submit before the deadline. Identify the result, then the circumstances used to justify it. A later case in which the portal worked and an applicant forgot the deadline may fall outside that reasoning even though both forms were late.
+A humanities passage can require similar attention to scope. If a critic claims that a particular painting appropriates a ceremonial form to criticize authority, do not expand the claim to every work in the style. Compare the specific features the critic identifies with the broader generalization a tempting answer introduces.
 ## Guided practice
 A critic links a novel's repeated map imagery to official boundaries. What makes this interpretive claim stronger than a thematic association?
 :: Evidence that the relevant maps recur at boundary disputes or that the narration contrasts different maps at those points. Repetition alone is compatible with decorative use.

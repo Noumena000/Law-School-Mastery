@@ -73,6 +73,9 @@ The new reading sets were checked against their numbered paragraphs for attribut
 
 Nine original items were added across parallel reasoning, principle justification, and points of agreement or disagreement. Internal review compared route and direction in the parallel items, tested whether the intended principle actually supported the recommendation, and checked each speaker's commitment without filling in silence. The weighted-wait example in Chapter 28 was checked using both group proportions. No new item is described as an official question.
 
+## Chapters 31–60 applications
+
+The new worked cases and keys were reviewed against each lesson’s main objective. Special checks covered existential implicature and cancellation, temporal evidence versus causation, qualified theses, competing speaker commitments, and raw exam counts. Writing examples use fictional policy prompts. The 30 new questions are chapter-based formative practice, with purpose-built transfer banks and comprehensive cumulative coverage still open.
 ## Quantified models and spaced retrieval
 
 Four editable finite-model exercises link from Chapters 10–12. They distinguish quantifier order, empty predicates, shared witnesses, and the negation of a universal. The model reports truth values and explains how a single countermodel demonstrates invalidity. Internal checking enumerated all sixteen binary relations on the two-object domain and compared evaluation against independent row and column conditions. Quantifier semantics were compared with [forall x: Calgary](https://forallx.openlogicproject.org/).

@@ -116,9 +116,9 @@ try:
         article.get_by_role("link", name="32. Contextual Interpretation and Textual Evidence").click()
         expect(page.locator("#ch32")).to_be_visible()
         page.locator("#ch32").get_by_role("button", name="Bookmark chapter").click()
-        page.locator("#ch32").get_by_role("radio").nth(1).check()
-        page.locator("#ch32").get_by_role("button", name="Submit answer").click()
-        expect(page.locator("#ch32").get_by_role("status")).to_contain_text("Correct")
+        page.locator("#ch32 [data-assessment]").get_by_role("radio").nth(1).check()
+        page.locator("#ch32 [data-assessment]").get_by_role("button", name="Submit answer").click()
+        expect(page.locator("#ch32 [data-assessment]").get_by_role("status")).to_contain_text("Correct")
         expect(goto("progress").get_by_role("link", name="Contextual Interpretation and Textual Evidence").first).to_be_visible()
 
         lr = goto("logical")
@@ -317,6 +317,16 @@ try:
             expect(article).to_have_attribute("id", f"ch{chapter}")
             expect(article.get_by_role("heading", level=1)).to_be_visible()
         print("All 60 chapter fragments resolved.", flush=True)
+        extended = goto("ch45/lesson-transfer-45")
+        practice = extended.locator("#lesson-transfer-45")
+        expect(practice).to_be_visible()
+        practice.get_by_role("radio").first.check()
+        practice.get_by_label("Confidence (optional)").select_option("somewhat")
+        practice.get_by_role("button", name="Check answer").click()
+        expect(practice).to_contain_text("Best answer A")
+        page.reload()
+        expect(practice.get_by_role("radio").first).to_be_checked()
+
         for chapter, passage, title in [
             (36, "measured-praise", "The language of a conservation report"),
             (40, "labels-and-ownership", "Public labels and community authority"),

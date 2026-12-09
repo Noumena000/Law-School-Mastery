@@ -134,3 +134,7 @@ Chapter 19 now includes a 14-item, untimed cumulative review of Chapters 13–19
 ## Logical Reasoning and integration follow-up
 
 Chapters 25–30 add worked reasoning on causal flaws, structural matching, justificatory principles, weighted-group explanations, speaker commitment, and multi-part evaluation. Chapters 26, 27, and 29 link to nine new bank items across three previously underrepresented families.
+
+## Reading, writing, and advanced workshops
+
+Chapters 31–60 received a worked reasoning sequence and one new graded application per chapter. The reading sequence concentrates on textual warrant, qualifiers, scope, evidence, and comparisons across disciplines. The writing sequence models a plan, a defensible thesis, explicit warrants, objections, paragraph reordering, and annotated model paragraphs. The advanced workshops model task switching, retrieval, optional pacing, and interpreting practice evidence. Each application gives feedback on all three options. Existing mastery items and chapter URLs were retained.

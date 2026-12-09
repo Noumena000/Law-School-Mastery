@@ -5,6 +5,9 @@ A quantifier, negation, or modal operator can affect more or less of an expressi
 Formalize competing scope readings, find a distinguishing case, and use surrounding text to resolve or preserve ambiguity. Review quantification.
 ## Worked example
 “Every applicant consulted an adviser” permits a distinct adviser per applicant, represented as ∀x(Ax → ∃y(Dy ∧ Cxy)). The claim that one adviser met every applicant has the stronger form ∃y(Dy ∧ ∀x(Ax → Cxy)). Two applicants with disjoint advisers distinguish the readings. A later sentence that the office assigned everyone to one adviser may resolve the issue if the assignment is shown to govern actual consultations.
+## Change the scope and see what instructions require
+A policy says, “Do not send a draft and the key together.” One interpretation prohibits only sending both. It allows sending the draft alone or the key alone. A stronger interpretation forbids either item. Test the difference with a single-item transmission. It is allowed on the first reading and disallowed on the second.
+Quantified rules can produce a different scope puzzle. “Each member uses a cabinet” can be fulfilled by separate cabinets, unless context requires a common one. A rule explaining that all members share a unique cabinet would add the common-witness requirement. Draw a two-person case with different cabinets to expose the difference.
 ## Guided practice
 “Employees are not required to work weekends.” Does the sentence forbid weekend work?
 :: No. Absence of an obligation leaves permission open. A prohibition would impose an obligation not to work, a different modal and negation scope.
