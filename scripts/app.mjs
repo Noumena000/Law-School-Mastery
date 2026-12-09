@@ -71,7 +71,7 @@ function log(q,selected) {
   save();
   location.hash='errors';
 }
-const sections=['Foundations of Logical Reasoning','Formal Logic','Informal and Inductive Logic','LSAT Logical Reasoning','Integration and Advanced Critical Reasoning','Reading Comprehension','Argumentative Writing','Advanced LSAT Preparation'];
+const sections=['Foundations of Logical Reasoning','LSAT logic and supplementary formal reference','Informal and Inductive Logic','LSAT Logical Reasoning','Integration and Advanced Critical Reasoning','Reading Comprehension','Argumentative Writing','Advanced LSAT Preparation'];
 const indexReady=load('content/index.json').then(newChapters=>{
   chapters=[...initialOld,...newChapters];
   for(const ch of newChapters)addPage(ch.id,ch.title);
@@ -103,7 +103,7 @@ function reference(id) {const [title,url]=references[id];return '<a href="'+esc(
 async function textbook(c) {
   const [,jd]=await Promise.all([indexReady,jdChapters().catch(()=>[])]);
   if(!c.current())return;
-  c.body.innerHTML='<p>Parts I–V preserve the original logic textbook. Parts VI–VIII extend it into interpretation, writing and examination practice.</p>'+
+  c.body.innerHTML='<p>Parts I–V develop the reasoning skills used in LSAT and legal analysis, with advanced formal material retained as supplementary reference. Parts VI–VIII cover reading, writing and optional examination practice.</p>'+
     field('search','Search chapter titles')+'<p>'+link('search','Search original textbook sections')+'</p><div class="course-actions"><button data-glossary>Download glossary</button><button data-export>Download standalone textbook</button></div><p role="status"></p><div data-index></div>';
   const input=$('input',c.body);
   function render() {
@@ -282,7 +282,7 @@ async function progress(c, resume=false) {
       state.errors.some(e=>e.status==='Open')?link('errors','Revisit an open error'):link('flashcards','Review flashcards')]);
 }
 function platform(c) {
-  c.body.innerHTML='<p class="subtitle">A Philosophy-Informed Approach to Logic, Legal Reasoning, and Argumentation</p>'+
+  c.body.innerHTML='<p class="subtitle">LSAT preparation, JD-Next, and foundations for law school</p>'+
     '<ul class="platform-tracks">'+tracks.filter(track=>!track.deferred).map(track=>'<li><h2>'+link(track.id,track.title)+'</h2>'+paragraph(track.description)+
       (track.available?'':'<p class="course-metadata">Planned curriculum</p>')+'</li>').join('')+'</ul>'+
     '<p>Use '+link('settings','Settings')+' to review your local data or import a backup.</p>';
@@ -290,7 +290,7 @@ function platform(c) {
 function plannedTrack(c,id) {
   const track=tracks.find(item=>item.id===id);
   c.body.innerHTML=paragraph(track.description)+paragraph(track.deferred?'This track is deferred to keep development focused on reasoning and LSAT preparation. The existing reasoning and reading library remains available.':'This track is planned. The Logic & Reasoning Mastery textbook and practice tools are available now.')+
-    '<p>'+link('home','Open Logic & Reasoning Mastery')+'</p>';
+    '<p>'+link('home','Open LSAT & Legal Reasoning Mastery')+'</p>';
 }
 function settings(c) {
   c.body.innerHTML='<p>Progress, notes, settings and drafts are saved in this browser. Use a backup to move them between devices or before clearing site data.</p>'+
