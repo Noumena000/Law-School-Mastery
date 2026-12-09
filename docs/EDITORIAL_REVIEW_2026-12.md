@@ -4,7 +4,7 @@
 
 This register records a new full-reading pass against the owner's comprehensive editorial directive. The starting release was `0e222715fcd026642e797f9da1ff0c3a5dad4ce7`. There were no open pull requests at inspection. Its 26 Node checks passed locally. Earlier changes and reviews remain recorded in the main instructional register; they are not relabeled as a new full reading.
 
-Chapters 1–19 were read in full, including embedded examples, guided responses, original puzzles, and the Chapter 12 cumulative review. Their prose and new questions received internal academic review. Chapters 13–19 were then read in full, including the Chapter 19 cumulative review, and revised within the same session. The remaining 67 published lessons have **not** received this new full-reading pass. No chapter has independent expert validation. Counts, schema checks and browser tests are not measures of instructional adequacy.
+Chapters 1–19 were read in full, including embedded examples, guided responses, original puzzles, and the Chapter 12 cumulative review. Their prose and new questions received internal academic review. The pass also included the Chapter 19 cumulative review. The remaining 67 published lessons have **not** received this new full-reading pass. No chapter has independent expert validation. Counts, schema checks and browser tests are not measures of instructional adequacy.
 
 ## Chapter register
 
@@ -57,3 +57,5 @@ Local checks: 30 Node tests, generation drift check, syntax checks, and comparis
 Resume with **ch20 Argument Structure and Method**, then ch21–30 applied reasoning, ch31–44 reading, ch45–51 writing, ch52–60 optional examination practice, all 20 JD-Next lessons and six Law School Foundations lessons. Read each entire source, including its original and appended material. Review the inherited LR/RC/JD banks and flashcards independently of chapter status; their earlier source-level checks do not count as this new editorial pass. GRE has no published lessons. The full new directive remains incomplete until those 67 lessons and associated resources have received the same substantive treatment.
 
 Continue the existing coverage register rather than assuming 614 items supplies adequate chapter-level breadth. Most new questions here deepen the foundations, not the reading or legal banks. Independently validated item difficulty, external academic review, physical iPhone, VoiceOver, installed-mode behavior and reader-app inspection remain outstanding.
+
+The final prose pass replaced generic “Theory & philosophical applications” and “Developing the reasoning” headings with subject-specific headings in the revised chapters. Chapter 17’s duplicated frequency paragraph was replaced with an explicit derivation of Bayes’ theorem, including the two-term evidence denominator. Chapters 16 and 19 include accessible count tables with captions and prose explanations.
