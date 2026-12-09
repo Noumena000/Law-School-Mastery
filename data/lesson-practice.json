@@ -1240,5 +1240,317 @@
       "A recommendation is not evidence of implementation."
     ],
     "hint": "Separate the measured subset from the broader population."
+  },
+  {
+    "id": "lesson-rc26-31-3",
+    "chapter": "ch31",
+    "concept": "voice-attribution",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "“Supporters contend that the rule saves money. The audit found no reliable estimate of its effect on total expenditure, although it did identify lower processing costs.” Which statement accurately distinguishes the supporters' view from the audit's finding?",
+    "choices": [
+      "The audit agrees that total expenditure fell.",
+      "The supporters have proven the audit's methods are invalid.",
+      "The audit establishes that the rule increased total expenditure.",
+      "The supporters claim savings; the audit identifies a component-cost reduction but leaves total expenditure unsettled.",
+      "Both claim that processing costs increased."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Lower processing costs do not establish lower total expenditure.",
+      "No methodological challenge is described.",
+      "No estimate of total effects is established.",
+      "This preserves the speaker distinction and scope of the finding.",
+      "The audit found lower processing costs."
+    ],
+    "hint": "Track which speaker makes each claim and which quantity it concerns."
+  },
+  {
+    "id": "lesson-rc26-31-4",
+    "chapter": "ch31",
+    "concept": "textual-evidence",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "A passage describes an experiment in which treatment and control groups both improved by similar amounts. The author says the study provides no evidence of an additional benefit from treatment under those conditions. Which claim goes beyond the author's conclusion?",
+    "choices": [
+      "The treatment can never benefit any individual under any conditions.",
+      "Both groups improved in the reported experiment.",
+      "The author does not infer a treatment-specific benefit from the comparison.",
+      "The author's assessment concerns the studied conditions.",
+      "The author distinguishes improvement from additional improvement attributable to treatment."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The local result cannot establish impossibility of benefit in all circumstances.",
+      "This is a reported finding.",
+      "The author explicitly withholds that inference.",
+      "The stated qualification limits the claim.",
+      "The comparison addresses precisely that distinction."
+    ],
+    "hint": "Find the claim that changes a limited evidential conclusion into a universal one."
+  },
+  {
+    "id": "lesson-rc26-31-5",
+    "chapter": "ch31",
+    "concept": "textual-evidence",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "An essay states that a historical explanation is compatible with every currently examined record. It says that newly catalogued records could distinguish it from a rival explanation that also fits the examined evidence. What is the author's present commitment?",
+    "choices": [
+      "The first explanation is false.",
+      "The rival explanation is false.",
+      "The examined records do not uniquely establish either explanation, and the new records may help distinguish them.",
+      "The newly catalogued records have already established the first explanation.",
+      "Any historical explanation compatible with records is necessarily correct."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Compatibility is expressly granted.",
+      "The rival also fits.",
+      "The evidence underdetermines the choice; further records may discriminate.",
+      "The author speaks prospectively.",
+      "Compatibility does not guarantee correctness."
+    ],
+    "hint": "Separate compatibility from unique confirmation and a proposed inquiry from a result."
+  },
+  {
+    "id": "lesson-rc26-31-6",
+    "chapter": "ch31",
+    "concept": "textual-evidence",
+    "family": "Textual evidence",
+    "difficulty": "Applied",
+    "stem": "A passage argues that a proposed housing rule may be expensive to enforce. A reader knows independently that a similar rule was cheap to enforce in a different jurisdiction. The question asks what the author claims. Which response is appropriate?",
+    "choices": [
+      "Attribute the outside example to the author.",
+      "Conclude that the author secretly endorses the rule.",
+      "Reject every answer that states the author's position because the reader disagrees.",
+      "Treat the outside example as proof the proposal is cheap in this jurisdiction.",
+      "Identify the author's qualified cost concern; the outside example is separate evidence relevant to evaluating it."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The passage does not contain that example.",
+      "Private endorsement is not warranted.",
+      "Attribution is distinct from agreement.",
+      "Transfer to another jurisdiction needs justification.",
+      "This separates the reading task from evaluation using outside information."
+    ],
+    "hint": "Answer the requested attribution rather than deciding whether the claim is true."
+  },
+  {
+    "id": "lesson-rc26-32-3",
+    "chapter": "ch32",
+    "concept": "ambiguity",
+    "family": "Contextual interpretation",
+    "difficulty": "Applied",
+    "stem": "A report calls a new system transparent because users can inspect how its decisions were reached. It later criticizes the absence of public access to the underlying records. Which interpretation best reconciles the claims?",
+    "choices": [
+      "The author uses transparent to refer to inspectability of decision reasoning, which does not guarantee public disclosure of every record.",
+      "The author asserts and denies that every record is public.",
+      "The author denies that users can inspect decisions.",
+      "The author claims every user has access to every record.",
+      "The author believes underlying records are irrelevant to any assessment."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The dimensions of transparency differ.",
+      "No universal disclosure claim is made.",
+      "The first sentence grants inspectability.",
+      "Public access is explicitly lacking.",
+      "The criticism treats record access as relevant."
+    ],
+    "hint": "Ask which dimension of transparency each sentence concerns."
+  },
+  {
+    "id": "lesson-rc26-32-4",
+    "chapter": "ch32",
+    "concept": "contextual-inference",
+    "family": "Contextual interpretation",
+    "difficulty": "Applied",
+    "stem": "“The office decided to extend the review, not the deadline. Applicants could submit no additional documents after the original date.” What does 'extend the review' most likely refer to?",
+    "choices": [
+      "Allowing new documents to be filed after the deadline.",
+      "Increasing the number of applicants.",
+      "Allowing applicants to extend the original submission date.",
+      "Continuing the office's consideration of existing submissions for longer.",
+      "Replacing the review with automatic approval."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The next sentence rules this out.",
+      "No enrollment change is stated.",
+      "The deadline is explicitly unchanged.",
+      "The contrast distinguishes review duration from the submission period.",
+      "The office continues review rather than eliminates it."
+    ],
+    "hint": "Use the explicit contrast and its consequence for submissions."
+  },
+  {
+    "id": "lesson-rc26-32-5",
+    "chapter": "ch32",
+    "concept": "ambiguity",
+    "family": "Contextual interpretation",
+    "difficulty": "Applied",
+    "stem": "A report states: “Each site appointed a supervisor. The supervisors met weekly to coordinate their work.” Which reading of the first sentence is best supported by the second?",
+    "choices": [
+      "There was exactly one supervisor for every site combined.",
+      "No site appointed its own supervisor.",
+      "There were multiple supervisors, although the text does not specify whether any one supervised more than one site.",
+      "Every supervisor worked exclusively at a single site.",
+      "Every site had exactly two supervisors."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Plural supervisors contradicts a single-supervisor interpretation in the ordinary reading.",
+      "The first sentence states that each site appointed one.",
+      "The plural supports multiple individuals without establishing exclusive assignments.",
+      "Exclusivity is not asserted.",
+      "No exact per-site count beyond at least one is given."
+    ],
+    "hint": "Notice what the plural resolves and what it leaves open."
+  },
+  {
+    "id": "lesson-rc26-35-3",
+    "chapter": "ch35",
+    "concept": "rhetorical-purpose",
+    "family": "Purpose",
+    "difficulty": "Applied",
+    "stem": "A passage challenges a proposed definition of legal accessibility as physical entry alone. It asks the reader to imagine a building with accessible doors but a procedure that no visitor can understand. What is the example's primary function?",
+    "choices": [
+      "To demonstrate the prevalence of inaccessible legal procedures.",
+      "To illustrate why physical entry may be insufficient for the broader concept of accessibility.",
+      "To establish that physical accessibility is unnecessary in every case.",
+      "To advocate closing the building.",
+      "To show that the author personally visited the building."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A hypothetical example supplies no frequency data.",
+      "The case satisfies physical entry while failing a different accessibility dimension.",
+      "Insufficiency does not imply lack of necessity.",
+      "No closure is proposed.",
+      "The case is explicitly imagined."
+    ],
+    "hint": "Identify which proposed definition the hypothetical case challenges."
+  },
+  {
+    "id": "lesson-rc26-37-3",
+    "chapter": "ch37",
+    "concept": "implicit-claims",
+    "family": "Implicit claims",
+    "difficulty": "Applied",
+    "stem": "A report states: “The office's second attempt to verify the record was successful.” Which inference is justified without assuming why the earlier attempt occurred?",
+    "choices": [
+      "The earlier attempt necessarily failed.",
+      "The second attempt was made by different staff.",
+      "The record was false before verification.",
+      "The office had made at least one earlier verification attempt.",
+      "The first attempt was intentionally obstructed."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The word second does not logically entail the first attempt failed; it may have been inconclusive or repeated for another reason.",
+      "The identity of staff is unstated.",
+      "Verification concerns evidence about the record, not a change in its truth.",
+      "The ordinal commits the report to an earlier attempt.",
+      "No explanation of the earlier attempt is supplied."
+    ],
+    "hint": "Distinguish the background established by an ordinal from a suggested reason for repetition."
+  },
+  {
+    "id": "lesson-rc26-43-3",
+    "chapter": "ch43",
+    "concept": "quantifier-scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "“Only reviewed documents are eligible for release.” Which conclusion follows from this statement about a document known to be eligible for release?",
+    "choices": [
+      "The document has been reviewed.",
+      "The document has already been released.",
+      "Every reviewed document is eligible for release.",
+      "The document has undergone exactly two reviews.",
+      "Every document that is not eligible has not been reviewed."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Only-if makes review a necessary condition of eligibility.",
+      "Eligibility does not establish actual release.",
+      "This is the converse of the rule.",
+      "No number of reviews is stated.",
+      "Reviewed but ineligible documents are compatible with the rule."
+    ],
+    "hint": "Translate only into the condition that eligibility requires."
+  },
+  {
+    "id": "lesson-rc26-43-4",
+    "chapter": "ch43",
+    "concept": "quantifier-scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "A report says that some members of a committee endorsed each of two proposals. Without further context, which weaker statement must hold under either a common-member or different-member reading?",
+    "choices": [
+      "Exactly the same members endorsed both proposals.",
+      "Every member endorsed at least one proposal.",
+      "The members endorsing the first proposal opposed the second.",
+      "Each proposal had at least one committee member who endorsed it.",
+      "No member endorsed both proposals."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Different-member readings allow different groups.",
+      "Some does not establish every member.",
+      "No opposition is described.",
+      "Both readings establish at least one endorser per proposal.",
+      "A common-member reading permits overlap."
+    ],
+    "hint": "Retain what survives either assignment of witnesses."
+  },
+  {
+    "id": "lesson-rc26-43-5",
+    "chapter": "ch43",
+    "concept": "modal-scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "“The panel may reconsider a decision if material new evidence is submitted.” Which conclusion is warranted by this rule alone when material new evidence has been submitted?",
+    "choices": [
+      "The panel must reconsider.",
+      "The panel is permitted to reconsider; it need not do so on the basis of this rule alone.",
+      "The panel has already reversed the decision.",
+      "The applicant is entitled to a successful outcome.",
+      "The panel is prohibited from considering any other grounds for reconsideration."
+    ],
+    "answer": 1,
+    "explanations": [
+      "May expresses permission, not an obligation.",
+      "The stipulated condition activates the stated permission, not a requirement.",
+      "Reconsideration and reversal are distinct, and neither is reported.",
+      "No outcome is guaranteed.",
+      "The sufficient permission condition does not exclude other grounds."
+    ],
+    "hint": "Preserve the force of may rather than changing it to must."
+  },
+  {
+    "id": "lesson-rc26-43-6",
+    "chapter": "ch43",
+    "concept": "domain-scope",
+    "family": "Scope",
+    "difficulty": "Applied",
+    "stem": "“Most appeals filed during the pilot were resolved without a hearing.” Which claim is warranted by that statement alone under the ordinary majority reading?",
+    "choices": [
+      "Most appeals ever filed were resolved without a hearing.",
+      "No appeal filed during the pilot required a hearing.",
+      "The pilot caused a reduction in hearings.",
+      "All appeals filed outside the pilot required a hearing.",
+      "More than half of the appeals filed during the pilot were resolved without a hearing."
+    ],
+    "answer": 4,
+    "explanations": [
+      "The time restriction cannot be discarded.",
+      "A majority permits exceptions.",
+      "No before-and-after causal comparison is supplied.",
+      "The statement concerns the pilot only.",
+      "This preserves the denominator and quantifier."
+    ],
+    "hint": "Identify the period and the group to which the majority claim applies."
   }
 ]
