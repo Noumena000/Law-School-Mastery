@@ -52,3 +52,11 @@ The project author requested independent reasoning, interpretation and argumenta
 ## v5.0 migration
 
 The content and data files were carried over from the verified merged course tree. The migration changes application identity, storage and hosting paths; it does not constitute a new independent review. JD-Next Preparation, Law School Foundations, GRE Mastery, and the admissions explorer are planned and no chapters or admissions records are counted for them.
+
+## Formal, informal, and inductive reasoning increment
+
+The formal logic development in PR #6 added 32 embedded questions and a 12-item cumulative review with four optional synthesis exercises. Internal review checked proof scope, truth conditions, quantified countermodels, and cumulative answer keys. The follow-up clarifies why the two Chapter 5 formulas are classically equivalent and distinguishes permission from a requirement in the Chapter 12 consent item without changing its answer key or ID.
+
+Chapters 13–19 add 21 original, untimed questions with concept and difficulty tags and feedback for each alternative. Internal review checked conditional and categorical countermodels, relevance to testimony, sampling frames, rivals for causal and explanatory inferences, conditional-probability denominators, relative change, and the scope of analogical conclusions. The probability example's cells, totals, and percentages were recomputed. The LSAC resources page now links official reading samples and gives an untimed reading task. Chapters 13 and 17 explicitly identify their shared official probability item.
+
+The developmental pass covers the new content and corrections in these chapters. Independent academic and learner review, full section coverage, and a separate cumulative assessment for Chapters 13–19 remain open.

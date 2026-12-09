@@ -278,7 +278,9 @@ async function resources(c) {
       '<a href="https://www.lsac.org/lsat/register-lsat">Registration and dates</a>',
       '<a href="https://www.lsac.org/lsat/frequently-asked-questions-about-lsat">Examination policies and FAQs</a>',
       '<a href="https://www.lsac.org/lsat/prepare/official-lsat-practice-tests">Official practice exams</a>',
+      '<a href="https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions">Official Reading Comprehension sample questions</a>',
       link('official','Original official practice guide')]))+
+    '<p>For an untimed official reading exercise, try Reading Comprehension Question 1 on Lichtenstein. Mark evaluative language and distinguish the author’s attitude from attitudes ascribed to other artists. Then try the comparative set with one brief thesis statement per passage before answering the comparison questions.</p>'+
     '<p>The scored multiple-choice disciplines are Logical Reasoning and Reading Comprehension. Analytical Reasoning belongs to older test formats.</p>'+
     '<h2>Academic reading</h2>'+list(['logic','argument','ambiguity','pragmatics','hermeneutics','compositionality','abduction'].map(reference))+
     '<p>'+link('bibliography','Original textbook bibliography')+'</p>';

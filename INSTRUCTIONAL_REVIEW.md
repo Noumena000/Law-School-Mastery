@@ -110,3 +110,14 @@ The published-chapter rows retain the original screening finding and revision pr
 ## Upcoming tracks
 
 Law School Foundations and GRE Mastery have no published chapters to screen. New lessons should use the standard from the first draft.
+
+## Formal and inductive follow-up
+
+| Lessons | Development and internal review |
+| --- | --- |
+| ch5–ch12 | PR #6 expanded worked formal reasoning with 32 embedded checks and a 12-question cumulative review. Subsequent editorial corrections clarify Chapter 5's equivalence example and Chapter 12's consent prompt. |
+| ch13–ch15 | Developed common countermodels for two conditional fallacies, relevance in testimony, and the distinction between undercoverage and small samples. Added nine graded applications. |
+| ch16–ch17 | Developed competing causal structures and a two-way count table for reversed conditionals. Added six graded applications. |
+| ch18–ch19 | Developed material similarities, scope of transferred judgments, and discriminating evidence for rival explanations. Added six graded applications. |
+
+See [content validation](CONTENT_VALIDATION.md) for the assessment review and remaining limits.

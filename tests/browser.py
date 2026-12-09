@@ -368,17 +368,35 @@ try:
         assert page.evaluate("""() => JSON.parse(localStorage.getItem('lawschoolmastery:state:v1')).attempts.some(a=>a.id==='section-check-12-unit-01' && a.correct)""")
         page.reload()
         expect(page.locator('[data-practice="section-check-12-unit-01"] input').nth(1)).to_be_checked()
+        # Application items keep their individual answers and explain each alternative.
+        for chapter in range(13, 20):
+            lesson = goto(f"ch{chapter}")
+            checks = lesson.locator(f'[data-practice^="section-check-{chapter}-application-"]')
+            expect(checks).to_have_count(3)
+            for question in checks.all():
+                expect(question.get_by_role("radio")).to_have_count(3)
+                expect(question.locator(".practice-feedback li")).to_have_count(3)
+        probability = goto("ch17-s3")
+        flag_question = probability.locator('[data-practice="section-check-17-application-1"]')
+        flag_question.get_by_role("radio").nth(1).check()
+        flag_question.get_by_role("button", name="Check answer").click()
+        expect(flag_question.locator(".practice-feedback")).to_contain_text("Best answer: B")
+        page.reload()
+        expect(flag_question.get_by_role("radio").nth(1)).to_be_checked()
+        resources = goto("resources")
+        expect(resources.get_by_role("link", name="Official Reading Comprehension sample questions")).to_be_visible()
         textbook = goto("textbook")
         with page.expect_download() as receipt:
             textbook.get_by_role("button", name="Download standalone textbook").click()
         exported_textbook = pathlib.Path(receipt.value.path()).read_text()
         assert "Can a valid argument have a false conclusion?" in exported_textbook
         assert "Cumulative formal logic review: Chapters 5–12" in exported_textbook
+        assert "Flagging results for 1,000 hypothetical records" in exported_textbook
         assert ".learning-figure" in exported_textbook
         assert "Show answer and reasoning" in exported_textbook
         assert "A valid inference can have a false premise." not in exported_textbook
 
-        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch17", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
+        routes = ["home", "ch1", "ch2", "ch6", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19", "ch32", "textbook", "logical", "reading/shared-gate", "writing", "laboratory", "exams", "settings", "jd-next", "jd-case/jd-case-hamer", "jd-brief/jd-case-hawkins", "jd-exam"]
         for width in (320, 375, 390, 430, 768, 1366):
             page.set_viewport_size({"width": width, "height": 900})
             for route in routes:
