@@ -121,3 +121,7 @@ Law School Foundations and GRE Mastery have no published chapters to screen. New
 | ch18–ch19 | Developed material similarities, scope of transferred judgments, and discriminating evidence for rival explanations. Added six graded applications. |
 
 See [content validation](CONTENT_VALIDATION.md) for the assessment review and remaining limits.
+
+## Cumulative review and applied reasoning development
+
+Chapter 19 now includes a 14-item, untimed cumulative review of Chapters 13–19. Cases transfer earlier concepts to new settings and save attempts individually. Chapters 20–24 develop argumentative roles and method, witness transfer and degrees of support, the negation test, sufficient bridges, and targeted evidence evaluation. Each adds three objective applications with individual choice explanations. The review checked premise preservation, conditional direction, quantifier scope, the distinction between a supported conclusion and a stronger alternative, and the comparator in statistical questions.
