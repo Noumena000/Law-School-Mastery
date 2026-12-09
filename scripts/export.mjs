@@ -47,6 +47,7 @@ export async function exportTextbook(references) {
         const [heading,...rows]=part.split('\n');
         return '<section><h2>'+esc(heading)+'</h2>'+rows.filter(Boolean).map(row=>row.startsWith(':: ')?disclosure('Show model response',paragraph(row.slice(3))):paragraph(row)).join('')+'</section>';
       }).join('')+(ch.readingPractice?'<p><a href="'+liveCourse+'#reading/'+esc(ch.readingPractice)+'">Open the original reading practice online</a></p>':'')+
+      (ch.officialPractice?'<section><h2>Official LSAT practice</h2><p>'+esc(ch.officialPractice)+'</p><p><a href="https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions">Open authentic LSAC questions and official explanations</a>. Answer before opening the explanation. Repeated assignments count as review.</p></section>':'')+
       (ch.writingPractice?.length?'<h2>Further model essays</h2>'+
         list(ch.writingPractice.map(item=>'<a href="'+liveCourse+'#writing/'+esc(item.id)+'">'+esc(item.title)+'</a>')):'')+
       examples.filter(item=>item.chapter===ch.id).map(item=>checkMarkup(item,'Apply the method')).join('')+
