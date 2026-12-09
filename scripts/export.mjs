@@ -23,7 +23,7 @@ export async function exportTextbook(references) {
   const original=$$('.chapter, #glossary, #bibliography, #official').map(strip);
   const checkMarkup=(check,title)=>{
     if(!check)return '';
-    return '<section class="export-assessment"><h2>'+esc(title)+'</h2>'+paragraph(check.stem)+
+    return '<section class="export-assessment"'+(check.id?' id="'+esc(check.id)+'"':'')+'><h2>'+esc(title)+'</h2>'+paragraph(check.stem)+
       list(check.choices.map((label,i)=>esc(letter(i)+'. '+label)))+
       disclosure('Show answer and reasoning',paragraph('Best answer '+letter(check.answer))+list(check.explanations.map((text,i)=>esc(letter(i)+'. '+text))))+'</section>';
   };
