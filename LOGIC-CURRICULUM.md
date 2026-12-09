@@ -25,7 +25,7 @@ Audit existing content before rewriting. Preserve deep links and local progress 
 
 ## Applied reasoning continuation (candidate)
 
-Chapters 20–24 received extended worked instruction and 20 new embedded checks. Ten original LR items and two reading sets add separate transfer practice. Resume at Chapter 25; consult [the candidate review register](docs/APPLIED_REASONING_REVIEW_2026-12.md). The preceding checkpoint below describes the earlier published release.
+Chapters 20–24 received extended worked instruction and 20 new embedded checks. Thirty-eight original LR items and two reading sets with fourteen questions add separate transfer practice. A second full-length original practice form follows the announced August 2027 format. Resume at Chapter 25; consult [the candidate review register](docs/APPLIED_REASONING_REVIEW_2026-12.md). The preceding checkpoint below describes the earlier published release.
 
 ## Current editorial checkpoint
 
