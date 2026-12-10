@@ -36,23 +36,23 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 | 28 | Resolving Apparent Paradoxes | 8 | 9 | 17 |
 | 29 | Disagreement and Argument Evaluation | 8 | 14 | 22 |
 | 30 | Advanced Critical Reasoning | 12 | 7 | 19 |
-| 31 | The Epistemology of Reading | 6 | 3 | 9 |
-| 32 | Contextual Interpretation and Textual Evidence | 6 | 5 | 11 |
-| 33 | Main Ideas and Central Theses | 6 | 20 | 26 |
-| 34 | Passage Structure and Organization | 6 | 17 | 23 |
-| 35 | Authorial Intention and Rhetorical Purpose | 2 | 3 | 5 |
-| 36 | Tone, Attitude, and Perspective | 2 | 10 | 12 |
-| 37 | Explicit and Implicit Claims | 2 | 2 | 4 |
-| 38 | Textual Inference and Entailment | 2 | 14 | 16 |
-| 39 | Evidence, Examples, and Argumentative Roles | 2 | 17 | 19 |
-| 40 | Comparative Reading and Multiple Perspectives | 2 | 25 | 27 |
-| 41 | Legal and Humanities Passages | 2 | 5 | 7 |
-| 42 | Scientific and Social Science Passages | 2 | 5 | 7 |
-| 43 | Ambiguity, Scope, and Interpretive Constraints | 2 | 1 | 3 |
-| 44 | Advanced Reading Comprehension Workshop | 2 | 12 | 14 |
-| 45 | Understanding LSAT Argumentative Writing | 2 | 0 | 2 |
-| 46 | Developing and Defending a Thesis | 2 | 0 | 2 |
-| 47 | Constructing Coherent Arguments | 2 | 1 | 3 |
+| 31 | The Epistemology of Reading | 12 | 5 | 17 |
+| 32 | Contextual Interpretation and Textual Evidence | 11 | 6 | 17 |
+| 33 | Main Ideas and Central Theses | 8 | 23 | 31 |
+| 34 | Passage Structure and Organization | 8 | 19 | 27 |
+| 35 | Authorial Intention and Rhetorical Purpose | 5 | 5 | 10 |
+| 36 | Tone, Attitude, and Perspective | 4 | 12 | 16 |
+| 37 | Explicit and Implicit Claims | 5 | 5 | 10 |
+| 38 | Textual Inference and Entailment | 4 | 16 | 20 |
+| 39 | Evidence, Examples, and Argumentative Roles | 4 | 19 | 23 |
+| 40 | Comparative Reading and Multiple Perspectives | 4 | 27 | 31 |
+| 41 | Legal and Humanities Passages | 4 | 7 | 11 |
+| 42 | Scientific and Social Science Passages | 4 | 7 | 11 |
+| 43 | Ambiguity, Scope, and Interpretive Constraints | 8 | 2 | 10 |
+| 44 | Advanced Reading Comprehension Workshop | 4 | 14 | 18 |
+| 45 | Understanding LSAT Argumentative Writing | 5 | 0 | 5 |
+| 46 | Developing and Defending a Thesis | 5 | 0 | 5 |
+| 47 | Constructing Coherent Arguments | 5 | 1 | 6 |
 | 48 | Evaluating Competing Perspectives | 2 | 0 | 2 |
 | 49 | Objections, Counterarguments, and Rebuttals | 2 | 1 | 3 |
 | 50 | Organization, Clarity, Precision, and Revision | 2 | 0 | 2 |
