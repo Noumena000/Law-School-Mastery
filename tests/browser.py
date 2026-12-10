@@ -366,6 +366,29 @@ try:
         stream = goto("reading/stream-sampling/rc-stream-sampling-6")
         expect(stream.get_by_label("Choose a question")).to_have_value("rc-stream-sampling-6")
 
+        foundation = goto("ch31/lesson-rc-foundations-31-1")
+        expect(foundation.locator("[data-lesson-practice] form")).to_have_count(5)
+        item = foundation.locator("#lesson-rc-foundations-31-1")
+        expect(item).to_contain_text("passengers must now consult two tables")
+        item.get_by_role("radio").nth(1).check()
+        item.get_by_role("button", name="Check answer").click()
+        expect(item.locator("[data-feedback]")).to_contain_text("Best answer B")
+        page.reload()
+        expect(item.get_by_role("radio").nth(1)).to_be_checked()
+        for chapter, passage in [(31, "sediment-records"), (32, "restoration-states"),
+                                 (33, "sediment-records"), (34, "restoration-states")]:
+            foundation = goto(f"ch{chapter}")
+            foundation.get_by_role("link", name="Open the original reading practice").click()
+            reading = page.locator("#reading")
+            expect(reading.get_by_label("Passage or comparative set")).to_have_value(passage)
+            expect(reading.get_by_label("Choose a question").locator("option")).to_have_count(7)
+        reading.get_by_label("Choose a question").select_option("rc-restoration-states-3")
+        question = reading.locator("[data-question]")
+        question.get_by_role("radio").nth(3).check()
+        question.get_by_role("button", name="Check answer").click()
+        expect(question.locator("[data-feedback]")).to_contain_text("Best answer D")
+        expect(question.locator("[data-feedback]")).to_contain_text("¶3")
+
         extended = goto("ch45/lesson-transfer-45")
         practice = extended.locator("#lesson-transfer-45")
         expect(practice).to_be_visible()
@@ -537,6 +560,9 @@ try:
             textbook.get_by_role("button", name="Download standalone textbook").click()
         exported_textbook = pathlib.Path(receipt.value.path()).read_text()
         assert "Can a valid argument have a false conclusion?" in exported_textbook
+        assert "passengers must now consult two tables" in exported_textbook
+        assert "Separate the reported evaluation" in exported_textbook
+        assert '#reading/sediment-records' in exported_textbook
         assert "section-check-editorial-4-12" in exported_textbook
         assert "section-check-editorial-19-03" in exported_textbook
         assert "section-check-editorial-24-bayes" in exported_textbook
