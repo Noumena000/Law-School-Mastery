@@ -36,10 +36,10 @@ Generated with `python3 scripts/curriculum_inventory.py`. Counts are distinct it
 | 28 | Resolving Apparent Paradoxes | 8 | 9 | 17 |
 | 29 | Disagreement and Argument Evaluation | 8 | 14 | 22 |
 | 30 | Advanced Critical Reasoning | 12 | 7 | 19 |
-| 31 | The Epistemology of Reading | 2 | 0 | 2 |
-| 32 | Contextual Interpretation and Textual Evidence | 2 | 2 | 4 |
-| 33 | Main Ideas and Central Theses | 2 | 16 | 18 |
-| 34 | Passage Structure and Organization | 2 | 13 | 15 |
+| 31 | The Epistemology of Reading | 6 | 3 | 9 |
+| 32 | Contextual Interpretation and Textual Evidence | 6 | 5 | 11 |
+| 33 | Main Ideas and Central Theses | 6 | 20 | 26 |
+| 34 | Passage Structure and Organization | 6 | 17 | 23 |
 | 35 | Authorial Intention and Rhetorical Purpose | 2 | 3 | 5 |
 | 36 | Tone, Attitude, and Perspective | 2 | 10 | 12 |
 | 37 | Explicit and Implicit Claims | 2 | 2 | 4 |

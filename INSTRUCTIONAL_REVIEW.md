@@ -158,3 +158,7 @@ JD-Next lesson 01 and lessons 09–20 now have a worked analysis with formative 
 ## Reading, writing, and advanced workshops
 
 Chapters 31–60 received a worked reasoning sequence and one new graded application per chapter. The reading sequence concentrates on textual warrant, qualifiers, scope, evidence, and comparisons across disciplines. The writing sequence models a plan, a defensible thesis, explicit warrants, objections, paragraph reordering, and annotated model paragraphs. The advanced workshops model task switching, retrieval, optional pacing, and interpreting practice evidence. Each application gives feedback on all three options. Existing mastery items and chapter URLs were retained.
+
+## Reading foundations audit response — December 9, 2026
+
+This entry supplements the initial screening rows above. Chapters 31–34 now have expanded instruction and four additional recorded applications each. Two original longer sets supply fourteen passage questions, with evidence references and individual choice explanations. [The chapter-level review](docs/READING_FOUNDATIONS_REVIEW_2026-12.md) records initial gaps, actual revisions, internal review and continuation points. Remaining reading chapters and the writing/legal tracks have not been certified by this increment. Publication and browser verification should be read from the associated PR checks; independent review remains outstanding.

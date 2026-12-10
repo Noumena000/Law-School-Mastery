@@ -109,3 +109,7 @@ PR #10 passed both browser jobs and the Node suite in run `48227770673`, includi
 - PR #16 passed 26 Node tests, both browser suites, the representative automated accessibility checks, and HTML/PDF/EPUB generation. The suite covers quantified derivations, expanded search, tagged feedback and prior answers in the ordinary chapter checks, and reading and writing study links. [Run](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48234216939)
 
 - The expanded Playwright WebKit run exercised 102 routes at 320 and 390 CSS pixels, including all 86 textbook and legal lessons. It also checked 30 representative routes at 375 and 430 pixels. Checks covered the visible lesson and route, error states, and document overflow. The test uses an iPhone profile in generic WebKit. [Run](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48234396526)
+
+## Reading foundations audit response — December 9, 2026
+
+Local Node suite: 36/36 pass. Existing reading-set and lesson-application JSON objects compared against baseline and unchanged. Inventory regenerated. Added browser checks for the new multiple-application lessons, preserved answers, passage links, evidence feedback and export stimulus/hint inclusion; new long-passage routes added to mobile checks. Local Chromium unavailable and download denied (HTTP 403); the pull-request workflow supplies browser, accessibility, WebKit and edition results. See the associated PR checks rather than interpreting earlier browser results as verification of this increment.

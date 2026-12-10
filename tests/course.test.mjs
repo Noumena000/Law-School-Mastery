@@ -46,12 +46,15 @@ test('chapter identifiers, references, prerequisites and assessments resolve',()
 });
 
 test('every reading, writing and advanced workshop has a tagged application',()=>{
-  assert.equal(examples.length,30);
+  const legacy=examples.filter(q=>q.id.startsWith('lesson-transfer-'));
+  assert.equal(legacy.length,30);
   for(const chapter of index) {
     const items=examples.filter(q=>q.chapter===chapter.id);
-    assert.equal(items.length,1,chapter.id);
-    assert.match(items[0].concept,/^[a-z]+(?:-[a-z]+)*$/);
-    assert.equal(items[0].difficulty,'Applied');
+    assert(items.some(q=>q.id==='lesson-transfer-'+chapter.id.slice(2)),chapter.id);
+    for(const item of items) {
+      assert.match(item.concept,/^[a-z]+(?:-[a-z]+)*$/);
+      assert(['Applied',...levels].includes(item.difficulty),item.id);
+    }
   }
 });
 
@@ -62,7 +65,7 @@ test('all questions have valid keys, rationales, types and unique stable identif
     if (q.id.startsWith('assessment-')) assert(q.concept&&q.difficulty&&q.family,q.id);
     assert(q.stem.trim().length>0,q.id);
     assert(chapterIds.includes(q.chapter),q.id);
-    assert(q.choices.length===5||(q.id.startsWith('assessment-')||q.id.startsWith('lesson-transfer-'))&&q.choices.length===3,q.id);
+    assert(q.choices.length===5||examples.includes(q)&&[3,4].includes(q.choices.length)||q.id.startsWith('assessment-')&&q.choices.length===3,q.id);
     assert.equal(new Set(q.choices).size,q.choices.length,q.id);
     assert(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.choices.length,q.id);
     assert.equal(q.explanations.length,q.choices.length,q.id);

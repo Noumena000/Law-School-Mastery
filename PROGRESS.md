@@ -99,3 +99,7 @@ Develop the first JD-Next case-briefing lessons and laboratory using verified pu
 5. Complete the release review and merge to the Pages publishing branch. Verify the live existing course URL, bookmarked fragment links, absence of scope collisions and same-origin local data preservation.
 
 [Implementation plan](IMPLEMENTATION_PLAN.md) · [Content review](CONTENT_VALIDATION.md) · [Test report](TEST_REPORT.md)
+
+## December 9, 2026: reading foundations audit response
+
+Expanded Chapters 31–34 and added 30 original objective questions: sixteen chapter applications and fourteen questions attached to two extended reading sets (575 and 621 words). Added official reading guidance to references and more specific transfer-practice instructions. Preserved existing records and fixed exam forms; fixed export omission of separate question stimuli. See [review and limitations](docs/READING_FOUNDATIONS_REVIEW_2026-12.md). Earlier numeric backlog estimates above are historical; use the current assessment inventory for current counts. Next academic priority: Chapters 35–44 and additional varied whole-passage practice.
