@@ -46,12 +46,13 @@ test('chapter identifiers, references, prerequisites and assessments resolve',()
 });
 
 test('every reading, writing and advanced workshop has a tagged application',()=>{
-  const legacy=examples.filter(q=>q.id.startsWith('lesson-transfer-'));
-  assert.equal(legacy.length,30);
+  const inherited=examples.filter(q=>q.id.startsWith('lesson-transfer-'));
+  assert.equal(inherited.length,30);
   for(const chapter of index) {
     assert.equal(inherited.filter(q=>q.chapter===chapter.id).length,1,chapter.id);
     const items=examples.filter(q=>q.chapter===chapter.id);
     assert(items.some(q=>q.id==='lesson-transfer-'+chapter.id.slice(2)),chapter.id);
+    assert(items.length>=(chapter.part===6?3:1),chapter.id);
     for(const item of items) {
       assert.match(item.concept,/^[a-z]+(?:-[a-z]+)*$/);
       assert(['Applied',...levels].includes(item.difficulty),item.id);

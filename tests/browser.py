@@ -367,7 +367,7 @@ try:
         expect(stream.get_by_label("Choose a question")).to_have_value("rc-stream-sampling-6")
 
         foundation = goto("ch31/lesson-rc-foundations-31-1")
-        expect(foundation.locator("[data-lesson-practice] form")).to_have_count(5)
+        expect(foundation.locator("[data-lesson-practice] form")).to_have_count(11)
         item = foundation.locator("#lesson-rc-foundations-31-1")
         expect(item).to_contain_text("passengers must now consult two tables")
         item.get_by_role("radio").nth(1).check()

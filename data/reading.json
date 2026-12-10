@@ -3131,6 +3131,787 @@
     ]
   },
   {
+    "id": "rc26-review-standards",
+    "title": "Law · Reasons and the scope of appellate review (fictional jurisdiction)",
+    "groups": [
+      {
+        "title": "Passage A",
+        "paragraphs": [
+          "Some proposals for reforming administrative appeals assume that a more exacting standard of review will necessarily yield better initial decisions. If decision-makers anticipate that a reviewing body will scrutinize their work, the argument goes, they have an incentive to take greater care. This account is plausible where the defect at issue can be identified and corrected by the reviewer. It is less compelling where the initial decision-maker possesses information that is costly or impossible to reconstruct on appeal. A reviewer who sees only a transcript, for example, may not have access to physical features of an exhibit that influenced the initial assessment.",
+          "The appropriate degree of scrutiny therefore depends in part on the source of a decision-maker's informational advantage. Where the dispute concerns the meaning of a written regulation available to both bodies, no advantage of this kind arises merely because the first body spoke first. Where the issue concerns an observation uniquely available to the first body, a reason for deference may exist. This distinction does not establish that the initial body is invariably correct when it has access to more information.",
+          "A system that differentiates questions in this way may encourage careful reasoning without encouraging the costly repetition of every fact-finding exercise. Its success depends on determining which features of the original decision justify deference and which can be independently examined. A general presumption that either body is superior obscures the problem that the system of review is supposed to address."
+        ]
+      },
+      {
+        "title": "Passage B",
+        "paragraphs": [
+          "An administrative reviewer may reasonably accept a fact-finder's account of an observation that the reviewer cannot reproduce. The difficulty with certain forms of deference is not that they accept such observations, but that they also shield from examination the inference drawn from the observation. A finding that a witness hesitated before answering a question, for instance, need not establish that the witness was concealing relevant information. The fact-finder's better position to observe the hesitation is not necessarily a better position to decide what the hesitation demonstrates.",
+          "A review regime could distinguish the factual premises of an original decision from its explanatory or inferential steps. The distinction does not require the reviewer to reopen every observation. It requires the reviewer to determine whether the accepted facts provide the support the decision claims for them. If an initial decision is accompanied by a record that identifies only the ultimate result, however, this sort of review becomes difficult: the reviewer cannot tell which facts were accepted or how they contributed.",
+          "Requirements for recorded reasons are sometimes defended because they make a decision intelligible to those affected by it. They may also serve an institutional function by exposing inferential steps that are susceptible to scrutiny even where some factual findings warrant deference. A reviewer who cannot reproduce the original observation may still be able to examine what follows from it."
+        ]
+      }
+    ],
+    "thesis": "Both authors defend limited, differentiated review; A emphasizes informational advantages and B distinguishes factual observations from the inferences based on them, highlighting the importance of recorded reasons.",
+    "viewpoints": "A argues against a uniform degree of scrutiny; B accepts limited factual deference while emphasizing reviewable inference and the reasons that make it possible.",
+    "analysis": [
+      "A1 introduces the incentive argument and qualifies it by informational asymmetry.",
+      "A2 develops the fact-versus-shared-rule distinction and limits the inference to deference.",
+      "A3 draws a qualified institutional recommendation.",
+      "B1 distinguishes access to observations from the significance of those observations.",
+      "B2 proposes separating reviewable inference from fact-finding and identifies the record problem.",
+      "B3 adds an institutional justification for recorded reasons."
+    ],
+    "questions": [
+      {
+        "id": "rc-rc26-review-1",
+        "chapter": "ch40",
+        "family": "Relationship",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best describes the relationship between the passages?",
+        "choices": [
+          "A rejects deference to initial decisions, whereas B endorses it without qualification.",
+          "A explains why review should vary with informational advantages; B develops a compatible distinction between observations and inferences and examines what records enable that distinction.",
+          "A argues that written regulations are unreliable, whereas B advocates replacing them with witness observations.",
+          "Both authors claim that every fact-finding exercise should be repeated by a reviewing body.",
+          "B argues that the advantage identified in A necessarily extends to every inferential step."
+        ],
+        "answer": 1,
+        "explanations": [
+          "A expressly allows deference for certain observations and B qualifies it.",
+          "This captures the distinct emphases and shared opposition to undifferentiated review.",
+          "Neither makes that claim about regulations.",
+          "Both allow review without wholesale repetition.",
+          "B explicitly denies that observational advantage necessarily extends to inference."
+        ],
+        "evidence": "A ¶2–3 differentiates informational advantages; B ¶1–3 develops the inference distinction and record requirement.",
+        "hint": "Find the shared position before specifying each passage's distinctive contribution."
+      },
+      {
+        "id": "rc-rc26-review-2",
+        "chapter": "ch35",
+        "family": "Purpose",
+        "difficulty": "Intermediate",
+        "stem": "A's reference to physical features of an exhibit primarily serves to",
+        "choices": [
+          "establish that transcripts are invariably inaccurate",
+          "demonstrate the actual frequency of erroneous administrative decisions",
+          "introduce an argument for prohibiting written evidence in reviews",
+          "illustrate a situation in which a reviewer may lack information available to an initial decision-maker",
+          "show that initial decision-makers are always more competent than reviewers"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The transcript may be accurate but incomplete.",
+          "The example supplies no frequency data.",
+          "No prohibition is proposed.",
+          "It exemplifies informational asymmetry that qualifies the incentive argument.",
+          "The example does not establish general superiority."
+        ],
+        "evidence": "A ¶1 contrasts costly or unreproducible information with transcript-based review.",
+        "hint": "Identify the particular limitation the example makes concrete."
+      },
+      {
+        "id": "rc-rc26-review-3",
+        "chapter": "ch37",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which of the following is not established by either passage?",
+        "choices": [
+          "An initial body's access to an observation may be better than a reviewer's.",
+          "A record of reasons may assist a reviewer in evaluating an inference.",
+          "A review system can distinguish types of issues rather than apply one standard indiscriminately.",
+          "A reviewer need not necessarily repeat every observation to examine the original decision.",
+          "A record of reasons guarantees that the initial decision's factual premises are accurate."
+        ],
+        "answer": 4,
+        "explanations": [
+          "A ¶1 and B ¶1 both describe informational advantage.",
+          "B ¶2–3 identifies this function.",
+          "A ¶3 proposes differentiation, and B ¶2 distinguishes premises from inferences.",
+          "Both A ¶3 and B ¶2 preserve this possibility.",
+          "Neither author treats recording reasons as guaranteeing truth of the recorded facts."
+        ],
+        "evidence": "A ¶2 denies infallibility; B ¶2–3 connects reasons with inspectability, not guaranteed accuracy.",
+        "hint": "Separate a tool for assessing reasoning from a guarantee of correct observations."
+      },
+      {
+        "id": "rc-rc26-review-4",
+        "chapter": "ch41",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "In a fictional appeal, the reviewer accepts that a machine made an unusual sound during inspection but questions whether that sound establishes a particular defect. Which evaluation most directly follows from B?",
+        "choices": [
+          "Accepting the observation need not settle the adequacy of the inference to the defect.",
+          "The reviewer must reject the observation before considering any alternative explanation.",
+          "Deference to the observation requires deference to every conclusion drawn from it.",
+          "The existence of a written record demonstrates the defect.",
+          "The reviewer is necessarily in a better position to determine what sound occurred."
+        ],
+        "answer": 0,
+        "explanations": [
+          "B's distinction separates the accepted factual premise from its inferential significance.",
+          "B expressly allows scrutiny without reopening the observation.",
+          "This is the extension of deference B criticizes.",
+          "A record reveals reasoning but does not guarantee its soundness.",
+          "B accepts that observations can be unavailable to a reviewer."
+        ],
+        "evidence": "B ¶1–2 distinguishes accepting an observation from assessing its explanatory significance.",
+        "hint": "Apply the distinction to the new observation and the claim based on it."
+      },
+      {
+        "id": "rc-rc26-review-5",
+        "chapter": "ch40",
+        "family": "Viewpoint comparison",
+        "difficulty": "Advanced",
+        "stem": "Which proposition would both authors be most likely to endorse?",
+        "choices": [
+          "A reviewing body should defer whenever the original decision included a witness.",
+          "The prospect of appeal always improves the quality of initial decisions.",
+          "An informational advantage concerning a particular fact does not establish the initial decision-maker's general superiority on every issue.",
+          "Recorded reasons should replace factual observations altogether.",
+          "A written regulation should be interpreted only by the initial body."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The passages require attention to the actual informational advantage, not witness presence.",
+          "A treats the incentive argument as conditional.",
+          "A rejects a general presumption of superiority; B rejects extending observational advantage to inferential superiority.",
+          "B wants reasons to identify observations and inferences, not replace facts.",
+          "A explicitly distinguishes shared written rules."
+        ],
+        "evidence": "A ¶2–3 limits informational advantage; B ¶1 denies that better observation necessarily means better interpretation.",
+        "hint": "Find a shared principle, not a recommendation addressed only by one author."
+      },
+      {
+        "id": "rc-rc26-review-6",
+        "chapter": "ch34",
+        "family": "Structure",
+        "difficulty": "Advanced",
+        "stem": "Passage B's second paragraph primarily",
+        "choices": [
+          "retracts the distinction made in the first paragraph",
+          "argues that all facts should be reconstructed independently",
+          "describes an existing jurisdiction's binding legal rule",
+          "develops the distinction introduced in the first paragraph into a review proposal and identifies a condition of its feasibility",
+          "introduces evidence that written reasons are always accurate"
+        ],
+        "answer": 3,
+        "explanations": [
+          "It builds on rather than retracts the distinction.",
+          "It explicitly avoids reopening every observation.",
+          "The proposal is hypothetical.",
+          "It converts the distinction into a review approach and explains why an inadequate record obstructs it.",
+          "It concerns inspectability, not guaranteed accuracy."
+        ],
+        "evidence": "B ¶2 proposes separating facts and inference, then identifies the obstacle posed by inadequate reasons.",
+        "hint": "Name both the development and the qualification."
+      },
+      {
+        "id": "rc-rc26-review-7",
+        "chapter": "ch31",
+        "family": "Scope",
+        "difficulty": "Advanced",
+        "stem": "Which statement most accurately identifies a limit of the passages' conclusions?",
+        "choices": [
+          "They establish that uniform review standards always produce worse outcomes.",
+          "They develop reasons for differentiated review but do not provide empirical estimates of its effect on decision accuracy or cost.",
+          "They establish that records of reasons invariably improve accuracy.",
+          "They deny that the initial decision-maker's access to evidence can ever justify deference.",
+          "They establish that written regulations are necessarily unambiguous."
+        ],
+        "answer": 1,
+        "explanations": [
+          "A questions universal superiority but gives no comparative outcome data.",
+          "Both develop a conceptual and institutional case, not measured effects.",
+          "B explains a possible function, not a guarantee.",
+          "Both allow limited deference.",
+          "Shared access does not imply absence of ambiguity."
+        ],
+        "evidence": "A ¶3 conditions success; B ¶2–3 proposes mechanisms without reporting measured outcomes.",
+        "hint": "Distinguish a justified design rationale from empirical proof of its success."
+      }
+    ]
+  },
+  {
+    "id": "rc26-narrative-gaps",
+    "title": "Humanities · Narrative gaps and competing interpretations",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "Literary accounts of an unreliable narrator commonly emphasize discrepancies between what the narrator says and what a reader comes to believe occurred. But unreliability cannot be inferred merely from a narrator's failure to describe an event that later proves important. All narration is selective. A first-person account may omit an episode because the narrator did not witness it, because the account is organized around a different question, or because the narrative is designed to disclose the episode gradually. An omission becomes evidence of unreliability only when there is a reason to expect the narrator to have known and to have represented the omitted fact differently.",
+          "Consider two fictional novels in which a narrator repeatedly describes a household without mentioning a particular room. In the first, the narrator is an occasional visitor whose movements are limited to the public parts of the house. The eventual revelation of the room does not contradict anything the narrator claims to know. In the second, the narrator insists that the account describes every part of the narrator's own house, and later documents reveal repeated visits to the unmentioned room. The discrepancy bears on the second narrator's stated claims of comprehensive knowledge and disclosure. The shared structural feature—a room omitted from the narrative—has a different evidential significance in the two cases.",
+          "The distinction matters when literary critics attribute deliberate concealment to a narrator. Evidence that an account is unreliable need not establish why it is unreliable. The second narrator may have intended to mislead, may have misremembered which details had already been included, or may have employed a classification of rooms that the later documents do not share. A further interpretive argument is required to discriminate among these possibilities. Even where deliberate deception is the most persuasive explanation, that judgment depends on patterns of emphasis, inconsistency, and opportunity that extend beyond the mere fact of omission.",
+          "An interpretive practice attentive to these distinctions need not reduce literary criticism to deciding whether narrators tell the truth. Selective accounts can be aesthetically important precisely because they guide the reader's attention without making a false assertion. The critic's task is to explain what the selection accomplishes in the work and to distinguish that achievement from stronger claims about the narrator's knowledge or intention. Such a distinction permits more, rather than fewer, interpretations to be tested against the text."
+        ]
+      }
+    ],
+    "thesis": "Omissions are not intrinsically evidence of narrator unreliability or intentional deception; their significance depends on contextual expectations and further evidence, and selection may have other literary functions.",
+    "viewpoints": "The author qualifies a common focus on discrepancies, contrasts two fictional cases, and separates unreliability, intentional deception and aesthetic selection.",
+    "analysis": [
+      "Defines the interpretive problem and establishes why selection is not sufficient for unreliability.",
+      "Uses controlled contrast to show why the narrator's claim and epistemic position affect evidential significance.",
+      "Distinguishes unreliability from an explanation of its cause, emphasizing rival interpretations.",
+      "Connects the distinction to aesthetic interpretation and the author's qualified methodological thesis."
+    ],
+    "questions": [
+      {
+        "id": "rc-rc26-narrative-1",
+        "chapter": "ch33",
+        "family": "Main idea",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best expresses the main point?",
+        "choices": [
+          "Narrative omissions must be interpreted in light of the narrator's knowledge and commitments; they do not automatically establish unreliability or deception.",
+          "First-person narrators are generally less reliable than other narrators.",
+          "Omissions in literary works are important only when they are intentional.",
+          "Critics should abandon interpretations of narrators' reliability in favor of purely aesthetic evaluation.",
+          "A narrator's own house can never be described comprehensively."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The passage distinguishes selection, unreliability and intent and calls for context-sensitive analysis.",
+          "No comparative claim about narrator types is offered.",
+          "The final paragraph identifies aesthetic significance without requiring deception.",
+          "The author retains reliability as one legitimate issue.",
+          "The fictional example concerns a particular claim of comprehensiveness."
+        ],
+        "evidence": "¶1 supplies the core criterion; ¶3–4 clarify its relation to intent and aesthetic function.",
+        "hint": "Find the claim that explains both the contrast and the final qualification."
+      },
+      {
+        "id": "rc-rc26-narrative-2",
+        "chapter": "ch32",
+        "family": "Specific detail",
+        "difficulty": "Intermediate",
+        "stem": "The first novel differs from the second in which respect most relevant to the author's argument?",
+        "choices": [
+          "Only the first narrator describes a house.",
+          "The first narrator is explicitly shown to have concealed the room.",
+          "Only the second narrator claims comprehensive knowledge and disclosure in circumstances where evidence indicates repeated access to the omitted room.",
+          "The second novel contains no documents contradicting a narrator.",
+          "The first novel has no later revelation."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Both describe a household.",
+          "No concealment is established in the first case.",
+          "The second narrator's stated scope and access create the evidential contrast.",
+          "Later documents are central to the second example.",
+          "The eventual revelation occurs in the first novel too."
+        ],
+        "evidence": "¶2 contrasts limited access with a claim of comprehensive disclosure and documented visits.",
+        "hint": "Focus on the features that create an expectation of representation."
+      },
+      {
+        "id": "rc-rc26-narrative-3",
+        "chapter": "ch39",
+        "family": "Argumentative role",
+        "difficulty": "Advanced",
+        "stem": "The two novels in the second paragraph primarily serve to",
+        "choices": [
+          "estimate the proportion of novels with unreliable narrators",
+          "demonstrate that one apparently similar narrative feature can bear differently on reliability depending on context",
+          "show that every narrator who knows about a room will describe it",
+          "establish that critics should prefer narrators who are occasional visitors",
+          "prove that omission is never intentional"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Two fictional cases supply no prevalence estimate.",
+          "The shared omission is held fixed while knowledge and commitments vary.",
+          "The author does not require disclosure of every known fact.",
+          "No preference for a narrator type is stated.",
+          "The later paragraph leaves intentional deception possible."
+        ],
+        "evidence": "¶2 explicitly calls the omitted room a shared structural feature with different evidential significance.",
+        "hint": "Ask which variables differ across the examples and why."
+      },
+      {
+        "id": "rc-rc26-narrative-4",
+        "chapter": "ch37",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which distinction is central to the third paragraph?",
+        "choices": [
+          "Narrative omission versus grammatical ambiguity.",
+          "First-person narration versus third-person narration.",
+          "An author's private motive versus a narrator's social status.",
+          "Evidence that an account is unreliable versus evidence explaining the source of that unreliability.",
+          "Fictional documents versus historically verified documents."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The paragraph concerns explanation of unreliability.",
+          "Narrative person is not the contrast.",
+          "The author lists reasons for unreliability rather than contrasting author and narrator status.",
+          "The text explicitly states that establishing unreliability does not establish why.",
+          "The examples are fictional and the relevant distinction is explanatory."
+        ],
+        "evidence": "¶3 opens by separating unreliability from its cause and gives rival explanations.",
+        "hint": "Look for the claim that the listed possibilities qualify."
+      },
+      {
+        "id": "rc-rc26-narrative-5",
+        "chapter": "ch36",
+        "family": "Author attitude",
+        "difficulty": "Advanced",
+        "stem": "The author's attitude toward attributing intentional concealment to a narrator is best described as",
+        "choices": [
+          "categorically hostile because intention is inaccessible in fiction",
+          "indifferent because concealment has no literary significance",
+          "enthusiastic whenever an omission is discovered",
+          "skeptical of all judgments about unreliable narration",
+          "cautious but receptive where additional textual evidence distinguishes deliberate deception from rivals"
+        ],
+        "answer": 4,
+        "explanations": [
+          "The author allows deliberate deception to be the most persuasive explanation.",
+          "The issue is a focus of paragraph 3.",
+          "Omission alone is expressly insufficient.",
+          "The author distinguishes evidence of unreliability from evidence of cause, not rejecting both.",
+          "The passage accepts the possibility of warranted attribution with appropriate patterns of evidence."
+        ],
+        "evidence": "¶3 requires a further argument and permits deliberate deception as a supported explanation.",
+        "hint": "Preserve the conditional openness of the author's position."
+      },
+      {
+        "id": "rc-rc26-narrative-6",
+        "chapter": "ch38",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which proposition would the author most likely accept?",
+        "choices": [
+          "A selective narrative may shape a reader's experience without making a false assertion.",
+          "Every narrative with an important omitted fact makes a false assertion.",
+          "A critic cannot reasonably infer unreliability unless deliberate deception has first been demonstrated.",
+          "Every unreliable narrator has a clear motive to mislead.",
+          "The aesthetic effect of selection can be evaluated only by proving the narrator's sincerity."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The final paragraph directly states this possibility.",
+          "The first and fourth paragraphs reject this implication.",
+          "The third paragraph distinguishes unreliability from its cause.",
+          "Deliberate deception is one among several possibilities.",
+          "The author distinguishes aesthetic achievement from knowledge and intention."
+        ],
+        "evidence": "¶4 describes selection guiding attention without a false assertion.",
+        "hint": "Distinguish artistic function from assertions about reliability."
+      },
+      {
+        "id": "rc-rc26-narrative-7",
+        "chapter": "ch44",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "Suppose a third novel contains a narrator who openly announces that the account covers only events directly witnessed, but later documents show that the narrator was present at a major omitted event. Which assessment most closely follows the author's method?",
+        "choices": [
+          "The omission conclusively proves deliberate concealment.",
+          "The omission is necessarily irrelevant because the account is selective.",
+          "Presence is relevant to the narrator's opportunity to know, but the stated restriction to witnessed events does not itself promise disclosure of every witnessed event; further evidence is needed.",
+          "The narrator's presence demonstrates that every statement in the account is false.",
+          "The omitted event has no aesthetic significance unless unreliability is established."
+        ],
+        "answer": 2,
+        "explanations": [
+          "The passage separates unreliability from deliberate intent.",
+          "The new evidence of presence may bear on the interpretation.",
+          "The distinction preserves both the relevance of opportunity and the limited scope of the narrator's stated commitment.",
+          "No global falsity follows from an omission.",
+          "Aesthetic significance is independently possible."
+        ],
+        "evidence": "¶1–3 distinguish knowledge, expectations of disclosure and the explanation of any discrepancy.",
+        "hint": "Does a restriction on what may be included also require including everything satisfying the restriction?"
+      }
+    ]
+  },
+  {
+    "id": "rc26-migratory-measure",
+    "title": "Science · Measurement and migratory population estimates",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "Researchers who monitor migratory birds often use observations at a small number of stations to estimate changes in population size. When the birds pass the stations in roughly constant proportions, the count can serve as an informative index even if no station observes every individual. The usefulness of the index depends, however, on the stability of the relationship between the number of birds observed and the size of the population. A station may record fewer birds because the population declined, because migration routes shifted, or because birds passed at times when observers were absent.",
+          "A hypothetical monitoring program illustrates the difficulty. Counts at its inland stations declined over several seasons while the coastal stations showed little change. Investigators initially attributed the inland decline to a reduction in the number of birds breeding in areas served by inland routes. Subsequent tracking of a sample of tagged birds showed that a substantial proportion of birds formerly using inland routes had begun migrating closer to the coast. This observation supplies evidence for the route-shift explanation. It does not exclude a simultaneous decline in the total breeding population: fewer birds might be breeding even if a greater proportion of them use coastal routes.",
+          "The investigators therefore proposed combining station counts with two types of additional observations. Tracking data would estimate the proportion of migrating birds using each route, while repeated surveys at breeding sites would provide a measure less directly dependent on migration route. The two measurements have different vulnerabilities. Tagged individuals may not represent the entire population, and breeding surveys may miss nests in inaccessible terrain. Agreement between the estimates would be more informative if the two sources of error were not likely to generate the same pattern independently of a real population change.",
+          "Some critics of population indices respond to such problems by insisting that only a complete census can justify a claim about population change. That standard would make many ecological inquiries infeasible. A better response is to specify the circumstances under which the index is informative and seek evidence about whether those circumstances obtain. Imperfect measurements can be scientifically useful when their limits are understood; their imperfections become dangerous when investigators treat changes in the index as though they were necessarily changes in the underlying quantity."
+        ]
+      }
+    ],
+    "thesis": "Population indices can be valuable without complete censuses, but estimates require attention to changes in the relationship between observed counts and the underlying population and to the independence of supplementary measurements.",
+    "viewpoints": "The author acknowledges weaknesses in the original attribution, favors complementary evidence, and rejects the critics' demand for complete censuses as the only justified method.",
+    "analysis": [
+      "Explains why station counts function as conditional proxies for population size.",
+      "Introduces route shift as an alternative explanation without treating it as proof against population decline.",
+      "Proposes two supplementary measures and assesses their distinct vulnerabilities.",
+      "Rejects both naive index interpretation and an impracticably strict census requirement."
+    ],
+    "questions": [
+      {
+        "id": "rc-rc26-migration-1",
+        "chapter": "ch33",
+        "family": "Main idea",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best expresses the main point?",
+        "choices": [
+          "The use of tagged birds makes station counts entirely unnecessary.",
+          "Population changes can be determined only from comprehensive censuses of breeding sites.",
+          "Route changes establish that migration-station counts never reflect population size.",
+          "Population indices can support conclusions if investigators examine the relationship between the index and its target and use appropriate complementary evidence.",
+          "Inland bird populations declined because coastal routes became shorter."
+        ],
+        "answer": 3,
+        "explanations": [
+          "Tracking is proposed as supplementary, not a replacement of all counts.",
+          "The author explicitly rejects the complete-census requirement.",
+          "Route changes complicate interpretation but do not make indices useless.",
+          "This captures the measurement conditions, proposed response and final conclusion.",
+          "The cause and length of migration routes are not established."
+        ],
+        "evidence": "¶1 introduces the conditional usefulness of indices; ¶3–4 propose complementary evidence and a calibrated standard.",
+        "hint": "Include the author's positive recommendation as well as the measurement problem."
+      },
+      {
+        "id": "rc-rc26-migration-2",
+        "chapter": "ch42",
+        "family": "Specific detail",
+        "difficulty": "Intermediate",
+        "stem": "Why do the investigators propose breeding-site surveys?",
+        "choices": [
+          "To measure a quantity less directly dependent on which migration route the birds use.",
+          "To guarantee that every nest in inaccessible terrain is found.",
+          "To determine whether tagged individuals behave differently from all untagged individuals.",
+          "To prove that the coastal stations are always more accurate than inland stations.",
+          "To replace the need to examine whether the station counts changed."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The passage explicitly distinguishes this purpose from route estimation by tracking.",
+          "The passage acknowledges inaccessible nests as a vulnerability.",
+          "Representativeness of tags is a separate concern.",
+          "No general coastal superiority is asserted.",
+          "The surveys supplement rather than erase station data."
+        ],
+        "evidence": "¶3 assigns route proportions to tracking and the less route-dependent measure to breeding surveys.",
+        "hint": "Differentiate the functions of the two proposed supplementary measurements."
+      },
+      {
+        "id": "rc-rc26-migration-3",
+        "chapter": "ch38",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "What does the evidence from tagged birds establish according to the passage?",
+        "choices": [
+          "The total breeding population did not decline.",
+          "The total breeding population necessarily declined.",
+          "A substantial proportion of the tagged birds formerly using inland routes shifted toward the coast, supporting a rival explanation of the inland count decline.",
+          "All birds formerly using inland routes shifted toward the coast.",
+          "Changes in population size were the only cause of changes in station counts."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Paragraph 2 expressly allows simultaneous decline.",
+          "The tracking evidence does not establish total population change.",
+          "The claim preserves the sample and the explanatory significance of the observation.",
+          "Substantial proportion is not all.",
+          "The route-shift observation supplies a rival explanation."
+        ],
+        "evidence": "¶2 reports tracking and explicitly qualifies the inference about total breeding population.",
+        "hint": "Distinguish evidence for an additional mechanism from exclusion of another mechanism."
+      },
+      {
+        "id": "rc-rc26-migration-4",
+        "chapter": "ch39",
+        "family": "Argumentative role",
+        "difficulty": "Advanced",
+        "stem": "The mention of inaccessible terrain in paragraph 3 primarily",
+        "choices": [
+          "proves that breeding surveys have no value",
+          "identifies a possible measurement limitation of one proposed supplementary method",
+          "explains the shift of birds to coastal migration routes",
+          "shows that tagged birds cannot be representative",
+          "establishes that a complete census has already been conducted"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A measurement limitation does not make the method useless.",
+          "It identifies why breeding surveys can miss nests.",
+          "The route-shift evidence is discussed separately in paragraph 2.",
+          "Representativeness is a separate vulnerability of the tracking data.",
+          "The final paragraph treats complete census as often infeasible."
+        ],
+        "evidence": "¶3 contrasts tracking representativeness with missed nests in breeding surveys.",
+        "hint": "Identify the method to which the particular limitation belongs."
+      },
+      {
+        "id": "rc-rc26-migration-5",
+        "chapter": "ch42",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "Which finding would most strengthen the case for a true population decline rather than merely a route shift?",
+        "choices": [
+          "The number of observers at inland stations decreased.",
+          "The same tagging data were used to generate both estimates.",
+          "Birds became easier to observe at coastal stations.",
+          "Coastal counts rose after a new observation schedule began.",
+          "Representative route-adjusted counts and independent breeding surveys using stable detection procedures both indicate a decline."
+        ],
+        "answer": 4,
+        "explanations": [
+          "Observer decline is an alternative explanation for reduced counts.",
+          "Shared data may create dependence rather than independent corroboration.",
+          "Increased detectability complicates count interpretation.",
+          "The schedule creates a detection-related rival explanation.",
+          "Complementary measurements with different vulnerabilities jointly support the population-change interpretation."
+        ],
+        "evidence": "¶3 explains why complementary measurements are valuable when errors are unlikely to produce the same pattern.",
+        "hint": "Find a result that addresses both route composition and independent measurement."
+      },
+      {
+        "id": "rc-rc26-migration-6",
+        "chapter": "ch36",
+        "family": "Author attitude",
+        "difficulty": "Advanced",
+        "stem": "The author regards the critics' complete-census requirement as",
+        "choices": [
+          "a generally impracticable and unnecessarily strict standard that neglects the qualified usefulness of indices",
+          "a sound rule that all scientific investigations should follow",
+          "irrelevant because indices are automatically reliable",
+          "an important contribution demonstrating that the observed population is stable",
+          "a standard the author accepts only for coastal populations"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Paragraph 4 explicitly rejects the requirement in favor of examining conditions of usefulness.",
+          "The author objects to the requirement.",
+          "The author stresses the conditions under which indices are useful.",
+          "The critics make a methodological demand, not a population finding.",
+          "No distinction of this kind is made."
+        ],
+        "evidence": "¶4 says the standard would make inquiries infeasible and proposes a different response.",
+        "hint": "Identify the author's alternative to the critics' standard."
+      },
+      {
+        "id": "rc-rc26-migration-7",
+        "chapter": "ch43",
+        "family": "Scope",
+        "difficulty": "Advanced",
+        "stem": "Which of the following is most directly ruled out by the final paragraph?",
+        "choices": [
+          "A complete census might be useful where feasible.",
+          "A station count might reflect a genuine population decline.",
+          "Investigators can sometimes identify conditions that make an index informative.",
+          "A change in a station count must always be interpreted as a change in total population size.",
+          "Complementary measures may have different vulnerabilities."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The author does not reject feasible complete censuses.",
+          "The passage allows counts to reflect population change.",
+          "This is the author's recommendation.",
+          "The author explicitly warns against treating index changes as necessarily underlying changes.",
+          "Paragraph 3 describes such differences."
+        ],
+        "evidence": "¶4 distinguishes index changes from necessary changes in the target quantity.",
+        "hint": "Locate the unconditional claim that the passage expressly rejects."
+      }
+    ]
+  },
+  {
+    "id": "rc26-hearing-access",
+    "title": "Social science and law · Measuring access to a hypothetical hearing system",
+    "groups": [
+      {
+        "title": "Passage",
+        "paragraphs": [
+          "In a hypothetical jurisdiction, a court system introduced an option for parties to attend preliminary hearings remotely. An evaluation compared the proportion of scheduled hearings at which both parties appeared before and after the change. The proportion rose, and administrators cited that increase as evidence that the remote option improved access to adjudication. Attendance is an important dimension of access, but a measure restricted to scheduled hearings does not reveal what happened to individuals who could not complete the steps necessary to obtain a hearing in the first place.",
+          "An independent researcher examined administrative records of attempted filings, not merely cases that reached the hearing calendar. The records suggested that the proportion of attempted filings resulting in scheduled hearings declined during the same period. This finding need not contradict the administrators' attendance statistics. Changes in the composition of the scheduled-hearing population could partly account for the rise in attendance. Individuals able to complete a new electronic filing process might also have been especially likely to attend remotely. Individuals who struggled with that process could disappear from the hearing denominator before attendance was measured.",
+          "The researcher distinguished two questions that the original evaluation had conflated. The first is whether an option improves participation among those already scheduled. The second is whether the entire process becomes more accessible to individuals seeking to bring or defend a claim. A system could perform better on the first measure and worse on the second. To evaluate the broader effect, the researcher proposed tracing comparable groups from their initial attempts to obtain a hearing through scheduling and participation, while documenting changes to filing requirements that occurred during the same period. The researcher also recommended measuring whether participants could understand proceedings and present relevant information, since presence alone does not ensure meaningful participation.",
+          "The argument is not that remote attendance is incompatible with access. It is that a policy's effect cannot be established by a favorable change in one measure if the policy or concurrent changes alter the population included in that measure. Administrators may legitimately use attendance data to evaluate one stage of proceedings, provided that they do not mistake that local measure for an assessment of access across the entire process."
+        ]
+      }
+    ],
+    "thesis": "Higher attendance among scheduled hearings is informative about a limited stage, not by itself evidence that overall access improved; evaluating access requires tracking selection and meaningful participation across the process.",
+    "viewpoints": "Administrators cite attendance as evidence of broad access; the researcher qualifies the inference and proposes a multi-stage evaluation, while accepting the local value of attendance data.",
+    "analysis": [
+      "Presents the policy, measured improvement and limits of the original denominator.",
+      "Supplies evidence of a separate earlier stage and explains a possible selection mechanism.",
+      "Distinguishes two evaluation targets and proposes appropriate measures and comparisons.",
+      "States a qualified criticism of the inference rather than rejecting remote attendance."
+    ],
+    "questions": [
+      {
+        "id": "rc-rc26-hearing-1",
+        "chapter": "ch33",
+        "family": "Main idea",
+        "difficulty": "Intermediate",
+        "stem": "Which statement best expresses the passage's main point?",
+        "choices": [
+          "Remote hearings should be abandoned whenever electronic filing is required.",
+          "An increase in hearing attendance establishes that every stage of adjudication has become more accessible.",
+          "Administrators should not collect attendance data because it is inherently misleading.",
+          "Access is determined solely by whether parties can complete filing procedures.",
+          "An improvement in attendance among scheduled hearings does not establish improved overall access without attention to earlier selection and meaningful participation."
+        ],
+        "answer": 4,
+        "explanations": [
+          "The author expressly rejects a categorical objection to remote attendance.",
+          "The passage challenges this inference.",
+          "The final paragraph preserves the local use of attendance data.",
+          "The researcher considers scheduling and meaningful participation as well.",
+          "This combines the denominator, scope and multi-stage concerns."
+        ],
+        "evidence": "¶1 introduces the inference, ¶2–3 challenge its scope and ¶4 states the qualified conclusion.",
+        "hint": "Choose a thesis preserving both the criticism and the legitimate use of attendance data."
+      },
+      {
+        "id": "rc-rc26-hearing-2",
+        "chapter": "ch34",
+        "family": "Structure",
+        "difficulty": "Intermediate",
+        "stem": "The second paragraph primarily serves to",
+        "choices": [
+          "introduce an alternative policy and demonstrate its effectiveness",
+          "provide evidence relevant to an earlier stage of access and explain how selection could account for apparently divergent statistics",
+          "deny that the attendance statistic reported in the first paragraph is accurate",
+          "establish that all participants in remote proceedings had completed electronic filing without difficulty",
+          "describe the final results of the proposed multi-stage evaluation"
+        ],
+        "answer": 1,
+        "explanations": [
+          "No alternative policy is evaluated.",
+          "The paragraph introduces filing data and a selection explanation consistent with the attendance data.",
+          "The researcher does not deny the attendance result.",
+          "The possible mechanism is narrower and qualified.",
+          "The evaluation is proposed later, not completed."
+        ],
+        "evidence": "¶2 reports the decline in scheduling among attempted filings and explains possible compositional change.",
+        "hint": "Ask what new information the paragraph adds and how it relates to the first paragraph."
+      },
+      {
+        "id": "rc-rc26-hearing-3",
+        "chapter": "ch31",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which claim is established by the passage about the reported statistics?",
+        "choices": [
+          "The proportion of scheduled hearings attended by both parties rose while the proportion of attempted filings reaching scheduling apparently fell.",
+          "The total number of individuals gaining access to adjudication necessarily rose.",
+          "The electronic filing process was demonstrated to be the sole cause of the scheduling decline.",
+          "Every party who was unable to file electronically would have failed to attend remotely.",
+          "Remote attendance caused the decline in scheduling."
+        ],
+        "answer": 0,
+        "explanations": [
+          "This retains the two denominators and the qualified status of the filing records.",
+          "The statistics do not give the total process outcome.",
+          "Selection is presented as a possible mechanism, not sole established cause.",
+          "The passage supplies no universal counterfactual about affected individuals.",
+          "Causal responsibility remains open."
+        ],
+        "evidence": "¶1 reports higher attendance among scheduled hearings; ¶2 reports the suggested decline in scheduling among attempted filings.",
+        "hint": "Preserve the separate populations and the distinction between observations and explanations."
+      },
+      {
+        "id": "rc-rc26-hearing-4",
+        "chapter": "ch35",
+        "family": "Purpose",
+        "difficulty": "Advanced",
+        "stem": "The author introduces the possibility that people struggling with electronic filing disappear from the hearing denominator in order to",
+        "choices": [
+          "show that filing difficulties affect every claimant equally",
+          "demonstrate that all parties attending remotely have superior legal knowledge",
+          "explain why improved attendance among scheduled hearings could coexist with worse access at an earlier stage",
+          "argue that electronic processes should be prohibited",
+          "establish that the court intentionally excluded people from hearings"
+        ],
+        "answer": 2,
+        "explanations": [
+          "No uniform effect is asserted.",
+          "No legal knowledge comparison is offered.",
+          "The example explains the selection mechanism that makes the statistics compatible.",
+          "The passage criticizes measurement, not electronic filing categorically.",
+          "No intentional exclusion is established."
+        ],
+        "evidence": "¶2 describes how selection before scheduling can change the observed hearing population.",
+        "hint": "Identify the apparent discrepancy the possible mechanism addresses."
+      },
+      {
+        "id": "rc-rc26-hearing-5",
+        "chapter": "ch41",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "A second hypothetical court wants to evaluate whether a new form improves access. Which proposed design best accords with the researcher's reasoning?",
+        "choices": [
+          "Track only the proportion of successful filers who attend their hearings.",
+          "Compare attendance among remote participants with no record of initial attempts.",
+          "Ask administrators whether they intended to make access easier.",
+          "Trace comparable groups from initial filing attempts through scheduling and attendance, document other changes, and assess their ability to participate meaningfully.",
+          "Count only the number of forms successfully submitted."
+        ],
+        "answer": 3,
+        "explanations": [
+          "This repeats the original denominator problem.",
+          "This restricts evaluation to a later stage.",
+          "Intent does not establish effect.",
+          "This matches the proposed multi-stage evaluation and records relevant changes.",
+          "A single success count cannot assess the whole process."
+        ],
+        "evidence": "¶3 proposes tracking comparable groups through the process and measuring meaningful participation.",
+        "hint": "Select the design that matches the actual target rather than a convenient proxy."
+      },
+      {
+        "id": "rc-rc26-hearing-6",
+        "chapter": "ch37",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which of the following best captures what the researcher leaves open?",
+        "choices": [
+          "Whether the court's administrators cited the attendance increase.",
+          "Whether the evaluation was limited to scheduled hearings.",
+          "Whether attendance is a dimension of access.",
+          "Whether the researcher recommended assessing participants' ability to understand proceedings.",
+          "Whether the remote option itself improved overall access after accounting for selection, concurrent changes and participation."
+        ],
+        "answer": 4,
+        "explanations": [
+          "Paragraph 1 explicitly reports their claim.",
+          "Paragraph 1 states the measured population.",
+          "The author explicitly acknowledges this dimension.",
+          "Paragraph 3 explicitly recommends assessing understanding and ability to present information.",
+          "The passage proposes further evaluation rather than settling the broader causal question."
+        ],
+        "evidence": "¶3 proposes further work and ¶4 denies that the initial inference establishes overall access.",
+        "hint": "Identify the unresolved outcome rather than the stated design feature."
+      },
+      {
+        "id": "rc-rc26-hearing-7",
+        "chapter": "ch44",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "Which new finding most directly weakens the administrators' broad interpretation without contradicting their attendance data?",
+        "choices": [
+          "The number of staff assigned to remote hearings increased.",
+          "A substantial group of otherwise eligible parties could no longer complete filing, and this loss more than offset the rise in attendance among scheduled cases.",
+          "Both parties appeared at many remote hearings.",
+          "The remote system used a different video platform from the filing system.",
+          "Administrators supported remote attendance because they hoped to improve access."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Staffing could affect access but does not directly show a broader loss.",
+          "This shows a loss at an earlier stage sufficient to offset the measured gain.",
+          "This is compatible with the original attendance result and broad improvement.",
+          "The platform difference supplies no outcome comparison.",
+          "Intent does not establish the actual outcome."
+        ],
+        "evidence": "¶2–3 explain selection and how stage-specific performance may move in different directions.",
+        "hint": "Find evidence about the excluded population and the net process outcome."
+      }
+    ]
+  },
+  {
     "id": "sediment-records",
     "title": "Extended science · Sediment records and historical inference",
     "groups": [
