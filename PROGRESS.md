@@ -2,7 +2,7 @@
 
 ## Reading Comprehension continuation (candidate)
 
-Chapters 31–44 have received the latest substantive review. Added 41 chapter exercises and 28 questions across four original extended passage sets, for 828 objective items and 150 RC questions across 30 sets. All 14 reading lessons now have at least ten linked items and chapter-specific official LSAC sample assignments, with links to official explanations. Prior PR #20 merged and its final regression run succeeded. Current candidate regression and publication are pending. Resume at Chapter 45; 42 lessons remain. See [reading review](docs/READING_REVIEW_2026-12.md).
+Chapters 31–44 have received the latest substantive review. Added 41 chapter exercises and 28 questions across four original extended passage sets, for 828 objective items and 150 RC questions across 30 sets. After merging the reading-foundations work (Chapters 31–34, 30 further items) the combined candidate has 858 objective items and 164 RC questions across 32 sets. All 14 reading lessons now have at least ten linked items and chapter-specific official LSAC sample assignments, with links to official explanations. Prior PR #20 merged and its final regression run succeeded. Current candidate regression and publication are pending. Resume at Chapter 45; 42 lessons remain. See [reading review](docs/READING_REVIEW_2026-12.md).
 
 ## Scope consolidation (current candidate)
 
@@ -103,3 +103,7 @@ Develop the first JD-Next case-briefing lessons and laboratory using verified pu
 5. Complete the release review and merge to the Pages publishing branch. Verify the live existing course URL, bookmarked fragment links, absence of scope collisions and same-origin local data preservation.
 
 [Implementation plan](IMPLEMENTATION_PLAN.md) · [Content review](CONTENT_VALIDATION.md) · [Test report](TEST_REPORT.md)
+
+## December 9, 2026: reading foundations audit response
+
+Expanded Chapters 31–34 and added 30 original objective questions: sixteen chapter applications and fourteen questions attached to two extended reading sets (575 and 621 words). Added official reading guidance to references and more specific transfer-practice instructions. Preserved existing records and fixed exam forms; fixed export omission of separate question stimuli. See [review and limitations](docs/READING_FOUNDATIONS_REVIEW_2026-12.md). Earlier numeric backlog estimates above are historical; use the current assessment inventory for current counts. Next academic priority: Chapters 35–44 and additional varied whole-passage practice.

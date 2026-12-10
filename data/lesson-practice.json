@@ -570,6 +570,374 @@
     ]
   },
   {
+    "id": "lesson-rc-foundations-31-1",
+    "chapter": "ch31",
+    "concept": "speaker-attribution",
+    "family": "Speaker attribution",
+    "difficulty": "Intermediate",
+    "stimulus": "A reviewer writes: “The designer calls the new timetable simpler. Its layout is clearer, but passengers must now consult two tables to find a connection.”",
+    "stem": "Which claim can most safely be attributed to the reviewer?",
+    "choices": [
+      "The timetable is simpler overall.",
+      "The layout has improved, although finding a connection requires consulting two tables.",
+      "Passengers prefer the earlier timetable.",
+      "The designer intended to make connections difficult."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The overall simplicity claim is attributed to the designer; the reviewer offers a qualification.",
+      "This preserves both the reviewer’s concession and the practical limitation.",
+      "The passage says nothing about passengers’ preferences.",
+      "A difficulty does not establish the designer’s intention."
+    ],
+    "hint": "Separate the reported evaluation from the reviewer’s own claims."
+  },
+  {
+    "id": "lesson-rc-foundations-31-2",
+    "chapter": "ch31",
+    "concept": "absence-of-support",
+    "family": "Absence of support",
+    "difficulty": "Intermediate",
+    "stimulus": "A historian writes: “No surviving letter confirms that the composer attended the premiere. Attendance is possible, but the program alone does not establish it.”",
+    "stem": "Which conclusion best preserves the historian’s assessment?",
+    "choices": [
+      "The composer did not attend.",
+      "The program contradicts the possibility of attendance.",
+      "The stated evidence leaves attendance unsettled.",
+      "The composer probably attended because the program survives."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Lack of confirmation is not a finding of absence.",
+      "The historian says the program is insufficient, not contradictory.",
+      "Both attendance and nonattendance remain open under the supplied evidence.",
+      "Survival of the program does not supply the missing evidence of attendance."
+    ],
+    "hint": "Distinguish failure to confirm from grounds for denying."
+  },
+  {
+    "id": "lesson-rc-foundations-31-3",
+    "chapter": "ch31",
+    "concept": "qualified-support",
+    "family": "Qualified support",
+    "difficulty": "Intermediate",
+    "stimulus": "A report says a new lens improved sharpness in laboratory images but has not been tested outdoors. The author recommends a limited outdoor trial.",
+    "stem": "Which description of the author’s position is best supported?",
+    "choices": [
+      "Cautious support for further testing based on a demonstrated but bounded benefit.",
+      "Confidence that the lens will outperform alternatives outdoors.",
+      "Suspension of judgment about whether the laboratory images improved.",
+      "Opposition to use of the lens until every limitation has been resolved."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The report grants laboratory improvement and recommends testing the unexamined setting.",
+      "The recommendation for a trial does not establish its predicted comparative outcome.",
+      "The laboratory improvement is asserted, not left open.",
+      "A limited trial is a use the author recommends before resolving the outdoor question."
+    ],
+    "hint": "Keep the established result separate from the purpose of the proposed trial."
+  },
+  {
+    "id": "lesson-rc-foundations-31-4",
+    "chapter": "ch31",
+    "concept": "compatibility-versus-warrant",
+    "family": "Compatibility versus warrant",
+    "difficulty": "Intermediate",
+    "stimulus": "A passage states that every sample tested in June contained salt and that sample K was tested in June. It provides no information about who collected the samples.",
+    "stem": "Which claim is required by the supplied statements?",
+    "choices": [
+      "A volunteer collected sample K.",
+      "All samples collected in June contained salt.",
+      "Sample K was collected in June.",
+      "Sample K contained salt."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A volunteer could have collected it, but no collector is identified.",
+      "Testing in June and collection in June are different conditions.",
+      "The collection date is unstated; the testing date does not settle it.",
+      "K is included among all samples tested in June, so the stated universal applies."
+    ],
+    "hint": "Track the exact condition defining the sample group."
+  },
+  {
+    "id": "lesson-rc-foundations-32-1",
+    "chapter": "ch32",
+    "concept": "contextual-meaning",
+    "family": "Contextual meaning",
+    "difficulty": "Intermediate",
+    "stimulus": "“The interpretation is economical,” the critic writes. “One assumption explains the recurring image, the change in narrator, and the final reversal.”",
+    "stem": "Which meaning of “economical” best fits the context?",
+    "choices": [
+      "Inexpensive to publish.",
+      "Efficient in its use of explanatory assumptions.",
+      "Concerned with financial incentives.",
+      "Shorter than every competing interpretation."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The sentence evaluates an interpretation, not publication cost.",
+      "The next sentence explains how one assumption accounts for several features.",
+      "No financial subject is introduced.",
+      "Explanatory economy does not establish comparative length."
+    ],
+    "hint": "Substitute each meaning into the sentence and check the explanation that follows."
+  },
+  {
+    "id": "lesson-rc-foundations-32-2",
+    "chapter": "ch32",
+    "concept": "reference-resolution",
+    "family": "Reference resolution",
+    "difficulty": "Intermediate",
+    "stimulus": "A researcher predicts that warming a sample will change its color. No color change occurs. The next paragraph begins: “This failure weakens the proposed mechanism, provided the sample was adequately warmed.”",
+    "stem": "What does “this failure” most directly refer to?",
+    "choices": [
+      "A demonstrated malfunction of the heater.",
+      "The inability to propose any mechanism.",
+      "The predicted color change’s failure to occur.",
+      "The researcher’s refusal to repeat the experiment."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Adequate warming is a condition to check, not a malfunction already established.",
+      "A mechanism has been proposed and tested.",
+      "The missing predicted observation is the failure discussed; the qualification limits its significance.",
+      "No refusal or repetition decision is described."
+    ],
+    "hint": "Locate the event just described before assigning a cause to it."
+  },
+  {
+    "id": "lesson-rc-foundations-32-3",
+    "chapter": "ch32",
+    "concept": "implicature-and-assertion",
+    "family": "Implicature and assertion",
+    "difficulty": "Intermediate",
+    "stimulus": "An editor says, “Some illustrations have been checked; in fact, all of them have now been checked.”",
+    "stem": "Which analysis best explains the statement?",
+    "choices": [
+      "The second clause contradicts the first because “some” necessarily excludes all.",
+      "The first clause entails that some illustrations were inaccurate.",
+      "The second clause withdraws the claim that any were checked.",
+      "The second clause cancels a possible suggestion of incomplete checking without denying that at least one was checked."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The lower-bound reading of some is compatible with all; the possible not-all suggestion is defeasible.",
+      "Being checked does not imply being inaccurate.",
+      "All includes at least one in the ordinary nonempty setting here.",
+      "The explicit continuation removes the conversational suggestion while preserving the weaker existential claim."
+    ],
+    "hint": "Distinguish the literal lower-bound claim from what a listener might initially infer."
+  },
+  {
+    "id": "lesson-rc-foundations-32-4",
+    "chapter": "ch32",
+    "concept": "charity-and-fidelity",
+    "family": "Charity and fidelity",
+    "difficulty": "Intermediate",
+    "stimulus": "An essay concludes that a coating lasts for years because it resisted water for one afternoon. You know of a separate long-term study, but the essay does not mention it.",
+    "stem": "Which response best separates interpretation from independent evaluation?",
+    "choices": [
+      "Attribute the long-term study to the author because it improves the argument.",
+      "Identify the essay’s limited stated evidence, and evaluate the separate study as additional evidence if the task calls for it.",
+      "Treat the conclusion as false because the author’s support is incomplete.",
+      "Assume “years” means one afternoon to make the inference valid."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Charity does not authorize inventing a premise or source the author supplied.",
+      "This preserves what the text argues while allowing an independent question about further evidence.",
+      "Weak support does not by itself establish a false conclusion.",
+      "Changing the ordinary time interval rewrites the claim rather than interpreting it."
+    ],
+    "hint": "Do not repair the stated argument by silently importing outside evidence."
+  },
+  {
+    "id": "lesson-rc-foundations-33-1",
+    "chapter": "ch33",
+    "concept": "topic-and-thesis",
+    "family": "Topic and thesis",
+    "difficulty": "Intermediate",
+    "stimulus": "An essay describes how recorded performances omit audience responses, then shows how performers combine recordings with diaries. It concludes that recordings remain useful when treated as selective evidence.",
+    "stem": "Which is the best statement of the main point?",
+    "choices": [
+      "Recorded performances and historical diaries.",
+      "Audience responses are often missing from recordings.",
+      "Recordings offer useful but incomplete evidence that can be interpreted alongside other records.",
+      "Diaries provide a complete record of historical performances."
+    ],
+    "answer": 2,
+    "explanations": [
+      "This names a topic without stating the author’s controlling claim.",
+      "This is a supporting limitation, not the full conclusion retaining a use for recordings.",
+      "It connects the limitation, complementary evidence, and qualified conclusion.",
+      "The passage does not claim completeness for diaries."
+    ],
+    "hint": "Include the limitation and the conclusion that survives it."
+  },
+  {
+    "id": "lesson-rc-foundations-33-2",
+    "chapter": "ch33",
+    "concept": "purpose-versus-main-point",
+    "family": "Purpose versus main point",
+    "difficulty": "Intermediate",
+    "stimulus": "A passage examines a proposal for reproducing old stage performances, identifies what recordings miss, and defends a limited use of recordings with other evidence.",
+    "stem": "Which answer describes the author’s primary purpose?",
+    "choices": [
+      "To assess and qualify a proposed use of recordings.",
+      "To establish that recordings have no historical value.",
+      "To compare the costs of recording technologies.",
+      "To report every stage in a particular performance."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This names the activity the passage performs rather than only its subject.",
+      "The passage retains a limited use.",
+      "No cost comparison is supplied.",
+      "The passage evaluates a method rather than narrating an entire event."
+    ],
+    "hint": "A purpose answer describes what the author is doing with the topic."
+  },
+  {
+    "id": "lesson-rc-foundations-33-3",
+    "chapter": "ch33",
+    "concept": "unresolved-main-point",
+    "family": "Unresolved main point",
+    "difficulty": "Intermediate",
+    "stimulus": "A passage explains that two theories predict the same fossil pattern and that available observations cannot distinguish them. The author proposes a future test but reports no result.",
+    "stem": "Which main-point answer is best supported?",
+    "choices": [
+      "The second theory is more likely because it was introduced later.",
+      "The proposed test has disproved the first theory.",
+      "Fossils cannot provide evidence for either theory.",
+      "The existing pattern leaves the theories unresolved, motivating a discriminating test."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Order of presentation provides no likelihood comparison.",
+      "The test is proposed, not completed.",
+      "The pattern may support both while failing to discriminate between them.",
+      "This preserves the unresolved comparison and the reason for proposing a new test."
+    ],
+    "hint": "An author can identify what remains open without choosing a winning theory."
+  },
+  {
+    "id": "lesson-rc-foundations-33-4",
+    "chapter": "ch33",
+    "concept": "scope-preserving-summary",
+    "family": "Scope preserving summary",
+    "difficulty": "Intermediate",
+    "stimulus": "An author argues that shared gardens can reduce summer heat in densely built neighborhoods when vegetation is maintained and water is available.",
+    "stem": "Which summary best preserves the claim?",
+    "choices": [
+      "Shared gardens reduce heat wherever they are built.",
+      "Maintained, adequately watered shared gardens can reduce summer heat in densely built neighborhoods.",
+      "Water availability alone determines neighborhood temperature.",
+      "Shared gardens are necessary for any reduction in summer heat."
+    ],
+    "answer": 1,
+    "explanations": [
+      "This removes the conditions and extends the domain.",
+      "It retains the modal force, setting, season, and conditions.",
+      "The passage does not make water the sole determinant.",
+      "A possible means of reducing heat is not thereby a necessary means."
+    ],
+    "hint": "Check modality, domain, and conditions separately."
+  },
+  {
+    "id": "lesson-rc-foundations-34-1",
+    "chapter": "ch34",
+    "concept": "paragraph-function",
+    "family": "Paragraph function",
+    "difficulty": "Intermediate",
+    "stimulus": "Paragraph 1 describes a temperature explanation for shell stripes. Paragraph 2 reports stripes under stable temperatures. Paragraph 3 proposes a growth-cycle explanation.",
+    "stem": "What is the role of paragraph 2?",
+    "choices": [
+      "It establishes the growth-cycle explanation as correct.",
+      "It summarizes the experiment proposed in paragraph 3.",
+      "It creates a difficulty for the temperature account that motivates considering an alternative.",
+      "It proves temperature never affects shell formation."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Pressure on one explanation does not establish a particular rival.",
+      "No experiment in paragraph 3 is described in the stimulus.",
+      "The observation challenges the explanatory sufficiency of the prior account and prepares the alternative.",
+      "This universal claim exceeds the specific observation."
+    ],
+    "hint": "Distinguish a problem for one account from proof of another."
+  },
+  {
+    "id": "lesson-rc-foundations-34-2",
+    "chapter": "ch34",
+    "concept": "concession-versus-refutation",
+    "family": "Concession versus refutation",
+    "difficulty": "Intermediate",
+    "stimulus": "A critic grants that a translation loses some sound patterns but argues that it reveals imagery obscured in earlier versions.",
+    "stem": "Which structural description is most accurate?",
+    "choices": [
+      "A cost is accepted and a distinct benefit is offered in defense of the translation.",
+      "An alleged cost is shown never to have existed.",
+      "A benefit is conceded and the translation is rejected.",
+      "Two incompatible descriptions of the same sound pattern are reconciled."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Both the accepted loss and the defended gain remain part of the evaluation.",
+      "The sound-pattern loss is granted rather than refuted.",
+      "The criticism defends a benefit; it does not state rejection.",
+      "The contrast concerns sound and imagery, not two descriptions of one sound pattern."
+    ],
+    "hint": "Ask whether the response denies the objection or allows it to remain true."
+  },
+  {
+    "id": "lesson-rc-foundations-34-3",
+    "chapter": "ch34",
+    "concept": "local-versus-global-function",
+    "family": "Local versus global function",
+    "difficulty": "Intermediate",
+    "stimulus": "An essay evaluates restoration. In paragraph 2 it quotes an advocate calling a treatment “a return to the original,” then asks which of several earlier states counts as original.",
+    "stem": "Why does the author include the quotation?",
+    "choices": [
+      "To announce the author’s final recommendation.",
+      "To supply independent evidence about the work’s first appearance.",
+      "To summarize the complete history of restoration.",
+      "To introduce an ideal whose meaning the following discussion questions."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The quotation belongs to an advocate and is immediately questioned.",
+      "A slogan does not establish the earlier appearance.",
+      "The local phrase does not provide a historical survey.",
+      "The next question examines the ideal’s central term rather than endorsing it."
+    ],
+    "hint": "Use the sentence following the quotation to identify its local role."
+  },
+  {
+    "id": "lesson-rc-foundations-34-4",
+    "chapter": "ch34",
+    "concept": "bounded-conclusion",
+    "family": "Bounded conclusion",
+    "difficulty": "Intermediate",
+    "stimulus": "A passage describes an experiment supporting a growth explanation for stripes in one shell species. Its final paragraph notes that other species remain untested.",
+    "stem": "What does the final paragraph do?",
+    "choices": [
+      "Retracts the experimental result.",
+      "Limits the scope of generalization while retaining the result for the tested species.",
+      "Shows that the experiment had no control condition.",
+      "Identifies a different cause for all other species."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A scope limit is not a retraction of the stated finding.",
+      "The distinction is between evidence for the tested species and an untested extension.",
+      "The passage gives no basis for this claim about design.",
+      "No alternative cause for other species is established."
+    ],
+    "hint": "Separate a limitation on extension from rejection of the evidence itself."
+  },
+  {
     "id": "lesson-rc26-31-1",
     "chapter": "ch31",
     "concept": "textual-evidence",

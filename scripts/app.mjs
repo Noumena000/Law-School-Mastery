@@ -86,6 +86,7 @@ const indexReady=load('content/index.json').then(newChapters=>{
 }).catch(error=>{storageStatus.textContent=error.message;return chapters});
 
 const references={
+  reading:['LSAC · Reading Comprehension skills and official drill sets','https://www.lsac.org/lsat/prepare/types-lsat-questions/reading-comprehension'],
   ambiguity:['Ambiguity · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/ambiguity/'],
   pragmatics:['Pragmatics · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/pragmatics/'],
   hermeneutics:['Hermeneutics · Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/hermeneutics/'],

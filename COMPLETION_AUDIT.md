@@ -23,15 +23,15 @@ The current inventory is 86 lessons, including the 60-chapter textbook, 20 JD-Ne
 | --- | ---: |
 | Embedded objective textbook checks, including local unit reviews | 273 |
 | Existing recorded textbook chapter checks | 60 |
-| Worked-lesson applications in Chapters 31–60 | 71 |
+| Worked-lesson applications in Chapters 31–60 | 87 |
 | Cross-subject cumulative practice | 24 |
 | Quantified derivation exercises | 6 |
 | Logical Reasoning bank | 170 |
-| Reading Comprehension bank | 150 across 30 sets |
+| Reading Comprehension bank | 164 across 32 sets |
 | JD-Next bank | 62 |
 | Law School Foundations | 12 |
 
-These collections total 828 objective items, excluding legacy demonstrations and unrecorded formative checks. Items in fixed exam forms come from the banks and are counted once. The 39 new JD-Next formative checks are in addition to the 62 bank items. Assessment targets apply to coverage and transfer as well as totals. The [chapter-by-chapter counts](docs/ASSESSMENT_COVERAGE.md) identify every lesson’s bank allocation and show that 43 of 86 lessons have fewer than ten distinct linked objective items.
+These collections total 858 objective items, excluding legacy demonstrations and unrecorded formative checks. Items in fixed exam forms come from the banks and are counted once. The 39 new JD-Next formative checks are in addition to the 62 bank items. Assessment targets apply to coverage and transfer as well as totals. The [chapter-by-chapter counts](docs/ASSESSMENT_COVERAGE.md) identify every lesson’s bank allocation and show that 43 of 86 lessons have fewer than ten distinct linked objective items.
 
 ## Audit and continuation
 

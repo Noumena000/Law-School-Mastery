@@ -43,7 +43,20 @@ Under the GitHub Pages course path the service worker precaches the site shell, 
 
 Use **Textbook** to download standalone HTML and the glossary. The standalone textbook includes the mastery checks and answers as non-interactive practice. Use a chapter’s **Print chapter** control for individual printing. To build the PDF and EPUB too, install Python Playwright, Chromium and Pandoc, then run `python3 scripts/build_editions.py /path/to/output`. The build opens the same course export, prints a tagged PDF and builds a chapter-split EPUB 3. Build outputs are separate from the source tree. Review the EPUB in the actual target reader when changing its structure.
 
-The repository had no explicit license file at the baseline. The project’s licensing state was preserved. Open access does not itself grant a redistribution license. The references are linked and original teaching material is authored for this course.
+## License
+
+- **Course content** (lessons, practice questions and explanations, reading passages, case analyses, flashcards, writing prompts, review documents, and the standalone HTML, PDF and EPUB editions built from them) is licensed under [Creative Commons Attribution 4.0 International](LICENSE-CONTENT) (CC BY 4.0). You may share and adapt it for any purpose, including commercially, if you give credit, link to the license and indicate whether you made changes.
+- **Code** (the application scripts, service worker, stylesheets, and the build and test scripts) is licensed under the [MIT License](LICENSE).
+
+The license follows the kind of material, not the file extension. Course content is stored as text, JSON and HTML files in this repository, and both licenses ask for attribution.
+
+Suggested attribution: "Law School Mastery by Benjamin Moss, https://github.com/Noumena000/Law-School-Mastery, licensed under CC BY 4.0."
+
+LSAT® is a registered trademark of the Law School Admission Council, Inc. (LSAC). The names LSAT, LawHub and JD-Next belong to their respective owners and are used here only to identify the examinations and programs this course prepares for. This course is independent. It is not affiliated with, sponsored or endorsed by them, and this license grants no right to use their names or marks. Practice material here is original and unofficial; use LawHub for official test material.
+
+External works that the course links to, such as court opinions and casebooks hosted elsewhere, Stanford Encyclopedia of Philosophy entries and official LSAC pages, are not part of this repository and remain under their own terms. Case entries summarize and analyze judicial opinions in the author's words and link to the opinions. The references are linked and original teaching material is authored for this course.
+
+Much of the drafting and editing in this repository was done with AI assistants under the author's direction. [CONTENT_VALIDATION.md](CONTENT_VALIDATION.md) records what has and has not been reviewed, and independent expert review has not been performed.
 
 
 ## Independent GitHub Pages

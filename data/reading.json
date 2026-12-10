@@ -3131,6 +3131,459 @@
     ]
   },
   {
+    "id": "sediment-records",
+    "title": "Extended science · Sediment records and historical inference",
+    "groups": [
+      {
+        "title": "Original instructional passage",
+        "paragraphs": [
+          "Sediment at the bottom of a lake can seem to offer a conveniently ordered record of environmental change: material deposited earlier generally lies beneath material deposited later. Researchers have used such sequences to investigate when farming expanded around a lake, reasoning that cultivation exposes soil and can increase the quantity washed into the water. A pronounced increase in mineral sediment has consequently been treated in some reconstructions as the date of intensified cultivation. The attraction is understandable. A continuous core can supply evidence for intervals poorly represented by surviving documents. Yet the apparent continuity of the record should not be confused with continuity in the relationship between the activity of interest and the material ultimately preserved.",
+          "Consider a hypothetical watershed in which farmers initially cultivate fields separated from streams by a broad marsh. Much of the eroded soil is trapped before it reaches the lake. Decades later, a drainage channel cuts through the marsh and carries material into the lake more directly. Mineral deposition may then rise even if the area under cultivation remains unchanged. Alternatively, heavier rainfall could mobilize soil already stored along stream banks. Neither possibility shows that farming is irrelevant to sediment accumulation. Both show that the amount deposited depends on pathways and intermediate stores as well as on the initial production of loose soil. A lake records what reaches it, not an unmediated measure of everything that happened throughout its watershed.",
+          "One response is to combine the sediment sequence with pollen evidence and historical descriptions of land use. This can improve a reconstruction, but the mere addition of another record does not guarantee an independent check. Pollen and mineral particles may travel along some of the same routes, so a change in transport can affect both. A written description may have been dated by reference to the very sediment sequence it is later invoked to confirm. Agreement is especially informative when the records have sufficiently different vulnerabilities and their dates were established without assuming the proposed match. This is a demand to examine how corroboration works, not a reason to insist that only one type of record is trustworthy.",
+          "Suppose investigators obtain independently dated maps showing that fields expanded before the mineral increase, together with evidence that a channel opened near the time of that increase. They would have reason to reconsider the original dating of agricultural expansion. They would not thereby have established how much of the added sediment came from newly eroded fields rather than older stream-bank deposits. That question requires additional evidence capable of discriminating between sources. Separating the date of cultivation from the date of delivery thus improves the historical account while leaving part of its causal explanation unresolved. An explanation can become better without becoming complete.",
+          "The practical consequence is to change the question asked of a core, not to abandon cores. Rather than reading each change in deposition as the onset of a corresponding human activity, researchers can ask which combinations of land use, transport, and storage would produce the observed sequence. Some combinations can be excluded by independently established dates or by evidence about the composition of the deposited material. Others may remain compatible with the available record. The resulting reconstruction may be less precise about a single starting year, but more explicit about what its precision depends on. That tradeoff is an improvement when a precise date would otherwise conceal an unsupported assumption about how soil traveled from a field to the lake."
+        ]
+      }
+    ],
+    "thesis": "Sediment records remain useful when the links between land use, transport, storage, and corroborating evidence are examined rather than assumed.",
+    "viewpoints": "The author qualifies a direct reading of deposition as the onset of cultivation, then proposes a more explicit reconstruction of the causal pathway.",
+    "analysis": [
+      "Introduces a familiar dating practice and distinguishes physical continuity from stability in what it indicates.",
+      "Uses hypothetical delivery changes to show why deposition does not directly date cultivation.",
+      "Qualifies corroboration by examining shared vulnerabilities and dependent dating.",
+      "Separates an improved chronology from still-unresolved source attribution.",
+      "Recommends a constructive use of cores that makes assumptions and uncertainty explicit."
+    ],
+    "questions": [
+      {
+        "id": "rc-sediment-records-1",
+        "chapter": "ch33",
+        "family": "Main point",
+        "difficulty": "Advanced",
+        "stem": "Which statement best expresses the passage’s main point?",
+        "choices": [
+          "Sediment cores should be replaced by independently dated maps when reconstructing cultivation.",
+          "Sediment sequences remain useful, but dating human activity from them requires examining transport, storage, and the basis of corroboration.",
+          "Combining several environmental records generally yields a more precise starting date for cultivation.",
+          "Changes in drainage explain mineral increases more reliably than changes in cultivation do.",
+          "Environmental reconstruction should focus on causal mechanisms rather than on historical dates."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The last paragraph explicitly retains cores; the maps illustrate a check rather than a replacement.",
+          "This preserves both the critique of direct dating and the constructive, qualified use of cores developed across the passage.",
+          "The author qualifies corroboration and accepts reduced precision; adding records alone is not the endorsed solution.",
+          "The channel is a possible mechanism in a hypothetical case, not a general comparative finding.",
+          "The passage revises how dates are inferred; it does not abandon dating in favor of a different objective."
+        ],
+        "evidence": "¶1 introduces the dating assumption; ¶2–4 examine its dependencies; ¶5 retains cores while revising their interpretation.",
+        "hint": "Look for an answer that includes both the limitation and the use that survives it.",
+        "skills": [
+          "Main point",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-sediment-records-2",
+        "chapter": "ch34",
+        "family": "Organization",
+        "difficulty": "Advanced",
+        "stem": "What role does the hypothetical watershed in the second paragraph play?",
+        "choices": [
+          "It identifies the actual source of sediment in the reconstruction discussed in the opening paragraph.",
+          "It shows that historical descriptions supply more dependable evidence than physical samples.",
+          "It explains why cultivation need not affect the amount of loose soil produced.",
+          "It demonstrates how a change in delivery can separate a depositional increase from an increase in cultivation.",
+          "It supplies evidence that drainage changes usually precede agricultural expansion."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The case is expressly hypothetical and establishes a possibility, not a finding about a particular historical lake.",
+          "The comparison between physical and written evidence is not its task; both later receive scrutiny.",
+          "The passage accepts cultivation as a source of loose soil and questions the connection to what is deposited.",
+          "The marsh and channel hold cultivation area fixed while changing delivery, exposing the dating assumption.",
+          "No frequency or usual ordering is established; the example places the drainage change after cultivation begins."
+        ],
+        "evidence": "¶2 holds cultivated area constant while a new route increases deposition.",
+        "hint": "Ask which relationship the example changes while leaving another factor fixed.",
+        "skills": [
+          "Organization",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-sediment-records-3",
+        "chapter": "ch31",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which claim about agreement between records is most strongly supported?",
+        "choices": [
+          "It cannot confirm any hypothesis if the records share a transport route.",
+          "It is more informative about a proposed match when dating did not presuppose that match and relevant vulnerabilities differ.",
+          "It establishes the source of deposited soil once the records are dated independently.",
+          "It requires written evidence to be checked against the sediment chronology.",
+          "It is useful primarily because it eliminates uncertainty about the exact date of cultivation."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The author identifies a vulnerability, not a rule making shared-route evidence worthless.",
+          "This tracks the two conditions identified in paragraph 3 without converting them into a guarantee.",
+          "Paragraph 4 explicitly leaves the source contribution unresolved despite independent dating.",
+          "Using the sediment chronology to date a confirming document is the circularity the author warns about.",
+          "Paragraph 5 accepts less exact dates; usefulness does not depend on eliminating uncertainty."
+        ],
+        "evidence": "¶3 specifies independent dating and differing vulnerabilities; ¶4 limits what independent dates establish.",
+        "hint": "Distinguish a condition that improves corroboration from a guarantee that settles every question.",
+        "skills": [
+          "Inference",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-sediment-records-4",
+        "chapter": "ch32",
+        "family": "Meaning in context",
+        "difficulty": "Advanced",
+        "stem": "In the first paragraph, the contrast between two kinds of “continuity” primarily distinguishes",
+        "choices": [
+          "an uninterrupted physical sequence from a stable connection between that sequence and the activity being reconstructed.",
+          "a constant rate of deposition from equal intervals between surviving written documents.",
+          "the physical age of sediment from the accuracy of methods used to date it.",
+          "a single cause of erosion from several causes acting at the same time.",
+          "continuous cultivation from intermittent agricultural settlement."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The core may be continuous while changes in delivery alter what its mineral content indicates about cultivation.",
+          "The paragraph does not claim a constant rate or compare equal document intervals.",
+          "Dating accuracy matters later, but this contrast concerns the relation between activity and preserved material.",
+          "Multiple causes help explain the problem, but the two senses of continuity are not numbers of causes.",
+          "The text does not establish either pattern of settlement; the contrast is about records and inference."
+        ],
+        "evidence": "¶1’s last sentence is explained by the transport changes in ¶2.",
+        "hint": "Read the final sentence of paragraph 1 together with the example that follows it.",
+        "skills": [
+          "Meaning in context",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-sediment-records-5",
+        "chapter": "ch31",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "Which new finding would most directly challenge an inference that a mineral increase marks the onset of farming?",
+        "choices": [
+          "Farmers in the region used more than one crop variety.",
+          "The mineral layer can be dated more precisely than earlier layers.",
+          "Independently dated records show cultivation was already extensive before the increase, when a delivery route subsequently changed.",
+          "The lake contains a continuous sequence extending far before the increase.",
+          "A document assigned a date using the mineral increase describes the arrival of farming."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Crop variety does not locate the onset relative to deposition.",
+          "A more precise date for the deposit does not show that it dates the onset of farming.",
+          "This independently separates farming from the later deposit and supplies a possible intervening delivery change.",
+          "Physical continuity alone is the premise the author distinguishes from interpretive continuity.",
+          "The assigned date depends on the same proposed link and cannot independently test it."
+        ],
+        "evidence": "¶2 introduces delivery changes; ¶3–4 explain why independently dated earlier cultivation challenges the original chronology.",
+        "hint": "Choose evidence that breaks the proposed temporal identification without relying on it for its date.",
+        "skills": [
+          "Application",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-sediment-records-6",
+        "chapter": "ch34",
+        "family": "Argument role",
+        "difficulty": "Advanced",
+        "stem": "Why does paragraph 4 distinguish newly eroded fields from older stream-bank deposits?",
+        "choices": [
+          "To show that the independent maps cannot establish when fields expanded.",
+          "To argue that older deposits are a more probable source than newly eroded fields.",
+          "To reject the channel explanation because it leaves more than one source possible.",
+          "To show that improved chronology can leave the relative contribution of sources unresolved.",
+          "To establish that independently dated evidence is unnecessary if material composition is known."
+        ],
+        "answer": 3,
+        "explanations": [
+          "The maps support the earlier expansion; the unresolved question concerns source contributions.",
+          "The text does not rank the two sources by probability.",
+          "Incomplete source attribution does not refute the delivery account; the author separates these questions.",
+          "The distinction limits what the improved dating establishes while retaining its value.",
+          "Composition and dates can both exclude accounts; neither is declared generally unnecessary."
+        ],
+        "evidence": "¶4 separates reconsidering the date of agricultural expansion from measuring each source’s contribution.",
+        "hint": "Identify which question has improved evidence and which still needs evidence.",
+        "skills": [
+          "Argument role",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-sediment-records-7",
+        "chapter": "ch33",
+        "family": "Author attitude",
+        "difficulty": "Advanced",
+        "stem": "The author’s attitude toward a less precise reconstruction is best described as",
+        "choices": [
+          "resignation that environmental evidence cannot support historical inquiry.",
+          "approval when reduced precision makes otherwise hidden inferential assumptions explicit.",
+          "preference for uncertainty even when more precise dates are independently justified.",
+          "skepticism that combining evidence can improve an account.",
+          "confidence that acknowledging uncertainty resolves disagreement between reconstructions."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The passage retains a productive role for environmental evidence.",
+          "The final sentence endorses this tradeoff under the specified condition of avoiding unsupported precision.",
+          "The endorsement is conditional, not a general preference for imprecision.",
+          "Paragraphs 3–4 explicitly allow improvement through suitably evaluated evidence.",
+          "Explicit limits can leave several accounts compatible; acknowledgement does not settle every disagreement."
+        ],
+        "evidence": "¶5 calls the tradeoff an improvement when an exact date would conceal an unsupported assumption.",
+        "hint": "Preserve the condition attached to the author’s favorable judgment.",
+        "skills": [
+          "Author attitude",
+          "whole-passage interpretation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "restoration-states",
+    "title": "Extended comparative humanities · Which state should restoration reveal?",
+    "groups": [
+      {
+        "title": "Passage A · Selective intervention",
+        "paragraphs": [
+          "A damaged work of art is often described as a record of everything that has happened to it. That description has encouraged a presumption against removing later alterations: each repainting or repair may document a meaningful episode in the work's life. The presumption is valuable, particularly where an apparently disfiguring addition turns out to have been authorized by the artist. But a history of interventions does not automatically tell us which features should govern present display. A recent coating can obscure the spatial relations that made an earlier composition intelligible. To preserve that coating without considering its effects is to make a choice about interpretation, just as removing it would be.",
+          "Restoration should therefore begin by specifying the question a proposed intervention is meant to answer. If the aim is to make a well-documented composition visible, evidence of the earlier state and evidence about the risks of treatment are both essential. A reliable photograph may support a claim about an arrangement while leaving colors uncertain; analysis of materials may narrow that uncertainty without establishing every detail. The appropriate response can be a limited intervention that reveals what is supported and leaves disputed areas unresolved. The fact that a perfect recovery is unavailable does not establish that every improvement in visibility is unjustified.",
+          "This approach gives neither the earliest state nor the latest state automatic priority. It requires an account of what viewers would gain and what historical evidence would be lost. Documentation before treatment matters, but it cannot preserve every property of the object being changed. Where an addition carries substantial evidence of later use, that loss may outweigh improved access to the earlier composition. Where an obscuring layer contributes little to the questions the institution can responsibly address, selective removal may be warranted. The decision remains revisable as evidence changes; a reasoned preference for one treatment is not a claim that the work has only one legitimate history."
+        ]
+      },
+      {
+        "title": "Passage B · Future inquiry",
+        "paragraphs": [
+          "Proposals to recover an earlier composition usually acknowledge uncertainty about what that composition looked like. They less often examine the prior choice of treating its appearance as the principal question. An institution can investigate how a work became an object of worship, teaching, or public commemoration. Later repainting may be central evidence for such inquiries, even when it interferes with appreciation of an earlier design. Calling the layer an obstruction already describes it relative to one purpose. It does not determine the importance of that purpose compared with other ways of understanding the work.",
+          "The difficulty is especially clear when an addition has little surviving documentation. Lack of records can make it hard to assign a date or identify the people who used it. Yet that same absence can make the material addition unusually valuable: it may be the only surviving evidence of an episode. It would be a mistake to infer low historical significance directly from a shortage of information. Examination before treatment can reveal evidence, but an institution should not assume that everything worth discovering will be recognizable within the time allotted to a restoration project. A photograph of the surface preserves some information while leaving other material relations unavailable for later investigation.",
+          "These considerations do not establish a ban on intervention. Some additions threaten the physical survival of the work, and leaving them untouched can destroy the very record one hopes to retain. They do support a demanding burden of justification when removal is proposed chiefly to improve the readability of a preferred earlier state. The relevant comparison is not simply between a clear image and an obscured one. It is between different possibilities of future inquiry, some of which an irreversible treatment can foreclose. A responsible account must make that cost visible even when the treatment ultimately proceeds."
+        ]
+      }
+    ],
+    "thesis": "A conditionally defends selective restoration; B emphasizes how privileging an earlier appearance can sacrifice evidence and future questions.",
+    "viewpoints": "Both reject automatic rules and acknowledge limits to documentation. B gives additional attention to the prior selection of a restoration aim and to undocumented additions.",
+    "analysis": [
+      "A treats retaining or removing later layers as interpretive choices.",
+      "A links intervention to a specified question, sufficient evidence, and treatment risks.",
+      "A weighs gains against historical loss without granting chronological priority.",
+      "B questions the selection of earlier appearance as the dominant aim.",
+      "B explains why scarce documentation can increase the importance of material evidence.",
+      "B allows justified intervention while insisting on scrutiny of foreclosed inquiry."
+    ],
+    "questions": [
+      {
+        "id": "rc-restoration-states-1",
+        "chapter": "ch33",
+        "family": "Main point",
+        "difficulty": "Advanced",
+        "stem": "Which statement best captures the relationship between the passages?",
+        "choices": [
+          "A defends priority for the earliest state; B defends priority for the latest state.",
+          "A assesses intervention by specified gains and losses; B emphasizes how choosing the inquiry can undervalue later material evidence.",
+          "A denies that documentation can replace physical evidence; B argues that documentation is generally sufficient.",
+          "A discusses aesthetic judgment without evidence; B replaces aesthetic judgment with scientific dating.",
+          "A permits uncertain interventions; B permits intervention only when the earlier appearance is certain."
+        ],
+        "answer": 1,
+        "explanations": [
+          "A explicitly rejects automatic priority and B allows intervention; neither simple priority rule fits.",
+          "This preserves A’s conditional approach while identifying B’s distinctive concern about selecting the purpose and losing inquiry opportunities.",
+          "Both recognize limits to documentation, including photographs.",
+          "A demands evidence, and B’s concern is the choice of historical inquiry rather than substituting scientific dating.",
+          "B does not make certainty about earlier appearance its condition; it discusses physical survival and justification."
+        ],
+        "evidence": "¶2–3 explain A’s criteria; ¶4–6 question the priority assigned to appearance and stress future inquiry.",
+        "hint": "Compare the question each writer puts at the center of the decision.",
+        "skills": [
+          "Main point",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-restoration-states-2",
+        "chapter": "ch32",
+        "family": "Meaning in context",
+        "difficulty": "Advanced",
+        "stem": "B’s discussion of the term “obstruction” most directly challenges the assumption that",
+        "choices": [
+          "physical layers can alter what a viewer sees.",
+          "earlier compositions can ever be investigated using photographs.",
+          "describing a layer relative to one purpose settles its importance relative to competing purposes.",
+          "later repainting always lacks documentation.",
+          "an institution must consider more than one possible historical inquiry."
+        ],
+        "answer": 2,
+        "explanations": [
+          "B accepts that a layer can interfere with appreciation; the issue is how that effect is valued.",
+          "Photographic recovery is not the target of this claim.",
+          "The term identifies interference relative to an aim without establishing that aim’s priority.",
+          "B discusses a shortage of documents in some cases rather than asserting that all later layers are undocumented.",
+          "B encourages precisely that consideration rather than challenging it."
+        ],
+        "evidence": "¶4 identifies obstruction as a purpose-relative description and separates description from priority.",
+        "hint": "Ask what the description establishes and what further value judgment it leaves open.",
+        "skills": [
+          "Meaning in context",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-restoration-states-3",
+        "chapter": "ch31",
+        "family": "Agreement",
+        "difficulty": "Advanced",
+        "stem": "Which proposition would both authors most clearly accept?",
+        "choices": [
+          "Keeping a later layer in place is always the least interpretive choice.",
+          "A photograph taken before treatment preserves all the evidence relevant to future study.",
+          "An earlier composition should be revealed whenever its arrangement is well documented.",
+          "Documenting an addition before removal need not preserve all its value as physical evidence.",
+          "Intervention is justified only when necessary to prevent physical destruction."
+        ],
+        "answer": 3,
+        "explanations": [
+          "A explicitly describes non-removal as an interpretive choice; neither makes it neutral by default.",
+          "Both explicitly limit what documentation preserves.",
+          "A also considers losses and risks; B challenges automatic priority for visibility.",
+          "A’s paragraph 3 and B’s paragraph 5 both identify evidence that documentation can fail to preserve.",
+          "B offers preservation as a reason that can justify action, not as the only possible reason; A permits selective removal for other gains."
+        ],
+        "evidence": "¶3 says documentation cannot preserve every property; ¶5 identifies limits to surface photographs.",
+        "hint": "Find a shared explicit commitment, not merely similar vocabulary.",
+        "skills": [
+          "Agreement",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-restoration-states-4",
+        "chapter": "ch34",
+        "family": "Organization",
+        "difficulty": "Advanced",
+        "stem": "The physical-survival example in B’s final paragraph serves primarily to",
+        "choices": [
+          "qualify the opposition to removal by showing a cost of non-intervention.",
+          "refute A’s claim that selective removal can be warranted.",
+          "establish that conservation decisions should ignore interpretive purposes.",
+          "show that later additions usually damage the original material.",
+          "withdraw the concern about irreversible loss raised in the preceding paragraph."
+        ],
+        "answer": 0,
+        "explanations": [
+          "The example explains why B’s concerns do not establish a ban: leaving an addition can destroy evidence too.",
+          "It is compatible with A’s conditional permission rather than a refutation.",
+          "The subsequent discussion still evaluates interpretive purposes and future inquiry.",
+          "The text says some additions threaten survival and supplies no frequency estimate.",
+          "The concern remains central after the example; it is qualified, not withdrawn."
+        ],
+        "evidence": "¶6 moves from rejecting a ban to retaining a demanding justification for appearance-driven removal.",
+        "hint": "Distinguish a qualification of a concern from abandonment of it.",
+        "skills": [
+          "Organization",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-restoration-states-5",
+        "chapter": "ch32",
+        "family": "Application",
+        "difficulty": "Advanced",
+        "stem": "An institution concludes, “We found almost no documents about this repainting, so it has little historical value.” Which response is most consistent with B?",
+        "choices": [
+          "The conclusion is warranted if the earlier composition can be reconstructed exactly.",
+          "The missing records can make the repainting especially important as surviving evidence, so the conclusion needs further support.",
+          "The conclusion fails because all later additions are more important than earlier compositions.",
+          "The institution should photograph the layer, which fully resolves the evidential concern.",
+          "The lack of records proves that the repainting was used in public worship."
+        ],
+        "answer": 1,
+        "explanations": [
+          "Exact recovery of the earlier state does not settle the later layer’s historical value.",
+          "B explicitly distinguishes difficulty interpreting evidence from evidence of low significance.",
+          "B does not rank all later additions above earlier states.",
+          "B identifies information a photograph may fail to preserve.",
+          "Worship is one possible inquiry, not an established use in this case."
+        ],
+        "evidence": "¶5 explains why scarce documentation can increase the importance of the surviving material.",
+        "hint": "Separate uncertainty about significance from evidence that significance is low.",
+        "skills": [
+          "Application",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-restoration-states-6",
+        "chapter": "ch33",
+        "family": "Inference",
+        "difficulty": "Advanced",
+        "stem": "Which claim about A is best supported?",
+        "choices": [
+          "A would regard any reconstruction that leaves disputed areas unresolved as a failed restoration.",
+          "A would accept selective removal solely because an institution has selected appearance as its purpose.",
+          "A allows that the evidential importance of a later addition can outweigh gains in access to an earlier composition.",
+          "A treats the latest appearance as authoritative unless physical survival is threatened.",
+          "A thinks changes in evidence cannot alter a justified treatment decision."
+        ],
+        "answer": 2,
+        "explanations": [
+          "Paragraph 2 expressly permits a limited intervention with unresolved areas.",
+          "A additionally requires consideration of evidence, risk, gain, and historical loss.",
+          "Paragraph 3 states this possibility directly; A does not automatically privilege visibility.",
+          "A rejects automatic priority for both earliest and latest states.",
+          "A explicitly describes the decision as revisable when evidence changes."
+        ],
+        "evidence": "¶3 weighs later-use evidence against improved access and rejects automatic chronological priority.",
+        "hint": "Retain the tradeoff A explicitly permits rather than simplifying it into a fixed rule.",
+        "skills": [
+          "Inference",
+          "whole-passage interpretation"
+        ]
+      },
+      {
+        "id": "rc-restoration-states-7",
+        "chapter": "ch34",
+        "family": "Comparative structure",
+        "difficulty": "Advanced",
+        "stem": "Which description best captures the argumentative progression of B?",
+        "choices": [
+          "It supplies new evidence of an original composition and then recommends reconstructing it.",
+          "It dismisses material study, substitutes documentary evidence, and proposes a universal preservation rule.",
+          "It questions the priority of a restoration aim, explains a risk of undervaluing additions, and qualifies its warning while retaining a burden of justification.",
+          "It endorses a ban on removal, presents an exception, and concludes that all other cases require no action.",
+          "It identifies a weakness in A’s dating method and resolves it with a more accurate method."
+        ],
+        "answer": 2,
+        "explanations": [
+          "B does not reconstruct any specific composition.",
+          "B values material evidence and does not propose a universal rule against treatment.",
+          "This follows the movement from purpose selection in paragraph 4 through evidential loss in paragraph 5 to qualification in paragraph 6.",
+          "B explicitly says its considerations do not establish a ban and does not exhaust possible justifications.",
+          "The central concern is the purpose and cost of intervention, not a competing technique for dating."
+        ],
+        "evidence": "¶4 questions purpose selection; ¶5 examines scarce documentation; ¶6 rejects a ban but retains scrutiny.",
+        "hint": "Map the three paragraphs separately, preserving what the last paragraph qualifies.",
+        "skills": [
+          "Comparative structure",
+          "whole-passage interpretation"
+        ]
+      }
+    ]
+  },
+  {
     "id": "rc26-review-standards",
     "title": "Law · Reasons and the scope of appellate review (fictional jurisdiction)",
     "groups": [

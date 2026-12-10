@@ -31,7 +31,8 @@ with TemporaryDirectory() as web_root:
                 sample = (
                     "home", "ch1", "ch8", "ch10", "ch12", "ch13", "ch16", "ch17",
                     "ch19-s11", "ch20", "ch22", "ch24", "ch26-s7", "logical/lr-applied-01",
-                    "ch32", "ch36", "reading/labels-and-ownership", "textbook", "lab-proof",
+                    "ch32", "ch36", "reading/labels-and-ownership", "reading/sediment-records",
+                    "reading/restoration-states", "textbook", "lab-proof",
                     "predicate/order", "predicate/proofs", "cumulative/formal", "reading/shared-gate",
                     "exams", "progress", "settings", "law-foundations/lf-01", "jd-next",
                     "jd-lesson/jd-08", "jd-brief/jd-case-hawkins",
