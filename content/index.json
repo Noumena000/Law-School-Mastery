@@ -26,56 +26,72 @@
   {
     "id": "ch35",
     "title": "Authorial Intention and Rhetorical Purpose",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-review-standards",
+    "officialPractice": "Question 2: identify the function of a detail in the author's reasoning."
   },
   {
     "id": "ch36",
     "title": "Tone, Attitude, and Perspective",
     "part": 6,
-    "readingPractice": "measured-praise"
+    "readingPractice": "measured-praise",
+    "officialPractice": "Question 1: infer the author's attitude from evaluative language."
   },
   {
     "id": "ch37",
     "title": "Explicit and Implicit Claims",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-hearing-access",
+    "officialPractice": "Question 5: distinguish an inferred commitment from an explicit statement."
   },
   {
     "id": "ch38",
     "title": "Textual Inference and Entailment",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-migratory-measure",
+    "officialPractice": "Questions 5–7: compare the evidence for competing inferences and applications."
   },
   {
     "id": "ch39",
     "title": "Evidence, Examples, and Argumentative Roles",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-narrative-gaps",
+    "officialPractice": "Question 2: distinguish the role of an example from its subject matter."
   },
   {
     "id": "ch40",
     "title": "Comparative Reading and Multiple Perspectives",
     "part": 6,
-    "readingPractice": "labels-and-ownership"
+    "readingPractice": "labels-and-ownership",
+    "officialPractice": "Questions 8–14: read each passage separately, then compare their commitments."
   },
   {
     "id": "ch41",
     "title": "Legal and Humanities Passages",
     "part": 6,
-    "readingPractice": "written-reasons"
+    "readingPractice": "written-reasons",
+    "officialPractice": "Questions 4–5: work through the historical legal passage using only its stated information."
   },
   {
     "id": "ch42",
     "title": "Scientific and Social Science Passages",
     "part": 6,
-    "readingPractice": "stream-sampling"
+    "readingPractice": "stream-sampling",
+    "officialPractice": "Questions 6–7 and 8–14: track explanatory mechanisms and competing scientific claims; treat the sample passages as historical texts, not current scientific guidance."
   },
   {
     "id": "ch43",
     "title": "Ambiguity, Scope, and Interpretive Constraints",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-migratory-measure",
+    "officialPractice": "Questions 4–6: examine scope, qualifications, and contextual meaning in the choices."
   },
   {
     "id": "ch44",
     "title": "Advanced Reading Comprehension Workshop",
-    "part": 6
+    "part": 6,
+    "readingPractice": "rc26-hearing-access",
+    "officialPractice": "Complete Questions 1–14 as four untimed passage sets; separate unfamiliar attempts from review of earlier assignments."
   },
   {
     "id": "ch45",

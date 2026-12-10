@@ -567,6 +567,8 @@ try:
         assert "section-check-editorial-19-03" in exported_textbook
         assert "section-check-editorial-24-bayes" in exported_textbook
         assert "section-check-editorial-30-layers" in exported_textbook
+        assert "lesson-rc26-31-1" in exported_textbook
+        assert "Capstone: a complete untimed evidence trace" in exported_textbook
         assert "Capstone: coordinating the standards of rational evaluation" in exported_textbook
         assert "Extended reasoning and independent transfer" in exported_textbook
         assert "Pairwise compatibility does not settle a whole theory" in exported_textbook

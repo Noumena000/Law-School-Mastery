@@ -193,3 +193,38 @@ test('integration bank items provide distinct transfer practice without changing
  const fixed=new Set(forms.flatMap(f=>f.sections.flatMap(s=>s.ids)));
  assert(extra.every(q=>!fixed.has(q.id)));
 });
+
+
+test('reading editorial continuation has new evidence-linked passage and chapter practice',()=>{
+ const sets=JSON.parse(read('data/reading.json')).filter(p=>p.id.startsWith('rc26-'));
+ assert.equal(sets.length,4);
+ assert.equal(sets.filter(p=>p.groups.length===2).length,1);
+ for(const set of sets){
+  assert.equal(set.questions.length,7);
+  assert(set.groups.flatMap(g=>g.paragraphs).join(' ').split(/\s+/).length>=350);
+  assert.equal(set.analysis.length,set.groups.flatMap(g=>g.paragraphs).length);
+  assert(set.questions.every(q=>q.choices.length===5&&q.explanations.length===5&&q.hint&&q.evidence.includes('¶')));
+ }
+ const items=JSON.parse(read('data/lesson-practice.json')).filter(q=>q.id.startsWith('lesson-rc26-'));
+ assert.equal(items.length,41);
+ for(let n=31;n<=44;n++){
+  assert(items.filter(q=>q.chapter==='ch'+n).length>=2);
+  assert(read('content/chapters/'+n+'.txt').includes('## Guided practice'));
+ }
+ assert(items.every(q=>q.hint&&q.choices.length===5&&q.explanations.length===5));
+ const fixed=new Set(JSON.parse(read('data/exam-forms.json')).flatMap(f=>f.sections.flatMap(s=>s.ids)));
+ assert(sets.flatMap(s=>s.questions).every(q=>!fixed.has(q.id)));
+});
+
+
+test('all reading chapters assign authentic practice with official source links',()=>{
+ const chapters=JSON.parse(read('content/index.json')).filter(ch=>ch.part===6);
+ assert.equal(chapters.length,14);
+ assert(chapters.every(ch=>ch.officialPractice&&ch.readingPractice));
+ const url='https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions';
+ for(const path of ['scripts/app.mjs','scripts/export.mjs']){
+  const source=read(path);
+  assert(source.includes('officialPractice')&&source.includes(url)&&source.includes('official explanations'));
+ }
+ assert(html.includes(url));
+});

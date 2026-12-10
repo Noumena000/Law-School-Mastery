@@ -1,5 +1,9 @@
 # Law School Mastery progress
 
+## Reading Comprehension continuation (candidate)
+
+Chapters 31–44 have received the latest substantive review. Added 41 chapter exercises and 28 questions across four original extended passage sets, for 828 objective items and 150 RC questions across 30 sets. All 14 reading lessons now have at least ten linked items and chapter-specific official LSAC sample assignments, with links to official explanations. Prior PR #20 merged and its final regression run succeeded. Current candidate regression and publication are pending. Resume at Chapter 45; 42 lessons remain. See [reading review](docs/READING_REVIEW_2026-12.md).
+
 ## Scope consolidation (current candidate)
 
 The owner has narrowed the project to LSAT preparation, legal reasoning, JD-Next and law school foundations. General philosophy and advanced academic logic development belong in the separate Philosophy Mastery repository. Existing advanced resources are supplementary reference; GRE is deferred and omitted from active menus, with its direct route preserved. Homepage, track directory, export title and permanent standards reflect this scope. Targeted edits to Chapters 31, 32, 35, 43, 53 and 54 distinguish overlapping concepts and remove redundant explanation; these are not full chapter reviews. Resume the full pass at Chapter 31, prioritizing exam relevance and legal applications. No chapters, assessments or learner records were deleted. PR #20's initial regression run reported 35/36 Node tests passing and mobile WebKit passing; a matcher for hyphenated exercise IDs was corrected. Fresh regression, editions and live deployment remain unverified.

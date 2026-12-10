@@ -164,7 +164,7 @@ async function lesson(c,id,focusQuestion) {
   const titles=n=>chapters.find(ch=>ch.id==='ch'+n)?.title||'Chapter '+n;
   const previous=Number(id.slice(2))-1,next=previous+2;
   const check=assessments.find(a=>a.chapter===id);
-  const {readingPractice,writingPractice=[]}=chapters.find(ch=>ch.id===id)||{};
+  const {readingPractice,writingPractice=[],officialPractice}=chapters.find(ch=>ch.id===id)||{};
   c.body.innerHTML='<div class="course-actions print-exclude"><button data-mark>Bookmark chapter</button><button data-print>Print chapter</button></div>'+
     '<p>Related foundations · '+prerequisites.split(',').map(n=>link('ch'+n,titles(n))).join(' · ')+'</p>'+
     parts.map(block=>{
@@ -173,6 +173,7 @@ async function lesson(c,id,focusQuestion) {
       return '<section><h2>'+esc(head)+'</h2>'+content.split('\n').filter(Boolean).map(paragraph).join('')+
         (answer?disclosure('Review reasoning',paragraph(answer)):'')+'</section>';
     }).join('')+(readingPractice?'<p>'+link('reading/'+readingPractice,'Open the original reading practice')+'</p>':'')+
+    (officialPractice?'<section class="official-card"><h2>Official LSAT practice</h2>'+paragraph(officialPractice)+'<p><a href="https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions" target="_blank" rel="noopener noreferrer">Open authentic LSAC questions and official explanations</a>. Answer before revealing LSAC’s explanation; compare the decisive evidence and the strongest rejected option. Repeated assignments are review, not new questions.</p></section>':'')+
     (writingPractice.length?'<h2>Further model essays</h2>'+list(writingPractice.map(item=>link('writing/'+item.id,item.title))):'')+
     '<section data-lesson-practice><h2>Apply the method</h2></section><div data-assessment-slot></div>'+
     '<h2>References</h2>'+list(sources.trim().split(',').map(reference))+

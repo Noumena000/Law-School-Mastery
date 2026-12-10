@@ -1,5 +1,9 @@
 # Test report
 
+## Reading Comprehension candidate
+
+The prior integration and scope consolidation release PR #20 passed [regression run 48325989904](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48325989904) after the exact identifier matcher was corrected, and merged into main. The new reading candidate retains prior bank objects, fixed exam forms and existing question identifiers. Source checks verified new passage structure, question keys and rationales, and original reading-practice links. New official assignments link to LSAC; no official test material is copied. The new regression and edition workflow is required before publication can be verified.
+
 ## Scope consolidation candidate
 
 The initial PR #20 run [48322965103](https://github.com/Noumena000/Law-School-Mastery/actions/runs/48322965103) passed mobile WebKit and 35 of 36 Node tests. The failing integration test counted five rather than six Chapter 27 checks because its identifier matcher excluded hyphenated suffixes (e.g. only-if). Corrected the matcher without renaming questions or relaxing the count. Subsequent source checks and a fresh workflow are required; do not treat the earlier partial pass as a release. Scope changes preserve all published routes, metadata headers, question banks and saved record schemas.
