@@ -108,3 +108,7 @@ The two new six-question reading sets test scientific study design and comparati
 ## December 9, 2026: full reading of Chapters 1–19
 
 See the [per-chapter editorial record](docs/EDITORIAL_REVIEW_2026-12.md) for reviewed reasoning, source checks, corrections and limitations. Corrected ability versus actual-action translation, singleton-class opposition, formula validity terminology and outdated practice guidance. Added 89 original selectable applications with complete distractor feedback and optional hints. New examples distinguish joint consistency, evidential defeaters, compound rule positions, directed relation arguments, distinct existential witnesses and indirect proof. This is internal academic review, not independent validation.
+
+## December 9, 2026: Reading Comprehension foundations audit response
+
+Chapters 31–34 received sustained additional instruction, sixteen new recorded applications and two longer original reading sets with fourteen questions. Full chapter reading and internal key/distractor review are recorded in [Reading foundations review](docs/READING_FOUNDATIONS_REVIEW_2026-12.md). Existing question records remain identical; fixed exams are unchanged. Export now includes separate application stimuli and hints. Local Node tests pass; browser, mobile and edition checks are delegated to the existing PR workflow because local Chromium is unavailable. Independent expert and target-learner reviews remain open.
