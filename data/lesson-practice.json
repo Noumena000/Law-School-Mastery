@@ -1552,5 +1552,221 @@
       "This preserves the denominator and quantifier."
     ],
     "hint": "Identify the period and the group to which the majority claim applies."
+  },
+  {
+    "id": "lesson-writing26-45-1",
+    "chapter": "ch45",
+    "concept": "writing-plan",
+    "family": "Planning",
+    "difficulty": "Applied",
+    "stem": "A writing prompt asks whether a town should replace all staffed service counters with kiosks. Which plan most directly addresses the competing concerns of speed and access?",
+    "choices": [
+      "List every perspective without choosing a policy.",
+      "Argue for kiosks because technology is modern.",
+      "Recommend kiosks for routine tasks while retaining staff for residents who need assistance; explain how the arrangement addresses both concerns.",
+      "Assert that everyone prefers staffed counters.",
+      "Discuss whether unrelated towns have lower taxes."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Listing views is not a defended decision.",
+      "Modernity does not establish a relevant benefit.",
+      "This chooses a policy and identifies the reasons it must defend.",
+      "The universal preference is unsupported.",
+      "Tax comparisons do not address the specified tradeoff."
+    ],
+    "hint": "Look for a decision with an explicit reason connected to both concerns."
+  },
+  {
+    "id": "lesson-writing26-45-2",
+    "chapter": "ch45",
+    "concept": "writing-plan",
+    "family": "Planning",
+    "difficulty": "Applied",
+    "stem": "A learner has not yet written an essay but has identified a thesis, two supporting reasons, and the strongest objection. Which statement best describes the learner's progress?",
+    "choices": [
+      "They have completed the official writing requirement.",
+      "They have developed a useful plan, but it does not replace producing the required writing sample.",
+      "They have proved their thesis correct.",
+      "They should discard the objection to avoid weakening the essay.",
+      "They must choose whichever view appears first in the prompt."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Planning is not an approved writing sample.",
+      "Recognition and planning prepare for composition without replacing it.",
+      "A plan does not establish soundness.",
+      "Engaging a serious objection can strengthen the defense.",
+      "Order of presentation provides no reason to favor a view."
+    ],
+    "hint": "Distinguish learning activities from the official task."
+  },
+  {
+    "id": "lesson-writing26-45-3",
+    "chapter": "ch45",
+    "concept": "writing-plan",
+    "family": "Planning",
+    "difficulty": "Applied",
+    "stem": "A writer proposes shared neighborhood study rooms. An opposing perspective values central access to rare materials. Which next move is most useful?",
+    "choices": [
+      "Repeat the thesis in stronger language.",
+      "Say the opposing view is irrational.",
+      "Ignore the objection because it concerns a different arrangement.",
+      "Explain whether a shared catalog and delivery service can preserve access, and acknowledge any remaining limitation.",
+      "Change the subject to the history of libraries."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Repetition supplies no response.",
+      "Dismissal does not address the reason.",
+      "The objection concerns a relevant cost.",
+      "This evaluates whether the proposed alternative meets the competing value.",
+      "Background history does not resolve the tradeoff."
+    ],
+    "hint": "Take the opposing concern seriously without assuming it defeats the thesis."
+  },
+  {
+    "id": "lesson-writing26-46-1",
+    "chapter": "ch46",
+    "concept": "thesis-scope",
+    "family": "Thesis scope",
+    "difficulty": "Applied",
+    "stem": "A prompt asks whether a university should record seminars. Evidence favors access for absent students but identifies confidentiality concerns during discussion. Which thesis most precisely addresses the evidence?",
+    "choices": [
+      "Record all seminars regardless of content.",
+      "Do not discuss confidentiality in the essay.",
+      "Recording is an interesting issue.",
+      "Students should always be able to access everything.",
+      "Record nonconfidential instructional portions and provide equivalent nonrecorded access for sensitive discussion."
+    ],
+    "answer": 4,
+    "explanations": [
+      "This ignores a stated limitation.",
+      "Avoiding an objection is not a thesis.",
+      "This does not decide the issue.",
+      "The universal claim is broader than the reasons.",
+      "This proposes a decision with a boundary linked to the competing concerns."
+    ],
+    "hint": "Identify what the evidence supports and where it stops."
+  },
+  {
+    "id": "lesson-writing26-46-2",
+    "chapter": "ch46",
+    "concept": "thesis-scope",
+    "family": "Thesis scope",
+    "difficulty": "Applied",
+    "stem": "Which qualification supplies an operational boundary for a public-records publication policy?",
+    "choices": [
+      "Publish records unless they contain identifying medical information that cannot be redacted.",
+      "Publish records when publication is good.",
+      "Publish records except when convenient not to do so.",
+      "Publish records if everyone agrees.",
+      "Publish records whenever the policy is appropriate."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The exception identifies a class of cases and a reason for treating them differently.",
+      "The condition merely restates an evaluation.",
+      "Convenience does not specify a defensible threshold.",
+      "Unanimity is a separate and unsupported requirement.",
+      "Appropriateness repeats the question the policy should resolve."
+    ],
+    "hint": "Could a reader apply the condition to a concrete new case?"
+  },
+  {
+    "id": "lesson-writing26-46-3",
+    "chapter": "ch46",
+    "concept": "thesis-scope",
+    "family": "Thesis scope",
+    "difficulty": "Applied",
+    "stem": "An essay establishes only that a new scheduling system deserves a small pilot. Its thesis demands permanent adoption in every office. What is the central problem?",
+    "choices": [
+      "A pilot and permanent adoption are identical.",
+      "The thesis uses a policy term.",
+      "The conclusion extends beyond the strength and scope of the reasons.",
+      "A thesis must never recommend a policy.",
+      "The reasons should be removed to avoid uncertainty."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A limited trial differs from permanent universal adoption.",
+      "Terminology is not the defect.",
+      "Evidence supporting a trial does not by itself warrant unrestricted adoption.",
+      "Policy recommendations can be defensible theses.",
+      "Removing reasons weakens rather than repairs the defense."
+    ],
+    "hint": "Compare the conclusion actually supported with the conclusion asserted."
+  },
+  {
+    "id": "lesson-writing26-47-1",
+    "chapter": "ch47",
+    "concept": "argument-warrant",
+    "family": "Warrants",
+    "difficulty": "Applied",
+    "stem": "A survey shows residents misunderstand fee notices. Which additional finding most directly supports the claim that a plain-language redesign would improve comprehension?",
+    "choices": [
+      "Many residents dislike the fee.",
+      "A controlled pilot found substantially better comprehension using the redesigned notice.",
+      "The original notices were printed on expensive paper.",
+      "Another town collects a different fee.",
+      "Residents sometimes read novels."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Dislike and comprehension are distinct.",
+      "The comparison bears directly on the proposed mechanism.",
+      "Printing cost does not establish comprehension.",
+      "A different fee is not evidence about the notice design.",
+      "Reading habits alone do not demonstrate the redesign's effect."
+    ],
+    "hint": "Identify evidence that tests the proposed change rather than merely the underlying problem."
+  },
+  {
+    "id": "lesson-writing26-47-2",
+    "chapter": "ch47",
+    "concept": "argument-warrant",
+    "family": "Warrants",
+    "difficulty": "Applied",
+    "stem": "Which statement supplies a normative warrant for requiring clear notice before a fee increase?",
+    "choices": [
+      "The notice is two pages long.",
+      "The town has six departments.",
+      "A redesigned notice might fit on one page.",
+      "People should have a meaningful opportunity to understand changes in charges that affect them.",
+      "Fees are collected quarterly."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Length is descriptive, not the value linking facts to the policy.",
+      "Department count is irrelevant.",
+      "Page length is a possible design fact, not a normative principle.",
+      "This explains why comprehension matters to the policy decision.",
+      "Collection frequency does not supply the stated value."
+    ],
+    "hint": "Look for the principle explaining why the observation matters."
+  },
+  {
+    "id": "lesson-writing26-47-3",
+    "chapter": "ch47",
+    "concept": "argument-warrant",
+    "family": "Warrants",
+    "difficulty": "Applied",
+    "stem": "A writer argues for an online appeals form because it is available after office hours and residents have reliable internet access. Why might these considerations function jointly?",
+    "choices": [
+      "The availability benefit depends on residents being able to use the online channel.",
+      "Each premise proves the other.",
+      "The two statements are logically identical.",
+      "Together they guarantee that every resident can appeal successfully.",
+      "Both premises are irrelevant to access."
+    ],
+    "answer": 0,
+    "explanations": [
+      "The practical benefit requires both conditions to be relevant to the intended users.",
+      "Neither statement entails the other.",
+      "They describe different conditions.",
+      "Other barriers may still exist.",
+      "Both bear on whether access can improve."
+    ],
+    "hint": "Ask whether the proposed benefit survives if one condition is absent."
   }
 ]
