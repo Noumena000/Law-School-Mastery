@@ -1,5 +1,9 @@
 # Law School Mastery progress
 
+## Assessment integrity candidate (December 11, 2026)
+
+Revised 14 original bank questions with closer distractors and individual explanations; expanded Chapters 53, 54, 58 and 60. Added a reproducible cue audit and a readiness warning. The remaining bank items require substantive review, not mechanical length matching. See [assessment integrity register](docs/ASSESSMENT_INTEGRITY.md). Regression and independent validation are pending.
+
 ## Reading Comprehension continuation (candidate)
 
 Chapters 31–44 have received the latest substantive review. Added 41 chapter exercises and 28 questions across four original extended passage sets, for 828 objective items and 150 RC questions across 30 sets. All 14 reading lessons now have at least ten linked items and chapter-specific official LSAC sample assignments, with links to official explanations. Prior PR #20 merged and its final regression run succeeded. Current candidate regression and publication are pending. Resume at Chapter 45; 42 lessons remain. See [reading review](docs/READING_REVIEW_2026-12.md).
