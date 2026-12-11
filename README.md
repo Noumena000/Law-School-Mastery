@@ -6,6 +6,10 @@ LSAT & Legal Reasoning Mastery is the core admissions-preparation textbook. It t
 
 Open the textbook or choose an untimed practice activity. The Logical Reasoning bank, Reading Comprehension laboratory, writing workshop and practice examinations use original unofficial materials. Visit [LawHub](https://lawhub.org/) for official test material and scaled results. This independent course is unaffiliated with LSAC.
 
+## Assessment quality and score interpretation
+
+Original practice is formative. A December 2026 audit found a substantial answer-length cue in the banks. Do not infer LSAT readiness or a scaled score from original question accuracy. Use fresh official LawHub PrepTests for readiness; see [assessment integrity register](docs/ASSESSMENT_INTEGRITY.md). Editorial difficulty labels are not calibrated.
+
 ## Instructional development
 
 The [permanent pedagogical standards](PEDAGOGICAL_STANDARDS.md) govern all tracks. The [instructional review register](INSTRUCTIONAL_REVIEW.md) records chapter-level review and the next revision for each published lesson. [Development instructions](AGENTS.md) apply the standards to future contributions.
