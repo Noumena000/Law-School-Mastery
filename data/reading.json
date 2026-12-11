@@ -124,7 +124,7 @@
           "Use surface maps to estimate pedestrian exposure, excluding sites where shade is known to affect ground temperatures.",
           "Install instruments wherever remotely measured temperatures depart from previous ground measurements.",
           "Choose the heat measure that best represents the city's most common planning objective.",
-          "Test a useful screening measure against diverse ground conditions.",
+          "Validate the screening measure for pedestrian exposure across diverse ground conditions.",
           "Use ground observations to identify which materials produce the greatest differences in surface temperatures."
         ],
         "explanations": [
