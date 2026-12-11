@@ -2,7 +2,7 @@
 
 ## Assessment integrity candidate (December 11, 2026)
 
-Revised 14 original bank questions with closer distractors and individual explanations; expanded Chapters 53, 54, 58 and 60. Added a reproducible cue audit and a readiness warning. The remaining bank items require substantive review, not mechanical length matching. See [assessment integrity register](docs/ASSESSMENT_INTEGRITY.md). Regression and independent validation are pending.
+Revised 14 original bank questions with closer distractors and individual explanations; expanded all nine Chapters 52–60 and added five lesson applications. Added a reproducible cue audit and a readiness warning. The remaining bank items require substantive review, not mechanical length matching. See [assessment integrity register](docs/ASSESSMENT_INTEGRITY.md). Regression and independent validation are pending.
 
 ## Reading Comprehension continuation (candidate)
 
