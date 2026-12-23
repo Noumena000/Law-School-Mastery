@@ -14,5 +14,10 @@ An incorrect answer took 12 seconds, and the correct one would use 30. What shou
 ## Independent mastery check
 Explain why five correct repetitions on the same recalled item supply limited evidence of mastery.
 :: Recall of the answer and repeated exposure can explain success. Fresh items using the same distinction provide stronger evidence of transferable reasoning.
+## A useful error taxonomy
+An error can originate before the choices are read (misidentified conclusion or task), during reasoning (reversed conditional or unsupported causal inference), during comparison (scope or modality shift), or during execution (unanswered due to time or a selection mistake). More than one cause can apply. Record the earliest decisive failure and a concrete repair.
+A high-confidence error deserves special attention because the learner had a reason that felt sufficient. Suppose the learner inferred that a sufficient condition was necessary and felt certain. The correction is to construct a countermodel, explain why the reverse does not follow, and practice the same relation with unfamiliar language. Low-confidence success also deserves review: a guessed correct answer provides weak evidence of a stable procedure.
+## An error-journal template
+For each reviewed official item record form and item identifier, first or repeated exposure, requested operation, initial answer and confidence, strongest competitor, decisive evidence, error mechanism, revised rule and a fresh follow-up. Store your own analysis rather than copying the official question. Revisit the rule after a delay and measure whether it works on unfamiliar material. Avoid converting the original course's raw accuracy into a scaled score.
 ## Summary and terms
 An error journal records a mechanism and a revised procedure. Confidence can be compared with outcomes across fresh items, using sample size as context.

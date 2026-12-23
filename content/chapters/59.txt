@@ -14,5 +14,10 @@ What should you do if the course does not yet have sufficient original passages 
 ## Independent mastery check
 Why should the simulation withhold explanations during a section?
 :: Explanations can alter the learner's approach or supply clues to later items. Deferred review isolates uninterrupted performance from feedback-assisted practice.
+## Choose a rehearsal that matches the question you want answered
+An original course simulation is useful for practicing navigation, section transitions, breaks and review habits. It cannot establish how LSAC would scale performance. An official LawHub PrepTest supplies a recognized form and its official conversion; a genuinely unfamiliar form provides stronger evidence of transfer than one already studied. Keep the results in distinct records.
+Before a full rehearsal, choose the intended format and approved timing conditions, arrange a quiet setting, and decide how to handle interruptions. Do not pause a timed readiness attempt to read an explanation. If an interruption occurs, record it; the attempt may still be useful for learning, but it no longer offers the same evidence of uninterrupted performance.
+## Review without turning a familiar form into a diagnostic
+After the test, record the official scaled score when available, section-level raw counts and unanswered items. Reattempt missed and uncertain items without a clock before checking explanations. Then consult the official rationales, classify errors and select a targeted skill to practice. A later repeat of the same form is a review activity. Use another unfamiliar official form when evaluating whether the intervention improved readiness.
 ## Summary and terms
 A fixed form preserves a defined item sequence. Raw accuracy describes counted items. Use official LawHub PrepTests for scaled results and the official testing interface.

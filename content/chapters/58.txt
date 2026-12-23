@@ -14,5 +14,11 @@ Compare an untimed set and a short timed set using different items with similar 
 ## Independent mastery check
 A learner's RC accuracy falls only on the third passage during timed work. What two explanations should be separated?
 :: Time spent earlier may leave too little for the third passage, or its difficulty/genre may account for the decline. Compare sets varying order or genre.
+## Build speed through graduated practice
+There is no need to begin with a full timed test. First use a fresh five-question set with feedback deferred and explain each choice. On another day use a comparable fresh set with a generous time allowance. Then attempt an official timed section under the conditions you intend to use on test day. Progress only when the earlier procedure is stable; an untimed pathway remains valid for learning even when exam simulation is postponed.
+A learner completes 18 of 25 questions and answers 16 correctly. Another completes 25 and answers 16 correctly. Both have the same raw section total, but their error patterns differ: the first has two attempted errors and seven omissions, while the second has nine attempted errors. The first might benefit from leaving low-return questions earlier; the second may need more careful reasoning or fewer rushed guesses. Neither diagnosis follows from score alone.
+During a section, if you can no longer identify what further work would resolve uncertainty, mark the item and move on. Return if time permits. This is a flexible allocation rule, not a universal per-question deadline. A difficult comparative passage can require substantial initial reading time while later questions are quick.
+## A pacing experiment using official material
+Choose two comparable unfamiliar official sections on LawHub. Record the allowed time, correct count, attempted errors, omissions and the items on which you felt stuck. On the second section try one change only, such as flagging unresolved finalists sooner. Compare several trials before drawing conclusions; sections differ in difficulty. If you have approved accommodations, simulate the approved conditions rather than assuming the standard clock is the only valid benchmark.
 ## Summary and terms
 A pacing experiment alters a timing or allocation decision deliberately. Practice timing preferences are separate from LSAC accommodation approval.

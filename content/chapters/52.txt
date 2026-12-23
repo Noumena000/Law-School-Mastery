@@ -14,5 +14,10 @@ Which operation is called for by “Which fact, if true, most helps explain the 
 ## Independent mastery check
 Compare “Which must be true?” and “Which is an assumption required by the argument?”
 :: The first seeks a consequence of the supplied information. The second seeks a dependency of the proposed reasoning. A consequence can be irrelevant to whether the author's route works.
+## Three answer standards for a single argument
+A report states that every library branch receiving a renovation grant must submit an accessibility plan. The Riverside branch submitted such a plan. A must-be-true question licenses neither the conclusion that Riverside received a grant nor its denial. A sufficient-assumption question could instead supply the reverse rule: every branch submitting a plan receives a grant. A flaw question asks what went wrong when someone inferred grant receipt from submission alone.
+A necessary-assumption question works differently. Imagine a director predicts that replacing every paper application with a digital one will increase completed applications, because online submission is faster. A required condition is that the switch will not eliminate so many otherwise successful applicants that the expected gains disappear. A claim that every applicant prefers a digital form is stronger than needed. Negate the candidate and test the argument's route, rather than asking whether the candidate would be helpful.
+## Practice the distinction before choosing
+For each of three unfamiliar official LR questions, identify the requested operation in ordinary language before inspecting the answers. In review, distinguish errors in reading the task from errors in applying the correct procedure. A correct answer obtained by using the wrong operation is a useful warning, not proof of mastery.
 ## Summary and terms
 Read the stem as a specification of admissible operations. Test each option under that operation.
