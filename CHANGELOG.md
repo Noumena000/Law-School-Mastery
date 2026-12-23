@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1 · Beta labels and notices
+
+- Described the site as an independent LSAT prep course in the search description and added link-preview tags.
+- Added the LSAT® trademark and non-affiliation notice to every page and to the exported textbook.
+- Labeled Chapters 45–60 "In development" in the menu, textbook index, chapter pages, home page and exported textbook.
+
 ## 5.1 · Foundational instructional increment
 
 - Rewrote LSAT Chapters 2–4 and JD-Next lessons 2–6 with worked instruction, frequent formative feedback, and transfer to formal reasoning or judicial opinions.
