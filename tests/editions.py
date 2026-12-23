@@ -10,6 +10,8 @@ directory = Path(sys.argv[1])
 stem = directory / "LSAT-Mastery-Textbook"
 html = stem.with_suffix(".html").read_text(encoding="utf-8")
 assert 'id="ch10"' in html and 'id="ch60"' in html
+assert html.count('class="development-notice"') == 16
+assert "LSAT® is a registered trademark of the Law School Admission Council" in html
 assert "Try quantifier order in a finite model" in html
 assert "section-check-editorial-4-12" in html
 assert "section-check-editorial-19-03" in html

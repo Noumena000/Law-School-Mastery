@@ -389,6 +389,10 @@ try:
         expect(question.locator("[data-feedback]")).to_contain_text("Best answer D")
         expect(question.locator("[data-feedback]")).to_contain_text("¶3")
 
+        expect(goto("ch44").locator(".development-notice")).to_have_count(0)
+        expect(page.locator("#sidebar .status-tag")).to_have_count(16)
+        expect(goto("ch45").locator(".development-notice")).to_be_visible()
+        expect(page.locator("#site-notice")).to_contain_text("registered trademark")
         extended = goto("ch45/lesson-transfer-45")
         practice = extended.locator("#lesson-transfer-45")
         expect(practice).to_be_visible()

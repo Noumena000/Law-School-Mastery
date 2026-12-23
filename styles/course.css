@@ -98,3 +98,13 @@
 .home a.primary {display:inline-flex;align-items:center;min-height:44px;padding-inline:.65em}
 
 .home-study-links a {display:inline-flex;align-items:center;min-block-size:44px;padding:.45rem .6rem}
+
+/* Site notice and chapter status */
+#site-notice {margin-left:290px; padding:0 5vw 32px; color:var(--muted); font:.8em/1.6 system-ui,sans-serif}
+#site-notice p {max-width:850px; margin:auto; padding-top:1rem; border-top:1px solid var(--line)}
+.hidden-nav #site-notice {margin-left:0}
+@media(max-width:900px) {#site-notice {margin-left:0; padding-inline:20px}}
+@media print {#site-notice {margin:0; padding:0}}
+.status-tag {display:inline-block; padding:0 .45em; border:1px solid var(--line); border-radius:.4em; background:var(--soft); color:var(--ink); font:600 .75em/1.6 system-ui,sans-serif; white-space:nowrap}
+#sidebar .status-tag {margin:-.3em 0 .7em 8px}
+.development-notice {padding:.75em 1em; border-left:3px solid var(--accent); background:var(--soft)}

@@ -21,7 +21,7 @@ Run `node --test tests/*.test.mjs` for content, storage and engine checks. Run `
 | Source | Contract |
 | --- | --- |
 | `index.html` | Legacy chapter articles and original fragment IDs. Keep the article IDs, their numbered subsection IDs and original source anchors stable. |
-| `content/index.json` | New chapter manifest with stable `id`, `title` and numeric `part`. Optional `readingPractice` identifies an original practice set. |
+| `content/index.json` | New chapter manifest with stable `id`, `title` and numeric `part`. Optional `readingPractice` identifies an original practice set. Optional `status: "in-development"` shows an "In development" label in the menus, on the chapter page and in the exported textbook; remove it when the chapter is finished. |
 | `content/chapters/NN.txt` | First row contains number, title, prerequisite numbers and reference IDs separated by ` | `. Sections start with `## `. Each prose line is a paragraph. A line starting with `:: ` is an explanation shown after the learner opens it. Reference descriptors live in `scripts/app.mjs`. |
 | `data/*lr.json`, `data/logical.json` | An LR record has `id`, `chapter`, `family`, `difficulty`, `stimulus`, `stem`, ordered `choices`, a zero-indexed `answer` and same-order `explanations`. Items can also record `skills`, `hint`, `trap` and `formal`. Difficulty is an editorial estimate. |
 | `data/*rc.json`, `data/reading.json` | Each set has an `id`, `title`, `groups` of titled passages with paragraph strings, thesis and viewpoints, one `analysis` entry per paragraph, and question records with paragraph `evidence`. IDs are unique across both banks and assessments. |

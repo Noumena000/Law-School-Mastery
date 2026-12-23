@@ -3,7 +3,7 @@ import { foundationsLibrary, lawFoundations } from './law-foundations.mjs';
 import { predicateLab, predicateProofs } from './predicate.mjs';
 import { initSectionChecks, sectionEvidence, retrievalSuggestions } from './section-checks.mjs';
 import { initMobileSymbols } from './mobile-symbols.mjs';
-import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download } from './ui.mjs';
+import { $, $$, esc, link, field, select, paragraph, list, panel, disclosure, load, download, statusTag, developmentNotice } from './ui.mjs';
 import { key, legacyKeys, freshState, readState, readLegacy, parseBackup, migrateLegacy, migrationKey, preferencesPrefix, backupFormat, confidenceOptions } from './state.mjs';
 import { initTextbook } from './textbook.mjs';
 import { entry, logical, logicalItems, reading, exams, readingSets } from './practice.mjs';
@@ -77,7 +77,7 @@ const indexReady=load('content/index.json').then(newChapters=>{
   for(const ch of newChapters)addPage(ch.id,ch.title);
   const anchor=$('a[href="#ch30"]',$('#sidebar'));
   anchor.insertAdjacentHTML('afterend',sections.slice(5).map((title,i)=>'<div class="navpart">'+esc(title)+'</div>'+
-    newChapters.filter(ch=>ch.part===i+6).map(ch=>link(ch.id,ch.id.slice(2)+' · '+ch.title)).join('')).join(''));
+    newChapters.filter(ch=>ch.part===i+6).map(ch=>link(ch.id,ch.id.slice(2)+' · '+ch.title)+statusTag(ch)).join('')).join(''));
   const end=$('#ch30 .nextprev');
   if(end&&newChapters.length)end.insertAdjacentHTML('beforeend',link(newChapters[0].id,'Next chapter →'));
   const requested=location.hash.slice(1).split('/')[0];
@@ -112,7 +112,7 @@ async function textbook(c) {
     const jdMatches=jd.filter(ch=>query&&(ch.id+' '+ch.title).toLowerCase().includes(query));
     const lsat=sections.map((title,i)=>{
       const matches=chapters.filter(ch=>ch.part===i+1&&(ch.id+' '+ch.title).toLowerCase().includes(query));
-      return matches.length?'<h2>'+esc(title)+'</h2>'+list(matches.map(ch=>link(ch.id,ch.id.slice(2)+'. '+ch.title))):'';
+      return matches.length?'<h2>'+esc(title)+'</h2>'+list(matches.map(ch=>link(ch.id,ch.id.slice(2)+'. '+ch.title)+statusTag(ch))):'';
     }).join('');
     const other=jdMatches.length?'<h2>JD-Next Preparation</h2>'+list(jdMatches.map(ch=>link('jd-lesson/'+ch.id,ch.title))):'';
     $('[data-index]',c.body).innerHTML=lsat+other||'<p>No results.</p>';
@@ -164,8 +164,9 @@ async function lesson(c,id,focusQuestion) {
   const titles=n=>chapters.find(ch=>ch.id==='ch'+n)?.title||'Chapter '+n;
   const previous=Number(id.slice(2))-1,next=previous+2;
   const check=assessments.find(a=>a.chapter===id);
-  const {readingPractice,writingPractice=[],officialPractice}=chapters.find(ch=>ch.id===id)||{};
-  c.body.innerHTML='<div class="course-actions print-exclude"><button data-mark>Bookmark chapter</button><button data-print>Print chapter</button></div>'+
+  const chapter=chapters.find(ch=>ch.id===id)||{};
+  const {readingPractice,writingPractice=[],officialPractice}=chapter;
+  c.body.innerHTML=developmentNotice(chapter)+'<div class="course-actions print-exclude"><button data-mark>Bookmark chapter</button><button data-print>Print chapter</button></div>'+
     '<p>Related foundations · '+prerequisites.split(',').map(n=>link('ch'+n,titles(n))).join(' · ')+'</p>'+
     parts.map(block=>{
       const [head,...lines]=block.split('\n');

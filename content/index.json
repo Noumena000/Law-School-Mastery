@@ -100,37 +100,44 @@
   {
     "id": "ch45",
     "title": "Understanding LSAT Argumentative Writing",
-    "part": 7
+    "part": 7,
+    "status": "in-development"
   },
   {
     "id": "ch46",
     "title": "Developing and Defending a Thesis",
-    "part": 7
+    "part": 7,
+    "status": "in-development"
   },
   {
     "id": "ch47",
     "title": "Constructing Coherent Arguments",
-    "part": 7
+    "part": 7,
+    "status": "in-development"
   },
   {
     "id": "ch48",
     "title": "Evaluating Competing Perspectives",
-    "part": 7
+    "part": 7,
+    "status": "in-development"
   },
   {
     "id": "ch49",
     "title": "Objections, Counterarguments, and Rebuttals",
-    "part": 7
+    "part": 7,
+    "status": "in-development"
   },
   {
     "id": "ch50",
     "title": "Organization, Clarity, Precision, and Revision",
-    "part": 7
+    "part": 7,
+    "status": "in-development"
   },
   {
     "id": "ch51",
     "title": "Model Essays and Argumentative Writing Workshop",
     "part": 7,
+    "status": "in-development",
     "writingPractice": [
       {
         "id": "oral-history",
@@ -145,46 +152,55 @@
   {
     "id": "ch52",
     "title": "Understanding Question Stems and Task Requirements",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch53",
     "title": "Distractor Analysis and Common Traps",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch54",
     "title": "Eliminating Incorrect Answers",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch55",
     "title": "Mixed Logical Reasoning Workshop",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch56",
     "title": "Mixed Reading Comprehension Workshop",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch57",
     "title": "Error Analysis and Metacognition",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch58",
     "title": "Pacing and Examination Strategies",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch59",
     "title": "Full-Length Practice Examinations",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   },
   {
     "id": "ch60",
     "title": "Test Readiness and Continued Development",
-    "part": 8
+    "part": 8,
+    "status": "in-development"
   }
 ]

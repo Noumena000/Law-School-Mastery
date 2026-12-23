@@ -296,3 +296,11 @@ test('the install manifest stays course-scoped and names both valid PNG sizes',(
     assert.equal(icon.sizes,png.readUInt32BE(16)+'x'+png.readUInt32BE(20));
   }
 });
+
+test('site metadata, trademark notice and chapter status are published',()=>{
+  const description=legacy.match(/<meta name="description" content="([^"]+)"/)[1];
+  assert.match(description,/LSAT prep course/);
+  assert(legacy.includes('<meta property="og:description" content="'+description+'">'));
+  assert.match(legacy,/<footer id="site-notice"><p>LSAT® is a registered trademark of the Law School Admission Council/);
+  for(const chapter of index)assert.equal(chapter.status,Number(chapter.id.slice(2))>=45?'in-development':undefined,chapter.id);
+});

@@ -12,6 +12,10 @@ export const select = (name,label,items) => '<label>'+esc(label)+'<select name="
 export const disclosure = (label,body) => '<details><summary>'+esc(label)+'</summary><div class="detailbody">'+body+'</div></details>';
 export const letter = index => Number.isInteger(index) ? 'ABCDE'[index] ?? '—' : '—';
 
+export const inDevelopment = chapter => chapter?.status==='in-development';
+export const statusTag = chapter => inDevelopment(chapter) ? ' <span class="status-tag">In development</span>' : '';
+export const developmentNotice = chapter => inDevelopment(chapter) ? '<p class="development-notice"><strong>In development.</strong> This chapter is still being expanded. It has fewer practice questions than Chapters 1–44.</p>' : '';
+
 const cache = new Map();
 export function load(path, type='json') {
   if (!cache.has(path)) {
