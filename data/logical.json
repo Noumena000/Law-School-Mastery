@@ -40,18 +40,18 @@
     "stimulus": "The city has evidence that fewer than half of applicants can visit its offices in business hours. The application procedure therefore excludes many applicants who otherwise qualify. Because a public grant should be accessible to qualified applicants, the city should add an evening appointment option.",
     "stem": "What role does the statement about exclusion play?",
     "choices": [
-      "It states a principle governing every public grant.",
-      "It draws a conclusion from an observation and supports a policy recommendation.",
-      "It offers an objection the author leaves unanswered.",
-      "It describes the specific policy the author favors.",
-      "It concedes that the existing hours are adequate."
+      "It states the general principle used to justify changing the policy.",
+      "It links an observation to the final recommendation.",
+      "It presents an objection to the inference from office hours.",
+      "It identifies the proposed change to the application procedure.",
+      "It explains why applicants who qualify should receive a grant."
     ],
     "explanations": [
-      "The principle is given in the final sentence and concerns accessibility.",
-      "It is an intermediate claim that links the observed hours problem to the recommendation.",
-      "The author relies on the claim.",
-      "The policy is evening appointments.",
-      "It raises a problem with existing hours."
+      "The principle concerns accessibility and is stated later.",
+      "The exclusion claim follows from the observation and supports the recommendation.",
+      "It is part of the argument, not an objection to it.",
+      "The proposed change is evening appointments.",
+      "The claim concerns barriers to applying, not entitlement to a grant."
     ],
     "answer": 1,
     "hint": "Ask whether the claim has both incoming and outgoing support.",
@@ -69,18 +69,18 @@
     "stimulus": "“Some claim that a transit network with no overnight rail service cannot serve overnight workers well. In Port Hale, overnight bus lines follow the rail routes and offer frequent service to workplaces. Workers there consistently report few difficulties getting to their overnight shifts.”",
     "stem": "The author proceeds primarily by doing which of the following?",
     "choices": [
-      "Deducing a system's likely cost from its geographic size.",
-      "Appealing to the popularity of a claim as evidence of its truth.",
-      "Citing a case that apparently meets a goal without an alleged prerequisite.",
-      "Showing that a position is internally contradictory.",
-      "Refuting a view by questioning the competence of its defenders."
+      "Deriving a general service standard from a comparison of operating costs.",
+      "Arguing that the reported difficulty is a necessary consequence of infrequent service.",
+      "Presenting an apparent counterexample to a claimed requirement.",
+      "Showing that the proposed service standard conflicts with another principle its defenders accept.",
+      "Comparing two transit networks to isolate the effect of overnight rail."
     ],
     "explanations": [
-      "No cost inference is made.",
-      "Worker reports bear on the quality of the service rather than on popularity of the claim.",
-      "Port Hale appears to serve overnight workers well without overnight rail.",
-      "The writer challenges the position with a case from outside its stated reasoning.",
-      "No personal criticism is offered."
+      "No costs are compared.",
+      "The reports concern few difficulties; no necessary causal relationship is established.",
+      "Port Hale apparently meets the goal without overnight rail.",
+      "The challenge is a reported case, not an internal inconsistency among principles.",
+      "Only one network is described; no controlled comparison is made."
     ],
     "answer": 2,
     "hint": "Try expressing the target claim as a universal.",
@@ -95,25 +95,25 @@
       "causal pathway",
       "negation test"
     ],
-    "stimulus": "The archive will replace its only working microfilm reader with a digital terminal tomorrow. Its manager argues that this change will give researchers next week access to at least as many of the archive's filmed documents as they could read this week.",
+    "stimulus": "The archive will replace its only microfilm reader with a digital terminal that displays only documents already scanned. The terminal will be the sole means of consulting the archive's filmed documents. The scanning team has digitized most of the filmed collection. The manager predicts that researchers will still be able to consult every document they could read using the old reader.",
     "stem": "Which assumption is required by this prediction?",
     "choices": [
-      "Every archive researcher prefers a digital interface.",
-      "The terminal is located in the same room as the old reader.",
-      "The archive will digitize every film it acquires in the future.",
-      "Next week the terminal or another available means will provide access to at least as many of those documents as researchers could read this week.",
-      "The switch will lower operating costs."
+      "The scanning team has digitized every filmed document in the archive, including previously unreadable ones.",
+      "The new terminal will let researchers search document titles more efficiently than the old reader.",
+      "Researchers will consult as many documents per visit as they did before the replacement.",
+      "Every previously readable filmed document has been digitized.",
+      "The replacement terminal will reproduce the appearance of each document with the same visual resolution as the reader."
     ],
     "explanations": [
-      "Access can remain constant without any such preference.",
-      "Location can change without reducing the document count.",
-      "The prediction concerns next week and already filmed documents.",
-      "If all available means together fall short of this count, the claimed comparison cannot hold.",
-      "Costs play no required role in the predicted count."
+      "The prediction concerns documents previously readable, not every item in the collection.",
+      "Search efficiency is distinct from access to documents.",
+      "The claim concerns availability, not how many are actually consulted.",
+      "If even one previously readable document remains unscanned, the terminal cannot display it; the prediction fails.",
+      "Differences in resolution need not prevent access."
     ],
     "answer": 3,
-    "hint": "Negate the total access comparison.",
-    "trap": "Mistaking an implementation preference for a required condition."
+    "hint": "Negate the claim that every previously readable document has been scanned.",
+    "trap": "Confusing a necessary coverage condition with stronger claims about the entire collection or quality of access."
   },
   {
     "id": "lr-005",
@@ -157,18 +157,18 @@
     "stimulus": "A municipal office moved renewal reminders from ordinary mail to text messages. Managers attribute the subsequent rise in on-time renewals to the new delivery method.",
     "stem": "Which finding most strengthens the managers' causal inference?",
     "choices": [
-      "Residents randomly assigned to text rather than otherwise identical mailed reminders renewed on time more often during the same period.",
-      "The managers approved the change unanimously.",
-      "Ordinary mail volume fell citywide that year.",
-      "Applications for first-time licenses also increased.",
-      "The office saved money on printing."
+      "Randomly assigned residents receiving otherwise identical text reminders renewed on time more often than mail recipients.",
+      "Residents who chose texts had higher renewal rates than residents who chose mail.",
+      "The increase was largest in districts where the office expanded renewal assistance.",
+      "Most residents reported reading the new reminders before their licenses expired.",
+      "The office introduced texts shortly before the usual seasonal increase in renewals."
     ],
     "explanations": [
-      "Random assignment and equivalent content address several alternative explanations for the difference.",
-      "Agreement among decision makers does not identify the cause.",
-      "This does not show how reminder delivery affected renewal in the relevant population.",
-      "This could indicate a concurrent cause and concerns a different outcome.",
-      "Lower printing costs give no reason to attribute renewal timing to reminder delivery."
+      "Random assignment and otherwise identical reminders reduce selection and concurrent-change explanations.",
+      "Self-selection could explain the difference without a causal effect of texts.",
+      "Expanded assistance is a competing explanation.",
+      "Reading reminders is relevant but does not compare the effect of delivery methods on renewal.",
+      "Seasonality provides a competing explanation."
     ],
     "answer": 0,
     "hint": "Look for observations that compare only the delivery method.",
@@ -186,18 +186,18 @@
     "stimulus": "After a lighthouse museum repainted its entrance, average visitor stays increased. The director concludes that the color of the entrance caused people to stay longer.",
     "stem": "Which finding is strongest evidence against the director's inference?",
     "choices": [
-      "Visitors answered survey questions about the color without difficulty.",
-      "A ferry timetable changed at the same time, and the largest duration increases occurred among ferry riders waiting for the new later departure.",
-      "The museum considered several entrance colors before repainting.",
-      "Visitors generally said they liked the new color.",
-      "The same staff managed the museum in both periods."
+      "The increase was concentrated among visitors who reported noticing the entrance's new color.",
+      "Ferry riders waiting for a newly delayed departure accounted for most of the increase.",
+      "The museum's average visit duration had varied little across the previous two years.",
+      "Visitors arriving on foot reported liking the color more than those arriving by ferry.",
+      "The number of visitors declined slightly while the average duration of visits increased."
     ],
     "explanations": [
-      "Ease of answering does not bear directly on visit duration.",
-      "The timing and concentration of the increase support a specific alternative explanation.",
-      "This is consistent with either causal account.",
-      "This is compatible with the director's account and does not explain whether duration changed because of color.",
-      "It removes one possible staffing change and supplies no competing cause."
+      "This is consistent with the proposed mechanism, though not decisive.",
+      "A change in ferry departure time supplies a specific alternative explanation for longer stays.",
+      "A stable prior average does not explain the new increase.",
+      "Preferences alone do not establish which groups changed their visit duration.",
+      "A change in visitor count need not explain the duration increase."
     ],
     "answer": 1,
     "hint": "Look for a concurrent cause that tracks the affected subgroup.",
@@ -215,18 +215,18 @@
     "stimulus": "Every seed sample that was both unsealed and collected before June was quarantined. One sample from the north plot was unsealed but was not quarantined.",
     "stem": "Which claim must be true?",
     "choices": [
-      "No sample from the north plot was collected before June.",
-      "All quarantined samples were unsealed.",
-      "At least one unsealed sample from the north plot was collected in June or later.",
-      "Every sample collected in June or later escaped quarantine.",
-      "At least one sample from another plot was quarantined."
+      "All unsealed samples from the north plot were collected in June or later.",
+      "Any quarantined sample collected before June was unsealed when collected.",
+      "The specified north-plot sample was not collected before June.",
+      "Every sample collected before June was either sealed or from another plot.",
+      "Every unsealed sample collected in June or later was exempt from quarantine."
     ],
     "explanations": [
-      "The premises describe just one sample from the north plot.",
-      "No converse of the rule is given.",
-      "The unsealed nonquarantined witness cannot also be from before June.",
-      "The rule supplies a sufficient condition for quarantine, leaving others possible.",
-      "Nothing requires a witness from another plot."
+      "Only one north-plot witness is established.",
+      "This reverses a sufficient condition for quarantine.",
+      "Given that the sample was unsealed and not quarantined, it cannot have been collected before June.",
+      "Other north-plot samples may have been collected before June and quarantined.",
+      "The rule does not prohibit quarantine for other reasons."
     ],
     "answer": 2,
     "hint": "Keep the north-plot sample fixed.",
@@ -245,18 +245,18 @@
     "stimulus": "In a pilot, paper copies of municipal alarms reached residents with outdated phone numbers more often than text alerts did. Text alerts reached residents with current phone numbers sooner than paper copies did. The report measured receipt and timing.",
     "stem": "Which conclusion is most strongly supported?",
     "choices": [
-      "Paper alarms should replace all text alerts.",
-      "The pilot established how alarm receipt changes evacuation rates.",
-      "Outdated phone numbers were more common than current ones.",
-      "The strengths of each alert channel depended in part on whether the listed number was current.",
-      "Paper copies always arrived after text messages."
+      "Paper copies reached a greater proportion of all residents in the pilot than text alerts did.",
+      "The observed differences in receipt were caused by differences in residents' phone access.",
+      "Current phone numbers were more common among residents reached by both delivery methods.",
+      "The comparative advantages varied with the status of residents' listed phone numbers.",
+      "Text alerts reached more residents with current numbers than paper alarms reached in that group."
     ],
     "explanations": [
-      "The reported advantage of texts in one group remains relevant.",
-      "The report measured no evacuations.",
-      "The study reports no comparative population counts.",
-      "The two reported results give distinct advantages under differing contact conditions.",
-      "The timing result applies to one group and does not justify “always.”"
+      "The report does not give an overall receipt comparison.",
+      "The study reports results by number status without isolating a causal mechanism.",
+      "No distribution of number status among those reached by both is reported.",
+      "The reported advantages differ between the specified groups and outcomes.",
+      "Faster receipt in one group does not imply a higher proportion reached."
     ],
     "answer": 3,
     "hint": "Compare outcomes within the specified contact groups.",
@@ -274,18 +274,18 @@
     "stimulus": "A nonprofit reviews a scholarship program and finds that more recipients used public transportation than drove. It concludes that applicants who used public transportation were more likely to receive the scholarship than applicants who drove.",
     "stem": "The reasoning is most vulnerable to which criticism?",
     "choices": [
-      "It assumes that transportation cannot change during the program.",
-      "It concludes that no driver received the scholarship.",
-      "It takes the scholarship to be responsible for the recipients' travel choices.",
-      "It treats reliable estimates as exact counts.",
-      "It compares counts among recipients without considering the total number of applicants in each travel group."
+      "It overlooks that applicants might have changed their transportation habits after applying.",
+      "It assumes that differences in transportation explain differences in eligibility for the scholarship.",
+      "It treats the observed association as sufficient to show that receiving the award changes transportation habits.",
+      "It assumes that applicants who received no scholarship were equally likely to report their transportation.",
+      "It compares award counts without comparing the applicant group sizes."
     ],
     "explanations": [
-      "No timing or change issue is needed to expose the inference.",
-      "The premise explicitly compares counts of recipient modes.",
-      "The conclusion compares success rates without claiming the award causes transport choice.",
-      "The problem would persist with exact recipient counts.",
-      "The award rate requires group denominators. More awards can coexist with a lower award rate when the applicant group is larger."
+      "Changing habits is conceivable but the stated count-to-rate inference fails even with stable habits.",
+      "The conclusion is comparative probability, not a causal explanation of eligibility.",
+      "The argument does not infer a causal effect of awards on transportation.",
+      "No evidence about reporting among unsuccessful applicants is used; the core issue is the absent denominators.",
+      "The group sizes are necessary to compare rates; counts alone do not determine them."
     ],
     "answer": 4,
     "hint": "Translate the conclusion into two fractions.",

@@ -29,18 +29,18 @@
         "stem": "Which statement best expresses the passage's main point?",
         "evidence": "¶1 gives the discovery problem, ¶2 establishes the objection and ¶3 offers a design accommodating both.",
         "choices": [
-          "A common search system can broaden access while retaining local classifications if its links are inspectable and maintained.",
-          "Local archives should keep catalogs entirely separate.",
-          "A regional system should use broad labels as official descriptions.",
-          "The creation of records follows the same rules in neighboring districts.",
-          "Regional archives should retain only records that have been indexed twice."
+          "Regional search can coexist with maintained, inspectable local classifications.",
+          "Local classifications should govern regional searches whenever a broad term has several possible meanings.",
+          "The main obstacle to regional discovery is disagreement about which records must be retained.",
+          "A shared vocabulary should replace local descriptions only where equivalent retention rules exist.",
+          "Regional discovery depends on giving searchers responsibility for interpreting every local category."
         ],
         "explanations": [
-          "This captures the revised design and its condition.",
-          "The passage supports regional discovery.",
-          "The last paragraph separates the functions.",
-          "The example shows a distinction relevant in one district.",
-          "No retention rule of this kind is proposed."
+          "The proposal preserves local descriptions while enabling broader discovery through maintained mappings.",
+          "The design links broad and local terms instead of making local terms govern all regional searches.",
+          "Retention rules illustrate the problem, rather than explain the main discovery obstacle.",
+          "Replacement is not the revised design, even where rules align.",
+          "The catalog takes on an interpretive task and makes it inspectable rather than leaving every mapping to searchers."
         ]
       },
       {
@@ -52,18 +52,18 @@
         "stem": "What role do the late and withdrawn petitions play?",
         "evidence": "¶2 uses the two petition categories to show what uniform terms could hide.",
         "choices": [
-          "They demonstrate that regional searches locate lost records.",
-          "They establish an instance in which a broad label would obscure a historically meaningful local distinction.",
-          "They describe two labels introduced by the revised regional system.",
-          "They show that local archivists reject access by regional researchers.",
-          "They demonstrate that the maps used by the search system had already drifted."
+          "They show how the same kind of document might appear in the records of several districts.",
+          "They illustrate a meaningful distinction that broad terminology could conceal.",
+          "They show why differences in retention obligations require different regional search terms.",
+          "They illustrate how a change in terminology altered a district's actual retention obligations.",
+          "They show that the benefits of broader searches depend chiefly on the number of records retained."
         ],
         "explanations": [
-          "The example concerns local meaning, not a retrieval result.",
-          "The difference in retention obligations explains why local precision matters.",
-          "Both categories were used historically within one district.",
-          "The opening of ¶2 states agreement on wider discovery.",
-          "The example precedes the revised design and provides no time series."
+          "The example concerns local categories, not duplicate documents across districts.",
+          "Their different historical retention obligations show why local distinctions matter.",
+          "The proposal allows broader terms to link distinct local categories.",
+          "The historical obligations motivate retaining the labels; no causal change in obligations is established.",
+          "The issue is meaning and interpretability, not the number of retained documents."
         ]
       },
       {
@@ -75,18 +75,18 @@
         "stem": "Which proposal would be most consistent with the last paragraph?",
         "evidence": "¶3 conditions success on maintaining the mappings when usage changes.",
         "choices": [
-          "Make every mapping permanent once a regional term is assigned.",
-          "Hide all local terms from regional users to simplify results.",
-          "Establish a documented process for revising links when a district changes its category definitions.",
-          "Let only regional users determine the official term for each district.",
-          "Discard records when a mapping is disputed."
+          "Require districts to replace outdated local terms with their regional equivalents before updating the index.",
+          "Keep regional search terms unchanged even when their mappings no longer reflect local usage.",
+          "Revise mappings openly when local categories change.",
+          "Allow regional catalogers to assign official local categories when a district revises its vocabulary.",
+          "Remove older local labels from search results once their regional mappings have been updated."
         ],
         "explanations": [
-          "That prevents adaptation to changing local usage.",
-          "Users are supposed to inspect both terms and rationales.",
-          "This preserves the difference in functions and keeps links inspectable over time.",
-          "The design retains local terms as official descriptions.",
-          "The passage refers to review of a relation between terms, not removal of records."
+          "This makes regional terms replace local descriptions, contrary to the design.",
+          "Maintenance is a stated condition of success.",
+          "This preserves the local descriptions while keeping mappings current and inspectable.",
+          "Local terms remain the official descriptions.",
+          "Users should be able to inspect local categories; the proposal does not require deleting older labels."
         ]
       }
     ]
@@ -121,18 +121,18 @@
         "stem": "Which statement best expresses the central recommendation?",
         "evidence": "¶1 values spatial coverage; ¶2 distinguishes targets; ¶3 proposes validation.",
         "choices": [
-          "Abandon surface observations wherever trees shade streets.",
-          "Assume that use of satellite measurements guarantees reasonable estimates of indoor conditions.",
-          "Use only sites that are already equipped with sensors.",
-          "Validate a broadly useful surface-temperature proxy at diverse sites before using it to estimate pedestrian exposure.",
-          "Treat all walking environments with moderate surface temperatures as safe."
+          "Use surface maps to estimate pedestrian exposure, excluding sites where shade is known to affect ground temperatures.",
+          "Install instruments wherever remotely measured temperatures depart from previous ground measurements.",
+          "Choose the heat measure that best represents the city's most common planning objective.",
+          "Validate the screening measure for pedestrian exposure across diverse ground conditions.",
+          "Use ground observations to identify which materials produce the greatest differences in surface temperatures."
         ],
         "explanations": [
-          "The authors preserve a screening role for the maps.",
-          "Indoor conditions are distinguished from the observed temperatures.",
-          "The researchers explicitly identify a problem with that option.",
-          "The passage endorses screening and asks where translation to exposure works.",
-          "The plaza example counters that treatment."
+          "The proposal tests the proxy rather than assuming it works outside known shaded sites.",
+          "The text calls for a diverse sample, not only known discrepancies.",
+          "Different aims can require different measures; the final recommendation concerns validation.",
+          "The proposed diverse ground sample tests when a useful proxy represents pedestrian exposure.",
+          "The validation target is pedestrian exposure, not primarily material differences."
         ]
       },
       {
@@ -144,18 +144,18 @@
         "stem": "Which finding would most directly illustrate why the proposed ground sample matters?",
         "evidence": "¶2 distinguishes exposure and surface temperature; ¶3 asks for cases across different land uses and temperatures.",
         "choices": [
-          "The city's map uses recognizable neighborhood borders.",
-          "Producing another map would use the same satellite equipment.",
-          "One of the data analysts previously worked on floods.",
-          "Identical conditions were recorded at all instrumented sites of one type.",
-          "Pedestrians at partly shaded transit stops experience different heat exposure despite surface readings similar to those on open commercial streets."
+          "Ground instruments at currently monitored sites consistently agree with satellite estimates of surface temperatures.",
+          "The cost of installing sensors is similar in shaded and unshaded locations with different surface temperatures.",
+          "The city's hottest mapped rooftops are concentrated in neighborhoods with little vegetation.",
+          "A sample spanning land uses reproduces the existing sensors' average surface-temperature reading.",
+          "Similar mapped temperatures accompany different pedestrian exposures at shaded and open sites."
         ],
         "explanations": [
-          "Border recognition does not test the relationship.",
-          "Equipment reuse does not show a proxy failure.",
-          "The biography is irrelevant.",
-          "That cannot isolate a difference across types of site.",
-          "Matching surface readings coexist with differences in the target variable across settings."
+          "Agreement on surface temperature does not test the distinct pedestrian-exposure target.",
+          "Installation costs are secondary to the risk of missing proxy failures.",
+          "This supports the map's screening role but does not directly show the need for exposure validation.",
+          "An aggregate surface-temperature average can conceal relevant differences in exposure.",
+          "This directly shows why different environments must be sampled when validating the proxy."
         ]
       },
       {
@@ -167,18 +167,18 @@
         "stem": "How does the author regard the initial method?",
         "evidence": "¶1 affirms broad screening value; ¶2 and ¶3 identify limits and propose validation.",
         "choices": [
-          "As promising for some purposes and insufficiently validated for others.",
-          "As inherently fraudulent whenever used in public planning.",
-          "As entirely adequate for estimating every relevant kind of heat.",
-          "As useful only after every ground site is instrumented.",
-          "As methodologically irrelevant to material temperatures."
+          "Useful for screening, but requiring validation for other purposes.",
+          "Useful primarily because it can already distinguish indoor heat from pedestrian exposure.",
+          "Promising as a replacement for ground observation once enough locations are mapped.",
+          "Unreliable for comparing built surfaces until its estimates of pedestrian exposure are confirmed.",
+          "Preferable to ground sampling because it avoids the need to select representative sites."
         ],
         "explanations": [
-          "Positive utility and limitations both appear.",
-          "There is no attribution of deception.",
-          "Several kinds are distinguished.",
-          "The proposal uses a sample.",
-          "It begins with observations of surface temperature."
+          "The author affirms screening while identifying limits and proposing ground validation.",
+          "The observed variable is distinct from these targets.",
+          "The proposal explicitly retains a role for complementary ground observations.",
+          "The text already affirms broad comparisons of surfaces.",
+          "The proposed validation sample is necessary to identify limitations."
         ]
       }
     ]

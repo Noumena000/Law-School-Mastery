@@ -14,5 +14,10 @@ Write one hypothetical sufficient assumption to connect “a document lacks a si
 ## Independent mastery check
 An editor proposes the number of reviewers increased quality because complaints fell. Identify a reason that would weaken this without contradicting the complaint data.
 :: The complaint portal stopped accepting anonymous reports at the same time. Complaints could fall even if quality did not improve.
+## A mixed workshop: resist the preceding question's procedure
+Imagine a city offers a fare discount, and ridership rises. One question asks what would help distinguish the effects of the discount from a new bus route. A useful answer compares changes on otherwise similar routes with and without the discount. Another question asks what must follow from a rule stating that every rider eligible for a discount must register: if a rider is not registered, that rider is not eligible. The first is a question about causal evidence; the second is a strict conditional inference.
+For a third task, suppose a survey finds that 60 of 100 discounted riders and 90 of 300 nondiscounted riders travel daily. More nondiscounted daily riders exist, but the daily-riding proportion is higher among the discounted group. The figures do not establish that the discount caused the difference. Count, rate and causal attribution answer three different questions.
+## A mixed-practice cycle
+Use a fresh set of official LR questions without grouping them by family. Before feedback, record the operation, a short prediction or representation, the final choice and confidence. Review incorrect and uncertain correct answers. Select one recurring error for targeted instruction and return to a new mixed set later. Keep the two sets separate so remembering the first key cannot masquerade as transfer.
 ## Summary and terms
 Mixed practice develops task recognition, representation and evaluation. Review an error by stating the correct procedure before repeating it.

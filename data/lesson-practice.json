@@ -2136,5 +2136,130 @@
       "No alternative cause for other species is established."
     ],
     "hint": "Separate a limitation on extension from rejection of the evidence itself."
+  },
+  {
+    "id": "lesson-exam-integrity-52-1",
+    "chapter": "ch52",
+    "concept": "task-standard",
+    "family": "Stem interpretation",
+    "difficulty": "Intermediate",
+    "stimulus": "A rule states that every registered mediator has completed training. Casey has completed training. An author concludes that Casey is registered.",
+    "stem": "Which added premise would make the conclusion follow?",
+    "choices": [
+      "Only registered mediators have completed training.",
+      "Every registered mediator has worked on a case.",
+      "Some trained mediators have not yet registered.",
+      "Anyone who has worked on a case has completed training.",
+      "Casey has completed the same training as registered mediators."
+    ],
+    "answer": 0,
+    "explanations": [
+      "This makes training sufficient for registration.",
+      "It introduces a property not established for Casey.",
+      "This is compatible with Casey being unregistered.",
+      "No fact about working on a case is given.",
+      "Equivalent training does not establish registration."
+    ],
+    "hint": "Identify what new rule would connect the given fact to the conclusion."
+  },
+  {
+    "id": "lesson-exam-integrity-55-1",
+    "chapter": "ch55",
+    "concept": "mixed-task",
+    "family": "Mixed reasoning",
+    "difficulty": "Intermediate",
+    "stimulus": "An office extends its hours, and its number of completed applications rises. At the same time, a neighboring office closes. The manager attributes the rise entirely to extended hours.",
+    "stem": "Which fact would most directly test the manager's attribution?",
+    "choices": [
+      "The office received more applications than the neighboring office had received the year before.",
+      "Applicants preferred offices with more convenient hours in a survey conducted two years earlier.",
+      "The office had considered extending its hours before the neighboring office announced its closure.",
+      "Comparable offices that extended hours without absorbing displaced applicants also saw completion increases.",
+      "The extended schedule remained in effect for the entire period in which completed applications were counted."
+    ],
+    "answer": 3,
+    "explanations": [
+      "The comparison does not separate the two potential causes.",
+      "The survey suggests a mechanism but does not isolate it here.",
+      "Planning history does not identify the effect.",
+      "The comparison separates the schedule change from the closure mechanism; the size of the increase would further inform attribution.",
+      "Duration of the schedule does not address the simultaneous closure."
+    ],
+    "hint": "Look for evidence about a comparable case that separates the two changes."
+  },
+  {
+    "id": "lesson-exam-integrity-56-1",
+    "chapter": "ch56",
+    "concept": "comparative-transfer",
+    "family": "Comparative reading",
+    "difficulty": "Intermediate",
+    "stimulus": "Passage A: A uniform reporting template improves comparisons across offices but may conceal differences in how records are produced. Passage B: Standardized measurements enable comparisons, yet a shared unit cannot by itself establish that two instruments measure the same underlying property.",
+    "stem": "Which proposition would both writers most clearly accept?",
+    "choices": [
+      "Uniform standards are useful only when their adoption changes local practices.",
+      "A common reporting method is less informative than an investigation of each individual office.",
+      "A standardized representation can aid comparison without resolving every question about comparability.",
+      "Comparisons based on a common standard should be rejected whenever local methods differ.",
+      "Standardization is more valuable for explaining underlying mechanisms than for documenting differences."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Neither makes changed local practice a requirement.",
+      "B discusses instruments rather than offices; neither ranks local investigation absolutely.",
+      "Both distinguish the usefulness of common representations from their limits.",
+      "Neither rejects comparisons categorically.",
+      "Neither gives causal explanation priority over documenting differences."
+    ],
+    "hint": "Identify the shared qualification rather than the domain-specific details."
+  },
+  {
+    "id": "lesson-exam-integrity-57-1",
+    "chapter": "ch57",
+    "concept": "error-repair",
+    "family": "Error diagnosis",
+    "difficulty": "Intermediate",
+    "stimulus": "A learner misses a conditional inference, then repeats the same question three times and correctly recalls the key. On a new question, the learner again treats a necessary condition as sufficient.",
+    "stem": "What is the best next learning intervention?",
+    "choices": [
+      "Increase the time allowance on the original question and repeat it until the answer becomes automatic.",
+      "Construct a counterexample to the reversed rule, then test the distinction on fresh questions.",
+      "Repeat a mixed section immediately to see whether the earlier high score can be replicated.",
+      "Memorize the answer position of each missed conditional inference to improve recognition.",
+      "Reduce the time available for the next conditional question to discourage overthinking."
+    ],
+    "answer": 1,
+    "explanations": [
+      "The failure reappears on fresh material; repetition of the known item does not isolate it.",
+      "A counterexample exposes the error and fresh questions test transfer.",
+      "Mixed practice alone does not address the identified misconception.",
+      "Answer positions do not encode valid inference.",
+      "There is no evidence that extra deliberation caused the error."
+    ],
+    "hint": "Separate recalling an answer from repairing the procedure."
+  },
+  {
+    "id": "lesson-exam-integrity-59-1",
+    "chapter": "ch59",
+    "concept": "fresh-evidence",
+    "family": "Readiness evidence",
+    "difficulty": "Intermediate",
+    "stimulus": "A learner wants to know whether a recent improvement in reasoning transfers to examination performance. The learner has reviewed all answers on one official form and has never seen another official form.",
+    "stem": "Which result would be the most informative next observation?",
+    "choices": [
+      "An untimed repeat of the reviewed form, with notes available and explanations consulted as needed.",
+      "Accuracy on a newly generated course quiz covering the same question types as the reviewed form.",
+      "The number of previously missed questions that the learner can now explain without consulting notes.",
+      "A comparison of completion times on two previously reviewed sections of similar length.",
+      "Performance on the unfamiliar official form under the intended test conditions."
+    ],
+    "answer": 4,
+    "explanations": [
+      "This measures assisted review rather than fresh performance.",
+      "Original questions are not calibrated official forms.",
+      "This is useful evidence of retention, not the strongest evidence of exam transfer.",
+      "Familiar sections confound recall and speed.",
+      "A fresh official form under intended conditions is the most direct observation of the target skill."
+    ],
+    "hint": "Choose evidence that minimizes familiarity and matches the intended performance."
   }
 ]

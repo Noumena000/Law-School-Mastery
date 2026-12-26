@@ -14,5 +14,11 @@ For a causal flaw question, why might “the argument ignores that outcomes matt
 ## Independent mastery check
 A normative principle exempts harmful disclosures. An answer says the principle always prohibits disclosures. Which trap appears?
 :: It erases the distinction between harmful disclosures and disclosure in general. Build a case in which harmless publication is permitted.
+## When the test itself gives away the answer
+A practice item should reward the reasoning that the stem requests. If its correct choice repeatedly contains more qualifications and details than the other four, a learner may discover a shortcut unrelated to the argument. This is a defect of the practice material, not a strategy to carry into an official examination.
+Imagine a study finding that a reminder improved attendance among first-year volunteers, but only at sites where reminders were delivered before registration closed. One choice says attendance improved among every volunteer. A second says attendance improved at sites that sent reminders early. A third says that reminders improved first-year attendance at those sites. The third preserves both restrictions. The second may sound sensible, but it silently drops the population restriction. A close distractor differs in one consequential respect; it need not be implausible on its own.
+Before seeing explanations, write the smallest difference between your two finalists: population, time, modality, causal direction, role in the argument, or task. Then identify the words in the stimulus or passage that settle that difference. Do not treat length, familiar wording, or absolute terms as decisive by themselves. Universal statements can be correct when the premises warrant them.
+## Independent transfer assignment
+Use an unfamiliar official Logical Reasoning sample from the LSAC or LawHub site. For three items, record your initial answer, confidence and the strongest competing option before opening the official explanation. Explain the specific defect of that competitor; if the official explanation differs from yours, record the distinction. Keep this assignment separate from raw scores on original course items.
 ## Summary and terms
 Common failure mechanisms include unsupported extrapolation, stronger modality, wrong voice and a task mismatch. Precision beats recognition of repeated language.
